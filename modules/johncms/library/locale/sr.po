@@ -46,11 +46,11 @@ msgstr ""
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
 msgid "Library"
-msgstr ""
+msgstr "Biblioteka"
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
 msgid "Articles do not exist"
-msgstr ""
+msgstr "Nema članaka"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
@@ -59,50 +59,50 @@ msgstr ""
 #: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:29
 msgid "Write Article"
-msgstr ""
+msgstr "Napiši članak"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
-msgstr "Pristup je onemogućen"
+msgstr "Pristup je odbijen"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
 msgid "You have not entered the name"
-msgstr ""
+msgstr "Niste uneli naziv"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Ne možete dodavati članke tako često. Sačekajte %value% sekundi."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:95
 msgid "You have not entered text"
-msgstr ""
+msgstr "Niste uneli tekst"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr ""
+msgstr "Neispravan format datoteke. Dozvoljen je *.txt"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr ""
+msgstr "Datoteka ima neispravno kodiranje. Preporučuje se UTF-8"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "Članak je sačuvan, ali otpremanje naslovne slike nije uspelo."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr ""
+msgstr "Hvala na doprinosu. Vaš članak će biti objavljen u biblioteci kada ga moderator pregleda."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
-msgstr ""
+msgstr "Članak je dodat"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
@@ -111,12 +111,12 @@ msgstr ""
 #: modules/johncms/library/templates/public/index.twig:51
 #: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
-msgstr ""
+msgstr "Napravi sekciju"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "Sekcija „%s“ je napravljena."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -142,99 +142,99 @@ msgstr "Obriši"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
-msgstr ""
+msgstr "Pristup je zabranjen"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "Članak „%s“ je obrisan."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "Naslovna slika članka „%s“ je obrisana."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "Sekcija „%s“ je obrisana."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "Sekcija „%s“ je obrisana sa celim sadržajem."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "Sekcija „%s“ je obrisana, a njen sadržaj premešten u „%s“."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "Izaberite gde želite da premestite sadržaj sekcije."
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
-msgstr ""
+msgstr "Ime autora"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author last name"
-msgstr ""
+msgstr "Prezime autora"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:62
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
 msgid "Edit Article"
-msgstr ""
+msgstr "Uredi članak"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "Izaberi sekciju sa člancima"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "Izmene su sačuvane, ali otpremanje naslovne slike nije uspelo."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Izmene su uspešno sačuvane."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "Izmene su sačuvane. Članak će biti vidljiv kada ga moderator objavi."
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
 msgid "Edit Section"
-msgstr "Izmeni Sekciju"
+msgstr "Uredi sekciju"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "Izaberi sekciju sa podsekcijama"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "Početna stranica biblioteke"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
-msgstr ""
+msgstr "Najnoviji komentari"
 
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
 msgid "New Articles"
-msgstr ""
+msgstr "Novi članci"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:43
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:62
@@ -242,16 +242,16 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr ""
+msgstr "Moderacija članaka"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "Članak „%s“ je objavljen."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr ""
+msgstr "Svi članci u bazi podataka"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
@@ -263,192 +263,192 @@ msgstr "Pretraga"
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "Upit može imati od %d do %d znakova."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Rezultati pretrage za: %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr ""
+msgstr "Sekcija ne postoji"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
 #: modules/johncms/library/templates/public/article-form.twig:68
 #: modules/johncms/library/templates/public/article.twig:108
 msgid "Tags"
-msgstr ""
+msgstr "Oznake"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
-msgstr ""
+msgstr "Lista je prazna"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "Članci sa oznakom: %s"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
-msgstr ""
+msgstr "Ocene članaka"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr ""
+msgstr "Najčitaniji"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
-msgstr ""
+msgstr "Po oceni"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr ""
+msgstr "Po komentarima"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "Hvala! Vaša ocena: %d od 5"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "Izaberite ocenu od jedne do pet zvezdica."
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "članci dodati danas"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Articles on moderation"
-msgstr ""
+msgstr "Članci koji čekaju moderaciju"
 
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
-msgstr ""
+msgstr "Biblioteka je zatvorena"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "Čitaj biblioteku"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "Upravljaj sekcijama i člancima"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
-msgstr ""
+msgstr "Programiranje"
 
 #: modules/johncms/library/src/Install/Installer.php:36
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "Članci i vodiči o razvoju softvera"
 
 #: modules/johncms/library/src/Install/Installer.php:38
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "Materijali o jeziku PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:40
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "Materijali o jeziku JavaScript"
 
 #: modules/johncms/library/src/Install/Installer.php:41
 msgid "Prose"
-msgstr ""
+msgstr "Proza"
 
 #: modules/johncms/library/src/Install/Installer.php:42
 msgid "Short stories and essays"
-msgstr ""
+msgstr "Kratke priče i eseji"
 
 #: modules/johncms/library/src/Install/Installer.php:43
 msgid "User articles"
-msgstr ""
+msgstr "Članci korisnika"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "Sekcija u kojoj posetioci mogu da objavljuju svoje članke"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "Prvi koraci u PHP-u"
 
 #: modules/johncms/library/src/Install/Installer.php:73
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "Instalacija PHP-a i vaša prva skripta"
 
 #: modules/johncms/library/src/Install/Installer.php:74
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP je popularan jezik za razvoj veba. U ovom članku pokazujemo kako da instalirate interpreter i pokrenete prvu skriptu.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:76
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "Nizovi u PHP-u"
 
 #: modules/johncms/library/src/Install/Installer.php:77
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "Indeksirani i asocijativni nizovi"
 
 #: modules/johncms/library/src/Install/Installer.php:78
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>Nizovi u PHP-u mogu biti indeksirani ili asocijativni. Pogledajmo glavne funkcije za rad sa njima.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:80
 msgid "JavaScript basics"
-msgstr ""
+msgstr "Osnove JavaScript-a"
 
 #: modules/johncms/library/src/Install/Installer.php:81
 msgid "Variables and functions"
-msgstr ""
+msgstr "Promenljive i funkcije"
 
 #: modules/johncms/library/src/Install/Installer.php:82
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>JavaScript se izvršava u pregledaču i omogućava interaktivnost stranica. Počnimo od promenljivih i funkcija.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr ""
+msgstr "Jesenje veče"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
-msgstr ""
+msgstr "Kratka priča"
 
 #: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>Napolju je padala topla jesenja kiša, a grad je polako tonuo u večernji sumrak.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:89
 msgid "My first article"
-msgstr ""
+msgstr "Moj prvi članak"
 
 #: modules/johncms/library/src/Install/Installer.php:90
 msgid "An example of a user publication"
-msgstr ""
+msgstr "Primer korisničke publikacije"
 
 #: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>Ovo je primer članka koji je dodao korisnik. U ovoj sekciji svako može da objavi svoj sadržaj.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>Odličan uvod, odmah prelazi na stvar!</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>Hvala, sačuvao sam članak u obeleživačima.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:118
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>Odlično je što možemo da objavljujemo sopstvene materijale.</p>"
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "U sekciji"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
-msgstr ""
+msgstr "Članak"
 
 #: modules/johncms/library/templates/public/article-form.twig:41
 #: modules/johncms/library/templates/public/section-form.twig:23
@@ -457,114 +457,114 @@ msgstr "Naslov"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
-msgstr ""
+msgstr "Sažetak"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "Dva reda ispod naslova na listama, do 500 znakova."
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr ""
+msgstr "Tekst članka se ne može uređivati jer je predugačak!"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
-msgstr ""
+msgstr "Izaberi tekstualnu datoteku"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr "Datoteka .txt zamenjuje tekst iznad."
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "Odvojite zarezima."
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "Naslovna slika"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "Obriši naslovnu sliku"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "Zameni naslovnu sliku"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr ""
+msgstr "Za otpremanje fotografije"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
-msgstr ""
+msgstr "Podešavanja"
 
 #: modules/johncms/library/templates/public/article-form.twig:95
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr ""
+msgstr "Sekcija"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr ""
+msgstr "Komentarisanje članka"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
-msgstr ""
+msgstr "Provereno"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr ""
+msgstr "Broj čitanja"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "Moderatori određuju sekciju, objavljivanje i komentarisanje članka."
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
 msgid "Cancel"
-msgstr ""
+msgstr "Otkaži"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "Objavi"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
 msgid "Save"
-msgstr ""
+msgstr "Sačuvaj"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "Obrisati naslovnu sliku?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "Iz sekcije „%s“"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "objavljeno %s"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s čitanje"
+msgstr[1] "%s čitanja"
+msgstr[2] "%s čitanja"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "Članak čeka moderaciju i vide ga samo moderatori."
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
-msgstr ""
+msgstr "Preuzmi datoteku"
 
 #: modules/johncms/library/templates/public/article.twig:64
 #: modules/johncms/library/templates/public/articles.twig:63
@@ -572,309 +572,309 @@ msgstr ""
 #: modules/johncms/library/templates/public/premod.twig:51
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
-msgstr ""
+msgstr "Uredi"
 
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "Obrisati članak?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "Zajedno sa člankom brišu se njegovi komentari, oznake i ocena. Brisanje je trajno."
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "O članku"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "Dodao"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
-msgstr ""
+msgstr "Ocena"
 
 #: modules/johncms/library/templates/public/article.twig:98
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s glas"
+msgstr[1] "%s glasa"
+msgstr[2] "%s glasova"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "Čitaj"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
 msgid "Comments"
-msgstr ""
+msgstr "Komentari"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s članak"
+msgstr[1] "%s članka"
+msgstr[2] "%s članaka"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
-msgstr ""
+msgstr "Ukupno"
 
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "Sekcija je prazna"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati članci iz ove sekcije."
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "U ovoj sekciji članke pišu samo moderatori."
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
-msgstr ""
+msgstr "Autor:"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "Čitanja"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "pređi na diskusiju"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "Vaša ocena: %d od 5"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "Oceni članak"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d zvezdica"
+msgstr[1] "%d zvezdice"
+msgstr[2] "%d zvezdica"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "kliknite na zvezdicu da biste promenili ocenu"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "kliknite na zvezdicu od 1 do 5"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
 msgid "Articles"
-msgstr ""
+msgstr "Članci"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "otvoreno za pisanje"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
-msgstr ""
+msgstr "Nagore"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Down"
-msgstr ""
+msgstr "Nadole"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "Premesti sadržaj u drugu sekciju"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "Obriši zajedno sa sadržajem"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "Obrisati sekciju „%s“?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Sekcija je prazna. Brisanje je trajno."
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "Sekcija sadrži podsekcije ili članke. Brisanje je trajno."
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "Ocena %s od 5"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
-msgstr ""
+msgstr "Kolekcije"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "Sekcije sa člancima zajednice"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s sekcija"
+msgstr[1] "%s sekcije"
+msgstr[2] "%s sekcija"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "Biblioteka još nema sekcija"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "nova sekcija biblioteke"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "Još nema komentara"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati komentari na članke."
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "U poslednja tri dana"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "Nema novih članaka"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati članci objavljeni u poslednja tri dana."
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "Objaviti sve članke koji čekaju moderaciju?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
 msgid "Approve all"
-msgstr ""
+msgstr "Odobri sve"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Čeka moderaciju"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "Nema članaka koji čekaju moderaciju."
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "Članci koje korisnici napišu prikazuju se ovde pre objavljivanja."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
-msgstr ""
+msgstr "Odobri"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
-msgstr ""
+msgstr "Upit za pretragu"
 
 #: modules/johncms/library/templates/public/search.twig:36
 msgid "Search in titles Articles"
-msgstr ""
+msgstr "Pretraži naslove članaka"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "Pronađeno"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Nema rezultata"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "Pokušajte da unesete drugu reč ili pretražite samo naslove."
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "Pretraži biblioteku"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Pretražuju se tekstovi ili naslovi članaka bez obzira na velika i mala slova. Unesite od 4 do 64 znaka. Najbolji rezultati su na vrhu."
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
-msgstr ""
+msgstr "Opis sekcije"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "Prikazuje se ispod naziva na listi i ispod naslova sekcije."
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr ""
+msgstr "Premesti u sekciju"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"
-msgstr ""
+msgstr "Tip sekcije"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "Sekcija sadrži podsekcije."
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "Sekcija sadrži članke."
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "Sadržaj sekcije određuje se dok je prazna."
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
-msgstr ""
+msgstr "Sekcije"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "Korisnici ovde pišu članke"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "Važi za sekciju sa člancima. Moderator objavljuje članke korisnika."
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s podsekcija"
+msgstr[1] "%s podsekcije"
+msgstr[2] "%s podsekcija"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati njene podsekcije."
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "Nema članaka sa ovom oznakom"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
-msgstr ""
+msgstr "Sortiraj"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "Najpopularniji članci"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati čitani, ocenjeni i komentarisani članci."
 

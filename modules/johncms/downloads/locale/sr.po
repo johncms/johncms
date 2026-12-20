@@ -66,20 +66,20 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:19
 #: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
-msgstr ""
+msgstr "Preuzimanja"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
-msgstr ""
+msgstr "Fascikla je napravljena"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
-msgstr ""
+msgstr "Sekcija je sačuvana"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
 #: modules/johncms/downloads/templates/admin/sections.twig:17
 msgid "Add section"
-msgstr ""
+msgstr "Dodaj sekciju"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
@@ -88,25 +88,25 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:42
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Sections"
-msgstr ""
+msgstr "Sekcije"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:152
 msgid "Edit Folder"
-msgstr ""
+msgstr "Uredi fasciklu"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
-msgstr ""
+msgstr "Sekcija je obrisana"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:92
 msgid "Delete Folder"
-msgstr ""
+msgstr "Obriši fasciklu"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr "GREŠKA: Nije moguće upisati datoteku `system.local.php`"
+msgstr "GREŠKA: Upis u datoteku `system.local.php` nije moguć"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
@@ -115,185 +115,185 @@ msgstr "Podešavanja su uspešno sačuvana"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
 msgid "Settings"
-msgstr ""
+msgstr "Podešavanja"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
 #: modules/johncms/downloads/templates/admin/file.twig:159
 msgid "Delete screenshot"
-msgstr ""
+msgstr "Obriši snimak ekrana"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "Snimak ekrana je obrisan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
 msgid "File attached"
-msgstr ""
+msgstr "Datoteka je priložena"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
 msgid "Rename the additional file"
-msgstr ""
+msgstr "Preimenuj dodatnu datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
 msgid "The file is saved"
-msgstr ""
+msgstr "Datoteka je sačuvana"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
 msgid "Delete the additional file"
-msgstr ""
+msgstr "Obriši dodatnu datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
 msgid "The file was deleted"
-msgstr ""
+msgstr "Datoteka je obrisana"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
 msgid "Choose the files and what to do with them."
-msgstr ""
+msgstr "Izaberite datoteke i radnju koju želite da izvršite."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
 #: modules/johncms/downloads/templates/admin/files.twig:65
 #, php-format
 msgid "Select at most %d files."
-msgstr ""
+msgstr "Izaberite najviše %d datoteka."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "Izaberite sekciju u koju želite da premestite datoteku."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
 msgid "The chosen files are gone: somebody has deleted them."
-msgstr ""
+msgstr "Izabrane datoteke više nisu dostupne jer ih je neko obrisao."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
-msgstr ""
+msgstr "Prihvati datoteke"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
 msgid "Move the files"
-msgstr ""
+msgstr "Premesti datoteke"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
 msgid "Delete the files"
-msgstr ""
+msgstr "Obriši datoteke"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
-msgstr ""
+msgstr "Grupne radnje"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
 msgid "%d file is accepted."
 msgid_plural "%d files are accepted."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Prihvaćena je %d datoteka."
+msgstr[1] "Prihvaćene su %d datoteke."
+msgstr[2] "Prihvaćeno je %d datoteka."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
 msgid "%d file is moved."
 msgid_plural "%d files are moved."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Premeštena je %d datoteka."
+msgstr[1] "Premeštene su %d datoteke."
+msgstr[2] "Premešteno je %d datoteka."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
 msgid "%d file is deleted."
 msgid_plural "%d files are deleted."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Obrisana je %d datoteka."
+msgstr[1] "Obrisane su %d datoteke."
+msgstr[2] "Obrisano je %d datoteka."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
 #, php-format
 msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Bez izmena je ostala %d datoteka."
+msgstr[1] "Bez izmena su ostale %d datoteke."
+msgstr[2] "Bez izmena je ostalo %d datoteka."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 msgid "The file is replaced."
-msgstr ""
+msgstr "Datoteka je zamenjena."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Priložen je %d snimak ekrana."
+msgstr[1] "Priložena su %d snimka ekrana."
+msgstr[2] "Priloženo je %d snimaka ekrana."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "Delete file"
-msgstr ""
+msgstr "Obriši datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
-msgstr ""
+msgstr "Ovo je trenutna fascikla"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "Datoteka nedostaje na disku pa se ne može premestiti."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "Datoteka je premeštena u „%s“."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
 #: modules/johncms/downloads/templates/admin/file.twig:52
 msgid "Move File"
-msgstr ""
+msgstr "Premesti datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:67
 #: modules/johncms/downloads/templates/admin/maintenance.twig:94
 #: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
-msgstr ""
+msgstr "Ukloni zapise o datotekama koje nedostaju"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
 msgid "Maintenance"
-msgstr ""
+msgstr "Održavanje"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
-msgstr ""
+msgstr "Baza podataka je uspešno ažurirana"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
-msgstr ""
+msgstr "Brojači su ažurirani"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "Datoteka „%s“ je odobrena."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
-msgstr ""
+msgstr "Prihvati sve datoteke"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
-msgstr ""
+msgstr "Sve datoteke su odobrene"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
 msgid "The file is added."
-msgstr ""
+msgstr "Datoteka je dodata."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
-msgstr ""
+msgstr "Snimak ekrana nije priložen"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
@@ -302,37 +302,37 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:62
 msgid "Add file"
-msgstr ""
+msgstr "Dodaj datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
-msgstr ""
+msgstr "Komentari su isključeni"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr ""
+msgstr "Pregledaj komentare"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr ""
+msgstr "Samo za registrovane korisnike"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr ""
+msgstr "Omiljeno"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
-msgstr ""
+msgstr "Fascikla ne postoji"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
-msgstr ""
+msgstr "Pristup je zabranjen"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:80
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:99
@@ -341,48 +341,48 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/index.twig:27
 msgid "Upload File"
-msgstr ""
+msgstr "Otpremi datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Izaberite datoteku za otpremanje."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Datoteka je veća od %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Datoteke ovog tipa ne mogu se otpremiti ovde."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
 #: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Čuvanje datoteke nije uspelo. Pokušajte ponovo."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
-msgstr ""
+msgstr "Otpremi datoteku"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:241
 msgid "Back"
-msgstr ""
+msgstr "Nazad"
 
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:258
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
-msgstr ""
+msgstr "Datoteka nije pronađena"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr ""
+msgstr "Nove datoteke"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
@@ -394,45 +394,45 @@ msgstr "Pretraga"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Upit mora da ima od 2 do 64 znaka."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Rezultati pretrage za: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr ""
+msgstr "Najviše komentara"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Najviše preuzimanja"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr ""
+msgstr "Popularne datoteke"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr ""
+msgstr "Najaktivniji korisnici"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
-msgstr ""
+msgstr "Korisnik ne postoji"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
-msgstr ""
+msgstr "Datoteke korisnika"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Datoteka čeka moderaciju"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
 #: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
@@ -440,66 +440,66 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:31
 #: modules/johncms/downloads/templates/public/view.twig:117
 msgid "Download"
-msgstr ""
+msgstr "Preuzmi"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
-msgstr ""
+msgstr "Glas je prihvaćen"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Datoteka je dodata u omiljene"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Datoteka je uklonjena iz omiljenih"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "datoteke dodate danas"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
-msgstr ""
+msgstr "Preuzimanja koja čekaju moderaciju"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr ""
+msgstr "Preuzimanja su zatvorena"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
-msgstr ""
+msgstr "po vremenu"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by name"
-msgstr ""
+msgstr "po nazivu"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "Najviši nivo"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
 #: modules/johncms/downloads/templates/admin/files/results.twig:46
 msgid "Edit"
-msgstr ""
+msgstr "Uredi"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
-msgstr ""
+msgstr "Dodaj podsekciju"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
-msgstr ""
+msgstr "Nagore"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
-msgstr ""
+msgstr "Nadole"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "Skeniraj sekciju"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
@@ -526,38 +526,38 @@ msgstr "Obriši"
 #: modules/johncms/downloads/templates/public/top-files.twig:18
 #: modules/johncms/downloads/templates/public/user-files.twig:20
 msgid "Files"
-msgstr ""
+msgstr "Datoteke"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Otvori Preuzimanja"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Upravljaj fasciklama i datotekama"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Premesti datoteku u drugu fasciklu"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Odredi ko može da otprema u fasciklu i koje formate"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Čitaj komentare datoteka dok su isključeni"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
 #: modules/johncms/downloads/templates/admin/file.twig:197
 #: modules/johncms/downloads/templates/admin/files/results.twig:97
 msgid "Author"
-msgstr ""
+msgstr "Autor"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
-msgstr ""
+msgstr "Bilo koji"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
 #: modules/johncms/downloads/templates/admin/file-new.twig:105
@@ -566,24 +566,24 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:96
 #: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
-msgstr ""
+msgstr "Sekcija"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
-msgstr ""
+msgstr "Objavljeno"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
 #: modules/johncms/downloads/templates/admin/file.twig:199
 #: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Čeka moderaciju"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
@@ -591,29 +591,29 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files.twig:70
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
-msgstr ""
+msgstr "Prihvati"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
-msgstr ""
+msgstr "Kanali"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr ""
+msgstr "Frekvencija uzorkovanja"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr ""
+msgstr "Brzina protoka"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
 msgid "Duration"
-msgstr ""
+msgstr "Trajanje"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Artist"
-msgstr ""
+msgstr "Izvođač"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Title"
@@ -621,232 +621,232 @@ msgstr "Naslov"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Genre"
-msgstr ""
+msgstr "Žanr"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Year"
-msgstr ""
+msgstr "Godina"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "Kodek"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr ""
+msgstr "Brzina kadrova"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr ""
+msgstr "Rezolucija"
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
 #, php-format
 msgid "The file is larger than the server accepts (%s)."
-msgstr ""
+msgstr "Datoteka premašuje ograničenje servera (%s)."
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
 msgid "The file did not arrive whole. Try again."
-msgstr ""
+msgstr "Datoteka nije primljena u celosti. Pokušajte ponovo."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
 msgid "Choose the section of the file."
-msgstr ""
+msgstr "Izaberite sekciju datoteke."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
-msgstr ""
+msgstr "Možete uneti samo sledeće nastavke"
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
 msgid "Another file of this section already has this address."
-msgstr ""
+msgstr "Druga datoteka u ovoj sekciji već koristi tu adresu."
 
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
 msgid "File not attached"
-msgstr ""
+msgstr "Datoteka nije priložena"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr ""
+msgstr "Pre uklanjanja obrišite podfascikle"
 
 #: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "Obavezna polja nisu popunjena"
 
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
 msgid "The file could not be replaced."
-msgstr ""
+msgstr "Zamena datoteke nije uspela."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"
-msgstr ""
+msgstr "Dozvoljena su samo latinična slova, cifre, crtice i donje crte"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "Fascikla sa tim nazivom već postoji ili se ne može napraviti"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
 msgid "This address belongs to a page of the downloads: choose another one."
-msgstr ""
+msgstr "Ova adresa pripada stranici modula Preuzimanja. Izaberite drugu."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
 msgid "Another section in the same place already has this address."
-msgstr ""
+msgstr "Druga sekcija na istom mestu već koristi tu adresu."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "Navedite nastavke datoteka koje korisnici smeju da otpreme"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Muzika"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Probne audio-numere bez naknade za korišćenje"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Atmosferična instrumentalna numera za video-snimke i podkaste."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Energična čiptjun numera prikladna za projekte video-igara."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Mirna pozadinska muzika za prenose i video-snimke."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Probni video-snimci"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Kljunorožac u džungli"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Kratak snimak velikog kljunorošca u tropskoj šumi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Planina pod olujnim oblacima"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Usamljena planina na zelenoj ravnici pod tamnim olujnim oblacima."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Snežna oluja u planinama"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Snažan vetar duva preko planinskih padina prekrivenih snegom."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Slike"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Probne fotografije"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Planinsko jezero"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Mirno jezero okruženo planinama."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Skakavac"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Makro fotografija skakavca na biljci."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Petao"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Šareni petao izbliza."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Zelenožilni belac"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Leptir zelenožilni belac na cvetu."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Ptiče"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Sićušno ptiče u travi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Veverica"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Riđa veverica na grani."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Dokumenti"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Probni dokumenti i arhive"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Tekstualni dokument"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Primer obične tekstualne datoteke."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Arhiva datoteka"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "Primer ZIP arhive sa datotekama u podfasciklama."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Odmah se objavljuje %d datoteka koja čeka moderatora."
+msgstr[1] "Odmah se objavljuju %d datoteke koje čekaju moderatora."
+msgstr[2] "Odmah se objavljuje %d datoteka koje čekaju moderatora."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
@@ -858,64 +858,64 @@ msgstr[2] ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:18
 #: modules/johncms/downloads/templates/public/upload.twig:80
 msgid "Cancel"
-msgstr ""
+msgstr "Otkaži"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
 #: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
-msgstr ""
+msgstr "Prihvati sve"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
 msgid "The files will be published. Those already published are left as they are."
-msgstr ""
+msgstr "Datoteke će biti objavljene. Već objavljene datoteke ostaju kakve jesu."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr ""
+msgstr "Datoteke će biti premeštene u sekciju „%s“ zajedno sa dodatnim datotekama."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
 msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Datoteke, njihove dodatne datoteke, snimci ekrana, komentari i obeleživači biće obrisani. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr ""
+msgstr "Izabrane datoteke: %d"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
-msgstr ""
+msgstr "Zatvori"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
 #: modules/johncms/downloads/templates/admin/file-move.twig:37
 #: modules/johncms/downloads/templates/admin/files/results.twig:73
 msgid "Move"
-msgstr ""
+msgstr "Premesti"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Sekcija nije sačuvana. Proverite označena polja ispod."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
-msgstr ""
+msgstr "Naslov za prikaz"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "Ako ostavite prazno, sekcija se prikazuje pod nazivom svoje fascikle."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:52
 #: modules/johncms/downloads/templates/admin/file-new.twig:56
 #: modules/johncms/downloads/templates/admin/file.twig:108
 msgid "Address"
-msgstr ""
+msgstr "Adresa"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:63
 msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Deo adrese na sajtu koji sadrži latinična slova, cifre i crtice. Generiše se iz naslova dok je povezan sa njim."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:64
 msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr ""
+msgstr "Deo adrese na sajtu koji sadrži latinična slova, cifre i crtice. Sa njim se menjaju i adrese podsekcija i datoteka, a stare veze prestaju da rade."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:67
 #: modules/johncms/downloads/templates/admin/file-new.twig:75
@@ -923,15 +923,15 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
-msgstr ""
+msgstr "Opis"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
-msgstr ""
+msgstr "Otpremanja korisnika"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
-msgstr ""
+msgstr "Dozvoli korisnicima da otpremaju datoteke"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:86
 #: modules/johncms/downloads/templates/admin/file-new.twig:42
@@ -939,121 +939,121 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr ""
+msgstr "Dozvoljeni nastavci"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Separated by commas, from these: %s"
-msgstr ""
+msgstr "Odvojite zarezima. Izaberite među sledećim: %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "Place in the tree"
-msgstr ""
+msgstr "Položaj u stablu"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:105
 msgid "Parent section"
-msgstr ""
+msgstr "Nadređena sekcija"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
-msgstr ""
+msgstr "Naziv fascikle"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "The folder and the parent cannot be changed later."
-msgstr ""
+msgstr "Fasciklu i nadređenu sekciju kasnije ne možete promeniti."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:127
 msgid "About the section"
-msgstr ""
+msgstr "O sekciji"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:132
 msgid "Folder"
-msgstr ""
+msgstr "Fascikla"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "Podsekcije"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "Iz svih Preuzimanja brišu se evidencije o datotekama i fasciklama koje nedostaju na disku, zajedno sa komentarima i obeleživačima. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "Ukloni"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "Dodatna datoteka će biti obrisana sa diska. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Sadrži %d podsekciju. Prvo je obrišite."
+msgstr[1] "Sadrži %d podsekcije. Prvo ih obrišite."
+msgstr[2] "Sadrži %d podsekcija. Prvo ih obrišite."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Sa njom se briše i %d datoteka, zajedno sa komentarima i snimcima ekrana. Brisanje je trajno."
+msgstr[1] "Sa njom se brišu i %d datoteke, zajedno sa komentarima i snimcima ekrana. Brisanje je trajno."
+msgstr[2] "Sa njom se briše i %d datoteka, zajedno sa komentarima i snimcima ekrana. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Sekcija je prazna. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Datoteka, njene dodatne datoteke, snimci ekrana, komentari i obeleživači biće obrisani. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Snimak ekrana će biti obrisan. Brisanje je trajno."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "Datoteka „%s“ je u sekciji „%s“."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 #: modules/johncms/downloads/templates/admin/files.twig:74
 #: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
-msgstr ""
+msgstr "Premesti u"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
 #: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
-msgstr ""
+msgstr "Izaberi sekciju"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:23
 msgid "The file is not added: check the fields marked below."
-msgstr ""
+msgstr "Datoteka nije dodata. Proverite označena polja ispod."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:36
 #: modules/johncms/downloads/templates/admin/file.twig:134
 #: modules/johncms/downloads/templates/admin/files/results.twig:95
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "Datoteka"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:40
 msgid "Drop the file here"
-msgstr ""
+msgstr "Prevucite datoteku ovde"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:50
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Name for display"
-msgstr ""
+msgstr "Naziv za prikaz"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:53
 msgid "Left empty, it is the name of the file without its extension."
-msgstr ""
+msgstr "Ako ostavite prazno, koristi se naziv datoteke bez nastavka."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:66
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Deo adrese na sajtu ispred broja datoteke. Sadrži latinična slova, cifre i crtice. Generiše se iz naslova dok je povezan sa njim."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:69
 #: modules/johncms/downloads/templates/admin/file.twig:120
@@ -1061,110 +1061,110 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link text"
-msgstr ""
+msgstr "Tekst veze"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:72
 #: modules/johncms/downloads/templates/admin/file.twig:122
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr ""
+msgstr "Tekst dugmeta za preuzimanje, na primer „WinAMP v1.10.233“. Ako ostavite prazno, koristi se „Preuzmi“."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:84
 #: modules/johncms/downloads/templates/admin/file.twig:150
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Snimci ekrana"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:89
 #: modules/johncms/downloads/templates/admin/file.twig:169
 msgid "Add screenshots"
-msgstr ""
+msgstr "Dodaj snimke ekrana"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:94
 #: modules/johncms/downloads/templates/admin/file.twig:174
 msgid "Drop the pictures here"
-msgstr ""
+msgstr "Prevucite slike ovde"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:95
 msgid "Optional. They are attached when the file is added."
-msgstr ""
+msgstr "Opciono. Prilažu se prilikom dodavanja datoteke."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:116
 msgid "The file is published at once: the upload rules of the section are for the members."
-msgstr ""
+msgstr "Datoteka se odmah objavljuje. Pravila otpremanja u sekciji važe za obične korisnike."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:17
 #: modules/johncms/downloads/templates/admin/file.twig:42
 msgid "Up to %s per file."
-msgstr ""
+msgstr "Do %s po datoteci."
 
 #: modules/johncms/downloads/templates/admin/file.twig:74
 msgid "Saved all the same:"
-msgstr ""
+msgstr "Ipak je sačuvano:"
 
 #: modules/johncms/downloads/templates/admin/file.twig:79
 msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+msgstr "Datoteka nedostaje na disku pa posetioci ne mogu da je preuzmu."
 
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
-msgstr ""
+msgstr "Datoteka čeka moderaciju pa je posetioci još ne vide."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr ""
+msgstr "Deo adrese na sajtu ispred broja datoteke. Sadrži latinična slova, cifre i crtice. Ako se promeni, stare veze prestaju da rade."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
 msgid "Replace the file"
-msgstr ""
+msgstr "Zameni datoteku"
 
 #: modules/johncms/downloads/templates/admin/file.twig:143
 msgid "Drop the new version here"
-msgstr ""
+msgstr "Prevucite novu verziju ovde"
 
 #: modules/johncms/downloads/templates/admin/file.twig:144
 msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
-msgstr ""
+msgstr "Broj preuzimanja, ocena, komentari i snimci ekrana ostaju sačuvani. Stara datoteka se briše sa diska."
 
 #: modules/johncms/downloads/templates/admin/file.twig:175
 msgid "They are attached when the file is saved."
-msgstr ""
+msgstr "Prilažu se kada se datoteka sačuva."
 
 #: modules/johncms/downloads/templates/admin/file.twig:195
 msgid "Name on disk"
-msgstr ""
+msgstr "Naziv na disku"
 
 #: modules/johncms/downloads/templates/admin/file.twig:198
 #: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
-msgstr ""
+msgstr "Veličina"
 
 #: modules/johncms/downloads/templates/admin/file.twig:200
 #: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
-msgstr ""
+msgstr "Dodato"
 
 #: modules/johncms/downloads/templates/admin/file.twig:201
 #: modules/johncms/downloads/templates/admin/files/results.twig:99
 msgctxt "column"
 msgid "Downloads"
-msgstr ""
+msgstr "Preuzimanja"
 
 #: modules/johncms/downloads/templates/admin/file.twig:202
 #: modules/johncms/downloads/templates/public/view.twig:178
 msgid "Rating"
-msgstr ""
+msgstr "Ocena"
 
 #: modules/johncms/downloads/templates/admin/file.twig:203
 #: modules/johncms/downloads/templates/admin/settings.twig:25
 #: modules/johncms/downloads/templates/public/components/file-row.twig:22
 #: modules/johncms/downloads/templates/public/view.twig:169
 msgid "Comments"
-msgstr ""
+msgstr "Komentari"
 
 #: modules/johncms/downloads/templates/admin/file.twig:209
 #: modules/johncms/downloads/templates/public/view.twig:132
 msgid "Additional files"
-msgstr ""
+msgstr "Dodatne datoteke"
 
 #: modules/johncms/downloads/templates/admin/file.twig:218
 #: modules/johncms/downloads/templates/admin/files/results.twig:101
@@ -1172,489 +1172,489 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/sections.twig:38
 #: modules/johncms/downloads/templates/admin/sections.twig:63
 msgid "Actions"
-msgstr ""
+msgstr "Radnje"
 
 #: modules/johncms/downloads/templates/admin/file.twig:219
 msgid "Rename"
-msgstr ""
+msgstr "Preimenuj"
 
 #: modules/johncms/downloads/templates/admin/file.twig:230
 msgid "Select File"
-msgstr ""
+msgstr "Izaberi datoteku"
 
 #: modules/johncms/downloads/templates/admin/file.twig:237
 msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr ""
+msgstr "Tekst veze do ove datoteke na stranici glavne datoteke. Ako ostavite prazno, koristi se njen naziv."
 
 #: modules/johncms/downloads/templates/admin/file.twig:241
 msgid "Attach"
-msgstr ""
+msgstr "Priloži"
 
 #: modules/johncms/downloads/templates/admin/files.twig:45
 msgid "Search files"
-msgstr ""
+msgstr "Pretraži datoteke"
 
 #: modules/johncms/downloads/templates/admin/files.twig:46
 msgid "Title, name on disk or ID"
-msgstr ""
+msgstr "Naslov, naziv na disku ili ID"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr ""
+msgstr "Izabrano: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
-msgstr ""
+msgstr "Nije prikazano: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:87
 msgid "Clear selection"
-msgstr ""
+msgstr "Poništi izbor"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:21
 msgid "%s file is waiting for moderation."
 msgid_plural "%s files are waiting for moderation."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s datoteka čeka moderaciju."
+msgstr[1] "%s datoteke čekaju moderaciju."
+msgstr[2] "%s datoteka čeka moderaciju."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:28
 msgid "Show them"
-msgstr ""
+msgstr "Prikaži ih"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:56
 msgid "No files found"
-msgstr ""
+msgstr "Nema pronađenih datoteka"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:57
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Promenite upit ili poništite filtere."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 msgid "Continue"
-msgstr ""
+msgstr "Nastavi"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:92
 msgid "Select all files on this page"
-msgstr ""
+msgstr "Izaberi sve datoteke na ovoj stranici"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:93
 msgid "Select files"
-msgstr ""
+msgstr "Izaberi datoteke"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:100
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:108
 msgid "Select file: %s"
-msgstr ""
+msgstr "Izaberi datoteku: %s"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:129
 msgid "%s download"
 msgid_plural "%s downloads"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s preuzimanje"
+msgstr[1] "%s preuzimanja"
+msgstr[2] "%s preuzimanja"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:41
 msgid "Categories"
-msgstr ""
+msgstr "Kategorije"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:43
 msgid "Additional Files"
-msgstr ""
+msgstr "Dodatne datoteke"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:54
 msgid "Scan the downloads directory"
-msgstr ""
+msgstr "Skeniraj fasciklu za preuzimanja"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:57
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "Nove datoteke i fascikle pronađene na disku dodaju se u Preuzimanja. Svaka opcija obuhvata i podfascikle."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:61
 msgid "This folder"
-msgstr ""
+msgstr "Ova fascikla"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:62
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "Ova fascikla, sa snimcima ekrana i opisima koji se nalaze pored datoteka"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:64
 #: modules/johncms/downloads/templates/admin/maintenance.twig:67
 msgid "Entire Downloads"
-msgstr ""
+msgstr "Cela sekcija Preuzimanja"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:69
 msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
+msgstr "Da biste skenirali samo jednu sekciju, otvorite je iz njenog menija u stablu Preuzimanja."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:79
 #: modules/johncms/downloads/templates/admin/maintenance.twig:86
 msgid "Update counters"
-msgstr ""
+msgstr "Ažuriraj brojače"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:82
 msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
+msgstr "Ponovo se izračunava broj datoteka prikazan pored sekcija."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:97
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
+msgstr "Evidencije o datotekama i fasciklama obrisanim sa diska uklanjaju se iz celih Preuzimanja."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
 msgid "What the link to this file says on the page of the file."
-msgstr ""
+msgstr "Tekst veze do ove datoteke na stranici glavne datoteke."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
-msgstr ""
+msgstr "Sačuvaj"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:28
 msgid "The downloads have no sections yet"
-msgstr ""
+msgstr "Modul Preuzimanja još nema sekcija"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:29
 msgid "Add a section: the files of the downloads go into it."
-msgstr ""
+msgstr "Dodajte sekciju za datoteke koje će biti dostupne za preuzimanje."
 
 #: modules/johncms/downloads/templates/admin/sections.twig:50
 msgid "Members upload"
-msgstr ""
+msgstr "Korisnici otpremaju datoteke"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "%s file"
 msgid_plural "%s files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s datoteka"
+msgstr[1] "%s datoteke"
+msgstr[2] "%s datoteka"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
-msgstr ""
+msgstr "Komentari u Preuzimanjima"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "Kada su komentari isključeni, vide ih samo korisnici sa odgovarajućom dozvolom."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Još nema komentara"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati komentari na datoteke."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "ažurirano %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Kolekcije"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr ""
+msgstr "Najpopularnije datoteke"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
-msgstr ""
+msgstr "Novo"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Premestiti datoteku?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "Datoteka „%s“ je premeštena u sekciju „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "Datoteka „%s“ je premeštena u otvorenu sekciju."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
-msgstr ""
+msgstr "Premesti datoteku"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
 msgid "Online"
-msgstr ""
+msgstr "Na mreži"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:20
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d datoteka"
+msgstr[1] "%d datoteke"
+msgstr[2] "%d datoteka"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Lista omiljenih je prazna"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Dodajte datoteku u omiljene sa njene stranice da biste je našli ovde."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
-msgstr ""
+msgstr "Upravljaj u panelu"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Pregledajte katalog i preuzmite potrebne datoteke."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d podsekcija"
+msgstr[1] "%d podsekcije"
+msgstr[2] "%d podsekcija"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d sekcija"
+msgstr[1] "%d sekcije"
+msgstr[2] "%d sekcija"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
-msgstr ""
+msgstr "Sortiranje"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "ascending"
-msgstr ""
+msgstr "rastuće"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "descending"
-msgstr ""
+msgstr "opadajuće"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Sortiraj opadajuće"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Sortiraj rastuće"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "Sekcija je prazna"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Ovde će se prikazati datoteke iz ove sekcije."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "U sekciji"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Nema novih datoteka"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Ovde će se prikazati datoteke dodate u poslednja tri dana."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
-msgstr ""
+msgstr "Upit za pretragu"
 
 #: modules/johncms/downloads/templates/public/search.twig:35
 msgid "Search in description"
-msgstr ""
+msgstr "Pretraži i opise"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "Pronađeno"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "Nema rezultata"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Pokušajte da unesete drugu reč ili pretražite i opise."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
-msgstr ""
+msgstr "Nova pretraga"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "Pretraži datoteke"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Pretraga po nazivu datoteke ne razlikuje velika i mala slova. Unesite od 2 do 64 znaka."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "List is empty"
-msgstr ""
+msgstr "Lista je prazna"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Lista najpopularnijih popunjava se kako korisnici preuzimaju datoteke."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
-msgstr ""
+msgstr "Korisnici"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Ovde će se prikazati korisnici koji otpremaju datoteke."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "Datoteka „%s“ je otpremljena"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "Prikazaće se u Preuzimanjima kada je moderator odobri."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "Već se nalazi u sekciji „%s“."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:29
 msgid "Screenshot is attached"
-msgstr ""
+msgstr "Snimak ekrana je priložen"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
-msgstr ""
+msgstr "Otpremi još"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Otvori datoteku"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Ponovo izaberite datoteku jer je pregledač ne zadržava nakon greške."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr ""
+msgstr "Izaberi datoteku"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Do %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Moderator će proveriti datoteku pre nego što se prikaže u Preuzimanjima."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Nazivi"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
-msgstr ""
+msgstr "Naziv datoteke"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Naslov na sajtu. Ako ostavite prazno, koristi se naziv datoteke. Do 200 znakova."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr ""
+msgstr "Sačuvaj kao"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Naziv datoteke na disku bez nastavka. Ako ostavite prazno, koristi se prvobitni naziv. Do 100 znakova."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Tekst dugmeta za preuzimanje, na primer „WinAMP v1.10.233“. Ako ostavite prazno, koristi se „Preuzmi“. Do 200 znakova."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Snimak ekrana i opis"
 
 #: modules/johncms/downloads/templates/public/upload.twig:66
 msgid "Choose screenshot"
-msgstr ""
+msgstr "Izaberi snimak ekrana"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "Opciono. Na stranici datoteke možete dodati još snimaka ekrana."
 
 #: modules/johncms/downloads/templates/public/upload.twig:83
 msgid "Upload"
-msgstr ""
+msgstr "Otpremi"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Još nema datoteka"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Ovde će se prikazati datoteke koje ovaj korisnik otpremi."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "objavljeno %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Čeka moderaciju"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "Upravljaj"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr ""
+msgstr "Snimak ekrana:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Svojstva datoteke"
 
 #: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Još %d datoteka"
+msgstr[1] "Još %d datoteke"
+msgstr[2] "Još %d datoteka"
 
 #: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
-msgstr ""
+msgstr "Otpremio"
 
 #: modules/johncms/downloads/templates/public/view.twig:182
 #: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
-msgstr ""
+msgstr "Sviđa mi se"
 
 #: modules/johncms/downloads/templates/public/view.twig:185
 #: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
-msgstr ""
+msgstr "Ne sviđa mi se"
 
 #: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% odobrava"
 
 #: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
-msgstr ""
+msgstr "Još nema glasova"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "Ukloni iz omiljenih"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
-msgstr ""
+msgstr "Dodaj u omiljene"
 

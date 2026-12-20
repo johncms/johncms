@@ -15,47 +15,47 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr ""
+msgstr "Sve poruke starije od jedne nedelje su obrisane"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr ""
+msgstr "Sve poruke starije od jednog dana su obrisane"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr ""
+msgstr "Pražnjenje je završeno"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr ""
+msgstr "Obriši poruku"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr "Pogrešni podaci"
+msgstr "Neispravni podaci"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Poruka je obrisana"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr ""
+msgstr "Uredi poruku"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Poruka je sačuvana"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr ""
+msgstr "Klub administratora"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -63,57 +63,57 @@ msgstr ""
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr ""
+msgstr "Knjiga gostiju"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
-msgstr ""
+msgstr "Knjiga gostiju je zatvorena"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Vaša poruka je uspešno dodata"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Razgovor projektnog tima. Ovde razgovarajte o poslovima na projektu."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Javni razgovor o projektu. Budite ljubazni i izbegavajte slanje previše poruka."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "današnji unosi u knjizi gostiju"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr ""
+msgstr "Razgovor administratora"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Čitaj knjigu gostiju"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Ostavi unos u knjizi gostiju"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Uređuj i briši tuđe unose"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Isprazni knjigu gostiju"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Uđi u klub administratora"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Dobro došli u klub administratora!\nPristup imaju samo moderatori i administratori.\nOstali korisnici nemaju pristup."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,39 +124,39 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Knjiga gostiju podržava oblikovanje teksta u vizuelnom uređivaču:<br>\n<span style=\"font-weight: bold\">podebljano</span><br>\n<span style=\"font-style:italic\">kurziv</span><br>\n<span style=\"text-decoration:underline\">podvučeno</span><br>\n<span style=\"color:red\">crveno</span><br>\n<span style=\"color:green\">zeleno</span><br>\n<span style=\"color:blue\">plavo</span><br>\nMožete umetati veze, na primer <a href=\"https://johncms.com\">https://johncms.com</a>, slike, tabele, video-snimke i još mnogo toga"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Dobro došli u knjigu gostiju!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Primer odgovora administratora"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
-msgstr ""
+msgstr "Gost"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr ""
+msgstr "Izmenjeno:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr ""
+msgstr "Izmenjeno"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
-msgstr ""
+msgstr "Odgovori"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
-msgstr ""
+msgstr "Uredi"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Obrisati ovu poruku?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -165,14 +165,14 @@ msgstr "Obriši"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr ""
+msgstr "Knjiga gostiju je prazna.<br><strong>Budite prvi! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d poruka"
+msgstr[1] "%d poruke"
+msgstr[2] "%d poruka"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -180,51 +180,51 @@ msgstr[2] ""
 #: modules/johncms/guestbook/templates/public/index.twig:64
 #: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
-msgstr ""
+msgstr "Poruka"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
-msgstr ""
+msgstr "Nazad"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
-msgstr ""
+msgstr "Sačuvaj"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Ne odgovaraj na ovaj unos"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
 msgid "Name"
-msgstr ""
+msgstr "Ime"
 
 #: modules/johncms/guestbook/templates/public/index.twig:74
 msgid "Write"
-msgstr ""
+msgstr "Napiši"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr ""
+msgstr "Samo za registrovane korisnike"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr ""
+msgstr "Isprazni knjigu gostiju"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr ""
+msgstr "Isprazni"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr ""
+msgstr "Starije od jedne nedelje"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr ""
+msgstr "Starije od jednog dana"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr ""
+msgstr "Obriši sve"
 
