@@ -26,6 +26,7 @@ final class AdminNewsSettingsTest extends FunctionalTestCase
                 'homepage_quantity'     => 7,
                 'homepage_days'         => 14,
                 'title'                 => 'Our news',
+                'meta_title'            => 'Latest updates',
                 'summary'               => 'Announcements & guides',
                 'meta_keywords'         => 'news, cms',
                 'meta_description'      => 'What happens',
@@ -39,6 +40,7 @@ final class AdminNewsSettingsTest extends FunctionalTestCase
         self::assertStringContainsString('value="7"', $content);
         self::assertStringContainsString('value="14"', $content);
         self::assertStringContainsString('value="Our news"', $content);
+        self::assertStringContainsString('name="meta_title" value="Latest updates" maxlength="250"', $content);
         self::assertStringContainsString('value="news, cms"', $content);
         self::assertStringContainsString('>What happens</textarea>', $content);
         self::assertStringContainsString('>Announcements &amp; guides</textarea>', $content);

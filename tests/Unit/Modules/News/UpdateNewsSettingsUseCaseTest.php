@@ -38,6 +38,7 @@ final class UpdateNewsSettingsUseCaseTest extends TestCase
             homepageQuantity: 5,
             homepageDays: 30,
             title: ' Our news ',
+            metaTitle: ' Latest updates ',
             summary: ' Announcements & guides ',
             metaKeywords: 'news',
             metaDescription: 'What <happens>',
@@ -54,6 +55,7 @@ final class UpdateNewsSettingsUseCaseTest extends TestCase
             'homepage_quantity'        => 5,
             'homepage_days'            => 30,
             'title'                    => 'Our news',
+            'meta_title'               => 'Latest updates',
             'summary'                  => 'Announcements & guides',
             'meta_keywords'            => 'news',
             'meta_description'         => 'What <happens>',
@@ -87,6 +89,18 @@ final class UpdateNewsSettingsUseCaseTest extends TestCase
         $this->expectException(NewsSettingsException::class);
 
         $this->useCase($this->config())->execute(new NewsSettingsDTO(homepageShow: true, homepageQuantity: 3, homepageDays: 0, title: str_repeat('a', 251)));
+    }
+
+    public function testATooLongMetaTitleIsRefused(): void
+    {
+        $this->expectException(NewsSettingsException::class);
+
+        $this->useCase($this->config())->execute(new NewsSettingsDTO(
+            homepageShow: true,
+            homepageQuantity: 3,
+            homepageDays: 0,
+            metaTitle: str_repeat('a', 251),
+        ));
     }
 
     public function testATooLongShortDescriptionIsRefused(): void

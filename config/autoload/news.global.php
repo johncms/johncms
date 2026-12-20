@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 return [
     'news' => [
         'homepage_show'     => true,
@@ -7,6 +9,7 @@ return [
         'homepage_days'     => 0,
 
         'title'            => '',
+        'meta_title'       => '',
         'meta_keywords'    => 'keywords',
         'meta_description' => 'descriptions',
 

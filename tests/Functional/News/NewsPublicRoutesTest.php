@@ -125,12 +125,39 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         self::assertSame('/news/releases/?page=2&utm_source=campaign', $outOfRange->headers->get('Location'));
     }
 
+    public function testMainPagePaginatesOnlyTheDocumentTitleAndDescription(): void
+    {
+        for ($index = 1; $index <= 11; $index++) {
+            $this->item(body: 'Release ' . $index, code: 'release-' . $index);
+        }
+
+        $settings = [
+            'title'            => 'Our news',
+            'meta_title'       => 'Latest updates',
+            'meta_description' => 'All releases',
+        ];
+        foreach (['/news/' => '', '/news/?page=2' => ' — ' . d__('system', 'Page') . ' 2'] as $url => $suffix) {
+            $document = $this->withConfig(
+                ['news' => $settings],
+                fn (): HTMLDocument => HTMLDocument::createFromString((string) $this->handleRequest($url)->getContent(), LIBXML_NOERROR)
+            );
+            self::assertSame('Our news', trim($document->querySelector('h1')->textContent));
+            self::assertStringStartsWith('Latest updates' . $suffix, $document->querySelector('title')->textContent);
+            self::assertSame('All releases' . $suffix, $document->querySelector('meta[name="description"]')->getAttribute('content'));
+        }
+    }
+
     public function testMainPageShowsTheShortDescriptionOfTheSettings(): void
     {
         $document = $this->withConfig(
-            ['news' => ['summary' => 'Announcements & guides', 'meta_description' => '']],
+            ['news' => [
+                'title'            => 'Our news',
+                'summary'          => 'Announcements & guides',
+                'meta_description' => '',
+            ]],
             fn (): HTMLDocument => HTMLDocument::createFromString((string) $this->handleRequest('/news/')->getContent(), LIBXML_NOERROR)
         );
+        self::assertStringStartsWith('Our news', $document->querySelector('title')->textContent);
         self::assertStringContainsString('Announcements & guides', $document->querySelector('.site-page-heading__subtitle')->textContent);
         self::assertSame('Announcements & guides', $document->querySelector('meta[name="description"]')?->getAttribute('content'), 'Without a description of its own the main page is described by its short description.');
     }

@@ -86,7 +86,8 @@
                         {{ __('The main page of the news') }}
                     </div>
                     <div class="card-body d-flex flex-column gap-3">
-                        <div>{{ form.text('title', __('Module name'), settings.title, errors, 250, '') }}</div>
+                        <div>{{ form.text('title', __('Module name') ~ ' (H1)', settings.title, errors, 250, '') }}</div>
+                        <div>{{ form.text('meta_title', __('Title') ~ ' (<title>)', settings.metaTitle, errors, 250, '') }}</div>
                         <div>
                             <label class="form-label" for="news-summary">{{ __('Short description') }}</label>
                             <textarea class="form-control{{ errors.summary is defined ? ' is-invalid' }}" id="news-summary" name="summary" rows="2" maxlength="{{ max_summary }}" aria-describedby="news-summary-help">{{ settings.summary }}</textarea>

@@ -44,6 +44,7 @@ final readonly class NewsSettingsController
             homepageQuantity: $request->bodyInt('homepage_quantity'),
             homepageDays: $request->bodyInt('homepage_days'),
             title: $request->body('title'),
+            metaTitle: $request->body('meta_title'),
             summary: $request->body('summary'),
             metaKeywords: $request->body('meta_keywords'),
             metaDescription: $request->body('meta_description'),

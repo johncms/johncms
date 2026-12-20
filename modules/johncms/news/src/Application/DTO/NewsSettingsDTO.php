@@ -24,6 +24,7 @@ final readonly class NewsSettingsDTO
         public string $articleTitle = '',
         public string $articleMetaKeywords = '',
         public string $articleMetaDescription = '',
+        public string $metaTitle = '',
     ) {
     }
 }

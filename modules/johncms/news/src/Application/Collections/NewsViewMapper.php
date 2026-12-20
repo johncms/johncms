@@ -128,10 +128,13 @@ final readonly class NewsViewMapper implements NewsViewMapperInterface
     {
         $settings = $this->settings->getSettings();
         $title = $this->content->toPlainText($this->setting($settings, 'title')) ?: d__('news', 'News');
+        $metaTitle = $this->content->toPlainText($this->setting($settings, 'meta_title'));
+
         return [
-            'title' => $title, 'page_title' => $title,
+            'title'       => $metaTitle !== '' ? $metaTitle : $title,
+            'page_title'  => $title,
             'description' => $this->content->toPlainText($this->setting($settings, 'meta_description')) ?: ($this->rootSummary() ?: $title),
-            'keywords' => $this->content->toPlainText($this->setting($settings, 'meta_keywords')),
+            'keywords'    => $this->content->toPlainText($this->setting($settings, 'meta_keywords')),
         ];
     }
 

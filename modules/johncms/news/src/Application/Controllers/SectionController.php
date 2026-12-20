@@ -6,6 +6,7 @@ namespace Johncms\Modules\News\Application\Controllers;
 
 use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
@@ -51,7 +52,14 @@ final readonly class SectionController
         $canonical = $this->canonicalUrls->buildPaginated($request, $canonicalPath, $pagination->getCurrentPage());
 
         $articles = $this->news->articles(new NewsQueryDTO(sectionId: $id, limit: $pagination->getPerPage(), offset: $pagination->getOffset()));
-        return new ViewResponse('@news/public/index.twig', ($section?->metadata() ?? $this->news->rootMetadata()) + [
+        $metadata = $section?->metadata() ?? $this->news->rootMetadata();
+        if ($section === null) {
+            $meta = new PageMeta($metadata['title'], $pagination->getCurrentPage(), $metadata['description']);
+            $metadata['title'] = $meta->title;
+            $metadata['description'] = $meta->description;
+        }
+
+        return new ViewResponse('@news/public/index.twig', $metadata + [
             'canonical' => $canonical,
             'sections' => array_map(static fn ($entry): array => $entry->toTemplate(), $this->news->sections($id)),
             'articles' => array_map(static fn ($entry): array => $entry->toTemplate(), $articles),
