@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Değişiklikler kaydedildi. Makale, bir moderatör yayımladığında görünür.',
       'Edit Section' => 'Bölümü düzenle',
       'Choose a section of sections' => 'Alt bölümler içeren bir bölüm seçin',
-      'The top of the library' => 'Kütüphane ana dizini',
+      'Top level of the library' => 'Kütüphane ana dizini',
       'Latest comments' => 'En yeni yorumlar',
       'New Articles' => 'Yeni makaleler',
       'Moderation Articles' => 'Makale inceleme',

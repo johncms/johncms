@@ -73,7 +73,7 @@ msgstr "I tuoi album"
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr "Album degli utenti"
+msgstr "Album dell’utente"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"

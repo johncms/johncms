@@ -136,7 +136,7 @@ msgid "Messages"
 msgstr "Wiadomości"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "Tematy"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -242,7 +242,7 @@ msgid "Access forbidden"
 msgstr "Odmowa dostępu"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
+msgid "New karma votes"
 msgstr "Nowe głosy na karmę"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126

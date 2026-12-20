@@ -321,8 +321,8 @@
       'Top Files' => 'Мыкты файлдар',
       'New' => 'Жаңы',
       'Move the file?' => 'Файлды көчүрөсүзбү?',
-      'The file “%s” is moved to the section “%s”.' => '«%s» файлы «%s» бөлүмүнө көчүрүлөт.',
-      'The file “%s” is moved to the opened section.' => '«%s» файлы ачык турган бөлүмгө көчүрүлөт.',
+      'The file “%s” will be moved to the section “%s”.' => '«%s» файлы «%s» бөлүмүнө көчүрүлөт.',
+      'The file “%s” will be moved to the open section.' => '«%s» файлы ачык турган бөлүмгө көчүрүлөт.',
       'Move file' => 'Файлды жылдыруу',
       'Online' => 'Онлайн',
       '%d file' => 

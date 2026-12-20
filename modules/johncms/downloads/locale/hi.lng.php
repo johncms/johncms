@@ -321,8 +321,8 @@
       'Top Files' => 'शीर्ष फ़ाइलें',
       'New' => 'नई',
       'Move the file?' => 'क्या फ़ाइल स्थानांतरित करें?',
-      'The file “%s” is moved to the section “%s”.' => '“%s” फ़ाइल “%s” अनुभाग में ले जाई गई है।',
-      'The file “%s” is moved to the opened section.' => '“%s” फ़ाइल खुले हुए अनुभाग में ले जाई गई है।',
+      'The file “%s” will be moved to the section “%s”.' => '“%s” फ़ाइल “%s” अनुभाग में ले जाई जाएगी।',
+      'The file “%s” will be moved to the open section.' => '“%s” फ़ाइल खुले हुए अनुभाग में ले जाई जाएगी।',
       'Move file' => 'फ़ाइल स्थानांतरित करें',
       'Online' => 'ऑनलाइन',
       '%d file' => 

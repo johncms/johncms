@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Muudatused salvestati. Artikkel ilmub pärast seda, kui moderaator selle avaldab.',
       'Edit Section' => 'Muuda jaotist',
       'Choose a section of sections' => 'Vali alajaotistega jaotis',
-      'The top of the library' => 'Raamatukogu ülatasand',
+      'Top level of the library' => 'Raamatukogu ülatasand',
       'Latest comments' => 'Uusimad kommentaarid',
       'New Articles' => 'Uued artiklid',
       'Moderation Articles' => 'Artiklite modereerimine',

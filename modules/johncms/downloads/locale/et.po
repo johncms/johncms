@@ -1356,11 +1356,11 @@ msgid "Move the file?"
 msgstr "Kas teisaldada fail?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
+msgid "The file “%s” will be moved to the section “%s”."
 msgstr "Fail „%s“ teisaldatakse jaotisse „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
+msgid "The file “%s” will be moved to the open section."
 msgstr "Fail „%s“ teisaldatakse avatud jaotisse."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14

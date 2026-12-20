@@ -321,8 +321,8 @@
       'Top Files' => 'Үздік файлдар',
       'New' => 'Жаңа',
       'Move the file?' => 'Файлды жылжытасыз ба?',
-      'The file “%s” is moved to the section “%s”.' => '“%s” файлы “%s” бөліміне жылжытылды.',
-      'The file “%s” is moved to the opened section.' => '“%s” файлы ашық бөлімге жылжытылды.',
+      'The file “%s” will be moved to the section “%s”.' => '“%s” файлы “%s” бөліміне жылжытылады.',
+      'The file “%s” will be moved to the open section.' => '“%s” файлы ашық бөлімге жылжытылады.',
       'Move file' => 'Файлды жылжыту',
       'Online' => 'Онлайн',
       '%d file' => 

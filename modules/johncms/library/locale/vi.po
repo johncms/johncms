@@ -221,7 +221,7 @@ msgid "Choose a section of sections"
 msgstr "Chọn chuyên mục chứa các chuyên mục con"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
+msgid "Top level of the library"
 msgstr "Cấp cao nhất của thư viện"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33

@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Dəyişikliklər saxlanıldı. Məqalə moderator onu dərc edəndə görünəcək.',
       'Edit Section' => 'Bölməyə düzəliş et',
       'Choose a section of sections' => 'Alt bölmələri olan bölmə seç',
-      'The top of the library' => 'Kitabxananın ən yaxşı məqalələri',
+      'Top level of the library' => 'Kitabxananın üst səviyyəsi',
       'Latest comments' => 'Son şərhlər',
       'New Articles' => 'Yeni məqalələr',
       'Moderation Articles' => 'Məqalələrin yoxlanması',

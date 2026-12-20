@@ -1356,12 +1356,12 @@ msgid "Move the file?"
 msgstr "გადავიტანოთ ფაილი?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
-msgstr "ფაილი „%s“ გადავიდა განყოფილებაში „%s“."
+msgid "The file “%s” will be moved to the section “%s”."
+msgstr "ფაილი „%s“ გადავა განყოფილებაში „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
-msgstr "ფაილი „%s“ გახსნილ განყოფილებაში გადავიდა."
+msgid "The file “%s” will be moved to the open section."
+msgstr "ფაილი „%s“ გახსნილ განყოფილებაში გადავა."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"

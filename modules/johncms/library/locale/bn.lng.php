@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'পরিবর্তনগুলো সংরক্ষণ করা হয়েছে। মডারেটর প্রকাশ করার পর নিবন্ধটি দেখা যাবে।',
       'Edit Section' => 'বিভাগ সম্পাদনা করুন',
       'Choose a section of sections' => 'উপবিভাগ রয়েছে এমন একটি বিভাগ বেছে নিন',
-      'The top of the library' => 'লাইব্রেরির মূল স্তর',
+      'Top level of the library' => 'লাইব্রেরির মূল স্তর',
       'Latest comments' => 'সর্বশেষ মন্তব্য',
       'New Articles' => 'নতুন নিবন্ধ',
       'Moderation Articles' => 'নিবন্ধ পর্যালোচনা',

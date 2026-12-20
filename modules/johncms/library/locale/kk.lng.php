@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Өзгерістер сақталды. Модератор жариялағаннан кейін мақала көрсетіледі.',
       'Edit Section' => 'Бөлімді өңдеу',
       'Choose a section of sections' => 'Аталық бөлімді таңдаңыз',
-      'The top of the library' => 'Кітапхананың жоғарғы деңгейі',
+      'Top level of the library' => 'Кітапхананың жоғарғы деңгейі',
       'Latest comments' => 'Соңғы пікірлер',
       'New Articles' => 'Жаңа мақалалар',
       'Moderation Articles' => 'Модерациядағы мақалалар',

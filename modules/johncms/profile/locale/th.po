@@ -127,7 +127,7 @@ msgid "Messages"
 msgstr "ข้อความ"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "กระทู้"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -233,8 +233,8 @@ msgid "Access forbidden"
 msgstr "ไม่มีสิทธิ์เข้าถึง"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "การตอบกลับใหม่"
+msgid "New karma votes"
+msgstr "โหวตคาร์มาใหม่"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"

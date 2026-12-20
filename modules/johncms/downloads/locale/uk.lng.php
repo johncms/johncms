@@ -343,8 +343,8 @@
       'Top Files' => 'Топ файлів',
       'New' => 'Нові',
       'Move the file?' => 'Перемістити файл?',
-      'The file “%s” is moved to the section “%s”.' => 'Файл «%s» буде переміщено до розділу «%s».',
-      'The file “%s” is moved to the opened section.' => 'Файл «%s» буде переміщено до відкритого розділу.',
+      'The file “%s” will be moved to the section “%s”.' => 'Файл «%s» буде переміщено до розділу «%s».',
+      'The file “%s” will be moved to the open section.' => 'Файл «%s» буде переміщено до відкритого розділу.',
       'Move file' => 'Перемістити файл',
       'Online' => 'В мережі',
       '%d file' => 

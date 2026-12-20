@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Oʻzgarishlar saqlandi. Maqola moderator eʼlon qilgach koʻrinadi.',
       'Edit Section' => 'Boʻlimni tahrirlash',
       'Choose a section of sections' => 'Ichki boʻlimlari bor boʻlimni tanlang',
-      'The top of the library' => 'Kutubxonaning bosh boʻlimi',
+      'Top level of the library' => 'Kutubxonaning eng yuqori darajasi',
       'Latest comments' => 'Soʻnggi sharhlar',
       'New Articles' => 'Yangi maqolalar',
       'Moderation Articles' => 'Tekshiruvdagi  Maqolalar',

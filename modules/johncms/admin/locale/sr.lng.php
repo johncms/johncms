@@ -938,7 +938,7 @@
     ),
     'session' => 
     array (
-      'End' => 'Kraj',
+      'End' => 'Završi',
     ),
   ),
 );

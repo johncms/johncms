@@ -1345,12 +1345,12 @@ msgid "Move the file?"
 msgstr "确定移动文件吗？"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
-msgstr "文件“%s”已移至版块“%s”。"
+msgid "The file “%s” will be moved to the section “%s”."
+msgstr "文件“%s”将移至版块“%s”。"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
-msgstr "文件“%s”已移至当前打开的版块。"
+msgid "The file “%s” will be moved to the open section."
+msgstr "文件“%s”将移至当前打开的版块。"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"

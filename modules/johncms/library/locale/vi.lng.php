@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Đã lưu thay đổi. Bài viết sẽ hiển thị sau khi điều hành viên đăng.',
       'Edit Section' => 'Sửa chuyên mục',
       'Choose a section of sections' => 'Chọn chuyên mục chứa các chuyên mục con',
-      'The top of the library' => 'Cấp cao nhất của thư viện',
+      'Top level of the library' => 'Cấp cao nhất của thư viện',
       'Latest comments' => 'Bình luận mới nhất',
       'New Articles' => 'Bài viết mới',
       'Moderation Articles' => 'Duyệt bài viết',

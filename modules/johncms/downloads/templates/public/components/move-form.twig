@@ -10,7 +10,7 @@
 #}
 <form method="post" action="{{ action_url }}"
     data-confirm="{{ __('Move the file?') }}"
-    data-confirm-text="{{ cat_name ? __('The file “%s” is moved to the section “%s”.')|format(file_name, cat_name) : __('The file “%s” is moved to the opened section.')|format(file_name) }}"
+    data-confirm-text="{{ cat_name ? __('The file “%s” will be moved to the section “%s”.')|format(file_name, cat_name) : __('The file “%s” will be moved to the open section.')|format(file_name) }}"
     data-confirm-button="{{ __('Move file') }}" data-confirm-tone="primary">
     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
     <input type="hidden" name="catId" value="{{ cat_id }}">

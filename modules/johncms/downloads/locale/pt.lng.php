@@ -321,8 +321,8 @@
       'Top Files' => 'Arquivos em destaque',
       'New' => 'Novo',
       'Move the file?' => 'Mover o arquivo?',
-      'The file “%s” is moved to the section “%s”.' => 'O arquivo “%s” foi movido para a seção “%s”.',
-      'The file “%s” is moved to the opened section.' => 'O arquivo “%s” foi movido para a seção aberta.',
+      'The file “%s” will be moved to the section “%s”.' => 'O arquivo “%s” será movido para a seção “%s”.',
+      'The file “%s” will be moved to the open section.' => 'O arquivo “%s” será movido para a seção aberta.',
       'Move file' => 'Mover arquivo',
       'Online' => 'Online',
       '%d file' => 

@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Izmene su sačuvane. Članak će biti vidljiv kada ga moderator objavi.',
       'Edit Section' => 'Uredi sekciju',
       'Choose a section of sections' => 'Izaberi sekciju sa podsekcijama',
-      'The top of the library' => 'Početna stranica biblioteke',
+      'Top level of the library' => 'Najviši nivo biblioteke',
       'Latest comments' => 'Najnoviji komentari',
       'New Articles' => 'Novi članci',
       'Moderation Articles' => 'Moderacija članaka',

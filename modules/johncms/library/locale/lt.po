@@ -221,7 +221,7 @@ msgid "Choose a section of sections"
 msgstr "Pasirinkti skyrių su poskyriais"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
+msgid "Top level of the library"
 msgstr "Pagrindinis bibliotekos lygis"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33

@@ -9,7 +9,7 @@
       'Photo' => 'Foto',
       'Albums' => 'Álbuns',
       'Your albums' => 'Seus álbuns',
-      'User albums' => 'Álbuns dos usuários',
+      'User albums' => 'Álbuns do usuário',
       'Photos moved' => 'Fotos movidas',
       'Previews used in place of originals' => 'Pré-visualizações usadas no lugar dos arquivos originais',
       'Photos without files' => 'Fotos sem arquivos',

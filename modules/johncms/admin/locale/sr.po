@@ -3863,7 +3863,7 @@ msgstr "zapamćeno"
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr "Kraj"
+msgstr "Završi"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69

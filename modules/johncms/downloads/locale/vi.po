@@ -1345,11 +1345,11 @@ msgid "Move the file?"
 msgstr "Di chuyển tập tin?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
+msgid "The file “%s” will be moved to the section “%s”."
 msgstr "Tập tin «%s» sẽ được chuyển đến chuyên mục «%s»."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
+msgid "The file “%s” will be moved to the open section."
 msgstr "Tập tin «%s» sẽ được chuyển đến chuyên mục đang mở."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14

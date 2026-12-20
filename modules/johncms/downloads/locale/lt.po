@@ -1378,12 +1378,12 @@ msgid "Move the file?"
 msgstr "Perkelti failą?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
-msgstr "Failas „%s“ perkeliamas į skyrių „%s“."
+msgid "The file “%s” will be moved to the section “%s”."
+msgstr "Failas „%s“ bus perkeltas į skyrių „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
-msgstr "Failas „%s“ perkeliamas į atvertą skyrių."
+msgid "The file “%s” will be moved to the open section."
+msgstr "Failas „%s“ bus perkeltas į atvertą skyrių."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"

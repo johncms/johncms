@@ -950,7 +950,7 @@
     ),
     'session' => 
     array (
-      'End' => 'Pabaiga',
+      'End' => 'Baigti',
     ),
   ),
 );

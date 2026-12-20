@@ -1367,12 +1367,12 @@ msgid "Move the file?"
 msgstr "Premestiti datoteku?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
-msgstr "Datoteka „%s“ je premeštena u sekciju „%s“."
+msgid "The file “%s” will be moved to the section “%s”."
+msgstr "Datoteka „%s“ će biti premeštena u sekciju „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
-msgstr "Datoteka „%s“ je premeštena u otvorenu sekciju."
+msgid "The file “%s” will be moved to the open section."
+msgstr "Datoteka „%s“ će biti premeštena u otvorenu sekciju."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"

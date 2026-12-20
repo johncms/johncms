@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => '更改已保存。文章由版主发布后才会显示。',
       'Edit Section' => '编辑版块',
       'Choose a section of sections' => '选择一个存放子版块的版块',
-      'The top of the library' => '文库排行榜',
+      'Top level of the library' => '文库顶层',
       'Latest comments' => '最新评论',
       'New Articles' => '新文章',
       'Moderation Articles' => '审核文章',

@@ -321,8 +321,8 @@
       'Top Files' => 'فایل‌های برتر',
       'New' => 'جدید',
       'Move the file?' => 'فایل منتقل شود؟',
-      'The file “%s” is moved to the section “%s”.' => 'فایل «%s» به بخش «%s» منتقل می‌شود.',
-      'The file “%s” is moved to the opened section.' => 'فایل «%s» به بخش بازشده منتقل می‌شود.',
+      'The file “%s” will be moved to the section “%s”.' => 'فایل «%s» به بخش «%s» منتقل می‌شود.',
+      'The file “%s” will be moved to the open section.' => 'فایل «%s» به بخش بازشده منتقل می‌شود.',
       'Move file' => 'انتقال فایل',
       'Online' => 'آنلاین',
       '%d file' => 

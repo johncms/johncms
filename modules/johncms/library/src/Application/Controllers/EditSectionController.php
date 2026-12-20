@@ -144,6 +144,6 @@ final readonly class EditSectionController
         }
         usort($parents, static fn (array $a, array $b): int => strnatcasecmp($a['name'], $b['name']));
 
-        return [['id' => 0, 'name' => __('The top of the library')], ...$parents];
+        return [['id' => 0, 'name' => __('Top level of the library')], ...$parents];
     }
 }

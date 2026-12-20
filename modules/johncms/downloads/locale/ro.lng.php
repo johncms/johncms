@@ -332,8 +332,8 @@
       'Top Files' => 'Fișiere populare',
       'New' => 'Noi',
       'Move the file?' => 'Mutați fișierul?',
-      'The file “%s” is moved to the section “%s”.' => 'Fișierul „%s” este mutat în secțiunea „%s”.',
-      'The file “%s” is moved to the opened section.' => 'Fișierul „%s” este mutat în secțiunea deschisă.',
+      'The file “%s” will be moved to the section “%s”.' => 'Fișierul „%s” va fi mutat în secțiunea „%s”.',
+      'The file “%s” will be moved to the open section.' => 'Fișierul „%s” va fi mutat în secțiunea deschisă.',
       'Move file' => 'Mută fișierul',
       'Online' => 'Online',
       '%d file' => 

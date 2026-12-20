@@ -321,8 +321,8 @@
       'Top Files' => 'Populaarseimad failid',
       'New' => 'Uus',
       'Move the file?' => 'Kas teisaldada fail?',
-      'The file “%s” is moved to the section “%s”.' => 'Fail „%s“ teisaldatakse jaotisse „%s“.',
-      'The file “%s” is moved to the opened section.' => 'Fail „%s“ teisaldatakse avatud jaotisse.',
+      'The file “%s” will be moved to the section “%s”.' => 'Fail „%s“ teisaldatakse jaotisse „%s“.',
+      'The file “%s” will be moved to the open section.' => 'Fail „%s“ teisaldatakse avatud jaotisse.',
       'Move file' => 'Teisalda fail',
       'Online' => 'Võrgus',
       '%d file' => 

@@ -343,8 +343,8 @@
       'Top Files' => 'Populiariausi failai',
       'New' => 'Naujas',
       'Move the file?' => 'Perkelti failą?',
-      'The file “%s” is moved to the section “%s”.' => 'Failas „%s“ perkeliamas į skyrių „%s“.',
-      'The file “%s” is moved to the opened section.' => 'Failas „%s“ perkeliamas į atvertą skyrių.',
+      'The file “%s” will be moved to the section “%s”.' => 'Failas „%s“ bus perkeltas į skyrių „%s“.',
+      'The file “%s” will be moved to the open section.' => 'Failas „%s“ bus perkeltas į atvertą skyrių.',
       'Move file' => 'Perkelti failą',
       'Online' => 'Prisijungę',
       '%d file' => 

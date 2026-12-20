@@ -1345,12 +1345,12 @@ msgid "Move the file?"
 msgstr "ต้องการย้ายไฟล์หรือไม่"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
-msgstr "ย้ายไฟล์ “%s” ไปยังหมวด “%s” แล้ว"
+msgid "The file “%s” will be moved to the section “%s”."
+msgstr "ระบบจะย้ายไฟล์ “%s” ไปยังหมวด “%s”"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
-msgstr "ย้ายไฟล์ “%s” ไปยังหมวดที่เปิดอยู่แล้ว"
+msgid "The file “%s” will be moved to the open section."
+msgstr "ระบบจะย้ายไฟล์ “%s” ไปยังหมวดที่เปิดอยู่"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"

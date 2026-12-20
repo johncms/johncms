@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'تغییرات ذخیره شد. مقاله پس از انتشار توسط ناظر نمایش داده می‌شود.',
       'Edit Section' => 'ویرایش بخش',
       'Choose a section of sections' => 'بخشی را انتخاب کنید که زیربخش می‌پذیرد',
-      'The top of the library' => 'ریشهٔ کتابخانه',
+      'Top level of the library' => 'ریشهٔ کتابخانه',
       'Latest comments' => 'تازه‌ترین دیدگاه‌ها',
       'New Articles' => 'مقاله‌های جدید',
       'Moderation Articles' => 'بررسی مقاله‌ها',

@@ -130,7 +130,7 @@ msgid "Messages"
 msgstr "বার্তা"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "বিষয়"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -236,8 +236,8 @@ msgid "Access forbidden"
 msgstr "প্রবেশের অনুমতি নেই"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "নতুন মতামত"
+msgid "New karma votes"
+msgstr "নতুন কার্মা ভোট"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"

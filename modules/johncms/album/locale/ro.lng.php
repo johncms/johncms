@@ -9,7 +9,7 @@
       'Photo' => 'Fotografie',
       'Albums' => 'Albume',
       'Your albums' => 'Albumele dumneavoastră',
-      'User albums' => 'Albumele utilizatorilor',
+      'User albums' => 'Albumele utilizatorului',
       'Photos moved' => 'Fotografii mutate',
       'Previews used in place of originals' => 'Previzualizări folosite în locul originalelor',
       'Photos without files' => 'Fotografii fără fișiere',

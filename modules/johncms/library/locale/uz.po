@@ -221,8 +221,8 @@ msgid "Choose a section of sections"
 msgstr "Ichki boʻlimlari bor boʻlimni tanlang"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
-msgstr "Kutubxonaning bosh boʻlimi"
+msgid "Top level of the library"
+msgstr "Kutubxonaning eng yuqori darajasi"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36

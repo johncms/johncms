@@ -221,8 +221,8 @@ msgid "Choose a section of sections"
 msgstr "Scegli una sezione che contiene altre sezioni"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
-msgstr "Pagina iniziale della biblioteca"
+msgid "Top level of the library"
+msgstr "Livello principale della biblioteca"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36

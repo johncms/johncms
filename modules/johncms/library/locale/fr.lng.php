@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Modifications enregistrées. L’article sera visible après sa publication par l’équipe de modération.',
       'Edit Section' => 'Modifier la section',
       'Choose a section of sections' => 'Choisissez une section qui contient des sous-sections',
-      'The top of the library' => 'Racine de la bibliothèque',
+      'Top level of the library' => 'Racine de la bibliothèque',
       'Latest comments' => 'Derniers commentaires',
       'New Articles' => 'Nouveaux articles',
       'Moderation Articles' => 'Modération des articles',

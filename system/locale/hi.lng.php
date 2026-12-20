@@ -331,7 +331,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Hours (24 max.)' => 'घंटे (अधिकतम 24)',
       'Days (30 max.)' => 'दिन (अधिकतम 30)',
       'Till cancel' => 'रद्द किए जाने तक',
-      'Full block' => 'पूरी तरह ब्लॉक करें',
+      'Full block' => 'पूर्ण प्रतिबंध',
       'Private messages' => 'निजी संदेश',
       'Reason not specified' => 'कारण दर्ज नहीं है',
       'There is no required data' => 'ज़रूरी डेटा मौजूद नहीं है',

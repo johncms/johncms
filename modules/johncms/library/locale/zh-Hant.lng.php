@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => '變更已儲存。版主發表後，文章就會顯示。',
       'Edit Section' => '編輯分類',
       'Choose a section of sections' => '請選擇包含子分類的分類',
-      'The top of the library' => '圖書館頂層',
+      'Top level of the library' => '圖書館頂層',
       'Latest comments' => '最新評論',
       'New Articles' => '新文章',
       'Moderation Articles' => '待審核文章',

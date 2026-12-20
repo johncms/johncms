@@ -86,7 +86,7 @@ final readonly class KarmaController
 
         $dto = $this->getNewKarmaUseCase->getPage($pagination->getPerPage(), $pagination->getOffset());
 
-        return $this->renderList(__('New responses'), $id, $dto, $pagination);
+        return $this->renderList(__('New karma votes'), $id, $dto, $pagination);
     }
 
     public function voteForm(int $id): ViewResponse

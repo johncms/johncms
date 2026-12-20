@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Өзгөртүүлөр сакталды. Макала модератор жарыялагандан кийин көрсөтүлөт.',
       'Edit Section' => 'Бөлүмдү оңдоо',
       'Choose a section of sections' => 'Ички бөлүмдөр жайгашкан бөлүмдү тандаңыз',
-      'The top of the library' => 'Китепкананын башкы деңгээли',
+      'Top level of the library' => 'Китепкананын башкы деңгээли',
       'Latest comments' => 'Акыркы пикирлер',
       'New Articles' => 'Жаңы макалалар',
       'Moderation Articles' => 'Макалаларды модерациялоо',

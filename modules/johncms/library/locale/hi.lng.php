@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'बदलाव सहेज लिए गए। मॉडरेटर के प्रकाशित करने के बाद लेख दिखाई देगा।',
       'Edit Section' => 'अनुभाग संपादित करें',
       'Choose a section of sections' => 'उप-अनुभागों वाला अनुभाग चुनें',
-      'The top of the library' => 'लाइब्रेरी के शीर्ष लेख',
+      'Top level of the library' => 'लाइब्रेरी का सबसे ऊपरी स्तर',
       'Latest comments' => 'सबसे नई टिप्पणियाँ',
       'New Articles' => 'नए लेख',
       'Moderation Articles' => 'समीक्षा के लिए लेख',

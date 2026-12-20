@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Зміни збережено. Стаття з\'явиться, коли її опублікує модератор.',
       'Edit Section' => 'Редагувати розділ',
       'Choose a section of sections' => 'Виберіть розділ із підрозділами',
-      'The top of the library' => 'Корінь бібліотеки',
+      'Top level of the library' => 'Корінь бібліотеки',
       'Latest comments' => 'Останні коментарі',
       'New Articles' => 'Нові статті',
       'Moderation Articles' => 'Модерація статей',

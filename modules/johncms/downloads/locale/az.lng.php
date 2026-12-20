@@ -321,8 +321,8 @@
       'Top Files' => 'Populyar fayllar',
       'New' => 'Yeni',
       'Move the file?' => 'Fayl köçürülsün?',
-      'The file “%s” is moved to the section “%s”.' => '«%s» faylı «%s» bölməsinə köçürüldü.',
-      'The file “%s” is moved to the opened section.' => '«%s» faylı açıq bölməyə köçürüldü.',
+      'The file “%s” will be moved to the section “%s”.' => '«%s» faylı «%s» bölməsinə köçürüləcək.',
+      'The file “%s” will be moved to the open section.' => '«%s» faylı açıq bölməyə köçürüləcək.',
       'Move file' => 'Faylı köçür',
       'Online' => 'Onlayn',
       '%d file' => 

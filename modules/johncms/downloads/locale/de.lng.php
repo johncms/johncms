@@ -321,8 +321,8 @@
       'Top Files' => 'Top-Dateien',
       'New' => 'Neu',
       'Move the file?' => 'Datei verschieben?',
-      'The file “%s” is moved to the section “%s”.' => 'Die Datei „%s“ wird in den Bereich „%s“ verschoben.',
-      'The file “%s” is moved to the opened section.' => 'Die Datei „%s“ wird in den geöffneten Bereich verschoben.',
+      'The file “%s” will be moved to the section “%s”.' => 'Die Datei „%s“ wird in den Bereich „%s“ verschoben.',
+      'The file “%s” will be moved to the open section.' => 'Die Datei „%s“ wird in den geöffneten Bereich verschoben.',
       'Move file' => 'Datei verschieben',
       'Online' => 'Online',
       '%d file' => 

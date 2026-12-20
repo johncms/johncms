@@ -130,7 +130,7 @@ msgid "Messages"
 msgstr "Mesajlar"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "Konular"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -236,8 +236,8 @@ msgid "Access forbidden"
 msgstr "Erişim yasak"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "Yeni yanıtlar"
+msgid "New karma votes"
+msgstr "Yeni karma oyları"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"

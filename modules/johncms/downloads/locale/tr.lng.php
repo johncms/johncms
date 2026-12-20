@@ -321,8 +321,8 @@
       'Top Files' => 'Öne çıkan dosyalar',
       'New' => 'Yeni',
       'Move the file?' => 'Dosya taşınsın mı?',
-      'The file “%s” is moved to the section “%s”.' => '“%s” dosyası “%s” bölümüne taşınacak.',
-      'The file “%s” is moved to the opened section.' => '“%s” dosyası açık olan bölüme taşınacak.',
+      'The file “%s” will be moved to the section “%s”.' => '“%s” dosyası “%s” bölümüne taşınacak.',
+      'The file “%s” will be moved to the open section.' => '“%s” dosyası açık olan bölüme taşınacak.',
       'Move file' => 'Dosyayı taşı',
       'Online' => 'Çevrimiçi',
       '%d file' => 

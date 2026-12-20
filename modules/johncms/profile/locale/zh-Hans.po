@@ -127,7 +127,7 @@ msgid "Messages"
 msgstr "消息"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "主题"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -233,8 +233,8 @@ msgid "Access forbidden"
 msgstr "无权访问"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "新回复"
+msgid "New karma votes"
+msgstr "新的声望投票"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"

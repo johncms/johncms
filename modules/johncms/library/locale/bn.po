@@ -221,7 +221,7 @@ msgid "Choose a section of sections"
 msgstr "উপবিভাগ রয়েছে এমন একটি বিভাগ বেছে নিন"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
+msgid "Top level of the library"
 msgstr "লাইব্রেরির মূল স্তর"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33

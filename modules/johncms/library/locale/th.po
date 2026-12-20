@@ -221,8 +221,8 @@ msgid "Choose a section of sections"
 msgstr "เลือกหมวดสำหรับหมวดย่อย"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
-msgstr "บทความยอดนิยมในห้องสมุด"
+msgid "Top level of the library"
+msgstr "ระดับบนสุดของห้องสมุด"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36

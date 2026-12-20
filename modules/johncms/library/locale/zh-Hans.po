@@ -221,8 +221,8 @@ msgid "Choose a section of sections"
 msgstr "选择一个存放子版块的版块"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
-msgstr "文库排行榜"
+msgid "Top level of the library"
+msgstr "文库顶层"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36

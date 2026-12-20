@@ -221,8 +221,8 @@ msgid "Choose a section of sections"
 msgstr "उप-अनुभागों वाला अनुभाग चुनें"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
-msgstr "लाइब्रेरी के शीर्ष लेख"
+msgid "Top level of the library"
+msgstr "लाइब्रेरी का सबसे ऊपरी स्तर"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36

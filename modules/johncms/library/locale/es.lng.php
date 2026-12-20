@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Se guardaron los cambios. El artículo aparecerá cuando un moderador lo publique.',
       'Edit Section' => 'Editar sección',
       'Choose a section of sections' => 'Elige una sección con subsecciones',
-      'The top of the library' => 'Raíz de la biblioteca',
+      'Top level of the library' => 'Raíz de la biblioteca',
       'Latest comments' => 'Últimos comentarios',
       'New Articles' => 'Artículos nuevos',
       'Moderation Articles' => 'Moderación de artículos',

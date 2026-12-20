@@ -321,8 +321,8 @@
       'Top Files' => 'File più popolari',
       'New' => 'Nuovi',
       'Move the file?' => 'Vuoi spostare il file?',
-      'The file “%s” is moved to the section “%s”.' => 'Il file «%s» è stato spostato nella sezione «%s».',
-      'The file “%s” is moved to the opened section.' => 'Il file «%s» è stato spostato nella sezione aperta.',
+      'The file “%s” will be moved to the section “%s”.' => 'Il file «%s» verrà spostato nella sezione «%s».',
+      'The file “%s” will be moved to the open section.' => 'Il file «%s» verrà spostato nella sezione aperta.',
       'Move file' => 'Sposta file',
       'Online' => 'Online',
       '%d file' => 

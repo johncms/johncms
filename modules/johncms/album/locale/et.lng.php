@@ -9,7 +9,7 @@
       'Photo' => 'Foto',
       'Albums' => 'Albumid',
       'Your albums' => 'Sinu albumid',
-      'User albums' => 'Kasutajate albumid',
+      'User albums' => 'Kasutaja albumid',
       'Photos moved' => 'Fotod teisaldatud',
       'Previews used in place of originals' => 'Originaalide asemel kasutatud eelvaated',
       'Photos without files' => 'Failita fotod',

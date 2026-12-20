@@ -332,8 +332,8 @@
       'Top Files' => 'Najpopularnije datoteke',
       'New' => 'Novo',
       'Move the file?' => 'Premestiti datoteku?',
-      'The file “%s” is moved to the section “%s”.' => 'Datoteka „%s“ je premeštena u sekciju „%s“.',
-      'The file “%s” is moved to the opened section.' => 'Datoteka „%s“ je premeštena u otvorenu sekciju.',
+      'The file “%s” will be moved to the section “%s”.' => 'Datoteka „%s“ će biti premeštena u sekciju „%s“.',
+      'The file “%s” will be moved to the open section.' => 'Datoteka „%s“ će biti premeštena u otvorenu sekciju.',
       'Move file' => 'Premesti datoteku',
       'Online' => 'Na mreži',
       '%d file' => 

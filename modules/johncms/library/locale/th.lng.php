@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'บันทึกการเปลี่ยนแปลงแล้ว บทความจะแสดงเมื่อผู้ดูแลเนื้อหาเผยแพร่',
       'Edit Section' => 'แก้ไขหมวด',
       'Choose a section of sections' => 'เลือกหมวดสำหรับหมวดย่อย',
-      'The top of the library' => 'บทความยอดนิยมในห้องสมุด',
+      'Top level of the library' => 'ระดับบนสุดของห้องสมุด',
       'Latest comments' => 'ความคิดเห็นล่าสุด',
       'New Articles' => 'บทความใหม่',
       'Moderation Articles' => 'ตรวจสอบบทความ',

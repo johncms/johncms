@@ -1356,11 +1356,11 @@ msgid "Move the file?"
 msgstr "Dosya taşınsın mı?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
+msgid "The file “%s” will be moved to the section “%s”."
 msgstr "“%s” dosyası “%s” bölümüne taşınacak."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
+msgid "The file “%s” will be moved to the open section."
 msgstr "“%s” dosyası açık olan bölüme taşınacak."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14

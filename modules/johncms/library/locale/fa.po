@@ -221,7 +221,7 @@ msgid "Choose a section of sections"
 msgstr "بخشی را انتخاب کنید که زیربخش می‌پذیرد"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "The top of the library"
+msgid "Top level of the library"
 msgstr "ریشهٔ کتابخانه"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33

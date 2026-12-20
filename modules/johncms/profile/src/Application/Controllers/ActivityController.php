@@ -104,7 +104,7 @@ final readonly class ActivityController
                 'active' => $active === ActivityType::Messages,
             ],
             'topics' => [
-                'name'   => __('Themes'),
+                'name'   => __('Topics'),
                 'url'    => $base . '/topics',
                 'active' => $active === ActivityType::Topics,
             ],

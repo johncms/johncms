@@ -321,8 +321,8 @@
       'Top Files' => 'პოპულარული ფაილები',
       'New' => 'ახალი',
       'Move the file?' => 'გადავიტანოთ ფაილი?',
-      'The file “%s” is moved to the section “%s”.' => 'ფაილი „%s“ გადავიდა განყოფილებაში „%s“.',
-      'The file “%s” is moved to the opened section.' => 'ფაილი „%s“ გახსნილ განყოფილებაში გადავიდა.',
+      'The file “%s” will be moved to the section “%s”.' => 'ფაილი „%s“ გადავა განყოფილებაში „%s“.',
+      'The file “%s” will be moved to the open section.' => 'ფაილი „%s“ გახსნილ განყოფილებაში გადავა.',
       'Move file' => 'ფაილის გადატანა',
       'Online' => 'ონლაინ',
       '%d file' => 

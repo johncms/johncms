@@ -130,8 +130,8 @@ msgid "Messages"
 msgstr "संदेश"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
-msgstr "थीम"
+msgid "Topics"
+msgstr "विषय"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
@@ -236,8 +236,8 @@ msgid "Access forbidden"
 msgstr "पहुँच की अनुमति नहीं है"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "नए जवाब"
+msgid "New karma votes"
+msgstr "कर्मा के नए वोट"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
@@ -370,7 +370,7 @@ msgstr "आपको इस उपयोगकर्ता को प्रत�
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr "पूरी तरह ब्लॉक करें"
+msgstr "पूर्ण प्रतिबंध"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44

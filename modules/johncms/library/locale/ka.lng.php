@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'ცვლილებები შენახულია. სტატია გამოჩნდება, როდესაც მას მოდერატორი გამოაქვეყნებს.',
       'Edit Section' => 'განყოფილების შეცვლა',
       'Choose a section of sections' => 'აირჩიეთ ქვეგანყოფილებების შემცველი განყოფილება',
-      'The top of the library' => 'ბიბლიოთეკის პოპულარული სტატიები',
+      'Top level of the library' => 'ბიბლიოთეკის უმაღლესი დონე',
       'Latest comments' => 'უახლესი კომენტარები',
       'New Articles' => 'ახალი სტატიები',
       'Moderation Articles' => 'სტატიების შემოწმება',

@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Perubahan tersimpan. Artikel akan tampil setelah diterbitkan oleh moderator.',
       'Edit Section' => 'Sunting Bagian',
       'Choose a section of sections' => 'Pilih bagian yang berisi subbagian',
-      'The top of the library' => 'Tingkat teratas perpustakaan',
+      'Top level of the library' => 'Tingkat teratas perpustakaan',
       'Latest comments' => 'Komentar terbaru',
       'New Articles' => 'Tulis Artikel',
       'Moderation Articles' => 'Moderasi Artikel',

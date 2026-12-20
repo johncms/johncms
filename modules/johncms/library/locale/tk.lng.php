@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Üýtgeşmeler saklandy. Makala moderator çap edenden soň görkeziler.',
       'Edit Section' => 'Bölümi üýtget',
       'Choose a section of sections' => 'Içki bölümleri saklaýan bölümi saýlaň',
-      'The top of the library' => 'Kitaphananyň ýokarky derejesi',
+      'Top level of the library' => 'Kitaphananyň ýokarky derejesi',
       'Latest comments' => 'Soňky teswirler',
       'New Articles' => 'Täze makalalar',
       'Moderation Articles' => 'Makalalary barlamak',

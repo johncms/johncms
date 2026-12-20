@@ -130,7 +130,7 @@ msgid "Messages"
 msgstr "پیغامات"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "موضوعات"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -236,8 +236,8 @@ msgid "Access forbidden"
 msgstr "رسائی کی اجازت نہیں ہے"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "نئے جوابات"
+msgid "New karma votes"
+msgstr "کرما کے نئے ووٹ"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"

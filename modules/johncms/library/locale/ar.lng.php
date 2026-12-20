@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'تم حفظ التغييرات. ستظهر المقالة بعد أن ينشرها أحد المشرفين.',
       'Edit Section' => 'تعديل القسم',
       'Choose a section of sections' => 'اختيار قسم يضم أقسامًا فرعية',
-      'The top of the library' => 'المستوى الرئيسي للمكتبة',
+      'Top level of the library' => 'المستوى الرئيسي للمكتبة',
       'Latest comments' => 'أحدث التعليقات',
       'New Articles' => 'مقالات جديدة',
       'Moderation Articles' => 'مراجعة المقالات',

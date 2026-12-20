@@ -321,8 +321,8 @@
       'Top Files' => 'نمایاں فائلیں',
       'New' => 'نئی',
       'Move the file?' => 'کیا فائل منتقل کر دیں؟',
-      'The file “%s” is moved to the section “%s”.' => '«%s» فائل «%s» سیکشن میں منتقل ہو گئی۔',
-      'The file “%s” is moved to the opened section.' => '«%s» فائل کھلے ہوئے سیکشن میں منتقل ہو گئی۔',
+      'The file “%s” will be moved to the section “%s”.' => '«%s» فائل «%s» سیکشن میں منتقل ہو جائے گی۔',
+      'The file “%s” will be moved to the open section.' => '«%s» فائل کھلے ہوئے سیکشن میں منتقل ہو جائے گی۔',
       'Move file' => 'فائل منتقل کریں',
       'Online' => 'آن لائن',
       '%d file' => 

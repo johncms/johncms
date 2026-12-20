@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Modificările au fost salvate. Articolul va apărea după publicarea de către un moderator.',
       'Edit Section' => 'Editează secțiunea',
       'Choose a section of sections' => 'Alege o secțiune cu subsecțiuni',
-      'The top of the library' => 'Nivelul principal al bibliotecii',
+      'Top level of the library' => 'Nivelul principal al bibliotecii',
       'Latest comments' => 'Cele mai recente comentarii',
       'New Articles' => 'Articole noi',
       'Moderation Articles' => 'Moderarea articolelor',

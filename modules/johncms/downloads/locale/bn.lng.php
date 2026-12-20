@@ -321,8 +321,8 @@
       'Top Files' => 'শীর্ষ ফাইল',
       'New' => 'নতুন',
       'Move the file?' => 'ফাইলটি সরাবেন?',
-      'The file “%s” is moved to the section “%s”.' => '‘%s’ ফাইলটি ‘%s’ বিভাগে সরানো হবে।',
-      'The file “%s” is moved to the opened section.' => '‘%s’ ফাইলটি বর্তমানে খোলা বিভাগে সরানো হবে।',
+      'The file “%s” will be moved to the section “%s”.' => '‘%s’ ফাইলটি ‘%s’ বিভাগে সরানো হবে।',
+      'The file “%s” will be moved to the open section.' => '‘%s’ ফাইলটি বর্তমানে খোলা বিভাগে সরানো হবে।',
       'Move file' => 'ফাইল সরান',
       'Online' => 'অনলাইনে',
       '%d file' => 

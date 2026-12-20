@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Pakeitimai išsaugoti. Straipsnis bus matomas moderatoriui jį paskelbus.',
       'Edit Section' => 'Redaguoti skyrių',
       'Choose a section of sections' => 'Pasirinkti skyrių su poskyriais',
-      'The top of the library' => 'Pagrindinis bibliotekos lygis',
+      'Top level of the library' => 'Pagrindinis bibliotekos lygis',
       'Latest comments' => 'Naujausi komentarai',
       'New Articles' => 'Nauji straipsniai',
       'Moderation Articles' => 'Straipsnių moderavimas',

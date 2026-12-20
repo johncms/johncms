@@ -9,7 +9,7 @@
       'Photo' => 'Nuotrauka',
       'Albums' => 'Albumai',
       'Your albums' => 'Jūsų albumai',
-      'User albums' => 'Vartotojų albumai',
+      'User albums' => 'Vartotojo albumai',
       'Photos moved' => 'Nuotraukos perkeltos',
       'Previews used in place of originals' => 'Vietoje originalų panaudotos peržiūros',
       'Photos without files' => 'Nuotraukos be failų',

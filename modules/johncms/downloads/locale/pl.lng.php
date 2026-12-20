@@ -343,8 +343,8 @@
       'Top Files' => 'Najpopularniejsze pliki',
       'New' => 'Nowe',
       'Move the file?' => 'Przenieść plik?',
-      'The file “%s” is moved to the section “%s”.' => 'Plik „%s” przeniesiono do sekcji „%s”.',
-      'The file “%s” is moved to the opened section.' => 'Plik „%s” przeniesiono do otwartej sekcji.',
+      'The file “%s” will be moved to the section “%s”.' => 'Plik „%s” zostanie przeniesiony do sekcji „%s”.',
+      'The file “%s” will be moved to the open section.' => 'Plik „%s” zostanie przeniesiony do otwartej sekcji.',
       'Move file' => 'Przenieś plik',
       'Online' => 'Online',
       '%d file' => 

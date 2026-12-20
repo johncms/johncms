@@ -321,8 +321,8 @@
       'Top Files' => 'Top Fayllar',
       'New' => 'Yangi',
       'Move the file?' => 'Fayl koʻchirilsinmi?',
-      'The file “%s” is moved to the section “%s”.' => '«%s» fayli «%s» boʻlimiga koʻchiriladi.',
-      'The file “%s” is moved to the opened section.' => '«%s» fayli ochilgan boʻlimga koʻchiriladi.',
+      'The file “%s” will be moved to the section “%s”.' => '«%s» fayli «%s» boʻlimiga koʻchiriladi.',
+      'The file “%s” will be moved to the open section.' => '«%s» fayli ochilgan boʻlimga koʻchiriladi.',
       'Move file' => 'Fayl Koʻchirish',
       'Online' => 'Onlayn',
       '%d file' => 

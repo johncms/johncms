@@ -938,7 +938,7 @@
     ),
     'session' => 
     array (
-      'End' => 'Sfârșit',
+      'End' => 'Închide',
     ),
   ),
 );

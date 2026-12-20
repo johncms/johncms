@@ -1337,7 +1337,7 @@ msgstr "रद्द किए जाने तक"
 
 #: system/src/Users/Bans/BanKind.php:31
 msgid "Full block"
-msgstr "पूरी तरह ब्लॉक करें"
+msgstr "पूर्ण प्रतिबंध"
 
 #: system/src/Users/Bans/BanKind.php:32
 msgid "Private messages"

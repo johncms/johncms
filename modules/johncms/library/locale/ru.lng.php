@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'Изменения сохранены. Статья появится, когда её опубликует модератор.',
       'Edit Section' => 'Изменить раздел',
       'Choose a section of sections' => 'Выберите раздел с подразделами',
-      'The top of the library' => 'Корень библиотеки',
+      'Top level of the library' => 'Корень библиотеки',
       'Latest comments' => 'Последние комментарии',
       'New Articles' => 'Новые статьи',
       'Moderation Articles' => 'Модерация статей',

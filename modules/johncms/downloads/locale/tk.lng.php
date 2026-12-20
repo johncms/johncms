@@ -321,8 +321,8 @@
       'Top Files' => 'Iň meşhur faýllar',
       'New' => 'Täze',
       'Move the file?' => 'Faýl geçirilsinmi?',
-      'The file “%s” is moved to the section “%s”.' => '«%s» faýly «%s» bölümine geçiriler.',
-      'The file “%s” is moved to the opened section.' => '«%s» faýly açyk bölüme geçiriler.',
+      'The file “%s” will be moved to the section “%s”.' => '«%s» faýly «%s» bölümine geçiriler.',
+      'The file “%s” will be moved to the open section.' => '«%s» faýly açyk bölüme geçiriler.',
       'Move file' => 'Faýly geçir',
       'Online' => 'Onlaýn',
       '%d file' => 

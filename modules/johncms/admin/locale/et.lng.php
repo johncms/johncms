@@ -926,7 +926,7 @@
     ),
     'session' => 
     array (
-      'End' => 'Lõpp',
+      'End' => 'Lõpeta',
     ),
   ),
 );

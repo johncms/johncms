@@ -37,7 +37,7 @@
       'Changes saved. The article is shown once a moderator publishes it.' => 'تبدیلیاں محفوظ ہو گئیں۔ ماڈریٹر کی طرف سے شائع ہونے کے بعد مضمون دکھائی دے گا۔',
       'Edit Section' => 'سیکشن میں ترمیم کریں',
       'Choose a section of sections' => 'ذیلی سیکشنز والا سیکشن منتخب کریں',
-      'The top of the library' => 'لائبریری کے مقبول ترین مضامین',
+      'Top level of the library' => 'لائبریری کی بالائی سطح',
       'Latest comments' => 'تازہ ترین تبصرے',
       'New Articles' => 'نئے مضامین',
       'Moderation Articles' => 'مضامین کا جائزہ',

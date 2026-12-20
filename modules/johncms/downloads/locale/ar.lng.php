@@ -365,8 +365,8 @@
       'Top Files' => 'أفضل الملفات',
       'New' => 'جديد',
       'Move the file?' => 'هل تريد نقل الملف؟',
-      'The file “%s” is moved to the section “%s”.' => 'سيُنقل الملف «%s» إلى قسم «%s».',
-      'The file “%s” is moved to the opened section.' => 'سيُنقل الملف «%s» إلى القسم المفتوح.',
+      'The file “%s” will be moved to the section “%s”.' => 'سيُنقل الملف «%s» إلى قسم «%s».',
+      'The file “%s” will be moved to the open section.' => 'سيُنقل الملف «%s» إلى القسم المفتوح.',
       'Move file' => 'نقل الملف',
       'Online' => 'متصل',
       '%d file' => 

@@ -3873,7 +3873,7 @@ msgstr "įsiminta"
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr "Pabaiga"
+msgstr "Baigti"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69

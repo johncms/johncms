@@ -1345,12 +1345,12 @@ msgid "Move the file?"
 msgstr "Pindahkan berkas ini?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the section “%s”."
-msgstr "Berkas “%s” telah dipindahkan ke bagian “%s”."
+msgid "The file “%s” will be moved to the section “%s”."
+msgstr "Berkas “%s” akan dipindahkan ke bagian “%s”."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
-msgid "The file “%s” is moved to the opened section."
-msgstr "Berkas “%s” telah dipindahkan ke bagian yang sedang dibuka."
+msgid "The file “%s” will be moved to the open section."
+msgstr "Berkas “%s” akan dipindahkan ke bagian yang sedang dibuka."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"

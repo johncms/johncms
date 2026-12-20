@@ -127,7 +127,7 @@ msgid "Messages"
 msgstr "Tin nhắn"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Themes"
+msgid "Topics"
 msgstr "Chủ đề"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
@@ -233,8 +233,8 @@ msgid "Access forbidden"
 msgstr "Truy cập bị từ chối"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
-msgid "New responses"
-msgstr "Phản hồi mới"
+msgid "New karma votes"
+msgstr "Lượt bình chọn karma mới"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"

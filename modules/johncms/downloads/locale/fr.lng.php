@@ -321,8 +321,8 @@
       'Top Files' => 'Classement des fichiers',
       'New' => 'Nouveau',
       'Move the file?' => 'Déplacer le fichier ?',
-      'The file “%s” is moved to the section “%s”.' => 'Le fichier « %s » sera déplacé vers la section « %s ».',
-      'The file “%s” is moved to the opened section.' => 'Le fichier « %s » sera déplacé vers la section ouverte.',
+      'The file “%s” will be moved to the section “%s”.' => 'Le fichier « %s » sera déplacé vers la section « %s ».',
+      'The file “%s” will be moved to the open section.' => 'Le fichier « %s » sera déplacé vers la section ouverte.',
       'Move file' => 'Déplacer le fichier',
       'Online' => 'En ligne',
       '%d file' => 

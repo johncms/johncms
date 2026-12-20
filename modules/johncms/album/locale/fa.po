@@ -73,7 +73,7 @@ msgstr "آلبوم‌های شما"
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr "آلبوم‌های کاربران"
+msgstr "آلبوم‌های کاربر"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
@@ -224,7 +224,7 @@ msgstr "بارگذاری عکس"
 
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
-msgstr "آلبوم‌های کاربران:"
+msgstr "آلبوم‌های کاربر:"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
 #: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
