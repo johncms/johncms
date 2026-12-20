@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-12-18 23:35\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -237,6 +237,7 @@ msgid "Manage modules"
 msgstr "Gestionează modulele"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:105
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
@@ -402,7 +403,9 @@ msgid "Change the default language"
 msgstr "Schimbă limba implicită"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:54
 msgid "Languages"
 msgstr "Limbi"
 
@@ -537,7 +540,12 @@ msgstr "Istoricul adreselor IP"
 msgid "Translation: %s"
 msgstr "Traducere: %s"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:106
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
+msgid "Installer"
+msgstr "Program de instalare"
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -547,7 +555,7 @@ msgstr "Traducere: %s"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "EROARE: Nu se poate scrie în fișierul `system.local.php`"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1652,10 +1660,6 @@ msgstr "API: %s"
 msgid "Registration form"
 msgstr "Formular de înregistrare"
 
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
-msgid "Installer"
-msgstr "Program de instalare"
-
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
 msgstr "API"
@@ -2080,6 +2084,7 @@ msgstr "Toate intrările de la această adresă"
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
 #: modules/johncms/admin/templates/ip-search/results.twig:85
+#: modules/johncms/admin/templates/language-missing.twig:50
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
@@ -2747,21 +2752,74 @@ msgstr[2] "Se șterg %d de voturi și karma fiecărui cont revine la zero."
 msgid "This cannot be undone."
 msgstr "Această acțiune este ireversibilă."
 
-#: modules/johncms/admin/templates/languages.twig:23
+#: modules/johncms/admin/templates/language-coverage.twig:18
+#: modules/johncms/admin/templates/modules.twig:68
+msgid "Module"
+msgstr "Modul"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Texte traduse"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Fără traducere"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Fără șablon"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s din %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Fără fișier de traducere"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Numărul arată câte texte au traducere, nu cât de bună este aceasta. Un text fără traducere este afișat în engleză."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Textele unui modul sunt comparate cu șablonul acestuia. După modificarea codului, colectați-le din nou:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Toate textele sunt traduse"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Text"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Folosit în"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Context"
+
+#: modules/johncms/admin/templates/languages.twig:24
 msgid "Languages of the site"
 msgstr "Limbile site-ului"
 
-#: modules/johncms/admin/templates/languages.twig:29
+#: modules/johncms/admin/templates/languages.twig:30
 msgid "Language"
 msgstr "Limbă"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:52
+#: modules/johncms/admin/templates/languages.twig:32
+#: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
 msgstr "Implicită"
 
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:56
+#: modules/johncms/admin/templates/languages.twig:33
+#: modules/johncms/admin/templates/languages.twig:71
 msgid "On the site"
 msgstr "Pe site"
 
@@ -2769,19 +2827,19 @@ msgstr "Pe site"
 msgid "Source language"
 msgstr "Limba sursă"
 
-#: modules/johncms/admin/templates/languages.twig:74
+#: modules/johncms/admin/templates/languages.twig:89
 msgid "How it works"
 msgstr "Cum funcționează"
 
-#: modules/johncms/admin/templates/languages.twig:77
+#: modules/johncms/admin/templates/languages.twig:92
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "Limba implicită este prima limbă pe care o văd oaspeții. Este întotdeauna disponibilă pe site."
 
-#: modules/johncms/admin/templates/languages.twig:78
+#: modules/johncms/admin/templates/languages.twig:93
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "O limbă dezactivată nu apare în selectorul de limbă, în profil sau în formularele panoului. Fișierele ei se păstrează, astfel că limba poate fi reactivată oricând."
 
-#: modules/johncms/admin/templates/languages.twig:79
+#: modules/johncms/admin/templates/languages.twig:94
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "Un utilizator care a ales o limbă dezactivată vede site-ul în limba implicită."
 
@@ -3006,58 +3064,6 @@ msgstr "Afișează modulele noi"
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
 msgstr "Nu este instalat niciun modul."
-
-#: modules/johncms/admin/templates/modules.twig:68
-msgid "Module"
-msgstr "Modul"
-
-#: modules/johncms/admin/templates/language-coverage.twig:19
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:51
-#: modules/johncms/admin/templates/languages.twig:61
-msgid "Strings translated"
-msgstr "Texte traduse"
-
-#: modules/johncms/admin/templates/language-coverage.twig:20
-msgid "Without translation"
-msgstr "Fără traducere"
-
-#: modules/johncms/admin/templates/language-coverage.twig:36
-msgid "No template"
-msgstr "Fără șablon"
-
-#: modules/johncms/admin/templates/language-coverage.twig:39
-#: modules/johncms/admin/templates/language-coverage.twig:64
-msgid "%1$s of %2$s"
-msgstr "%1$s din %2$s"
-
-#: modules/johncms/admin/templates/language-coverage.twig:41
-msgid "No translation file"
-msgstr "Fără fișier de traducere"
-
-#: modules/johncms/admin/templates/language-coverage.twig:68
-msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
-msgstr "Numărul arată câte texte au traducere, nu cât de bună este aceasta. Un text fără traducere este afișat în engleză."
-
-#: modules/johncms/admin/templates/language-coverage.twig:69
-msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
-msgstr "Textele unui modul sunt comparate cu șablonul acestuia. După modificarea codului, colectați-le din nou:"
-
-#: modules/johncms/admin/templates/language-missing.twig:15
-msgid "Every string is translated"
-msgstr "Toate textele sunt traduse"
-
-#: modules/johncms/admin/templates/language-missing.twig:23
-msgid "String"
-msgstr "Text"
-
-#: modules/johncms/admin/templates/language-missing.twig:24
-msgid "Used in"
-msgstr "Folosit în"
-
-#: modules/johncms/admin/templates/language-missing.twig:36
-msgid "Context"
-msgstr "Context"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

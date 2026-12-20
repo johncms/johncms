@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -1827,19 +1827,19 @@ msgstr "Мәлімет"
 msgid "Powered by %s"
 msgstr "%s платформасында жұмыс істейді"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "Тақырып"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "Ашық тақырып"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "Қараңғы тақырып"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "Жүйе тақырыбы"
 
@@ -2203,15 +2203,15 @@ msgstr "Сілтеме 1 сағат жарамды"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "Бұл хат сізге қателесіп келсе, оны елемеңіз"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Жүктеп алу"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "Сурет жүктелуде…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "Суретті жүктеу мүмкін болмады."
 

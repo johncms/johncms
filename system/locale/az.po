@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Azerbaijani\n"
 "Language: az_AZ\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -728,7 +728,9 @@ msgstr "Köhnəlmiş parol heşi olan hesablar"
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "Bu hesablar cari parol heşləmə üsulundan əvvəl yaradılıb və sahibləri o vaxtdan hesaba daxil olmayıblar.\nSahib növbəti dəfə daxil olduqda hesabın heşi avtomatik dəyişdiriləcək. Heç kimin parolu sıfırlamasına ehtiyac yoxdur.\nBu say köhnə üsul hələ istifadə olunarkən onun dəstəyinin silinməməsi üçün göstərilir."
+msgstr "Bu hesablar cari parol heşləmə üsulundan əvvəl yaradılıb və sahibləri o vaxtdan hesaba daxil olmayıblar.\n"
+"Sahib növbəti dəfə daxil olduqda hesabın heşi avtomatik dəyişdiriləcək. Heç kimin parolu sıfırlamasına ehtiyac yoxdur.\n"
+"Bu say köhnə üsul hələ istifadə olunarkən onun dəstəyinin silinməməsi üçün göstərilir."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1825,19 +1827,19 @@ msgstr "Məlumat"
 msgid "Powered by %s"
 msgstr "%s ilə işləyir"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "Dizayn"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "Açıq dizayn"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "Tünd dizayn"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "Sistem dizaynı"
 
@@ -2201,15 +2203,15 @@ msgstr "Keçid 1 saat qüvvədədir"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "Bu məktubu səhvən almısınızsa, ona məhəl qoymayın"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Yüklə"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "Şəkil yüklənir…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "Şəkli yükləmək mümkün olmadı."
 

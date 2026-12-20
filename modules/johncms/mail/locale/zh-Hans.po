@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
-"PO-Revision-Date: 2026-12-18 13:40\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"

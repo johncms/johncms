@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -1818,19 +1818,19 @@ msgstr "資訊"
 msgid "Powered by %s"
 msgstr "由 %s 提供技術支援"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "佈景主題"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "淺色主題"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "深色主題"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "跟隨系統"
 
@@ -2194,15 +2194,15 @@ msgstr "連結有效期限為 1 小時"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "如果您誤收此郵件，請直接忽略"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "下載"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "正在載入圖片……"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "無法載入圖片。"
 

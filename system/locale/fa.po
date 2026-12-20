@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Persian\n"
 "Language: fa_IR\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -1827,19 +1827,19 @@ msgstr "اطلاعات"
 msgid "Powered by %s"
 msgstr "ساخته‌شده با %s"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "پوسته"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "پوستهٔ روشن"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "پوستهٔ تیره"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "پوستهٔ سامانه"
 
@@ -2203,15 +2203,15 @@ msgstr "اعتبار پیوند: 1 ساعت"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "اگر این ایمیل اشتباهی به دست شما رسیده است، آن را نادیده بگیرید"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "دانلود"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "در حال بارگیری تصویر…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "بارگیری تصویر ممکن نشد."
 

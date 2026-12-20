@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -1827,19 +1827,19 @@ msgstr "Маалымат"
 msgid "Powered by %s"
 msgstr "%s негизинде иштейт"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "Жасалга"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "Жарык жасалга"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "Караңгы жасалга"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "Системалык жасалга"
 
@@ -2203,15 +2203,15 @@ msgstr "Шилтеме 1 саатка жарактуу"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "Эгер сиз бул электрондук катты катачылык менен алган болсоңуз, анда бул электрондук почта билдирүүсүнө көңүл бурбаңыз."
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Жүктөп алуу"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "Сүрөт жүктөлүүдө…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "Сүрөттү жүктөө мүмкүн болгон жок."
 

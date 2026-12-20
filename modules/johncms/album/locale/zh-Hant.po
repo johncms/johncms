@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: modules/johncms/album/src/Application/CommentFeed/AlbumCommentFeedSource.php:51
 #: modules/johncms/album/src/Application/Controllers/AlbumIndexController.php:36

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Bengali\n"
 "Language: bn_BD\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39

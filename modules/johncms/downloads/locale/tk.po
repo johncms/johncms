@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkmen\n"
 "Language: tk_TM\n"
-"PO-Revision-Date: 2026-12-18 23:35\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: modules/johncms/downloads/src/Application/CommentFeed/DownloadsCommentFeedSource.php:48
 #: modules/johncms/downloads/src/Application/Comments/DownloadsCommentSubject.php:78
@@ -19,12 +19,12 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:148
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:52
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:166
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:165
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:108
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:77
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:132
-#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:86
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
 #: modules/johncms/downloads/src/Application/Controllers/Admin/SectionListController.php:31
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:47
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:60
@@ -135,8 +135,8 @@ msgid "Rename the additional file"
 msgstr "Goşmaça faýlyň adyny üýtget"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:100
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:103
 msgid "The file is saved"
 msgstr "Faýl saklandy"
 
@@ -145,7 +145,7 @@ msgid "Delete the additional file"
 msgstr "Goşmaça faýly poz"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:127
 msgid "The file was deleted"
 msgstr "Faýl pozuldy"
 
@@ -213,18 +213,18 @@ msgid_plural "%d files are left as they were."
 msgstr[0] "%d faýl üýtgedilmedi."
 msgstr[1] "%d faýl üýtgedilmedi."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:88
 msgid "The file is replaced."
 msgstr "Faýl çalşyryldy."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
 msgstr[0] "%d ekran suraty goşuldy."
 msgstr[1] "%d ekran suraty goşuldy."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:112
 msgid "Delete file"
 msgstr "Faýly poz"
 
@@ -280,19 +280,18 @@ msgstr "Ähli faýllary kabul et"
 msgid "All files approved"
 msgstr "Ähli faýllar tassyklandy"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:69
 msgid "The file is added."
 msgstr "Faýl goşuldy."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:71
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
 msgstr "Ekran suraty goşulmady"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:84
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
-#: modules/johncms/downloads/templates/admin/file-new.twig:122
 #: modules/johncms/downloads/templates/admin/files.twig:31
 #: modules/johncms/downloads/templates/admin/files/results.twig:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:62
@@ -555,8 +554,8 @@ msgid "Any"
 msgstr "Islendik"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
-#: modules/johncms/downloads/templates/admin/file-new.twig:105
-#: modules/johncms/downloads/templates/admin/file-new.twig:108
+#: modules/johncms/downloads/templates/admin/file-new.twig:106
+#: modules/johncms/downloads/templates/admin/file-new.twig:109
 #: modules/johncms/downloads/templates/admin/file.twig:196
 #: modules/johncms/downloads/templates/admin/files/results.twig:96
 #: modules/johncms/downloads/templates/admin/sections.twig:36
@@ -1015,7 +1014,7 @@ msgid "Move to"
 msgstr "Şu ýere geçir"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
-#: modules/johncms/downloads/templates/admin/file-new.twig:110
+#: modules/johncms/downloads/templates/admin/file-new.twig:111
 msgid "Choose the section"
 msgstr "Bölümi saýlaň"
 
@@ -1080,7 +1079,7 @@ msgstr "Suratlary şu ýere süýşüriň"
 msgid "Optional. They are attached when the file is added."
 msgstr "Hökmany däl. Suratlar faýl goşulanda birikdiriler."
 
-#: modules/johncms/downloads/templates/admin/file-new.twig:116
+#: modules/johncms/downloads/templates/admin/file-new.twig:117
 msgid "The file is published at once: the upload rules of the section are for the members."
 msgstr "Faýl dessine çap ediler. Bölümiň ýükleme düzgünleri agzalara degişlidir."
 

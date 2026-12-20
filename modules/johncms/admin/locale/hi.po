@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
-"PO-Revision-Date: 2026-12-18 23:35\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -236,6 +236,7 @@ msgid "Manage modules"
 msgstr "मॉड्यूल प्रबंधित करें"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:105
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
@@ -401,7 +402,9 @@ msgid "Change the default language"
 msgstr "डिफ़ॉल्ट भाषा बदलें"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:54
 msgid "Languages"
 msgstr "भाषाएँ"
 
@@ -535,7 +538,12 @@ msgstr "IP इतिहास"
 msgid "Translation: %s"
 msgstr "अनुवाद: %s"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:106
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
+msgid "Installer"
+msgstr "इंस्टॉलर"
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -545,7 +553,7 @@ msgstr "अनुवाद: %s"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "त्रुटि: `system.local.php` फ़ाइल में लिखा नहीं जा सका"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1645,10 +1653,6 @@ msgstr "API: %s"
 msgid "Registration form"
 msgstr "पंजीकरण फ़ॉर्म"
 
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
-msgid "Installer"
-msgstr "इंस्टॉलर"
-
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
 msgstr "API"
@@ -2071,6 +2075,7 @@ msgstr "इस पते की सभी गतिविधियाँ"
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
 #: modules/johncms/admin/templates/ip-search/results.twig:85
+#: modules/johncms/admin/templates/language-missing.twig:50
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
@@ -2737,21 +2742,74 @@ msgstr[1] "%d वोट मिट जाएँगे और हर खाते 
 msgid "This cannot be undone."
 msgstr "इसे वापस नहीं किया जा सकता।"
 
-#: modules/johncms/admin/templates/languages.twig:23
+#: modules/johncms/admin/templates/language-coverage.twig:18
+#: modules/johncms/admin/templates/modules.twig:68
+msgid "Module"
+msgstr "मॉड्यूल"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "अनूदित स्ट्रिंग"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "बिना अनुवाद"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "टेम्पलेट नहीं है"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%2$s में से %1$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "अनुवाद की फ़ाइल नहीं है"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "यह संख्या बताती है कि कितनी स्ट्रिंग का अनुवाद है, यह नहीं कि अनुवाद कितना अच्छा है। बिना अनुवाद वाली स्ट्रिंग अंग्रेज़ी में दिखती है।"
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "मॉड्यूल की स्ट्रिंग की तुलना उसके टेम्पलेट से की जाती है। कोड बदलने के बाद उन्हें फिर से इकट्ठा करें:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "सभी स्ट्रिंग का अनुवाद हो चुका है"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "स्ट्रिंग"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "कहाँ इस्तेमाल हुई"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "संदर्भ"
+
+#: modules/johncms/admin/templates/languages.twig:24
 msgid "Languages of the site"
 msgstr "साइट की भाषाएँ"
 
-#: modules/johncms/admin/templates/languages.twig:29
+#: modules/johncms/admin/templates/languages.twig:30
 msgid "Language"
 msgstr "भाषा"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:52
+#: modules/johncms/admin/templates/languages.twig:32
+#: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
 msgstr "डिफ़ॉल्ट"
 
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:56
+#: modules/johncms/admin/templates/languages.twig:33
+#: modules/johncms/admin/templates/languages.twig:71
 msgid "On the site"
 msgstr "साइट पर"
 
@@ -2759,19 +2817,19 @@ msgstr "साइट पर"
 msgid "Source language"
 msgstr "मूल भाषा"
 
-#: modules/johncms/admin/templates/languages.twig:74
+#: modules/johncms/admin/templates/languages.twig:89
 msgid "How it works"
 msgstr "यह कैसे काम करता है"
 
-#: modules/johncms/admin/templates/languages.twig:77
+#: modules/johncms/admin/templates/languages.twig:92
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "अतिथि को सबसे पहले डिफ़ॉल्ट भाषा दिखती है। वह साइट पर हमेशा उपलब्ध रहती है।"
 
-#: modules/johncms/admin/templates/languages.twig:78
+#: modules/johncms/admin/templates/languages.twig:93
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "बंद भाषा भाषा चयन, प्रोफ़ाइल और पैनल के फ़ॉर्म में उपलब्ध नहीं होती। उसकी फ़ाइलें बनी रहती हैं, इसलिए उसे कभी भी फिर चालू कर सकते हैं।"
 
-#: modules/johncms/admin/templates/languages.twig:79
+#: modules/johncms/admin/templates/languages.twig:94
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "बंद भाषा चुन चुके सदस्य को साइट डिफ़ॉल्ट भाषा में दिखती है।"
 
@@ -2996,58 +3054,6 @@ msgstr "नए मॉड्यूल दिखाएँ"
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
 msgstr "कोई मॉड्यूल इंस्टॉल नहीं है।"
-
-#: modules/johncms/admin/templates/modules.twig:68
-msgid "Module"
-msgstr "मॉड्यूल"
-
-#: modules/johncms/admin/templates/language-coverage.twig:19
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:51
-#: modules/johncms/admin/templates/languages.twig:61
-msgid "Strings translated"
-msgstr "अनूदित स्ट्रिंग"
-
-#: modules/johncms/admin/templates/language-coverage.twig:20
-msgid "Without translation"
-msgstr "बिना अनुवाद"
-
-#: modules/johncms/admin/templates/language-coverage.twig:36
-msgid "No template"
-msgstr "टेम्पलेट नहीं है"
-
-#: modules/johncms/admin/templates/language-coverage.twig:39
-#: modules/johncms/admin/templates/language-coverage.twig:64
-msgid "%1$s of %2$s"
-msgstr "%2$s में से %1$s"
-
-#: modules/johncms/admin/templates/language-coverage.twig:41
-msgid "No translation file"
-msgstr "अनुवाद की फ़ाइल नहीं है"
-
-#: modules/johncms/admin/templates/language-coverage.twig:68
-msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
-msgstr "यह संख्या बताती है कि कितनी स्ट्रिंग का अनुवाद है, यह नहीं कि अनुवाद कितना अच्छा है। बिना अनुवाद वाली स्ट्रिंग अंग्रेज़ी में दिखती है।"
-
-#: modules/johncms/admin/templates/language-coverage.twig:69
-msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
-msgstr "मॉड्यूल की स्ट्रिंग की तुलना उसके टेम्पलेट से की जाती है। कोड बदलने के बाद उन्हें फिर से इकट्ठा करें:"
-
-#: modules/johncms/admin/templates/language-missing.twig:15
-msgid "Every string is translated"
-msgstr "सभी स्ट्रिंग का अनुवाद हो चुका है"
-
-#: modules/johncms/admin/templates/language-missing.twig:23
-msgid "String"
-msgstr "स्ट्रिंग"
-
-#: modules/johncms/admin/templates/language-missing.twig:24
-msgid "Used in"
-msgstr "कहाँ इस्तेमाल हुई"
-
-#: modules/johncms/admin/templates/language-missing.twig:36
-msgid "Context"
-msgstr "संदर्भ"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

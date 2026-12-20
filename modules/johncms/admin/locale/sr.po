@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Serbian (Latin)\n"
 "Language: sr_CS\n"
-"PO-Revision-Date: 2026-12-18 23:35\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -237,6 +237,7 @@ msgid "Manage modules"
 msgstr "Upravljaj modulima"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:105
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
@@ -402,7 +403,9 @@ msgid "Change the default language"
 msgstr "Promeni podrazumevani jezik"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:54
 msgid "Languages"
 msgstr "Jezici"
 
@@ -537,7 +540,12 @@ msgstr "Istorija IP adresa"
 msgid "Translation: %s"
 msgstr "Prevod: %s"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:106
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
+msgid "Installer"
+msgstr "Program za instalaciju"
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -547,7 +555,7 @@ msgstr "Prevod: %s"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "GREŠKA: Upis u datoteku `system.local.php` nije moguć"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1652,10 +1660,6 @@ msgstr "API: %s"
 msgid "Registration form"
 msgstr "Obrazac za registraciju"
 
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
-msgid "Installer"
-msgstr "Program za instalaciju"
-
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
 msgstr "API"
@@ -2080,6 +2084,7 @@ msgstr "Sve sa ove adrese"
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
 #: modules/johncms/admin/templates/ip-search/results.twig:85
+#: modules/johncms/admin/templates/language-missing.twig:50
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
@@ -2747,21 +2752,74 @@ msgstr[2] "Briše se %d glasova i karma svih naloga se vraća na nulu."
 msgid "This cannot be undone."
 msgstr "Ova radnja je nepovratna."
 
-#: modules/johncms/admin/templates/languages.twig:23
+#: modules/johncms/admin/templates/language-coverage.twig:18
+#: modules/johncms/admin/templates/modules.twig:68
+msgid "Module"
+msgstr "Modul"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Prevedeni tekstovi"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Bez prevoda"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Nema šablona"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s od %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Nema datoteke prevoda"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Broj pokazuje koliko tekstova ima prevod, a ne koliko je prevod dobar. Tekst bez prevoda prikazuje se na engleskom."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Tekstovi modula porede se sa njegovim šablonom. Posle izmene koda prikupite ih ponovo:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Svi tekstovi su prevedeni"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Tekst"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Gde se koristi"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Kontekst"
+
+#: modules/johncms/admin/templates/languages.twig:24
 msgid "Languages of the site"
 msgstr "Jezici sajta"
 
-#: modules/johncms/admin/templates/languages.twig:29
+#: modules/johncms/admin/templates/languages.twig:30
 msgid "Language"
 msgstr "Jezik"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:52
+#: modules/johncms/admin/templates/languages.twig:32
+#: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
 msgstr "Podrazumevani"
 
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:56
+#: modules/johncms/admin/templates/languages.twig:33
+#: modules/johncms/admin/templates/languages.twig:71
 msgid "On the site"
 msgstr "Na sajtu"
 
@@ -2769,19 +2827,19 @@ msgstr "Na sajtu"
 msgid "Source language"
 msgstr "Izvorni jezik"
 
-#: modules/johncms/admin/templates/languages.twig:74
+#: modules/johncms/admin/templates/languages.twig:89
 msgid "How it works"
 msgstr "Kako funkcioniše"
 
-#: modules/johncms/admin/templates/languages.twig:77
+#: modules/johncms/admin/templates/languages.twig:92
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "Podrazumevani jezik je prvi koji gost vidi. Uvek je dostupan na sajtu."
 
-#: modules/johncms/admin/templates/languages.twig:78
+#: modules/johncms/admin/templates/languages.twig:93
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "Isključeni jezik se ne nudi u biraču jezika, profilu ni obrascima u panelu. Njegove datoteke ostaju sačuvane pa ga možete ponovo uključiti u bilo kom trenutku."
 
-#: modules/johncms/admin/templates/languages.twig:79
+#: modules/johncms/admin/templates/languages.twig:94
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "Korisnik koji je izabrao isključeni jezik vidi sajt na podrazumevanom jeziku."
 
@@ -3006,58 +3064,6 @@ msgstr "Prikaži nove module"
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
 msgstr "Nijedan modul nije instaliran."
-
-#: modules/johncms/admin/templates/modules.twig:68
-msgid "Module"
-msgstr "Modul"
-
-#: modules/johncms/admin/templates/language-coverage.twig:19
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:51
-#: modules/johncms/admin/templates/languages.twig:61
-msgid "Strings translated"
-msgstr "Prevedeni tekstovi"
-
-#: modules/johncms/admin/templates/language-coverage.twig:20
-msgid "Without translation"
-msgstr "Bez prevoda"
-
-#: modules/johncms/admin/templates/language-coverage.twig:36
-msgid "No template"
-msgstr "Nema šablona"
-
-#: modules/johncms/admin/templates/language-coverage.twig:39
-#: modules/johncms/admin/templates/language-coverage.twig:64
-msgid "%1$s of %2$s"
-msgstr "%1$s od %2$s"
-
-#: modules/johncms/admin/templates/language-coverage.twig:41
-msgid "No translation file"
-msgstr "Nema datoteke prevoda"
-
-#: modules/johncms/admin/templates/language-coverage.twig:68
-msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
-msgstr "Broj pokazuje koliko tekstova ima prevod, a ne koliko je prevod dobar. Tekst bez prevoda prikazuje se na engleskom."
-
-#: modules/johncms/admin/templates/language-coverage.twig:69
-msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
-msgstr "Tekstovi modula porede se sa njegovim šablonom. Posle izmene koda prikupite ih ponovo:"
-
-#: modules/johncms/admin/templates/language-missing.twig:15
-msgid "Every string is translated"
-msgstr "Svi tekstovi su prevedeni"
-
-#: modules/johncms/admin/templates/language-missing.twig:23
-msgid "String"
-msgstr "Tekst"
-
-#: modules/johncms/admin/templates/language-missing.twig:24
-msgid "Used in"
-msgstr "Gde se koristi"
-
-#: modules/johncms/admin/templates/language-missing.twig:36
-msgid "Context"
-msgstr "Kontekst"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

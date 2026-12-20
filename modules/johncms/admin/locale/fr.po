@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-12-19 17:23\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -236,6 +236,7 @@ msgid "Manage modules"
 msgstr "Gérer les modules"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:105
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
@@ -401,7 +402,9 @@ msgid "Change the default language"
 msgstr "Modifier la langue par défaut"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:54
 msgid "Languages"
 msgstr "Langues"
 
@@ -535,7 +538,12 @@ msgstr "Historique des adresses IP"
 msgid "Translation: %s"
 msgstr "Traduction : %s"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:106
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
+msgid "Installer"
+msgstr "Programme d’installation"
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -545,7 +553,7 @@ msgstr "Traduction : %s"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1645,10 +1653,6 @@ msgstr "API : %s"
 msgid "Registration form"
 msgstr "Formulaire d’inscription"
 
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
-msgid "Installer"
-msgstr "Programme d’installation"
-
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
 msgstr "API"
@@ -2071,6 +2075,7 @@ msgstr "Toutes les activités depuis cette adresse"
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
 #: modules/johncms/admin/templates/ip-search/results.twig:85
+#: modules/johncms/admin/templates/language-missing.twig:50
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
@@ -2737,21 +2742,74 @@ msgstr[1] "%d votes seront supprimés et le karma de chaque compte reviendra à 
 msgid "This cannot be undone."
 msgstr "Cette action est irréversible."
 
-#: modules/johncms/admin/templates/languages.twig:23
+#: modules/johncms/admin/templates/language-coverage.twig:18
+#: modules/johncms/admin/templates/modules.twig:68
+msgid "Module"
+msgstr "Module"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Chaînes traduites"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Sans traduction"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Aucun modèle"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s sur %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Aucun fichier de traduction"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Ce nombre indique combien de chaînes sont traduites, et non la qualité de la traduction. Une chaîne sans traduction s’affiche en anglais."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Les chaînes d’un module sont comparées à son modèle. Après une modification du code, collectez-les de nouveau :"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Toutes les chaînes sont traduites"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Chaîne"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Utilisée dans"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Contexte"
+
+#: modules/johncms/admin/templates/languages.twig:24
 msgid "Languages of the site"
 msgstr "Langues du site"
 
-#: modules/johncms/admin/templates/languages.twig:29
+#: modules/johncms/admin/templates/languages.twig:30
 msgid "Language"
 msgstr "Langue"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:52
+#: modules/johncms/admin/templates/languages.twig:32
+#: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
 msgstr "Par défaut"
 
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:56
+#: modules/johncms/admin/templates/languages.twig:33
+#: modules/johncms/admin/templates/languages.twig:71
 msgid "On the site"
 msgstr "Sur le site"
 
@@ -2759,19 +2817,19 @@ msgstr "Sur le site"
 msgid "Source language"
 msgstr "Langue source"
 
-#: modules/johncms/admin/templates/languages.twig:74
+#: modules/johncms/admin/templates/languages.twig:89
 msgid "How it works"
 msgstr "Fonctionnement"
 
-#: modules/johncms/admin/templates/languages.twig:77
+#: modules/johncms/admin/templates/languages.twig:92
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "La langue par défaut est celle que voit d’abord un invité. Elle est toujours disponible sur le site."
 
-#: modules/johncms/admin/templates/languages.twig:78
+#: modules/johncms/admin/templates/languages.twig:93
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "Une langue désactivée disparaît du sélecteur, du profil et des formulaires du panneau d’administration. Ses fichiers sont conservés pour permettre sa réactivation à tout moment."
 
-#: modules/johncms/admin/templates/languages.twig:79
+#: modules/johncms/admin/templates/languages.twig:94
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "Si la langue choisie par un membre est désactivée, le site s’affiche pour lui dans la langue par défaut."
 
@@ -2996,58 +3054,6 @@ msgstr "Afficher les nouveaux modules"
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
 msgstr "Aucun module n’est installé."
-
-#: modules/johncms/admin/templates/modules.twig:68
-msgid "Module"
-msgstr "Module"
-
-#: modules/johncms/admin/templates/language-coverage.twig:19
-#: modules/johncms/admin/templates/languages.twig:31
-#: modules/johncms/admin/templates/languages.twig:51
-#: modules/johncms/admin/templates/languages.twig:61
-msgid "Strings translated"
-msgstr "Chaînes traduites"
-
-#: modules/johncms/admin/templates/language-coverage.twig:20
-msgid "Without translation"
-msgstr "Sans traduction"
-
-#: modules/johncms/admin/templates/language-coverage.twig:36
-msgid "No template"
-msgstr "Aucun modèle"
-
-#: modules/johncms/admin/templates/language-coverage.twig:39
-#: modules/johncms/admin/templates/language-coverage.twig:64
-msgid "%1$s of %2$s"
-msgstr "%1$s sur %2$s"
-
-#: modules/johncms/admin/templates/language-coverage.twig:41
-msgid "No translation file"
-msgstr "Aucun fichier de traduction"
-
-#: modules/johncms/admin/templates/language-coverage.twig:68
-msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
-msgstr "Ce nombre indique combien de chaînes sont traduites, et non la qualité de la traduction. Une chaîne sans traduction s’affiche en anglais."
-
-#: modules/johncms/admin/templates/language-coverage.twig:69
-msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
-msgstr "Les chaînes d’un module sont comparées à son modèle. Après une modification du code, collectez-les de nouveau :"
-
-#: modules/johncms/admin/templates/language-missing.twig:15
-msgid "Every string is translated"
-msgstr "Toutes les chaînes sont traduites"
-
-#: modules/johncms/admin/templates/language-missing.twig:23
-msgid "String"
-msgstr "Chaîne"
-
-#: modules/johncms/admin/templates/language-missing.twig:24
-msgid "Used in"
-msgstr "Utilisée dans"
-
-#: modules/johncms/admin/templates/language-missing.twig:36
-msgid "Context"
-msgstr "Contexte"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

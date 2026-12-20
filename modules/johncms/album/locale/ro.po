@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-12-18 23:35\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: modules/johncms/album/src/Application/CommentFeed/AlbumCommentFeedSource.php:51
 #: modules/johncms/album/src/Application/Controllers/AlbumIndexController.php:36

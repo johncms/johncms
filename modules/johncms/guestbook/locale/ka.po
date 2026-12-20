@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Georgian\n"
 "Language: ka_GE\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
@@ -113,7 +113,9 @@ msgstr "ადმინისტრატორთა კლუბში შე�
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr "კეთილი იყოს თქვენი მობრძანება ადმინისტრატორთა კლუბში!\nაქ შესვლა მხოლოდ მოდერატორებსა და ადმინისტრატორებს შეუძლიათ.\nჩვეულებრივ მომხმარებლებს შესვლის უფლება არ აქვთ."
+msgstr "კეთილი იყოს თქვენი მობრძანება ადმინისტრატორთა კლუბში!\n"
+"აქ შესვლა მხოლოდ მოდერატორებსა და ადმინისტრატორებს შეუძლიათ.\n"
+"ჩვეულებრივ მომხმარებლებს შესვლის უფლება არ აქვთ."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,7 +126,14 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr "სტუმრების წიგნის ვიზუალური რედაქტორი ტექსტის სრულ ფორმატირებას უჭერს მხარს:<br>\n<span style=\"font-weight: bold\">მუქი</span><br>\n<span style=\"font-style:italic\">დახრილი</span><br>\n<span style=\"text-decoration:underline\">ხაზგასმული</span><br>\n<span style=\"color:red\">წითელი</span><br>\n<span style=\"color:green\">მწვანე</span><br>\n<span style=\"color:blue\">ლურჯი</span><br>\nბმულების, მაგალითად, <a href=\"https://johncms.com\">https://johncms.com</a>, სურათების, ცხრილების, ვიდეოების და სხვა მასალის ჩასმა."
+msgstr "სტუმრების წიგნის ვიზუალური რედაქტორი ტექსტის სრულ ფორმატირებას უჭერს მხარს:<br>\n"
+"<span style=\"font-weight: bold\">მუქი</span><br>\n"
+"<span style=\"font-style:italic\">დახრილი</span><br>\n"
+"<span style=\"text-decoration:underline\">ხაზგასმული</span><br>\n"
+"<span style=\"color:red\">წითელი</span><br>\n"
+"<span style=\"color:green\">მწვანე</span><br>\n"
+"<span style=\"color:blue\">ლურჯი</span><br>\n"
+"ბმულების, მაგალითად, <a href=\"https://johncms.com\">https://johncms.com</a>, სურათების, ცხრილების, ვიდეოების და სხვა მასალის ჩასმა."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"

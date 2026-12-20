@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Thai\n"
 "Language: th_TH\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -725,7 +725,9 @@ msgstr "บัญชีที่ใช้แฮชรหัสผ่านแบ
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "บัญชีเหล่านี้สร้างขึ้นก่อนใช้วิธีแฮชรหัสผ่านปัจจุบันและเจ้าของยังไม่ได้เข้าสู่ระบบนับแต่นั้น\nระบบจะแปลงแฮชให้อัตโนมัติเมื่อเจ้าของบัญชีเข้าสู่ระบบครั้งต่อไป โดยไม่ต้องรีเซ็ตอะไร\nระบบแสดงจำนวนบัญชีเหล่านี้เพื่อให้ยังคงรองรับวิธีเก่าตราบใดที่ยังใช้งานอยู่"
+msgstr "บัญชีเหล่านี้สร้างขึ้นก่อนใช้วิธีแฮชรหัสผ่านปัจจุบันและเจ้าของยังไม่ได้เข้าสู่ระบบนับแต่นั้น\n"
+"ระบบจะแปลงแฮชให้อัตโนมัติเมื่อเจ้าของบัญชีเข้าสู่ระบบครั้งต่อไป โดยไม่ต้องรีเซ็ตอะไร\n"
+"ระบบแสดงจำนวนบัญชีเหล่านี้เพื่อให้ยังคงรองรับวิธีเก่าตราบใดที่ยังใช้งานอยู่"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1816,19 +1818,19 @@ msgstr "ข้อมูล"
 msgid "Powered by %s"
 msgstr "ขับเคลื่อนด้วย %s"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "ธีม"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "ธีมสว่าง"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "ธีมมืด"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "ธีมตามระบบ"
 
@@ -2192,15 +2194,15 @@ msgstr "ลิงก์ใช้ได้เป็นเวลา 1 ชั่ว
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "หากได้รับอีเมลนี้โดยไม่ได้ตั้งใจ โปรดเพิกเฉย"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "ดาวน์โหลด"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "กำลังโหลดรูปภาพ…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "โหลดรูปภาพไม่สำเร็จ"
 

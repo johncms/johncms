@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Hindi\n"
 "Language: hi_IN\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -728,7 +728,9 @@ msgstr "पुराने पासवर्ड हैश वाले खा�
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "ये खाते मौजूदा पासवर्ड हैशिंग लागू होने से पहले बने थे और इनके मालिकों ने उसके बाद साइन इन नहीं किया है।\nहर खाते का मालिक अगली बार साइन इन करेगा, तो हैश अपने आप बदल जाएगा। किसी को कुछ रीसेट करने की ज़रूरत नहीं है।\nयह संख्या इसलिए दिखती है ताकि इस्तेमाल में रहते हुए पुरानी विधि का समर्थन हटाया न जाए।"
+msgstr "ये खाते मौजूदा पासवर्ड हैशिंग लागू होने से पहले बने थे और इनके मालिकों ने उसके बाद साइन इन नहीं किया है।\n"
+"हर खाते का मालिक अगली बार साइन इन करेगा, तो हैश अपने आप बदल जाएगा। किसी को कुछ रीसेट करने की ज़रूरत नहीं है।\n"
+"यह संख्या इसलिए दिखती है ताकि इस्तेमाल में रहते हुए पुरानी विधि का समर्थन हटाया न जाए।"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1825,19 +1827,19 @@ msgstr "जानकारी"
 msgid "Powered by %s"
 msgstr "%s पर चलता है"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "थीम"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "हल्की थीम"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "गहरी थीम"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "सिस्टम थीम"
 
@@ -2201,15 +2203,15 @@ msgstr "लिंक 1 घंटे तक मान्य है"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "अगर यह ईमेल आपको गलती से मिला है, तो इसे अनदेखा करें"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "डाउनलोड करें"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "चित्र लोड हो रहा है…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "चित्र लोड नहीं हो सका।"
 

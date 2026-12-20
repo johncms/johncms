@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-12-19 17:23\n"
+"PO-Revision-Date: 2026-12-20 18:32\n"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionAvailability.php:44
 #: modules/johncms/news/src/Application/Middleware/NewsAvailabilityMiddleware.php:22

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkmen\n"
 "Language: tk_TM\n"
-"PO-Revision-Date: 2026-12-19 17:24\n"
+"PO-Revision-Date: 2026-12-20 18:33\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -728,7 +728,9 @@ msgstr "Parolynyň heşi könelen hasaplar"
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "Bu hasaplar häzirki parol heşleme usuly girizilmänkä döredilipdir we eýeleri şondan bäri hasaplaryna girmändirler.\nEýesi indiki gezek hasabyna girende, heş awtomatik täzelener. Hiç zady başlangyç ýagdaýyna getirmek gerek däl.\nKöne usul heniz ulanylýarka onuň goldawy aýrylmaz ýaly bu san görkezilýär."
+msgstr "Bu hasaplar häzirki parol heşleme usuly girizilmänkä döredilipdir we eýeleri şondan bäri hasaplaryna girmändirler.\n"
+"Eýesi indiki gezek hasabyna girende, heş awtomatik täzelener. Hiç zady başlangyç ýagdaýyna getirmek gerek däl.\n"
+"Köne usul heniz ulanylýarka onuň goldawy aýrylmaz ýaly bu san görkezilýär."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1825,19 +1827,19 @@ msgstr "Maglumat"
 msgid "Powered by %s"
 msgstr "Saýt %s ulgamynda işleýär"
 
-#: themes/default/templates/components/site-preferences.twig:32
+#: themes/default/templates/components/site-preferences.twig:34
 msgid "Theme"
 msgstr "Bezeg"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Light theme"
 msgstr "Açyk bezeg"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "Dark theme"
 msgstr "Garaňky bezeg"
 
-#: themes/default/templates/components/site-preferences.twig:36
+#: themes/default/templates/components/site-preferences.twig:38
 msgid "System theme"
 msgstr "Ulgamyň bezegi"
 
@@ -2201,15 +2203,15 @@ msgstr "Baglanyşyk 1 sagat güýjünde"
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr "Bu hat size ýalňyşlyk bilen gelen bolsa, oňa üns bermäň"
 
-#: themes/default/templates/layouts/base.twig:83
+#: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Ýükläp al"
 
-#: themes/default/templates/layouts/base.twig:84
+#: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
 msgstr "Surat ýüklenýär…"
 
-#: themes/default/templates/layouts/base.twig:85
+#: themes/default/templates/layouts/base.twig:93
 msgid "The image could not be loaded."
 msgstr "Suraty ýükläp bolmady."
 
