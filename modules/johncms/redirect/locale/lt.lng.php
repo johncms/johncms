@@ -5,13 +5,13 @@
   array (
     '' => 
     array (
-      'Redirect to an external link' => 'Nukreipimas į išorinę nuoruodą',
-      'External Link' => 'Išorinė nuorodą',
+      'Redirect to an external link' => 'Peradresavimas į išorinę nuorodą',
+      'External Link' => 'Išorinė nuoroda',
       'ATTENTION!' => 'DĖMESIO!',
-      'You are going to leave our site and go to an external link' => 'Jūs ketinate palikti mūsų svetainę ir pereiti į išorinę nuorodą',
-      'Administration of our site is not responsible for the content of external sites' => 'Mūsų administracija nėra atsakingą už išorinės svetainės tūrinį',
-      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Rekomenduojama ne nurodyti savo duomenų, susijusių su %s (Prisijungimo vardą, Slaptažodį), trečiųjų šalių tinklapiuose',
-      'Go to Link' => 'Pereiti per nuorodą',
+      'You are going to leave our site and go to an external link' => 'Paliksite mūsų svetainę ir atversite išorinę nuorodą',
+      'Administration of our site is not responsible for the content of external sites' => 'Mūsų svetainės administracija neatsako už išorinių svetainių turinį',
+      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Rekomenduojame trečiųjų šalių svetainėse neįvesti savo prisijungimo prie %s duomenų (vartotojo vardo ir slaptažodžio)',
+      'Go to Link' => 'Atverti nuorodą',
       'Back' => 'Atgal',
     ),
   ),

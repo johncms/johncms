@@ -82,16 +82,16 @@ msgstr "Pridėti apklausą"
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
-msgstr "Klaidingi duomenys"
+msgstr "Netinkami duomenys"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
-msgstr ""
+msgstr "Įveskite apklausos klausimą."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
-msgstr ""
+msgstr "Apklausai reikia bent dviejų atsakymų."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
@@ -105,7 +105,7 @@ msgstr "Atsakymas"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
 msgid "The section was deleted"
-msgstr ""
+msgstr "Skyrius ištrintas"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
@@ -147,54 +147,54 @@ msgstr "Forumas"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete category"
-msgstr "Trinti kategorija"
+msgstr "Ištrinti kategoriją"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete section"
-msgstr "Trinti skyri"
+msgstr "Ištrinti skyrių"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "KLAIDA: nepavyksta įrašyti į failą `forum.local.php`"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
-msgstr "Nustatymai išsaugoti sėkmingai"
+msgstr "Nustatymai sėkmingai išsaugoti"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
 msgid "Forum Settings"
-msgstr ""
+msgstr "Forumo nustatymai"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
 msgid "Hidden"
-msgstr ""
+msgstr "Paslėpta"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden posts"
-msgstr ""
+msgstr "Ištrinti paslėptus pranešimus"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden topics"
-msgstr ""
+msgstr "Ištrinti paslėptas temas"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden posts were deleted"
-msgstr ""
+msgstr "Paslėpti pranešimai ištrinti"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden topics were deleted"
-msgstr ""
+msgstr "Paslėptos temos ištrintos"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
 msgid "The section was created"
-msgstr ""
+msgstr "Skyrius sukurtas"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
 msgid "The section was saved"
-msgstr ""
+msgstr "Skyrius išsaugotas"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
@@ -211,20 +211,20 @@ msgstr "Redaguoti skyrių"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:44
 msgid "You did not choose something to delete"
-msgstr "Jūs nieko nepasirinkote ištrinimui"
+msgstr "Nepasirinkote, ką ištrinti"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
 msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr ""
+msgstr "Pasirinkti visi temos pranešimai, todėl ištrinta visa tema"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
 msgid "Marked posts are deleted"
-msgstr "Pažymeros žinutės ištrintos"
+msgstr "Pažymėti pranešimai ištrinti"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:61
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:62
 msgid "Delete posts"
-msgstr "Ištrinti paskutini"
+msgstr "Ištrinti pranešimus"
 
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:40
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:41
@@ -234,7 +234,7 @@ msgstr "Ištrinti paskutini"
 #: modules/johncms/forum/templates/public/topic.twig:56
 #: modules/johncms/forum/templates/public/topic.twig:227
 msgid "Change the topic"
-msgstr ""
+msgstr "Keisti temą"
 
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:33
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:34
@@ -249,7 +249,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
 #: modules/johncms/forum/templates/public/topic.twig:183
 msgid "Filter by author"
-msgstr "Filtruoti pagal autoriu"
+msgstr "Filtruoti pagal autorių"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:44
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:45
@@ -258,17 +258,17 @@ msgstr "Filtruoti pagal autoriu"
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
 #: modules/johncms/forum/templates/public/topic.twig:169
 msgid "Curators"
-msgstr "Kuratoriai"
+msgstr "Temos prižiūrėtojai"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
-msgstr "Tema ištrinta arba ne egzistuoja"
+msgstr "Tema ištrinta arba neegzistuoja"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
-msgstr ""
+msgstr "Temos prižiūrėtojai išsaugoti"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
@@ -286,29 +286,29 @@ msgstr "Klaida"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
-msgstr "Žinutė ne egzistuoja, arba jį ištrintą"
+msgstr "Pranešimas neegzistuoja arba ištrintas"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
-msgstr ""
+msgstr "Pranešimas paslėptas"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
 msgid "The post is deleted"
-msgstr ""
+msgstr "Pranešimas ištrintas"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
 msgid "The topic is hidden"
-msgstr ""
+msgstr "Tema paslėpta"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
 msgid "The topic is deleted"
-msgstr ""
+msgstr "Tema ištrinta"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
 msgid "The file is deleted"
-msgstr ""
+msgstr "Failas ištrintas"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
@@ -320,7 +320,7 @@ msgstr "Ištrinti temą"
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
 #: modules/johncms/forum/templates/public/components/poll-form.twig:44
 msgid "Delete Answer"
-msgstr "Ištrinti Atsakyti"
+msgstr "Ištrinti atsakymą"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
 #: modules/johncms/forum/templates/public/topic.twig:80
@@ -342,25 +342,25 @@ msgstr "Failas neegzistuoja"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:88
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:43
 msgid "You have not entered the message"
-msgstr "Jus neįvedėte pranešimo"
+msgstr "Neįvedėte pranešimo"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr ""
+msgstr "Forma jau išsiųsta arba nebegalioja. Jei reikia, išsiųskite ją dar kartą."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
-msgstr ""
+msgstr "Nepavyko išsaugoti failų. Bandykite dar kartą."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
 msgid "Changes saved"
-msgstr "Išsaugoti pakeitimus"
+msgstr "Pakeitimai išsaugoti"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:138
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:144
@@ -379,11 +379,11 @@ msgstr "Redaguoti apklausą"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr ""
+msgstr "Išsaugotas atsakymas negali būti tuščias. Ištrinkite jį atsakymo mygtuku."
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
-msgstr "Apklausa pasikeitė"
+msgstr "Apklausa pakeista"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
@@ -403,16 +403,16 @@ msgstr "Forumo paieška"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
-msgstr ""
+msgstr "Įveskite nuo 4 iki 64 ženklų."
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Paieškos rezultatai pagal: %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
-msgstr "Paskutinios 10 temu"
+msgstr "Paskutiniai 10"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:33
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:69
@@ -434,7 +434,7 @@ msgstr "Visos temos pažymėtos kaip perskaitytos"
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:83
 #: modules/johncms/forum/templates/public/topic.twig:240
 msgid "Move topic"
-msgstr "Perkelti tema"
+msgstr "Perkelti temą"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:74
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:91
@@ -444,7 +444,7 @@ msgstr "Perkelti tema"
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
-msgstr "Naujos žinutės"
+msgstr "Naujas pranešimas"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
@@ -456,20 +456,20 @@ msgstr "Prieiga uždrausta"
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
 msgid "You cannot write in a closed topic"
-msgstr "Jūs negalite rašyti į uždarytą temą"
+msgstr "Uždarytoje temoje rašyti negalite"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Your message is published"
-msgstr ""
+msgstr "Jūsų pranešimas paskelbtas"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
-msgstr "Į skyrių"
+msgstr "Eiti į skyrių"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
 msgid "The topic is created"
-msgstr ""
+msgstr "Tema sukurta"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
@@ -481,59 +481,59 @@ msgstr "Nauja tema"
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
 msgid "Who voted in the poll"
-msgstr "Vartotojai, kurie balsavo apklausoje"
+msgstr "Kas balsavo apklausoje"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:85
 msgid "No one has voted in this poll yet"
-msgstr "Šitoj apklausoj dar niekas nebalsavo"
+msgstr "Šioje apklausoje dar niekas nebalsavo"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
 msgid "You can not reply to your own message"
-msgstr "Jums jokių atsakymų į savo paties el. laišką"
+msgstr "Negalite atsakyti į savo pranešimą"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
-msgstr "Atsakyti į žinutę"
+msgstr "Atsakyti į pranešimą"
 
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
 msgid "The post is restored"
-msgstr ""
+msgstr "Pranešimas atkurtas"
 
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
 msgid "The topic is restored"
-msgstr ""
+msgstr "Tema atkurta"
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
-msgstr "Jūs neesate pasirinkę jokio autorio"
+msgstr "Nepasirinkote nė vieno autoriaus"
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
-msgstr "Balsavimas priimtas"
+msgstr "Balsas priimtas"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr "Visi už laikotarpį %d val"
+msgstr "Visi per %d val."
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
-msgstr "Per išrinkta perioda nieko naujo forume nėrą"
+msgstr "Pasirinktu laikotarpiu forume naujienų nėra"
 
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/johncms/forum/templates/homepage/latest.twig:10
 #: modules/johncms/forum/templates/public/components/header.twig:19
 msgid "Unread"
-msgstr "Neperskaityti"
+msgstr "Neskaityta"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
 #: modules/johncms/forum/templates/public/index.twig:47
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
-msgstr "Kas Forume"
+msgstr "Kas forume"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
@@ -543,11 +543,11 @@ msgstr "Kas temoje"
 
 #: modules/johncms/forum/src/Application/Dashboard/ForumMetricsProvider.php:25
 msgid "posts on the forum today"
-msgstr "pranešimų forume šiandien"
+msgstr "šiandienos forumo pranešimai"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
-msgstr "Tik registruotiems Vartotojams"
+msgstr "Tik registruotiems vartotojams"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:50
 msgid "Forum is closed"
@@ -555,15 +555,15 @@ msgstr "Forumas uždarytas"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "Paieškos užklausoje turi būti nuo 2 iki 64 ženklų"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
 msgid "Error uploading file"
-msgstr "Failo įkelimo klaidą"
+msgstr "Įkeliant failą įvyko klaida"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:56
 msgid "The time allotted for the file upload has expired"
-msgstr "Laikas skirtas failo įkelimui baigėsį"
+msgstr "Baigėsi failui įkelti skirtas laikas"
 
 #: modules/johncms/forum/src/Application/Homepage/LatestTopicsBlockProvider.php:66
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:51
@@ -573,59 +573,59 @@ msgstr "Svečias"
 
 #: modules/johncms/forum/src/Application/Notifications/UnreadTopicsNotificationProvider.php:35
 msgid "New forum posts"
-msgstr "Nauji pranešimai forume"
+msgstr "Nauji forumo pranešimai"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
-msgstr ""
+msgstr "Skaityti forumą"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
-msgstr ""
+msgstr "Rašyti forume"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr ""
+msgstr "Moderuoti temas: uždaryti, prisegti, perkelti, redaguoti ir atkurti"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
-msgstr ""
+msgstr "Tvarkyti temos apklausą"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
-msgstr ""
+msgstr "Matyti ištrintas temas ir pranešimus"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
-msgstr ""
+msgstr "Skirti temos prižiūrėtojus"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
-msgstr ""
+msgstr "Matyti, kas balsavo apklausoje"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
-msgstr ""
+msgstr "Visam laikui ištrinti temą"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
-msgstr ""
+msgstr "Visam laikui ištrinti pranešimą"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
-msgstr ""
+msgstr "Įvesti temos raktinius žodžius ir aprašymą"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
 msgid "Manage the sections of the forum in the panel"
-msgstr ""
+msgstr "Tvarkyti forumo skyrius skydelyje"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
-msgstr ""
+msgstr "Ištrinti forumo skyrių su visu turiniu"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
-msgstr ""
+msgstr "Išvalyti paslėptų temų ir pranešimų sąrašus"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
 msgid "Text is too short"
@@ -633,7 +633,7 @@ msgstr "Tekstas per trumpas"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:52
 msgid "Message already exists"
-msgstr "Tokia žinutė jau buvo"
+msgstr "Pranešimas jau yra"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
@@ -642,13 +642,13 @@ msgstr "Redaguoti"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
-msgstr ""
+msgstr "Pridėti poskyrį"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
 #: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
-msgstr ""
+msgstr "Atverti svetainėje"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
@@ -667,21 +667,21 @@ msgstr "Ištrinti"
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
-msgstr ""
+msgstr "Autoriai prižiūri savo temas"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
-msgstr ""
+msgstr "Autoriai redaguoja pirmąjį pranešimą"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Only for reading"
-msgstr "Tik skaitymui"
+msgstr "Tik skaityti"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr ""
+msgstr "Aukščiausias lygis: kategorija"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -690,7 +690,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
 msgid "In the forum Main"
-msgstr "Forumo Pagrindinis"
+msgstr "Pagrindiniame forumo puslapyje"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
 msgid "Here, in the List"
@@ -698,11 +698,11 @@ msgstr "Čia, sąraše"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr "Žiuri forumo failus"
+msgstr "Peržiūri forumo failus"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
-msgstr "Žiuri neperskaitytus"
+msgstr "Neskaitytų temų sąraše"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
 msgid "In the Category"
@@ -718,7 +718,7 @@ msgstr "Atsako temoje"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
 msgid "Writes in the Topic"
-msgstr "Rašo į Temą"
+msgstr "Rašo temoje"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
@@ -745,19 +745,19 @@ msgstr "Tema"
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
 #: modules/johncms/forum/templates/admin/index.twig:54
 msgid "Section"
-msgstr ""
+msgstr "Skyrius"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
 #: modules/johncms/forum/templates/admin/hidden-results.twig:72
 msgid "Hidden by"
-msgstr ""
+msgstr "Paslėpė"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
-msgstr ""
+msgstr "Pranešimai"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
@@ -767,28 +767,28 @@ msgstr ""
 #: modules/johncms/forum/templates/public/components/section-row.twig:17
 #: modules/johncms/forum/templates/public/components/section-row.twig:49
 msgid "Topics"
-msgstr "Tema"
+msgstr "Temos"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
 msgid "Anybody"
-msgstr ""
+msgstr "Visi"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
 msgid "Open in the topic"
-msgstr ""
+msgstr "Atverti temoje"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
 msgid "Only this author"
-msgstr ""
+msgstr "Tik šis autorius"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
 msgid "Only this topic"
-msgstr ""
+msgstr "Tik ši tema"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
 msgid "Only this section"
-msgstr ""
+msgstr "Tik šis skyrius"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 #: modules/johncms/forum/templates/admin/section-form.twig:149
@@ -797,105 +797,105 @@ msgstr "Skyriai"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 msgid "A folder for other sections; no topics are started in it."
-msgstr ""
+msgstr "Aplankas kitiems skyriams. Jame temos nekuriamos."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
 msgid "Members start topics in it."
-msgstr ""
+msgstr "Vartotojai čia gali kurti temas."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Common access"
-msgstr "Bendros prieigos"
+msgstr "Įprasta prieiga"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Members write as everywhere on the forum."
-msgstr ""
+msgstr "Vartotojai rašo kaip ir kitur forume."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "The author of a new topic becomes its curator."
-msgstr ""
+msgstr "Naujos temos autorius tampa jos prižiūrėtoju."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr ""
+msgstr "Temos autorius gali bet kada redaguoti pirmąjį pranešimą, net jei jis nebėra paskutinis."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Nobody but the moderators writes in it."
-msgstr ""
+msgstr "Rašyti gali tik moderatoriai."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
 #, php-format
 msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr ""
+msgstr "Prie pranešimo galima pridėti ne daugiau kaip %d failų, o prie šio jau pridėta %d."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
 #, php-format
 msgid "A post may hold %d files at most."
-msgstr ""
+msgstr "Prie pranešimo galima pridėti ne daugiau kaip %d failų."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
-msgstr ""
+msgstr "Failas %s didesnis nei %d KB."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
-msgstr ""
+msgstr "Failas %s įkeltas ne visas. Pasirinkite jį iš naujo."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
-msgstr ""
+msgstr "Nepavyko įkelti failo %s. Pasirinkite jį iš naujo."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr ""
+msgstr "Šio tipo failų pridėti negalima: %s."
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
-msgstr ""
+msgstr "Tik struktūros savininkas gali ištrinti temas kartu su jų skyriumi"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
-msgstr ""
+msgstr "Pasirinkite, kur perkelti skyriaus turinį"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
-msgstr "Jus negalite redaguoti vyresniojo už jus administracijos pranešimus"
+msgstr "Negalite redaguoti aukštesnio rango administratorių pranešimų"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
 msgid "You are trying to change another's post"
-msgstr "Jus bandote pakeisti kito asmens pranešimą"
+msgstr "Bandote keisti kito vartotojo pranešimą"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:60
 msgid "Your message not already latest, you cannot change it"
-msgstr "Jūsų pranešimas jau nepaskutinis ir jau jūs negalite jo keisti"
+msgstr "Savo pranešimą galite keisti tik tol, kol jis yra paskutinis"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:64
 msgid "You cannot edit your posts after 5 minutes"
-msgstr "Jūs negalite redaguoti žinutės jei po jo sukurimo praejo 5 min"
+msgstr "Savo pranešimus galite redaguoti tik per pirmąsias 5 minutes"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
 msgid "Choose what the section holds"
-msgstr ""
+msgstr "Pasirinkite, kas bus skyriuje"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
 msgid "Choose who writes in the section"
-msgstr ""
+msgstr "Pasirinkite, kas gali rašyti skyriuje"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
 msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr ""
+msgstr "Pasirinkite kitą skyrių, kuriame yra poskyrių ir kuris nėra šio skyriaus poskyris"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
 msgid "The section holds sections: move them out before it can hold topics"
-msgstr ""
+msgstr "Skyriuje yra poskyrių. Prieš pridėdami temas, perkelkite poskyrius"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
 msgid "The section holds topics: move them out before it can hold sections"
-msgstr ""
+msgstr "Skyriuje yra temų. Prieš pridėdami poskyrius, perkelkite temas"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
@@ -923,23 +923,23 @@ msgstr "Skyrių sąrašas"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
 msgid "Windows applications"
-msgstr "\"Windows\" programos"
+msgstr "„Windows“ programos"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:296
 msgid "Java applications"
-msgstr "\"Java\" programos"
+msgstr "„Java“ programos"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
 msgid "SIS"
-msgstr ""
+msgstr "SIS"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
-msgstr ""
+msgstr "txt"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
-msgstr "Nuotraukos"
+msgstr "Paveikslėliai"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
 msgid "Archive"
@@ -951,31 +951,31 @@ msgstr "Vaizdo įrašai"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 msgid "Other"
-msgstr "Kiti"
+msgstr "Kita"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Communication"
-msgstr ""
+msgstr "Bendravimas"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "Laisva diskusija bet kuria tema"
 
 #: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Off-topic"
-msgstr ""
+msgstr "Ne į temą"
 
 #: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Dating"
-msgstr ""
+msgstr "Pažintys"
 
 #: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Site life"
-msgstr ""
+msgstr "Svetainės gyvenimas"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
@@ -983,67 +983,67 @@ msgstr "Naujienos"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "Pasiūlymai ir pageidavimai"
 
 #: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Miscellaneous"
-msgstr "Kiti"
+msgstr "Įvairūs"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr ""
+msgstr "Sveiki visi!"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>Džiaugiamės galėdami jus pasveikinti mūsų svetainėje :)</p><p>Susipažinkime!</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
-msgstr ""
+msgstr "Skyrius tuščias ir bus ištrintas visam laikui."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Yra %d tema."
+msgstr[1] "Yra %d temos."
+msgstr[2] "Yra %d temos."
+msgstr[3] "Yra %d temų."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
 msgid "It holds %d section."
 msgid_plural "It holds %d sections."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Yra %d skyrius."
+msgstr[1] "Yra %d skyriai."
+msgstr[2] "Yra %d skyriaus."
+msgstr[3] "Yra %d skyrių."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
-msgstr ""
+msgstr "Perkelti temas į"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the sections to"
-msgstr ""
+msgstr "Perkelti skyrius į"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
-msgstr ""
+msgstr "Temų pranešimai ir failai išsaugomi."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
-msgstr ""
+msgstr "Jie perkeliami į pasirinkto skyriaus pabaigą kartu su visu turiniu."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
 msgid "There is no other section of topics to move them to: add one first."
-msgstr ""
+msgstr "Nėra kito temų skyriaus, į kurį būtų galima jas perkelti. Pirmiausia pridėkite tokį skyrių."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
 msgid "Delete the topics with the section"
-msgstr ""
+msgstr "Ištrinti temas kartu su skyriumi"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
 msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr ""
+msgstr "Jų pranešimai, apklausos ir failai taip pat bus ištrinti visam laikui."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
@@ -1060,15 +1060,15 @@ msgstr "Atšaukti"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden posts"
-msgstr ""
+msgstr "Paslėptų pranešimų nėra"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden topics"
-msgstr ""
+msgstr "Paslėptų temų nėra"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Pakeiskite paieškos užklausą arba išvalykite filtrus."
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:37
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
@@ -1080,32 +1080,32 @@ msgstr "Veiksmai"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:48
 msgid "Hidden by %s"
-msgstr ""
+msgstr "Paslėpė %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:70
 #: modules/johncms/forum/templates/admin/index.twig:34
 msgid "Messages"
-msgstr "Žinutės"
+msgstr "Pranešimai"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:71
 msgid "Last post"
-msgstr "Paskutinis apsilankymas"
+msgstr "Paskutinis pranešimas"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr ""
+msgstr "Rasta: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
-msgstr ""
+msgstr "Ištrinti rastą turinį"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:30
 msgid "Search the hidden"
-msgstr ""
+msgstr "Ieškoti paslėptame turinyje"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:31
 msgid "Author or topic"
-msgstr ""
+msgstr "Autorius arba tema"
 
 #: modules/johncms/forum/templates/admin/index.twig:20
 msgid "Settings"
@@ -1127,15 +1127,15 @@ msgstr "Paslėptos temos"
 #: modules/johncms/forum/templates/admin/index.twig:46
 #: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
-msgstr ""
+msgstr "Forume dar nėra skyrių"
 
 #: modules/johncms/forum/templates/admin/index.twig:47
 msgid "Start with a category: the sections of the forum go into it."
-msgstr ""
+msgstr "Pirmiausia sukurkite kategoriją forumo skyriams."
 
 #: modules/johncms/forum/templates/admin/index.twig:55
 msgid "Contents"
-msgstr ""
+msgstr "Turinys"
 
 #: modules/johncms/forum/templates/admin/index.twig:56
 msgid "Access"
@@ -1144,51 +1144,51 @@ msgstr "Prieiga"
 #: modules/johncms/forum/templates/admin/index.twig:57
 #: modules/johncms/forum/templates/admin/section-form.twig:112
 msgid "Order"
-msgstr "Užsakymo"
+msgstr "Tvarka"
 
 #: modules/johncms/forum/templates/admin/index.twig:81
 msgid "%d topic"
 msgid_plural "%d topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d tema"
+msgstr[1] "%d temos"
+msgstr[2] "%d temos"
+msgstr[3] "%d temų"
 
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d skyrius"
+msgstr[1] "%d skyriai"
+msgstr[2] "%d skyriaus"
+msgstr[3] "%d skyrių"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d paslėptas pranešimas"
+msgstr[1] "%d paslėpti pranešimai"
+msgstr[2] "%d paslėpto pranešimo"
+msgstr[3] "%d paslėptų pranešimų"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d paslėpta tema"
+msgstr[1] "%d paslėptos temos"
+msgstr[2] "%d paslėptos temos"
+msgstr[3] "%d paslėptų temų"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
-msgstr ""
+msgstr "Pranešimai su failais bus ištrinti visam laikui."
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
-msgstr ""
+msgstr "Temos su pranešimais ir failais bus ištrintos visam laikui."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Skyrius neišsaugotas. Patikrinkite toliau pažymėtus laukus."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49
@@ -1201,164 +1201,164 @@ msgstr "Aprašymas"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:68
 msgid "Shown under the name of the section on the forum. Optional."
-msgstr ""
+msgstr "Rodomas po skyriaus pavadinimu forume. Neprivaloma."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:76
 msgid "What the section holds"
-msgstr ""
+msgstr "Skyriaus turinio tipas"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:86
 msgid "Who writes in it"
-msgstr ""
+msgstr "Kas gali rašyti"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:98
 msgid "Place in the tree"
-msgstr ""
+msgstr "Vieta medyje"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:102
 msgid "Parent section"
-msgstr ""
+msgstr "Pirminis skyrius"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:109
 msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr ""
+msgstr "Skyrius su visu turiniu perkeliamas į naujo pirminio skyriaus pabaigą."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:114
 msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr ""
+msgstr "Mažesnė reikšmė reiškia aukštesnę vietą. Palikus tuščią, skyrius rodomas pabaigoje."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:122
 #: modules/johncms/forum/templates/public/new-topic.twig:77
 msgid "Search engines"
-msgstr ""
+msgstr "Paieškos sistemos"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:126
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
 #: modules/johncms/forum/templates/public/new-topic.twig:84
 msgid "Meta keywords"
-msgstr ""
+msgstr "Metaduomenų raktiniai žodžiai"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:131
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
 #: modules/johncms/forum/templates/public/new-topic.twig:80
 msgid "Meta description"
-msgstr ""
+msgstr "Metaaprašymas"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:134
 msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr ""
+msgstr "Palikus tuščius laukus, reikšmės sukuriamos pagal forumo nustatymuose nurodytus šablonus."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:143
 msgid "About the section"
-msgstr ""
+msgstr "Apie skyrių"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:148
 msgid "Address"
-msgstr ""
+msgstr "Adresas"
 
 #: modules/johncms/forum/templates/admin/settings.twig:34
 msgid "Common settings"
-msgstr ""
+msgstr "Bendrieji nustatymai"
 
 #: modules/johncms/forum/templates/admin/settings.twig:40
 msgid "Show file counters"
-msgstr ""
+msgstr "Rodyti failų skaitiklius"
 
 #: modules/johncms/forum/templates/admin/settings.twig:41
 msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr ""
+msgstr "Pridėtų failų skaičius pagrindiniame forumo puslapyje, skyriuose ir temose."
 
 #: modules/johncms/forum/templates/admin/settings.twig:45
 msgid "Files in one post"
-msgstr ""
+msgstr "Failai viename pranešime"
 
 #: modules/johncms/forum/templates/admin/settings.twig:48
 msgid "How many files may be attached to a post, those already attached counted in."
-msgstr ""
+msgstr "Kiek failų galima pridėti prie pranešimo, įskaitant jau pridėtus failus."
 
 #: modules/johncms/forum/templates/admin/settings.twig:53
 msgid "Show on home page"
-msgstr ""
+msgstr "Rodyti pradžios puslapyje"
 
 #: modules/johncms/forum/templates/admin/settings.twig:54
 msgid "The latest forum topics in a block of the home page."
-msgstr ""
+msgstr "Naujausios forumo temos pradžios puslapio bloke."
 
 #: modules/johncms/forum/templates/admin/settings.twig:58
 msgid "Number of topics"
-msgstr ""
+msgstr "Temų skaičius"
 
 #: modules/johncms/forum/templates/admin/settings.twig:68
 msgid "Meta tags for the main page"
-msgstr ""
+msgstr "Pagrindinio puslapio metažymos"
 
 #: modules/johncms/forum/templates/admin/settings.twig:71
 msgid "Forum keywords"
-msgstr ""
+msgstr "Forumo raktiniai žodžiai"
 
 #: modules/johncms/forum/templates/admin/settings.twig:72
 msgid "Forum description"
-msgstr ""
+msgstr "Forumo aprašymas"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "Skyrių metažymų šablonai"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
-msgstr ""
+msgstr "Galimos makrokomandos: #name#, #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
-msgstr ""
+msgstr "Naudojami, kai skyrius neturi savo raktinių žodžių arba aprašymo."
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr ""
+msgstr "Skyriaus raktiniai žodžiai"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
-msgstr ""
+msgstr "Skyriaus aprašymas"
 
 #: modules/johncms/forum/templates/admin/settings.twig:92
 msgid "Meta tag templates for topics"
-msgstr ""
+msgstr "Temų metažymų šablonai"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
-msgstr ""
+msgstr "Galimos makrokomandos: #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
-msgstr ""
+msgstr "Naudojami, kai tema neturi savo raktinių žodžių arba aprašymo."
 
 #: modules/johncms/forum/templates/admin/settings.twig:97
 msgid "Topic keywords"
-msgstr ""
+msgstr "Temos raktiniai žodžiai"
 
 #: modules/johncms/forum/templates/admin/settings.twig:99
 msgid "Topic description"
-msgstr ""
+msgstr "Temos aprašymas"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr ""
+msgstr "Aprašyme galima naudoti ir #text#: pirmojo temos pranešimo pradžią be kodo, citatų, vaizdo įrašų ir nuorodų arba temos pavadinimą, jei kito teksto nėra."
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
-msgstr ""
+msgstr "Naujausios diskusijos"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
-msgstr ""
+msgstr "Visos temos"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
-msgstr "Tema prisegta"
+msgstr "Prisegta tema"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:15
 msgid "Closed topic"
-msgstr "Uždaryti Temą"
+msgstr "Uždaryta tema"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:16
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
@@ -1367,19 +1367,19 @@ msgstr "Apklausa"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
-msgstr ""
+msgstr "Paskutinis atsakymas"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:29
 msgid "Replies"
-msgstr ""
+msgstr "Atsakymai"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:37
 msgid "No discussions yet"
-msgstr ""
+msgstr "Diskusijų dar nėra"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:38
 msgid "New forum topics will appear here."
-msgstr ""
+msgstr "Čia bus rodomos naujos forumo temos."
 
 #: modules/johncms/forum/templates/public/change-topic.twig:28
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
@@ -1395,19 +1395,19 @@ msgstr "Temos pavadinimas"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:12
 msgid "Attach files"
-msgstr ""
+msgstr "Pridėti failų"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:16
 msgid "Up to %d files of %d KB each."
-msgstr ""
+msgstr "Iki %d failų, po ne daugiau kaip %d KB."
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:18
 msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr ""
+msgstr "Pranešime jau yra didžiausias leidžiamas failų skaičius. Ištrinkite vieną, kad pridėtumėte kitą."
 
 #: modules/johncms/forum/templates/public/components/footer.twig:17
 msgid "Users / guests"
-msgstr ""
+msgstr "Vartotojai / svečiai"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:22
 msgid "Forum rules"
@@ -1419,25 +1419,25 @@ msgstr "Tik skaityti"
 
 #: modules/johncms/forum/templates/public/components/header.twig:23
 msgid "Show for Period"
-msgstr "Rodyti Laikotarpis"
+msgstr "Rodyti laikotarpio pranešimus"
 
 #: modules/johncms/forum/templates/public/components/header.twig:27
 msgid "Last activity"
-msgstr "Paskutinis aktyvumas"
+msgstr "Paskutinė veikla"
 
 #: modules/johncms/forum/templates/public/components/header.twig:36
 #: modules/johncms/forum/templates/public/search.twig:41
 #: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
-msgstr ""
+msgstr "Ieškoti forume"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
-msgstr "Redaguoti:"
+msgstr "Redaguota:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
-msgstr "Redaguoti:"
+msgstr "Redaguota"
 
 #: modules/johncms/forum/templates/public/components/message.twig:33
 #: modules/johncms/forum/templates/public/components/topic-row.twig:19
@@ -1447,24 +1447,24 @@ msgstr "Ištrinta"
 
 #: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
-msgstr "Po išbraukta:"
+msgstr "Pranešimas ištrintas:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
-msgstr "Po atkurta:"
+msgstr "Pranešimą atkūrė:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
-msgstr ""
+msgstr "Pažymėti ištrinti"
 
 #: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
-msgstr ""
+msgstr "Ištrintas pranešimas"
 
 #: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
-msgstr "Prisėgtas failas"
+msgstr "Pridėti failai"
 
 #: modules/johncms/forum/templates/public/components/message.twig:85
 #: modules/johncms/forum/templates/public/files-list.twig:65
@@ -1473,7 +1473,7 @@ msgstr "Atsisiuntimai"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr ""
+msgstr "Ištrinti failą?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
@@ -1494,27 +1494,27 @@ msgstr "Ar tikrai norite ištrinti?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr ""
+msgstr "Tai paskutinis temos pranešimas. Kartu su juo bus ištrinta ir tema."
 
 #: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
 msgid "New section"
-msgstr "pagal skyriu"
+msgstr "Naujas skyrius"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:23
 msgid "Question"
-msgstr ""
+msgstr "Klausimas"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:26
 msgid "Up to 200 characters."
-msgstr ""
+msgstr "Iki 200 ženklų."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:32
 msgid "Answers"
-msgstr "Atsakymas"
+msgstr "Atsakymai"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:33
 msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr ""
+msgstr "Bent du atsakymai, po ne daugiau kaip 150 ženklų. Tušti laukai praleidžiami."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
@@ -1522,11 +1522,11 @@ msgstr "Pridėti atsakymą"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:60
 msgid "Delete last"
-msgstr "Ištrinti paskutini"
+msgstr "Ištrinti paskutinį atsakymą"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
-msgstr "Ar jus tikrai norite ištrinti ši atsakyma?"
+msgstr "Ar tikrai norite ištrinti atsakymą?"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:26
 #: modules/johncms/forum/templates/public/components/poll.twig:52
@@ -1539,7 +1539,7 @@ msgstr "Rezultatai"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:44
 msgid "Total votes"
-msgstr "Iš viso balsų"
+msgstr "Balsų iš viso"
 
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:29
 #: modules/johncms/forum/templates/public/new-topic.twig:59
@@ -1547,7 +1547,7 @@ msgstr "Iš viso balsų"
 #: modules/johncms/forum/templates/public/topic.twig:304
 #: modules/johncms/forum/templates/public/topic.twig:306
 msgid "Message"
-msgstr "Žinutė"
+msgstr "Pranešimas"
 
 #: modules/johncms/forum/templates/public/components/post-preview.twig:9
 #: modules/johncms/forum/templates/public/components/post-preview.twig:11
@@ -1557,133 +1557,133 @@ msgstr "Peržiūra"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
-msgstr ""
+msgstr "Temų dar nėra"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
-msgstr ""
+msgstr "Skyriaus %s poskyriai"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:56
 #: modules/johncms/forum/templates/public/components/stat.twig:11
 #: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s tema"
+msgstr[1] "%s temos"
+msgstr[2] "%s temos"
+msgstr[3] "%s temų"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s pranešimas"
+msgstr[1] "%s pranešimai"
+msgstr[2] "%s pranešimo"
+msgstr[3] "%s pranešimų"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
-msgstr ""
+msgstr "Atverti skyrių"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:39
 msgid "No posts here"
-msgstr ""
+msgstr "Čia nėra pranešimų"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:40
 msgid "The filter by author leaves none of them."
-msgstr ""
+msgstr "Nė vienas pranešimas neatitinka autoriaus filtro."
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr ""
+msgstr "Ištrinti pasirinktus pranešimus?"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
-msgstr "Trinti pažymėtus"
+msgstr "Ištrinti pasirinktus"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
-msgstr ""
+msgstr "Nauji pranešimai rodomi paskutiniame puslapyje"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
-msgstr ""
+msgstr "Eiti į paskutinį puslapį"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:16
 #: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
-msgstr ""
+msgstr "Prisegta"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
 #: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
-msgstr ""
+msgstr "Uždaryta"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr ""
+msgstr "paskutinis:"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
-msgstr ""
+msgstr "ištrynė %s"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:92
 msgid "Restore Topic"
-msgstr "Atkurti Tema"
+msgstr "Atkurti temą"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr ""
+msgstr "Ištrinti temą visam laikui?"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr ""
+msgstr "Jos pranešimai, apklausa ir failai taip pat bus ištrinti visam laikui."
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:56
 #: modules/johncms/forum/templates/public/components/topic-row.twig:59
 #: modules/johncms/forum/templates/public/topic.twig:204
 #: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
-msgstr ""
+msgstr "Ištrinti visam laikui"
 
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s peržiūra"
+msgstr[1] "%s peržiūros"
+msgstr[2] "%s peržiūros"
+msgstr[3] "%s peržiūrų"
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
-msgstr ""
+msgstr "Prižiūrėtojai pasirenkami iš temoje rašančių vartotojų."
 
 #: modules/johncms/forum/templates/public/curators.twig:26
 #: modules/johncms/forum/templates/public/filter-by-author.twig:31
 #: modules/johncms/forum/templates/public/filter-by-author.twig:50
 #: modules/johncms/forum/templates/public/move-topic.twig:32
 msgid "Back to topic"
-msgstr "Atgal į temą"
+msgstr "Grįžti į temą"
 
 #: modules/johncms/forum/templates/public/curators.twig:32
 msgid "A curator moderates this topic only."
-msgstr ""
+msgstr "Prižiūrėtojas moderuoja tik šią temą."
 
 #: modules/johncms/forum/templates/public/files-list.twig:26
 #: modules/johncms/forum/templates/public/files-sections.twig:24
 #: modules/johncms/forum/templates/public/poll-voters.twig:23
 #: modules/johncms/forum/templates/public/visitors.twig:35
 msgid "Total"
-msgstr "Viso"
+msgstr "Iš viso"
 
 #: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/forum/templates/public/files-list.twig:72
 msgid "To topic"
@@ -1691,17 +1691,17 @@ msgstr "Į temą"
 
 #: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
-msgstr ""
+msgstr "Čia rodomi prie pranešimų pridėti failai."
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:37
 msgid "Filter will be display posts from selected authors only"
-msgstr "Filtras rodys tik pranešimus su parinktų autorių"
+msgstr "Filtras rodo tik pasirinktų autorių pranešimus"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:52
 #: modules/johncms/forum/templates/public/topic.twig:132
 #: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
-msgstr "Panaikinti filtrą"
+msgstr "Atšaukti filtravimą"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
@@ -1709,7 +1709,7 @@ msgstr "Filtruoti"
 
 #: modules/johncms/forum/templates/public/index.twig:17
 msgid "Ask questions, share your experience, and join the discussions."
-msgstr ""
+msgstr "Užduokite klausimų, dalykitės patirtimi ir prisijunkite prie diskusijų."
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
 #: modules/johncms/forum/templates/public/topic.twig:241
@@ -1718,23 +1718,23 @@ msgstr "Perkelti"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:30
 msgid "There is no other section of topics to move it to."
-msgstr ""
+msgstr "Nėra kito temų skyriaus, į kurį būtų galima perkelti šią temą."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:24
 msgid "In the section"
-msgstr ""
+msgstr "Skyriuje"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:52
 msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr ""
+msgstr "Nuo 3 iki 200 ženklų. Pavadinimas turi būti unikalus šiame skyriuje."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:78
 msgid "Left empty, the templates of the forum settings are used."
-msgstr ""
+msgstr "Palikus tuščius laukus, naudojami forumo nustatymuose nurodyti šablonai."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:100
 msgid "Create topic"
-msgstr ""
+msgstr "Sukurti temą"
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
 #: modules/johncms/forum/templates/public/topic.twig:317
@@ -1743,11 +1743,11 @@ msgstr "Rašyti"
 
 #: modules/johncms/forum/templates/public/search.twig:30
 msgid "Found"
-msgstr ""
+msgstr "Rasta"
 
 #: modules/johncms/forum/templates/public/search.twig:49
 msgid "Search in the topic names"
-msgstr "Ieškoti temu pavadinimose"
+msgstr "Ieškoti temų pavadinimuose"
 
 #: modules/johncms/forum/templates/public/search.twig:70
 msgid "Go to Topic"
@@ -1755,19 +1755,19 @@ msgstr "Eiti į temą"
 
 #: modules/johncms/forum/templates/public/search.twig:83
 msgid "Your search did not match any results"
-msgstr "Jūsų paieška nesutapo su jokiu rezultatu"
+msgstr "Paieška rezultatų nepateikė"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
-msgstr ""
+msgstr "Bandykite kitus žodžius arba ieškokite pranešimuose."
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
-msgstr ""
+msgstr "Bandykite kitus žodžius arba ieškokite temų pavadinimuose."
 
 #: modules/johncms/forum/templates/public/search.twig:91
 msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Ieškoma pranešimuose arba temų pavadinimuose, neskiriant didžiųjų ir mažųjų raidžių. Įveskite nuo 4 iki 64 ženklų. Tinkamiausi rezultatai rodomi pirmiausia."
 
 #: modules/johncms/forum/templates/public/search.twig:97
 msgid "Search History"
@@ -1791,56 +1791,56 @@ msgstr "Skyriaus failai"
 
 #: modules/johncms/forum/templates/public/section.twig:38
 msgid "There are no sections in this category"
-msgstr "Šioje kategorijoje skyrių nėra"
+msgstr "Šioje kategorijoje nėra skyrių"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr ""
+msgstr "Pažymėti visas temas kaip perskaitytas?"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
 msgid "Mark as read"
-msgstr "Pažymėti kaip perskaitytą"
+msgstr "Pažymėti kaip perskaityta"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:45
 msgid "Hours"
-msgstr ""
+msgstr "Valandos"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:47
 msgid "Show period"
-msgstr "Rodyti per laikotarpį"
+msgstr "Rodyti pagal laikotarpį"
 
 #: modules/johncms/forum/templates/public/topic.twig:50
 msgid "Actions with topic"
-msgstr "Veiksmai su tema"
+msgstr "Temos veiksmai"
 
 #: modules/johncms/forum/templates/public/topic.twig:59
 msgid "Move Topic"
-msgstr "Perkelti tema"
+msgstr "Perkelti temą"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Unfix Topic"
-msgstr "Atkalti Tema"
+msgstr "Atsegti temą"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Pin Topic"
-msgstr "Pritvirtinti Tema"
+msgstr "Prisegti temą"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Open Topic"
-msgstr "Atidaryti Temą"
+msgstr "Atverti temą"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Close Topic"
-msgstr "Uždaryti Temą"
+msgstr "Uždaryti temą"
 
 #: modules/johncms/forum/templates/public/topic.twig:70
 msgid "Curators of the Topic"
-msgstr "Temos kuratorius"
+msgstr "Temos prižiūrėtojai"
 
 #: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
-msgstr "Filtravimas pagal autoriu aktyvuotas"
+msgstr "Autoriaus filtras įjungtas"
 
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
@@ -1854,35 +1854,35 @@ msgstr "Paslėpti"
 
 #: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
-msgstr ""
+msgstr "Pridėti failai taip pat bus ištrinti visam laikui."
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr ""
+msgstr "Ištrinti temą?"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr "Ar jus tikrai norite ištrinti šia apklausa?"
+msgstr "Ar tikrai norite ištrinti apklausą?"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
-msgstr ""
+msgstr "Neatsakyti į šį pranešimą"
 
 #: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
-msgstr ""
+msgstr "Tema uždaryta naujiems pranešimams."
 
 #: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
-msgstr ""
+msgstr "Prisijunkite, kad galėtumėte atsakyti temoje."
 
 #: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
-msgstr "Šiame skyriuje nėra nei vienos temos"
+msgstr "Šiame skyriuje temų nėra"
 
 #: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
-msgstr ""
+msgstr "Sukurkite pirmąją temą."
 
 #: modules/johncms/forum/templates/public/visitors.twig:29
 #: modules/johncms/forum/templates/public/visitors.twig:33

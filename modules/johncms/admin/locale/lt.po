@@ -23,61 +23,61 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
 msgid "Admin Panel"
-msgstr "Administratoriaus panele"
+msgstr "Administravimo skydelis"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "Sistemos atnaujinimas nebaigtas"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Svetainės failams reikalingas %d dar nepritaikytas duomenų bazės pakeitimas."
+msgstr[1] "Svetainės failams reikalingi %d dar nepritaikyti duomenų bazės pakeitimai."
+msgstr[2] "Svetainės failams reikalinga %d dar nepritaikyto duomenų bazės pakeitimo."
+msgstr[3] "Svetainės failams reikalinga %d dar nepritaikytų duomenų bazės pakeitimų."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "Paleiskite sistemos atnaujinimą, kad sinchronizuotumėte deklaracijas ir užbaigtumėte modulių atnaujinimus."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "Atnaujinti sistemą"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "Bendrieji"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
-msgstr "Paštas"
+msgstr "El. paštas"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "Paveikslėliai redaktoriuje"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "CAPTCHA"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "Paminėjimai"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "Reakcijos"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "Prisijungimo paslaugos"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -121,7 +121,7 @@ msgstr "Paieška"
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "IP adreso „Whois“"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -141,20 +141,20 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "Vaidmenys"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "Prisijungimų žurnalas"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/BanListController.php:66
 msgid "Ban Panel"
-msgstr "Blokavimo panele"
+msgstr "Blokavimų skydelis"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
@@ -173,7 +173,7 @@ msgstr "Duomenų bazės valymas"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr ""
+msgstr "Apsauga nuo pranešimų srauto"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -181,7 +181,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:61
 #: modules/johncms/admin/templates/users/results.twig:28
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
@@ -200,7 +200,7 @@ msgstr "Forumas"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
-msgstr ""
+msgstr "Kolekcijos"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
@@ -213,7 +213,7 @@ msgstr "Reklama"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
-msgstr ""
+msgstr "Sutikimai"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 #: modules/johncms/admin/templates/user/edit.twig:75
@@ -223,7 +223,7 @@ msgstr "Kontaktai"
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/counter-form.twig:94
 msgid "Cookie banner"
-msgstr ""
+msgstr "Pranešimas apie slapukus"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
@@ -235,7 +235,7 @@ msgstr "Skaitikliai"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "Tvarkyti modulius"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
@@ -269,38 +269,38 @@ msgstr "Šypsenėlės"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
-msgstr "Kalbos Parametrai"
+msgstr "Kalbos nustatymai"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
-msgstr ""
+msgstr "Sistemos patikra"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
 msgid "Maintenance"
-msgstr ""
+msgstr "Priežiūra"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "Stiliaus vadovas"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "Meniu"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "Mano profilis"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "Grįžti į svetainę"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -309,43 +309,43 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "Užverti"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:21
 msgid "Remove: %s"
-msgstr ""
+msgstr "Pašalinti: %s"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:22
 msgid "%s is larger than %s: the server does not take it."
-msgstr ""
+msgstr "Failas %s viršija serverio leidžiamą dydį (%s)."
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:31
 msgid "Drop the files here"
-msgstr ""
+msgstr "Nuvilkite failus čia"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose files"
-msgstr ""
+msgstr "Pasirinkti failus"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose a file"
-msgstr ""
+msgstr "Pasirinkti failą"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Add more"
-msgstr ""
+msgstr "Pridėti daugiau"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Replace"
-msgstr ""
+msgstr "Pakeisti"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "Pašalinti filtrą"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "Išvalyti filtrus"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -376,40 +376,40 @@ msgstr "Išsaugoti"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
-msgstr ""
+msgstr "Daugiau išsaugojimo parinkčių"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:41
 msgid "Save and add another"
-msgstr ""
+msgstr "Išsaugoti ir pridėti kitą"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
-msgstr ""
+msgstr "Išsaugoti ir užverti"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "Lankytojai šį tekstą mato savo sąsajos kalba. Jei tos kalbos tekstas nepateiktas, rodomas tekstas numatytąja svetainės kalba (%s)."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "Jei teksto nėra ir numatytąja kalba, rodomas angliškas tekstas."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "Pakanka užpildyti tekstą numatytąja kalba. Kitą kalbą pildykite tik tada, kai jos tekstas turi skirtis."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "Keisti numatytąją kalbą"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
-msgstr ""
+msgstr "Kalbos"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "numatytoji"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -424,39 +424,39 @@ msgstr "Prisijungę"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "Išskleisti meniu"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "Suskleisti meniu"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "Įkeliama"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "Ištrinti vaidmenį"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "Integruoto vaidmens ištrinti negalima"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Vaidmuo „%s“ bus ištrintas visam laikui."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Vaidmuo priskirtas %d paskyrai, kuri neteks visų jo suteiktų leidimų."
+msgstr[1] "Vaidmuo priskirtas %d paskyroms, kurios neteks visų jo suteiktų leidimų."
+msgstr[2] "Vaidmuo priskirtas %d paskyros. Jo suteikti leidimai bus panaikinti."
+msgstr[3] "Vaidmenį turi %d paskyrų, kurios neteks visų jo suteiktų leidimų."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -481,7 +481,7 @@ msgstr "Ištrinti"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "Vaidmuo ištrintas"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -489,49 +489,49 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Pakeitimai sėkmingai išsaugoti"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "Vaidmuo su šiuo identifikatoriumi jau yra"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "Identifikatorius turi prasidėti raide, o jame gali būti mažųjų raidžių, skaitmenų ir brūkšnelių"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "Naujas vaidmuo"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "Vaidmuo:"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "Netinkama galiojimo pabaigos data"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "Vartotojo vaidmenys"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
-msgstr "Prietaisų skydelio"
+msgstr "Suvestinė"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
 #: modules/johncms/admin/templates/ip-search.twig:31
 msgid "Search IP"
-msgstr "IP paieška"
+msgstr "Ieškoti pagal IP adresą"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:93
 msgid "Actual IP"
-msgstr "Tikrasis IP"
+msgstr "Tikrasis IP adresas"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
 msgid "IP history"
-msgstr "IP Istorija"
+msgstr "IP adresų istorija"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
@@ -541,7 +541,7 @@ msgstr "IP Istorija"
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "KLAIDA: nepavyksta įrašyti į failą `system.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
@@ -553,21 +553,21 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
-msgstr "Nustatymai išsaugoti sėkmingai"
+msgstr "Nustatymai sėkmingai išsaugoti"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "Įdiegti modulį iš failo"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "Pasirinkite ZIP failą su moduliu"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "Atlikta"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
@@ -576,15 +576,15 @@ msgstr "Įvyko klaida"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "Įdiegti moduliai"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "Nauji moduliai"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "Reikia dėmesio"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -601,87 +601,87 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
 msgid "Wrong data"
-msgstr "Klaidingi duomenys"
+msgstr "Netinkami duomenys"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
 msgid "The task has been queued and will start within a minute"
-msgstr ""
+msgstr "Užduotis įtraukta į eilę ir bus pradėta per minutę"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "Įdiegti modulį"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "Įjungti modulį"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "Išjungti modulį"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "Atnaujinti modulį"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "Pašalinti modulį"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
-msgstr "Nuorodą pakeista sėkmingai"
+msgstr "Nuoroda sėkmingai pakeista"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully added"
-msgstr "Nuorodą sėkmingai pridėta"
+msgstr "Nuoroda sėkmingai pridėta"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "Nuoroda rodoma"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "Nuoroda paslėpta"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "Pasiekta nuorodos paspaudimų arba dienų riba. Padidinkite ribą nustatymuose arba iš naujo paleiskite nuorodos rodymą."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "Nuoroda vėl rodoma. Paspaudimai ir dienos skaičiuojami iš naujo."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "Ištrinti nuorodą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "Nuoroda ištrinta"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
 #: modules/johncms/admin/templates/ads.twig:22
 msgid "Delete inactive links"
-msgstr "Ištrinti neaktyvus nuorodos"
+msgstr "Ištrinti neaktyvias nuorodas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr "Ar jūs esate įsitikinę, kad norite pašalinti visas neaktyvias nuorodas?"
+msgstr "Ar tikrai norite ištrinti visas neaktyvias nuorodas?"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
-msgstr ""
+msgstr "Neaktyvios nuorodos ištrintos"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "Įveskite nuorodos pavadinimą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "Įveskite spalvą šešiais šešioliktainiais skaitmenimis, pavyzdžiui, FF0000"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
@@ -696,11 +696,11 @@ msgstr "Pridėti nuorodą"
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 msgid "Everyone"
-msgstr "Visur"
+msgstr "Visi"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 msgid "Visitors who are signed in and guests can see this link."
-msgstr ""
+msgstr "Šią nuorodą mato prisijungę lankytojai ir svečiai."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
@@ -710,11 +710,11 @@ msgstr "Svečiai"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 msgid "Show this link only to visitors who are not signed in."
-msgstr ""
+msgstr "Rodyti šią nuorodą tik neprisijungusiems lankytojams."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 msgid "Show this link only to signed-in users."
-msgstr ""
+msgstr "Rodyti šią nuorodą tik prisijungusiems vartotojams."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Before the menu"
@@ -722,7 +722,7 @@ msgstr "Prieš meniu"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Above the site menu."
-msgstr ""
+msgstr "Virš svetainės meniu."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "After the menu"
@@ -730,7 +730,7 @@ msgstr "Po meniu"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "Below the site menu."
-msgstr ""
+msgstr "Po svetainės meniu."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the top of the page"
@@ -738,7 +738,7 @@ msgstr "Puslapio viršuje"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the start of the page content."
-msgstr ""
+msgstr "Puslapio turinio pradžioje."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "At the bottom of the page"
@@ -746,7 +746,7 @@ msgstr "Puslapio apačioje"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "After the page content."
-msgstr ""
+msgstr "Po puslapio turiniu."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -755,210 +755,210 @@ msgstr "Visi puslapiai"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 msgid "Show on the homepage and every other page."
-msgstr ""
+msgstr "Rodyti pradžios puslapyje ir visuose kituose puslapiuose."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "Only on Homepage"
-msgstr "Tik pagrindiniam puslapyje"
+msgstr "Tik pradžios puslapyje"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
-msgstr ""
+msgstr "Rodyti tik pradžios puslapyje."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "On all, except Homepage"
-msgstr "Visose išskyrus pagrindini"
+msgstr "Visur, išskyrus pradžios puslapį"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
-msgstr ""
+msgstr "Rodyti visuose puslapiuose, išskyrus pradžios puslapį."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
-msgstr "Antiflood Parametrai"
+msgstr "Apsaugos nuo pranešimų srauto nustatymai"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr "Dieną"
+msgstr "Diena"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "Dienos intervalas taikomas visada."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
 msgid "Night"
-msgstr "Naktį"
+msgstr "Naktis"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "Nakties intervalas taikomas visada."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
-msgstr "Diena / Naktis"
+msgstr "Diena / naktis"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "Dienos intervalas taikomas toliau nurodytomis dienos valandomis, o nakties intervalas – likusiu laiku."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
-msgstr "Adaptyvinės"
+msgstr "Prisitaikantis"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "Dienos intervalas taikomas, kol svetainėje yra bent vienas komandos narys, o nakties intervalas – kai jų nėra."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "KLAIDA: nepavyksta įrašyti į failą `captcha.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "Įveskite skaitiklio pavadinimą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "Įklijuokite skaitiklio kodą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "Skaitiklis išsaugotas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "Skaitiklis pridėtas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "Skaitiklis įjungtas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "Skaitiklis išjungtas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "Ištrinti skaitiklį"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "Skaitiklis ištrintas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "Redaguoti skaitiklį"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "Pridėti skaitiklį"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "Išlaikyti pradinį formatą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "Ribas atitinkantis paveikslėlis saugomas toks, koks buvo įkeltas."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "Mažiausi failai iš trijų variantų. Kiekvienas įkeltas paveikslėlis perkoduojamas."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "Kiekvienas įkeltas paveikslėlis perkoduojamas. Skaidrus fonas pakeičiamas vientisu."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "KLAIDA: nepavyksta įrašyti į failą `mail.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "Bandomasis laiškas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "Jei skaitote šį laišką, jūsų svetainės el. pašto nustatymai veikia."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
-msgstr "Neteisingas el. pašto adresas"
+msgstr "Netinkamas el. pašto adresas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "Nepavyko išsiųsti bandomojo laiško."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "Bandomasis laiškas išsiųstas adresu %s."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "El. pašto nustatymai"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "Paminėjimai viename pranešime"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "vartotojai"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "Jei pranešime paminima per daug žmonių, prieš siunčiant forma prašo pašalinti dalį paminėjimų."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "Pranešimai per valandą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "per valandą"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "Kiek vartotojų vienas autorius per valandą gali informuoti paminėjimais. Turinys paskelbiamas bet kuriuo atveju, tačiau viršijus ribą apie likusius paminėjimus nepranešama."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "Paskyros amžius"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "valandos"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "Paminėjimai iš naujesnių paskyrų nesiunčia pranešimų, todėl ką tik užsiregistravę robotai negali trikdyti vartotojų."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "Nustatymai išsaugoti, bet logotipas negautas. Pasirinkite failą iš naujo."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "Nustatymai išsaugoti, bet logotipas didesnis nei %d MB."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "Nustatymai išsaugoti, bet logotipas turi būti PNG, JPEG, WebP arba GIF paveikslėlis."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "Nustatymai išsaugoti, bet nepavyko apdoroti logotipo paveikslėlio."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -967,61 +967,61 @@ msgstr "Sistemos nustatymai"
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
-msgstr "Klaida atnaujinant kešą"
+msgstr "Atnaujinant podėlį įvyko klaida"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Aplankai pasikeitė, todėl šypsenėlių sąrašas sukurtas iš naujo. Paveikslėlių: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Šypsenėlių sąrašas sukurtas iš naujo. Paveikslėlių: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
-msgstr ""
+msgstr "Užduotis baigta"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
 msgid "The task has failed"
-msgstr ""
+msgstr "Užduotis nepavyko"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
 msgid "The task is already running"
-msgstr ""
+msgstr "Užduotis jau vykdoma"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "Įprasta priežiūra"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "Duomenų ir podėlio valymas. Galima saugiai paleisti bet kuriuo metu."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "Po atnaujinimo"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "Atnaujinę svetainės failus, paleiskite užduotis šia tvarka."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
-msgstr ""
+msgstr "Eilėje"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
 msgid "Running"
-msgstr ""
+msgstr "Vykdoma"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
 msgid "Completed"
-msgstr ""
+msgstr "Baigta"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
 msgid "Failed"
-msgstr ""
+msgstr "Nepavyko"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
 #: modules/johncms/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:30
@@ -1032,11 +1032,11 @@ msgstr "Amnestija"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:58
 msgid "Amnesty has been successful"
-msgstr "Ambestija sėkminga"
+msgstr "Amnestija sėkmingai pritaikyta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "Visi galiojantys blokavimai, išskyrus neterminuotus, atšaukti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1051,7 +1051,7 @@ msgstr "Ištrinti vartotoją"
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:94
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:96
 msgid "User deleted"
-msgstr "Naudotojas ištrintas"
+msgstr "Vartotojas ištrintas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:102
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:57
@@ -1063,22 +1063,22 @@ msgstr "Naudotojas ištrintas"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "User does not exists"
-msgstr "Tokio vartotojo nėra"
+msgstr "Vartotojas neegzistuoja"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:103
 msgid "You cannot delete higher administration"
-msgstr "Jus negalite redaguoti vyresniojo už jus administracijos pranešimus"
+msgstr "Negalite ištrinti aukštesnio rango administratoriaus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:71
 #: modules/johncms/admin/templates/karma.twig:82
 #: modules/johncms/admin/templates/karma.twig:87
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:10
 msgid "Clear Karma"
-msgstr "Aišku, Karma"
+msgstr "Atkurti karmą"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr "Karma išvalytą"
+msgstr "Karma atkurta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
@@ -1087,36 +1087,36 @@ msgstr "Registracija patvirtinta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "El. pašto adresas patvirtintas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "Paskyra nebelaukia patvirtinimo"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "Ištrinti registraciją"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "Paskyra pašalinama visam laikui. Ji dar nebuvo patvirtinta, todėl joje nėra vartotojo sukurto turinio."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "Nė viena paskyra nelaukia patvirtinimo"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "Ištrinti visas registracijas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Visam laikui pašalinama %d patvirtinimo laukianti paskyra."
+msgstr[1] "Visam laikui pašalinamos %d patvirtinimo laukiančios paskyros."
+msgstr[2] "Visam laikui pašalinama %d patvirtinimo laukiančios paskyros."
+msgstr[3] "Visam laikui pašalinama %d patvirtinimo laukiančių paskyrų."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
@@ -1125,32 +1125,32 @@ msgstr "Ištrinti visas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
 msgid "All unconfirmed registrations were removed"
-msgstr "Visos nepatvirtintos registracijos ištrintos"
+msgstr "Visos nepatvirtintos registracijos pašalintos"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "Nė viena paskyra iš šio adreso nelaukia patvirtinimo"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "Ištrinti registracijas iš adreso"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Visam laikui pašalinama %1$d patvirtinimo laukianti paskyra, užregistruota iš adreso %2$s."
+msgstr[1] "Visam laikui pašalinamos %1$d patvirtinimo laukiančios paskyros, užregistruotos iš adreso %2$s."
+msgstr[2] "Visam laikui pašalinama %1$d patvirtinimo laukiančios paskyros, užregistruotos iš adreso %2$s."
+msgstr[3] "Visam laikui pašalinama %1$d patvirtinimo laukiančių paskyrų, užregistruotų iš adreso %2$s."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr "Visos nepatvirtintos registracijos su išrinktu IP buvo ištrintos"
+msgstr "Visos nepatvirtintos registracijos iš pasirinkto IP adreso ištrintos"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "Nėra ką ištrinti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
@@ -1161,36 +1161,36 @@ msgstr "Vartotojas užblokuotas"
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "Atšaukti blokavimą"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "Blokavimas baigiamas dabar. Jo įrašas lieka istorijoje."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
-msgstr "Vartotojas atblokotas"
+msgstr "Blokavimas atšauktas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "Ištrinti blokavimo įrašą"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "Blokavimas ir jo įrašas istorijoje pašalinami, o atimti karmos taškai grąžinami."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
-msgstr "Blokas ištrintas"
+msgstr "Blokavimas ištrintas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "Išvalyti istoriją"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "Pasibaigę ir atšaukti blokavimai pašalinami, o atimti karmos taškai grąžinami. Galiojantys blokavimai lieka."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
@@ -1200,7 +1200,7 @@ msgstr "Išvalyti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:168
 msgid "Violations history cleared"
-msgstr "Pažeidimų istorija išvalytą"
+msgstr "Pažeidimų istorija išvalyta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:223
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:225
@@ -1211,13 +1211,13 @@ msgstr "Pažeidimų istorija išvalytą"
 #: modules/johncms/admin/templates/user/bans.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:41
 msgid "Ban"
-msgstr "Blokuoti"
+msgstr "Blokavimas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:312
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "Šios paskyros keisti negalite"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1226,47 +1226,47 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "Blokavimai"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "Ištrinti neaktyvias paskyras"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Ištrinta %d paskyra"
+msgstr[1] "Ištrintos %d paskyros"
+msgstr[2] "Ištrinta %d paskyros"
+msgstr[3] "Ištrinta %d paskyrų"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "Profilis išsaugotas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "Slaptažodis pakeistas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "Atkurti nustatymus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "Atkuriami numatytieji paskyros ir jos forumo nustatymai."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "Atkurti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "Nustatymai atkurti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1291,56 +1291,56 @@ msgstr "Redaguoti"
 #: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
-msgstr ""
+msgstr "Slaptažodis"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "Sesijos"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "Sesija uždaryta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Uždaryta %d sesija"
+msgstr[1] "Uždarytos %d sesijos"
+msgstr[2] "Uždaryta %d sesijos"
+msgstr[3] "Uždaryta %d sesijų"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr ""
+msgstr "Neteisingas saugos kodas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "Per daug bandymų. Bandykite dar kartą po %s."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr ""
+msgstr "Nepavyko prisijungti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr ""
+msgstr "Neįvedėte vartotojo vardo"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
-msgstr ""
+msgstr "Neįvedėte slaptažodžio"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d minutė"
+msgstr[1] "%d minutės"
+msgstr[2] "%d minutės"
+msgstr[3] "%d minučių"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1348,90 +1348,90 @@ msgstr[3] ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:6
 msgid "Access denied"
-msgstr "Prieiga nesuteikta"
+msgstr "Prieiga uždrausta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:175
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
 #: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
-msgstr ""
+msgstr "Prisijungimas"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "Adresai, iš kurių galėjo būti bandoma atspėti slaptažodžius"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr "Vartotojų registracija"
+msgstr "Registracijos laukiančios paskyros"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "Užduočių planuoklė (cron) dar nebuvo paleista"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "Užduočių planuoklė (cron) nustojo veikti"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "Diske baigiasi laisva vieta"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "Nepavyko kritinės sistemos patikros"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "Sistemos patikros rekomendacijos"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "Kai kurių sistemos patikrų nepavyko užbaigti"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
-msgstr "registruotų lankytojų šiandien"
+msgstr "šiandien apsilankę registruoti vartotojai"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:31
 msgid "users registered today"
-msgstr "registruoti vartotojai šiandien"
+msgstr "šiandien užsiregistravę vartotojai"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "Rasti vartotoją"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "Ieškoti pagal IP adresą"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "Pridėti reklamą"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "Svetainės nustatymai"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "Naršymas vartotojo vardu"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "Atverti diegimo būklės ataskaitą"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "Skaityti prisijungimų žurnalą"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "Tvarkyti reklamą"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "Iš naujo sukurti šypsenėlių katalogą"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1452,34 +1452,34 @@ msgstr "Vartotojas"
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "Bet kuris"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "Įvykis"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "Bet kada"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "Per pastarąsias 24 valandas"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "Per pastarąsias 7 dienas"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "Per pastarąsias 30 dienų"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
@@ -1487,19 +1487,19 @@ msgstr "Laikotarpis"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "Dabar užblokuoti"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "Visi pažeidėjai"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "Rūšis"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
-msgstr "Blokavimu istorija"
+msgstr "Pažeidimų istorija"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:54
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:50
@@ -1513,95 +1513,95 @@ msgstr "Profilis"
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "Perkelti aukštyn"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "Perkelti žemyn"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "Išjungti"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "Įjungti"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "Visuose puslapiuose"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "Tik pradžios puslapyje"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "Visuose puslapiuose, pradžios puslapyje atskiras kodas"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
 msgid "Invalid IP"
-msgstr "Neteisingas IP"
+msgstr "Netinkamas IP adresas"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:48
 msgid "First IP is entered incorrectly"
-msgstr "Pirmas IP įvestas neteisingai"
+msgstr "Neteisingai įvestas pirmasis IP adresas"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:56
 msgid "Second IP is entered incorrectly"
-msgstr "Antras IP įvestas neteisingai"
+msgstr "Neteisingai įvestas antrasis IP adresas"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "Įjungti"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "Išjungti"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Update"
-msgstr ""
+msgstr "Atnaujinti"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "Pašalinti"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "Įjungta"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "Išjungta"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
-msgstr ""
+msgstr "Neįdiegta"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "Neveikia"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "Nesuderinama"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "Diegimas nebaigtas"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "Visi prisijungę vartotojai"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1610,15 +1610,15 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:47
 #: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
-msgstr ""
+msgstr "Atverti svetainėje"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "Naršyti šio vartotojo vardu"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
-msgstr "Pašalinti IP"
+msgstr "Pašalinti IP adresą"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:109
 msgid "Approve"
@@ -1626,48 +1626,48 @@ msgstr "Patvirtinti"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "Patvirtinti el. pašto adresą"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "Ištrinti įrašą"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "Apžvalga"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "Nežinoma"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "Per %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
-msgstr ""
+msgstr "Registracijos forma"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "Diegimo programa"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
 #: modules/johncms/admin/templates/user/view.twig:50
 #: modules/johncms/admin/templates/users/results.twig:26
 msgid "Activity"
-msgstr "Aktyvumas"
+msgstr "Veikla"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
 #: modules/johncms/admin/templates/settings.twig:142
@@ -1687,13 +1687,13 @@ msgstr "Visi"
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "Laukia patvirtinimo"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "El. paštas nepatvirtintas"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1706,14 +1706,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "Užblokuota"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "Komanda"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1721,7 +1721,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "Vaidmuo"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1729,68 +1729,68 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "Dabar prisijungę"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "Nesilankė pusę metų"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "Per pastaruosius metus"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "Laisva vieta diske"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "Laisva vieta: %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "Failams įkelti, podėliui ir žurnalams palikite bent %d%% laisvos failų sistemos vietos."
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "Užduočių planuoklė (cron)"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "Niekada nepaleista"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "Cron turėtų kas minutę vykdyti php system/bin/console schedule:run. Jei paskutinis veikimo signalas senesnis nei %d min., foninės užduotys gali būti sustojusios."
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
-msgstr "Naujo slaptažodžio patvirtinimas įvestas neteisingai"
+msgstr "Slaptažodžio patvirtinimas nesutampa"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "Negalite tvarkyti už jūsų vaidmenį aukštesnio vaidmens"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "Negalite priskirti vaidmens aukštesniam lygiui nei jūsų vaidmuo"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "Negalite keisti aukštesnio rango vartotojo vaidmenų"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "Paslauga: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr "Ar Jūs esate įsitikinęs, kad norite ištrinti šia nuoroda?"
+msgstr "Ar tikrai norite ištrinti nuorodą?"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
@@ -1799,18 +1799,18 @@ msgstr "Nuoroda"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr ""
+msgstr "Adresas"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:10
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:20
 msgid "Title"
-msgstr "Tema"
+msgstr "Pavadinimas"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "Keli simboliu | atskirti pavadinimai rodomi paeiliui, po vieną per puslapio peržiūrą."
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
@@ -1818,26 +1818,26 @@ msgstr "Spalva"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "Pasirinkti spalvą"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "Šeši šešioliktainiai skaitmenys. Palikite tuščią, jei norite išlaikyti apipavidalinimo spalvą."
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "Ribos"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
-msgstr "Peržiūros"
+msgstr "Paspaudimai"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "Pasiekus šį paspaudimų skaičių nuoroda paslepiama. 0 reiškia, kad ribos nėra."
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
@@ -1845,7 +1845,7 @@ msgstr "Dienos"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "Nuoroda paslepiama praėjus nurodytam dienų skaičiui nuo pridėjimo. 0 reiškia, kad ribos nėra."
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
@@ -1853,7 +1853,7 @@ msgstr "Tiesioginė nuoroda"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "Nuoroda veda tiesiai nurodytu adresu. Jos paspaudimai neskaičiuojami ir paspaudimų riba netaikoma."
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
@@ -1863,35 +1863,35 @@ msgstr "Peržiūra"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "Nuorodos pavadinimas"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "Taip nuoroda atrodo svetainėje. Apipavidalinimo spalvos gali skirtis."
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "Kas mato"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "Vieta puslapyje"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "Puslapiai"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
-msgstr "Nuorodu stylius"
+msgstr "Nuorodų stilius"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Bold"
-msgstr "Paryškintas"
+msgstr "Pusjuodis"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Italic"
-msgstr "Kursyvinis"
+msgstr "Kursyvas"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Underline"
@@ -1904,12 +1904,12 @@ msgstr "Sąrašas tuščias"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "Šioje vietoje nuorodų dar nėra."
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "Rodoma kam"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1945,43 +1945,43 @@ msgstr "Veiksmai"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "Paspaudimai neskaičiuojami"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Paspaudimų: %1$s iš %2$s"
+msgstr[1] "Paspaudimų: %1$s iš %2$s"
+msgstr[2] "Paspaudimų: %1$s iš %2$s"
+msgstr[3] "Paspaudimų: %1$s iš %2$s"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s paspaudimas"
+msgstr[1] "%s paspaudimai"
+msgstr[2] "%s paspaudimo"
+msgstr[3] "%s paspaudimų"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "Pabaiga: %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "Pradžia: %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "Rodoma"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "Pasiekta riba"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "Paslėpta"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
@@ -1993,37 +1993,37 @@ msgstr "Rodyti"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "Paleisti iš naujo"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
 #: modules/johncms/admin/templates/modules.twig:122
 msgid "Total:"
-msgstr "Viso:"
+msgstr "Iš viso:"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "Apsauga nuo pranešimų srauto nustato laukimo intervalą tarp dviejų lankytojo pranešimų. Dienos ir nakties intervalai skiriasi, o taikomą intervalą lemia režimas."
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
-msgstr "Darbo režimas"
+msgstr "Veikimo režimas"
 
 #: modules/johncms/admin/templates/antiflood.twig:49
 msgid "Time limit"
-msgstr "Terminas"
+msgstr "Laukimo intervalas"
 
 #: modules/johncms/admin/templates/antiflood.twig:60
 msgid "seconds"
-msgstr "sek"
+msgstr "sekundės"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "Nuo %d iki %d sek."
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "Komandos nariai, kuriems leidžiama skelbti dažniau, laukia tik kelias sekundes, nepaisant čia nustatytos reikšmės."
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
@@ -2031,38 +2031,38 @@ msgstr "Dienos režimas"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "Režimui „Diena / naktis“"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
-msgstr "Pradžia dieną"
+msgstr "Dienos pradžia"
 
 #: modules/johncms/admin/templates/antiflood.twig:81
 msgid "End of day"
-msgstr "Pabaigoje dieną"
+msgstr "Dienos pabaiga"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "Nuo %d:00 iki %d:00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "Ieškoti žurnale"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "Slapyvardis, ID arba IP adresas"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "Žurnalas tuščias"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Pakeiskite paieškos užklausą arba išvalykite filtrus."
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
@@ -2071,15 +2071,15 @@ msgstr "Laikas"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "Atliko"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "Išsamiau"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "Visi šio adreso įrašai"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2089,39 +2089,39 @@ msgstr ""
 #: modules/johncms/admin/templates/users/results.twig:103
 #: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
-msgstr ""
+msgstr "Rasta: %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "Ieškoti užblokuotų vartotojų"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "Slapyvardis arba ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr "Unban visi"
+msgstr "Atblokuoti visus"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "Visi galiojantys blokavimai, išskyrus neterminuotus, baigiasi dabar. Pažeidimų istorija išsaugoma."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
-msgstr "Aišku, Draudimas duomenų bazėje"
+msgstr "Išvalyti blokavimų duomenų bazę"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "Visi blokavimai baigiasi, o pažeidimų istorija ištrinama visam laikui. Atimti karmos taškai grąžinami."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "Taikyti amnestiją"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "Užblokuotų vartotojų nėra"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
@@ -2132,182 +2132,182 @@ msgstr "Priežastis"
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "Pritaikyta"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
-msgstr "Blokai"
+msgstr "Pažeidimai"
 
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "liko %s"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "iki %s"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "Pasirinkite svetainės formose naudojamą CAPTCHA. Prieš pasirinkdami paslaugą, įveskite jos raktus."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "CAPTCHA paslaugos"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "Kiekvienai paslaugai reikia jos skydelyje suteiktų raktų."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "Naudojama"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "Nesukonfigūruota"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "Šis paslaugos teikėjas dar nesukonfigūruotas. Iki tol formose bus naudojamas paveikslėlis su kodu."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "Papildomų nustatymų nėra."
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "Failų, straipsnių, nuotraukų ir naujienų komentarai, pradedant naujausiais. Komentaro nuoroda veda į jo vietą svetainėje, kur galite atsakyti arba jį pašalinti."
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "Komentarų dar nėra"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "Čia rodomi tik jūsų moderuojamų skyrių komentarai."
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "Ištrinta paskyra"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "Atverti komentarus"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "Išsaugota. Užpildykite lauką, kad pakeistumėte reikšmę."
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "Skaitiklio kodas pašalinamas iš visų svetainės puslapių."
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "Skaitiklis"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
 #: modules/johncms/admin/templates/user/view.twig:109
 msgid "Name"
-msgstr "Vardas"
+msgstr "Pavadinimas"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "„Yandex Metrica“"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "Matoma tik skydelyje."
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Code"
-msgstr ""
+msgstr "Kodas"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "Įklijuokite analizės paslaugos pateiktą kodą. Jis be pakeitimų įterpiamas puslapio apačioje."
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "Antrasis kodas"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "Reikalingas tik tada, kai pradžios puslapis turi atskirą kodą. Pirmasis kodas įterpiamas pradžios puslapyje, o antrasis kituose puslapiuose."
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "Išsaugotas kodas vykdomas atskirai nuo skydelio. Jei skaitiklis tik siunčia statistiką, čia nieko nerodoma."
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "Rodymas"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Enabled"
-msgstr "Įjungtas"
+msgstr "Įjungta"
 
 #: modules/johncms/admin/templates/counter-form.twig:88
 msgid "Load only after cookie consent"
-msgstr ""
+msgstr "Įkelti tik gavus sutikimą dėl slapukų"
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "Kodas vykdomas tik lankytojui sutikus su slapukais."
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "Pranešimas apie slapukus išjungtas. Lankytojai negali duoti sutikimo, todėl jo laukiantis skaitiklis neįkeliamas."
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "Kur rodyti"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "Kodas visuose puslapiuose"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "Įprastas analizės paslaugos pasirinkimas."
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "Atskiras kodas pradžios puslapyje"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "Pirmasis kodas įterpiamas pradžios puslapyje, o antrasis kituose puslapiuose. Be antrojo kodo skaitiklis rodomas tik pradžios puslapyje."
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "Antrasis kodas visuose puslapiuose"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "Skaitiklių dar nėra"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "Skaitiklis yra analizės paslaugos, pvz., „Yandex Metrica“ arba „Google Analytics“, kodas, įterpiamas kiekvieno puslapio apačioje."
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "Gavus sutikimą dėl slapukų"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
@@ -2315,247 +2315,247 @@ msgstr "Įjungta"
 
 #: modules/johncms/admin/templates/counters.twig:61
 msgid "Off"
-msgstr "Išjungti"
+msgstr "Išjungta"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "Svetainėje skaitikliai įterpiami šia tvarka."
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "Dieną prieš: %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "tiek pat, kiek dieną prieš"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "Per %d d.: nuo %d iki %d per dieną"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
-msgstr "Saugumas"
+msgstr "Sauga"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "Šiandien nepavykę prisijungimai"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "Aktyvūs blokavimai"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "Šiandien pritaikyti blokavimai"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "Šiandien dažniausiai atmesti prisijungimai"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "Atmesti bandymai"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "Neatmestas nė vienas prisijungimas."
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "Komandos prisijungimai"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "Dar neprisijungė nė vienas komandos narys."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "Veikia"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "Niekada nepaleista"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "Sustojo"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
 msgid "Last run"
-msgstr ""
+msgstr "Paskutinis paleidimas"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "niekada"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "El. pašto siuntimas, valymas ir skydelio užduotys laukia planuoklės. Pridėkite šią eilutę prie serverio crontab:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "Kaip nustatyti planuoklę"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "Versijos"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
-msgstr ""
+msgstr "Duomenų bazė"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "Diskas"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "Laisva %s iš %s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "Prieglobos serveris šios informacijos neteikia."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "Podėlis ir žurnalai"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "Podėlis"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "Žurnalai"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "Derinimo režimas"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
-msgstr "Neįgaliesiems"
+msgstr "Išjungta"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "Išvalyti podėlį"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "Įkėlimo riba"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "Didžiausias paveikslėlio dydis"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "Serveris priima iki %s."
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "Riba viršija serverio leidžiamą dydį. Didesnio failo įkėlimas nepavyks dar prieš jam pasiekiant svetainę. Padidinkite upload_max_filesize ir post_max_size reikšmes php.ini faile arba sumažinkite šią reikšmę."
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
-msgstr "Rezoliucija"
+msgstr "Skiriamoji geba"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "Didžiausias plotis"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "Didžiausias aukštis"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "Didesnis paveikslėlis sumažinamas, išlaikant proporcijas, kad tilptų į nurodytas ribas. Mažesnis nekeičiamas. Nulis reiškia, kad atitinkamas matmuo neribojamas."
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "Saugojimo formatas"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "Kokybė"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "Taikoma mažinant arba perkoduojant paveikslėlį."
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "Vartotojai gali prisijungti su čia įjungtos paslaugos paskyra. Užregistruokite programą paslaugos skydelyje, nurodykite grįžimo adresą ir įveskite suteiktus raktus."
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "Įjungta"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "Paslauga įjungta, bet jos mygtukas svetainėje nerodomas, kol neįvesti abu raktai."
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "Per šią paslaugą prisijungiančių vartotojų: %d. Neturinčių kito prisijungimo būdo: %d. Išjungus paslaugą jie nebegalės prisijungti."
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "Per šią paslaugą prisijungiančių vartotojų: %d."
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "Kliento ID"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "Slaptasis kliento raktas"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "Grįžimo URL"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "Kopijuoti"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "Registruodami programą pateikite šį adresą paslaugos teikėjui."
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "Spartieji veiksmai"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "Reikia dėmesio"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "Eilės tuščios, o serveris veikia normaliai."
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
-msgstr "Paskutini komentarai"
+msgstr "Naujausi komentarai"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "Visi komentarai"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "Adresas, intervalas arba kaukė"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
@@ -2563,33 +2563,33 @@ msgstr "arba"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "Adresas dar nebaigtas"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "Kas lankėsi iš šio adreso"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "Įveskite adresą, adresų intervalą arba kaukę, kurioje skaičius pakeistas simboliu *."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "Niekas nerasta"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "Patikrinkite adresų istoriją. Gali būti, kad paskyros dabar naudoja kitus adresus."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "Naršyklė"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "Prisijungė iš šio adreso"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
@@ -2599,67 +2599,67 @@ msgstr "Paskutinis apsilankymas"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "per"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
-msgstr "IP Adresas"
+msgstr "IP adresas"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "Ieškoti"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 arba IPv6. Atsakymą pateikia regioninis interneto registras, kuriam priklauso adresas."
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "Tai ne IP adresas."
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "Tai vietinis arba rezervuotas adresas. Jis nepriklauso nė vienam registrų tinklui."
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "Registrai neturi duomenų apie šį adresą."
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "Registras neatsakė. Bandykite vėliau. Jei atsakymo vis nepavyksta gauti, prieglobos paslaugų teikėjas gali blokuoti užklausas į kitas svetaines."
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "Vartotojai su šiuo adresu"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "Tinklas"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "Intervalas"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "Turėtojas"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "Šalis"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "Kontaktas pranešti apie piktnaudžiavimą"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2667,62 +2667,62 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
-msgstr "Registracijos data"
+msgstr "Užregistruota"
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "Atnaujinta"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "Šaltinis"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "Visas registro atsakymas"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "Karma parodo, kaip vartotojai vertina vieni kitus. Balsu paskyrai pridedama arba atimama taškų, taip pat galima nurodyti priežastį."
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
-msgstr "Bendrieji Parametrai"
+msgstr "Bendrieji nustatymai"
 
 #: modules/johncms/admin/templates/karma.twig:37
 msgid "Switch module ON"
-msgstr "Pereiti modulis"
+msgstr "Įjungti modulį"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "Išjungus karmą, ji profiliuose nerodoma ir už ją balsuoti negalima."
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "Leisti balsuoti už komandos narius"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "Išjungus šį nustatymą negalima balsuoti už paskyrą, kuriai suteiktas vaidmuo."
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "Balsavimas"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "Taškai per dieną"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "taškai"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "Kiek taškų per dieną vartotojas gali skirti vienu ar keliais balsais. Užblokavus vartotoją iš jo karmos atimama dvigubai tiek taškų."
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
@@ -2730,66 +2730,66 @@ msgstr "Forumo pranešimai"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "pranešimai"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "Kiek forumo pranešimų vartotojas turi paskelbti, kad galėtų balsuoti. Taip pat paskyra turi būti bent savaitės senumo."
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "Visi balsai ištrinami, o visų paskyrų karma grąžinama į nulį."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Ištrinamas %d balsas, o visų paskyrų karma grąžinama į nulį."
+msgstr[1] "Ištrinami %d balsai, o visų paskyrų karma grąžinama į nulį."
+msgstr[2] "Ištrinama %d balso, o visų paskyrų karma grąžinama į nulį."
+msgstr[3] "Ištrinama %d balsų, o visų paskyrų karma grąžinama į nulį."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "Šis veiksmas negrįžtamas."
 
 #: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
-msgstr ""
+msgstr "Svetainės kalbos"
 
 #: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
-msgstr ""
+msgstr "Kalba"
 
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
-msgstr "Numatyta"
+msgstr "Numatytoji"
 
 #: modules/johncms/admin/templates/languages.twig:31
 #: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
-msgstr ""
+msgstr "Svetainėje"
 
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
-msgstr ""
+msgstr "Kaip tai veikia"
 
 #: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "Numatytoji kalba – pirmoji svečio matoma kalba. Ji visada pasiekiama svetainėje."
 
 #: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "Išjungta kalba nesiūloma kalbos parinkiklyje, profilyje ar skydelio formose. Jos failai išsaugomi, todėl kalbą galima bet kada vėl įjungti."
 
 #: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "Pasirinkęs išjungtą kalbą vartotojas svetainę mato numatytąja kalba."
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
 msgid "Authorization"
-msgstr ""
+msgstr "Prisijungimas"
 
 #: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
@@ -2798,103 +2798,103 @@ msgstr "Tęsti"
 
 #: modules/johncms/admin/templates/login.twig:19
 msgid "Username"
-msgstr ""
+msgstr "Vartotojo vardas"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "Per jūsų prieglobos, „Yandex“, „Gmail“ ar kitos paslaugos el. pašto serverį. Patikimiausias būdas."
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "Per svetainės serverio sendmail programą."
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "Per PHP funkciją mail(), pagal php.ini nustatymus."
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "Laiškai visai nesiunčiami. Skirta svetainės kopijai, iš kurios el. laiškai neturi būti siunčiami."
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "Nesiųsti"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "Siuntimo būdas"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "Serveris"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
-msgstr ""
+msgstr "Prievadas"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "Vartotojo vardas"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "Šifravimas"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "Be šifravimo"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl – šifravimas nuo pirmojo baito, paprastai per 465 prievadą. tls – STARTTLS, paprastai per 587 prievadą."
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "Komanda"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "Palikite tuščią, jei norite naudoti php.ini nustatymą."
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "Prisijungimo eilutė"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "Užpildžius šį lauką anksčiau pasirinktas siuntimo būdas netaikomas. Tai vienintelis būdas naudoti savo API turintį paslaugų teikėją, pavyzdžiui, „Mailgun“, „Postmark“ arba SES."
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "Kūrimas"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "Siųsti visus laiškus šiuo adresu"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "Visi laiškai siunčiami šiuo adresu vietoje tikrųjų gavėjų. Naudokite bandomojoje kopijoje, o viešoje svetainėje palikite tuščią. Kelis adresus atskirkite kableliais."
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "Siųsti bandomąjį laišką adresu"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "Laiškas siunčiamas iškart, praleidžiant eilę, todėl el. pašto serverio atsakymas rodomas čia. Pirmiausia išsaugokite nustatymus."
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
@@ -2902,180 +2902,180 @@ msgstr "Siųsti"
 
 #: modules/johncms/admin/templates/maintenance.twig:19
 msgid "There are no available tasks"
-msgstr ""
+msgstr "Pasiekiamų užduočių nėra"
 
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
+msgstr "Fonines užduotis planuoklė paleidžia per minutę. Reikia sukonfigūruoti cron komandai „schedule:run“. Iš naujo įkelkite puslapį, kad pamatytumėte naują būseną."
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
-msgstr ""
+msgstr "Fone"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Queue the task"
-msgstr ""
+msgstr "Įtraukti užduotį į eilę"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Run"
-msgstr ""
+msgstr "Paleisti"
 
 #: modules/johncms/admin/templates/maintenance.twig:65
 msgid "Last output"
-msgstr ""
+msgstr "Paskutinė išvestis"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "Vartotojas, pranešime ar komentare parašęs @login, informuoja paminėtą vartotoją. Ribos neleidžia piktnaudžiauti paminėjimais."
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "0 išjungia ribą. Komandos nariams netaikoma valandinė riba ir paskyros amžiaus apribojimas."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "Modulis bus pašalintas iš svetainės. Failai lieka diske. Lentelės išsaugomos, jei neprašote jų pašalinti."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "Modulis nebeveiks, o jo puslapiai ir meniu punktai išnyks. Lentelės ir duomenys išsaugomi."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "Modulio puslapiai ir meniu punktai vėl bus pasiekiami."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "Bus pritaikyti modulio duomenų bazės pakeitimai ir paleista jo diegimo programa."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "Bus pritaikyti nauji modulio duomenų bazės pakeitimai."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "Taip pat įdiegti demonstracinius duomenis"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "Taip pat visam laikui ištrinti modulio lenteles, duomenis ir leidimus."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "Vykdyti fone"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "Moduliams su daug išteklių reikalaujančiais duomenų bazės pakeitimais. Planuoklė užduotį pradeda per minutę."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
 #: modules/johncms/admin/templates/modules.twig:108
 msgid "Install"
-msgstr ""
+msgstr "Įdiegti"
 
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "ZIP archyvas su moduliu"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "Archyve turi būti vienas aplankas su failu module.php. Jau įdiegtas modulis bus atnaujintas."
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "Didžiausias serverio priimamas archyvas: %s."
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "Modulio kodas vykdomas su jūsų svetainės teisėmis. Diekite tik patikimus modulius."
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "Atlikti veiksmai"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "Modulių aplanke rasti nauji moduliai. Jie pradės veikti įdiegus."
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "Rodyti naujus modulius"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "Neįdiegtas nė vienas modulis."
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "Modulis"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
-msgstr ""
+msgstr "Versija"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "Sistemos modulio negalima išjungti ar pašalinti."
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "Greitoji reakcija"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "Vartotojai į pranešimus reaguoja šypsenėlėmis, kaip susirašinėjimo programėlėje. Kiekvienas gali pridėti vieną reakciją, o pasirinkus kitą ankstesnė pakeičiama."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "Reakcijos įjungtos"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "Išjungus reakcijos nerodomos ir jų pridėti negalima. Esamos reakcijos išsaugomos."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "Skirtingos pranešimo reakcijos"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "Pasiekus ribą vartotojai gali rinktis tik vieną iš esamų reakcijų."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "Rodoma prieš „+N“"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "Rečiau naudojamos pranešimo reakcijos paslepiamos po mygtuku, kuriuo jas galima parodyti."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "Reakcijų rinkinys"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "Parinkiklyje reakcijos rodomos šia tvarka. Pirmoji yra greitoji reakcija, kuri pridedama dukart bakstelėjus pranešimą."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "Ne daugiau kaip %d."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "Nepasirinkta nė viena reakcija, todėl vartotojai negali reaguoti."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "Pridėti šypsenėlę"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "Ieškoti pagal kodą"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
@@ -3083,37 +3083,37 @@ msgstr "Atgal"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "Pagrindiniai"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "Vaidmens pavadinimas"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "Identifikatorius"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "Lygis"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "Tai integruotas vaidmuo. Jo pavadinimas ir lygis nekinta, nes jie naudojami kode. Galite keisti vaidmens leidimus."
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "Naudojamas kode ir vėliau nekeičiamas, pavyzdžiui: news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "Nustato vaidmenų hierarchiją. Vaidmens negalite pakelti aukščiau savojo."
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
@@ -3122,38 +3122,38 @@ msgstr "Leidimai"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "Šio lygio vaidmuo turi visus leidimus, nepaisant pažymėtų parinkčių, todėl leidimai jam nerodomi. Taip išsaugoma prieiga prie svetainės administravimo skydelio."
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "Vaidmuo taip pat turi leidimų, kurių nedeklaruoja nė vienas įdiegtas modulis. Jie paliekami nepakeisti:"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "Vaidmuo apima programos tikrinamus leidimus. Vaidmuo „Svečias“ nustato, kas svetainėje matoma neprisijungus. Vaidmuo „Vartotojas“ taikomas visiems prisijungusiems."
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "Paskyros"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "Visa prieiga"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "Integruotas"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "visi"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "Šis vaidmuo yra aukštesnis už jūsų vaidmenį"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
@@ -3163,51 +3163,51 @@ msgstr "Svetainė"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "Svetainės adresas"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "Be pasvirojo brūkšnio pabaigoje."
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "Apipavidalinimas"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
-msgstr "El. Paštas Svetainėje"
+msgstr "Svetainės el. pašto adresas"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "Iš šio adreso siunčiami svetainės laiškai. Čia taip pat gaunamos kontaktų formos žinutės, jei kontaktų nustatymuose nenurodytas kitas adresas."
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
-msgstr "Svetainės autorių"
+msgstr "Svetainės autorių teisės"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "Logotipas"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "Rodomas antraštėje vietoje pirmosios svetainės pavadinimo raidės. Kvadratinis PNG, JPEG, WebP arba GIF paveikslėlis, iki %d MB."
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "Pašalinti logotipą"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "Pradžios puslapio pasveikinimas"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "Neprivalomas paprastas tekstas po svetainės pavadinimu pradžios puslapyje. Jis nepriklauso nuo paieškos sistemoms skirto aprašymo."
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "Paieškos sistemos"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
@@ -3220,69 +3220,69 @@ msgstr "Aprašymas"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "Pradžios puslapio antraštė, raktiniai žodžiai ir aprašymas."
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
-msgstr ""
+msgstr "Teisiniai dokumentai"
 
 #: modules/johncms/admin/templates/settings.twig:124
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Privatumo politika"
 
 #: modules/johncms/admin/templates/settings.twig:125
 msgid "Terms of Use"
-msgstr ""
+msgstr "Naudojimo sąlygos"
 
 #: modules/johncms/admin/templates/settings.twig:126
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "Asmens duomenų tvarkymo politika"
 
 #: modules/johncms/admin/templates/settings.twig:127
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Slapukų politika"
 
 #: modules/johncms/admin/templates/settings.twig:134
 msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
+msgstr "Įvedus nuorodą, ji bus rodoma svetainės poraštėje."
 
 #: modules/johncms/admin/templates/settings.twig:144
 msgid "E-mail is required for registration"
-msgstr ""
+msgstr "Registruojantis būtinas el. pašto adresas"
 
 #: modules/johncms/admin/templates/settings.twig:145
 msgid "Request a confirmation email to activate the user's account."
-msgstr ""
+msgstr "Siųsti patvirtinimo laišką vartotojo paskyrai aktyvinti."
 
 #: modules/johncms/admin/templates/settings.twig:146
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "Naujos paskyros laukia patvirtinimo"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "Administratorius patvirtina kiekvieną naują paskyrą rankiniu būdu."
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "Bibliotekos komentarai"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "Albumų komentarai"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "Vaidmenų leidimai nustato, kas gali atverti modulį ir jame rašyti."
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "Svetainės laikas"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "Pasirinkite laiką, kurį svetainė turėtų rodyti dabar. Vartotojas gali nustatyti savo laiko poslinkį profilyje."
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
@@ -3290,188 +3290,188 @@ msgstr "Failai"
 
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
-msgstr "Maks. failo dydis"
+msgstr "Didžiausias failo dydis"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "Taikoma vartotojų įkeliamiems failams: atsisiuntimų failams, albumų nuotraukoms ir forumo priedams."
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "Serveris priima iki %s dydžio failus. Didesnė čia nustatyta riba serverio ribos nekeičia."
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "Katalogas svetainėje"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "Atvėrus šį puslapį sąrašas sukuriamas iš naujo. Jei paveikslėlis nerodomas, sukurkite sąrašą dabar."
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "Sukurti sąrašą iš naujo"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "Kaip pridėti šypsenėlę"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "Įdėkite paveikslėlį (GIF, PNG arba JPG) į vieną iš %s aplankų. Failo pavadinimas tampa kodu. Svetainė aptinka naują paveikslėlį atvėrus šį puslapį."
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "paprasčiausi kodai, be dvitaškio pabaigoje: smile.gif rašomas kaip :smile."
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "jas gali naudoti tik komanda."
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "katalogo kategorijos. Kodas rašomas lotyniškomis arba atitinkamomis kirilicos raidėmis: kot.gif atitinka :kot: ir :кот:."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "Komandai"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "Paprastos"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "Katalogo kategorijos"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "Aplankas tuščias."
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "Rašoma kaip"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "Spalvos"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "Kiekviena spalva yra pasirinktinė CSS savybė. Šviesusis ir tamsusis apipavidalinimai skiriasi tik savybių reikšmėmis, todėl jas naudojantis puslapis tamsiajam apipavidalinimui papildomų stilių nereikalauja."
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr ""
+msgstr "Tipografija"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "Įrenginio sistemos šriftas ir fiksuoto pločio šriftas kodui, identifikatoriams bei metaduomenims."
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "Piktogramos"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "„Lucide“ piktogramos iš skydelio rinkinio. Piktograma perima aplinkinio teksto spalvą. Spustelėkite piktogramą, kad nukopijuotumėte jos įtraukimo kodą."
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "Mygtukai"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "Vienas pagrindinis veiksmas ekrane, antriniai mygtukai kitiems veiksmams ir pavojaus mygtukas negrįžtamiems veiksmams."
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "Ženkleliai"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "Vienspalvis ženklelis rodo kiekį, o švelnių spalvų ženklelis – būseną."
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "Pranešimai"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "Pranešimas apie puslapį arba veiksmo rezultatą."
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "Kortelės"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "Iškeltas paviršius turinio grupei. Tiesiai kortelėje įdėta lentelė arba sąrašas siekia jos kraštus."
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "Formos"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "Virš kiekvieno lauko pateikiamas pavadinimas, o po juo – pagalba ir klaidos."
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Lentelės"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "Įrašai rodomi kortelėje esančioje lentelėje. Puslapių numeracija rodoma kortelės apačioje."
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "Naršymas"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "Skirtukai perjungia vieno puslapio rodinius, o apvalinti mygtukai filtruoja sąrašą."
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "Meniu ir dialogo langai"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "Abu atveriami virš puslapio ir yra „Bootstrap“ komponentai, valdomi duomenų atributais. Dialogo langas su serverio turiniu atveriamas nuoroda su data-admin-modal atributu. Be scenarijaus nuoroda atveria atskirą puslapį."
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "Įrašų sąrašai"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "Skydelio sąrašo sudedamosios dalys. Įdėkite sąrašo sritis į data-live-list, kad paieška ir filtrai veiktų neįkeliant puslapio iš naujo. Žr. src/admin/js/live-list.ts."
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "Sąrašai ir eiga"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "Nuorodų ar nustatymų sąrašas ir ilgai trunkančios užduoties eiga."
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "Puslapis"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "Kortelės, skydeliai, meniu"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "Iškeltas paviršius po žymekliu"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "Laukai, kodas, įgilinti blokai"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
@@ -3481,55 +3481,55 @@ msgstr "Tekstas"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "Antrinis tekstas"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "Užrašai, metaduomenys, vietaženkliai"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "Plonos linijos ir rėmeliai"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "Rėmelis po žymekliu, meniu"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "Pagrindiniai veiksmai, nuorodos, fokusas"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "Akcento atspalvis"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "Tekstas ant akcento spalvos"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "Klaidos ir ištrynimas"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "Įspėjimai ir laukiančios būsenos"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "Neutralūs pranešimai"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "Turinys"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "Kopijuoti įtraukimo kodą"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "Nukopijuota"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
@@ -3537,31 +3537,31 @@ msgstr "Klaida"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "Ženklinimas"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "Įspėjimas"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "Podėlis ilgą laiką nevalytas."
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "Paskelbta"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "Suplanuota"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "Juodraštis"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
@@ -3570,32 +3570,32 @@ msgstr "Pridėti"
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "Puslapio tekstas: aprašymas, patarimas arba pagalbos pastraipa. Įrenginio sistemos šriftas, 14 px."
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Paskyra bus ištrinta visam laikui."
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "El. paštas"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
 #: modules/johncms/admin/templates/user/view.twig:97
 #: modules/johncms/admin/templates/users/results.twig:47
 msgid "hidden"
-msgstr "paslėptas"
+msgstr "paslėpta"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:53
 #: modules/johncms/admin/templates/user/view.twig:112
 msgid "City, Country"
-msgstr "Miestas, Šalis"
+msgstr "Miestas, šalis"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:11
@@ -3605,76 +3605,76 @@ msgstr "Slapyvardis"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "Tai mato tik administracija."
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "Moderatorius"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "Įveskite antraštę"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
 msgid "Total"
-msgstr "Viso"
+msgstr "Iš viso"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "Paskyra ir visas jos sukurtas turinys bus ištrinti visam laikui."
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "Visos paskyros"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "Ieškoti vartotojų"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "Slapyvardis, el. paštas, ID arba IP adresas"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "Patikrinta %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "Patikrinti podėlį ir saugyklą"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "Patikrinamas skaitymas ir rašymas naudojant laikinus duomenis, kurie vėliau pašalinami. Tai gali trukti kelias sekundes."
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "Kai kurios privalomos patikros nepavyko. Kol problemos neišspręstos, svetainė gali veikti netinkamai."
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "Kritinių problemų nerasta. Peržiūrėkite toliau pateiktas rekomendacijas."
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "Baigtos patikros neaptiko kritinių problemų ir nepateikė įspėjimų."
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "Diagnostika nebaigta, nes kai kurių patikrų nepavyko paleisti. Peržiūrėkite jų rezultatus ir patikrinkite programos žurnalą."
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "Atlikta"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "Kritinė problema"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
@@ -3682,11 +3682,11 @@ msgstr "Informacija"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "Praleista"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "Nepavyko patikrinti"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
@@ -3694,50 +3694,50 @@ msgstr "Dokumentacija"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "Kiekvieno vaidmens leidimai"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "Visi prisijungę turi vaidmenį „%s“. Jis nesuteikiamas rankiniu būdu."
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "Galioja iki"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "Nebegalioja"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "Palikite datą tuščią, jei norite suteikti vaidmenį neribotam laikui."
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "Kokia prieiga atimama"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "Trukmė"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "Matavimo vienetas"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "Blokavimų dar nėra"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "Trukmė"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "Paskyra"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
@@ -3750,7 +3750,7 @@ msgstr "Nenurodyta"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "Rodyti el. pašto adresą visiems"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
@@ -3767,12 +3767,12 @@ msgstr "Metai"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "Gimimo datai reikia dienos, mėnesio ir metų"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "Apie vartotoją"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
@@ -3781,113 +3781,113 @@ msgstr "Telefono numeris"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "Balsuoti už šios paskyros karmą negalima"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
-msgstr ""
+msgstr "Administratorių pastabos"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "Mato tik komandos nariai, turintys leidimą skaityti pastabas."
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "Naujas slaptažodis"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "Bent 6 ženklai."
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "Pakartokite slaptažodį"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "Atsijungti nuo kitų mano įrenginių"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "Atjungti paskyrą nuo visų įrenginių"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "Keisti slaptažodį"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "Aktyvios sesijos"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "Uždaryti visas sesijas"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "Prie paskyros neprisijungta jokiame įrenginyje"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "Įrenginys"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "Prisijungimo būdas"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "Prisijungta"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
-msgstr "Paskutinis aktyvumas"
+msgstr "Paskutinė veikla"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "Galioja iki"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "Nežinomas įrenginys"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "Šis įrenginys"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "atvėrė %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "įsiminta"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "Pabaiga"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
 msgid "Active"
-msgstr "Aktyvus"
+msgstr "Aktyvi"
 
 #: modules/johncms/admin/templates/user/view.twig:54
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "Guestbook"
-msgstr "Svečių Knyga"
+msgstr "Svečių knyga"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "išjungta"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "Istorija: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
@@ -3895,64 +3895,64 @@ msgstr "Istorija"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "Galiojančių blokavimų nėra"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "patvirtino %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "Užsiregistruota per"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "Laikas svetainėje"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "Vartotojas nieko apie save neparašė"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "Susietos paskyros"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "Nėra susietų paslaugų"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "Paslauga"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "Paslaugos paskyra"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "Susieta"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "Paskutinis prisijungimas"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "Iš kur"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "Per tarpinį serverį"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "Kiti vartotojai iš šio adreso"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "Ankstesni adresai"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
@@ -3960,113 +3960,113 @@ msgstr "Data"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "Valant pašalinamos seniai registruotos paskyros, kurios nesilankė kelis mėnesius ir beveik nieko nepaliko svetainėje."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "Kas pašalinama"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "daugiau nei prieš 6 mėnesius"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "daugiau nei prieš 5 mėnesius"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "nėra pranešimų"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "mažiau nei 10 pranešimų"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "mažiau nei 10"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "Vaidmenį turinti paskyra priklauso komandai ir nešalinama, kad ir kiek laiko būtų neaktyvi."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "Kas pašalinama kartu"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "Paskyra, jos blokavimai ir adresų istorija"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "Nuotraukų albumas ir jo failai"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "Paskyros svečių knyga"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "Asmeninės žinutės ir kontaktai"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "Paskyros karmos balsai"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "Paskyros komentarai ir įrašai svečių knygose"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "Paskyros perskaityto forumo turinio žymos"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "Bus pašalinta"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Paskyros bus ištrintos visam laikui."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "Nėra ką išvalyti"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "Šiuo metu nė viena paskyra neatitinka sąlygų."
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "Užregistruota šiandien"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Pašalinama %d paskyra ir visas jos svetainėje paliktas turinys."
+msgstr[1] "Pašalinamos %d paskyros ir visas jų svetainėje paliktas turinys."
+msgstr[2] "Pašalinama %d paskyros ir visas jos svetainėje paliktas turinys."
+msgstr[3] "Pašalinama %d paskyrų ir visas jų svetainėje paliktas turinys."
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "Taip pat paslėpti vartotojo parašytą turinį"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
-msgstr "Visas temas ir žinutes, sukurtas vartotojas, eikite paslėptas narė"
+msgstr "Visos vartotojo sukurtos temos ir pranešimai bus paslėpti"
 
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d žinutė"
+msgstr[1] "%d žinutės"
+msgstr[2] "%d žinutės"
+msgstr[3] "%d žinučių"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"

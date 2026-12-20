@@ -15,11 +15,11 @@ msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr "Nukreipimas į išorinę nuoruodą"
+msgstr "Peradresavimas į išorinę nuorodą"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
-msgstr "Išorinė nuorodą"
+msgstr "Išorinė nuoroda"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
@@ -27,19 +27,19 @@ msgstr "DĖMESIO!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "Jūs ketinate palikti mūsų svetainę ir pereiti į išorinę nuorodą"
+msgstr "Paliksite mūsų svetainę ir atversite išorinę nuorodą"
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Mūsų administracija nėra atsakingą už išorinės svetainės tūrinį"
+msgstr "Mūsų svetainės administracija neatsako už išorinių svetainių turinį"
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Rekomenduojama ne nurodyti savo duomenų, susijusių su %s (Prisijungimo vardą, Slaptažodį), trečiųjų šalių tinklapiuose"
+msgstr "Rekomenduojame trečiųjų šalių svetainėse neįvesti savo prisijungimo prie %s duomenų (vartotojo vardo ir slaptažodžio)"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "Pereiti per nuorodą"
+msgstr "Atverti nuorodą"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"

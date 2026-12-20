@@ -50,7 +50,7 @@ msgstr "Biblioteka"
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
 msgid "Articles do not exist"
-msgstr "Straipsnio nėra"
+msgstr "Straipsnių nėra"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
@@ -59,46 +59,46 @@ msgstr "Straipsnio nėra"
 #: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:29
 msgid "Write Article"
-msgstr "Parašyti straipsnį"
+msgstr "Rašyti straipsnį"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
-msgstr "Prieiga nesuteikta"
+msgstr "Prieiga uždrausta"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
 msgid "You have not entered the name"
-msgstr "Jus neįvedėte pavadinimo"
+msgstr "Neįvedėte pavadinimo"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Straipsnius pridedate per dažnai. Palaukite %value% sek."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:95
 msgid "You have not entered text"
-msgstr "Jūs neįrašėte jokio teksto"
+msgstr "Neįvedėte teksto"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr "Netinkamas failo formatas leidžiama * .txt"
+msgstr "Netinkamas failo formatas. Leidžiami *.txt failai"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr "Failas klaidingo formato, privalomas UTF-8"
+msgstr "Netinkama failo koduotė. Rekomenduojama UTF-8"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "Straipsnis išsaugotas, bet nepavyko įkelti jo viršelio."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr "Ačiu, kad parašėte mums. Po administracijos patikrinimo, jūsų straipsnis atsiras bibliotekoje."
+msgstr "Ačiū už jūsų indėlį. Moderatoriui patikrinus, straipsnis bus paskelbtas bibliotekoje."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
@@ -116,7 +116,7 @@ msgstr "Sukurti skyrių"
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "Skyrius „%s“ sukurtas."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -147,39 +147,39 @@ msgstr "Prieiga uždrausta"
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "Straipsnis „%s“ ištrintas."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "Straipsnio „%s“ viršelis ištrintas."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "Skyrius „%s“ ištrintas."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "Skyrius „%s“ ištrintas kartu su visu turiniu."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "Skyrius „%s“ ištrintas, o jo turinys perkeltas į „%s“."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "Pasirinkite, kur perkelti skyriaus turinį."
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
-msgstr "Autorio vardas"
+msgstr "Autoriaus vardas"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author last name"
-msgstr "Autorio pavarde"
+msgstr "Autoriaus pavardė"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 msgid "Date"
@@ -190,24 +190,24 @@ msgstr "Data"
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
 msgid "Edit Article"
-msgstr "Redeguoti straipsnį"
+msgstr "Redaguoti straipsnį"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "Pasirinkti straipsnių skyrių"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "Pakeitimai išsaugoti, bet nepavyko įkelti viršelio."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Pakeitimai sėkmingai išsaugoti."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "Pakeitimai išsaugoti. Straipsnis bus matomas moderatoriui jį paskelbus."
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
@@ -218,18 +218,18 @@ msgstr "Redaguoti skyrių"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "Pasirinkti skyrių su poskyriais"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "Pagrindinis bibliotekos lygis"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
-msgstr "Paskutini komentarai"
+msgstr "Naujausi komentarai"
 
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
@@ -242,16 +242,16 @@ msgstr "Nauji straipsniai"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr "Straipsnių moderacija"
+msgstr "Straipsnių moderavimas"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "Straipsnis „%s“ paskelbtas."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr "Visi straipsniai įtraukti į duomenų bazę"
+msgstr "Visi duomenų bazėje esantys straipsniai"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
@@ -263,23 +263,23 @@ msgstr "Paieška"
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "Įveskite nuo %d iki %d ženklų."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Paieškos rezultatai pagal: %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr "Tokio skyriaus nėra"
+msgstr "Skyrius neegzistuoja"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
 #: modules/johncms/library/templates/public/article-form.twig:68
 #: modules/johncms/library/templates/public/article.twig:108
 msgid "Tags"
-msgstr "Žymės"
+msgstr "Žymos"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
@@ -289,162 +289,162 @@ msgstr "Sąrašas tuščias"
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "Straipsniai su žyma: %s"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
-msgstr "Straipniū vertinimai"
+msgstr "Straipsnių vertinimas"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr "Labiausiai skaitomi"
+msgstr "Skaitomiausi"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
-msgstr "Pagal reitingą"
+msgstr "Pagal įvertinimą"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr "Pagal komentarijus"
+msgstr "Pagal komentarus"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "Ačiū! Jūsų įvertinimas: %d iš 5"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "Pasirinkite įvertinimą nuo vienos iki penkių žvaigždučių."
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "šiandien pridėti straipsniai"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Articles on moderation"
-msgstr "Failas ant moderacijos"
+msgstr "Straipsniai, laukiantys moderavimo"
 
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
-msgstr "Biblioteka uždarytą"
+msgstr "Biblioteka uždaryta"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "Skaityti bibliotekos straipsnius"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "Tvarkyti skyrius ir straipsnius"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
-msgstr ""
+msgstr "Programavimas"
 
 #: modules/johncms/library/src/Install/Installer.php:36
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "Straipsniai ir programavimo vadovai"
 
 #: modules/johncms/library/src/Install/Installer.php:38
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "Medžiaga apie PHP kalbą"
 
 #: modules/johncms/library/src/Install/Installer.php:40
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "Medžiaga apie „JavaScript“"
 
 #: modules/johncms/library/src/Install/Installer.php:41
 msgid "Prose"
-msgstr ""
+msgstr "Proza"
 
 #: modules/johncms/library/src/Install/Installer.php:42
 msgid "Short stories and essays"
-msgstr ""
+msgstr "Apsakymai ir esė"
 
 #: modules/johncms/library/src/Install/Installer.php:43
 msgid "User articles"
-msgstr ""
+msgstr "Vartotojų straipsniai"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "Skyrius, kuriame lankytojai gali skelbti savo straipsnius"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "Pirmieji žingsniai su PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:73
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "PHP diegimas ir pirmasis scenarijus"
 
 #: modules/johncms/library/src/Install/Installer.php:74
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP yra populiari žiniatinklio programavimo kalba. Šiame straipsnyje paaiškinsime, kaip įdiegti interpretatorių ir paleisti pirmąjį scenarijų.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:76
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "PHP masyvai"
 
 #: modules/johncms/library/src/Install/Installer.php:77
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "Indeksuoti ir asociatyvieji masyvai"
 
 #: modules/johncms/library/src/Install/Installer.php:78
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>PHP masyvai gali būti indeksuoti arba asociatyvieji. Apžvelkime pagrindines darbo su jais funkcijas.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:80
 msgid "JavaScript basics"
-msgstr ""
+msgstr "„JavaScript“ pagrindai"
 
 #: modules/johncms/library/src/Install/Installer.php:81
 msgid "Variables and functions"
-msgstr ""
+msgstr "Kintamieji ir funkcijos"
 
 #: modules/johncms/library/src/Install/Installer.php:82
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>„JavaScript“ veikia naršyklėje ir suteikia puslapiams interaktyvumo. Pradėkime nuo kintamųjų ir funkcijų.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr ""
+msgstr "Rudens vakaras"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
-msgstr ""
+msgstr "Trumpas apsakymas"
 
 #: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>Už lango lijo šiltas rudens lietus, o miestas pamažu skendo vakaro prieblandoje.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:89
 msgid "My first article"
-msgstr ""
+msgstr "Mano pirmasis straipsnis"
 
 #: modules/johncms/library/src/Install/Installer.php:90
 msgid "An example of a user publication"
-msgstr ""
+msgstr "Vartotojo publikacijos pavyzdys"
 
 #: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>Tai vartotojo pridėto straipsnio pavyzdys. Šiame skyriuje visi gali skelbti savo medžiagą.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>Puiki įžanga, iš karto prie esmės!</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>Ačiū, išsisaugojau straipsnį.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:118
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>Puiku, kad čia galima skelbti savo medžiagą.</p>"
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "Skyriuje"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
@@ -453,15 +453,15 @@ msgstr "Straipsnis"
 #: modules/johncms/library/templates/public/article-form.twig:41
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
-msgstr "Pavadinimas"
+msgstr "Antraštė"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
-msgstr "Anonsas"
+msgstr "Santrauka"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "Dvi eilutės po antrašte sąrašuose, iki 500 ženklų."
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
@@ -469,35 +469,35 @@ msgstr "Tekstas"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "Straipsnio tekstas negali buti redaguojamas del didelio duomenų kiekio!!!"
+msgstr "Straipsnio tekstas per ilgas, todėl jo redaguoti negalima!"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
-msgstr "Pasirinkite tekstinį failą"
+msgstr "Pasirinkti teksto failą"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr ".txt failas pakeičia pirmiau pateiktą tekstą."
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "Atskirkite kableliais."
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "Viršelis"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "Ištrinti viršelio paveikslėlį"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "Pakeisti viršelį"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr "Įkelti nuotrauką"
+msgstr "Nuotraukai įkelti"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
@@ -507,11 +507,11 @@ msgstr "Nustatymai"
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr ""
+msgstr "Skyrius"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr "Komentuojam straipsnį"
+msgstr "Straipsnio komentavimas"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
@@ -519,11 +519,11 @@ msgstr "Patikrinta"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr "Skaitytojų skaičius"
+msgstr "Perskaitymų skaičius"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "Moderatoriai nustato straipsnio skyrių, skelbimą ir komentavimo parinktis."
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
@@ -532,7 +532,7 @@ msgstr "Atšaukti"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "Skelbti"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
@@ -541,27 +541,27 @@ msgstr "Išsaugoti"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "Ištrinti viršelio paveikslėlį?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "Iš skyriaus „%s“"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "paskelbta %s"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s perskaitymas"
+msgstr[1] "%s perskaitymai"
+msgstr[2] "%s perskaitymo"
+msgstr[3] "%s perskaitymų"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "Straipsnis laukia moderavimo ir yra matomas tik moderatoriams."
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
@@ -578,20 +578,20 @@ msgstr "Redaguoti"
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "Ištrinti straipsnį?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "Kartu bus ištrinti straipsnio komentarai, žymos ir įvertinimas. Ištrynimas negrįžtamas."
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "Apie straipsnį"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "Kas pridėjo"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
@@ -601,14 +601,14 @@ msgstr "Įvertinimas"
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s balsas"
+msgstr[1] "%s balsai"
+msgstr[2] "%s balso"
+msgstr[3] "%s balsų"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "Skaityti"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
@@ -620,27 +620,27 @@ msgstr "Komentarai"
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s straipsnis"
+msgstr[1] "%s straipsniai"
+msgstr[2] "%s straipsnio"
+msgstr[3] "%s straipsnių"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
-msgstr "Viso"
+msgstr "Iš viso"
 
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "Skyrius tuščias"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "Čia bus rodomi šio skyriaus straipsniai."
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "Šiame skyriuje straipsnius rašo tik moderatoriai."
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
@@ -648,35 +648,35 @@ msgstr "Autorius:"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "Perskaitymai"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "eiti į diskusiją"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "Jūsų įvertinimas: %d iš 5"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "Įvertinti straipsnį"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d žvaigždutė"
+msgstr[1] "%d žvaigždutės"
+msgstr[2] "%d žvaigždutės"
+msgstr[3] "%d žvaigždučių"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "spustelėkite žvaigždutę, kad pakeistumėte įvertinimą"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "pasirinkite nuo 1 iki 5 žvaigždučių"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
@@ -685,87 +685,87 @@ msgstr "Straipsniai"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "galima rašyti"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
-msgstr "Į viršų"
+msgstr "Aukštyn"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Down"
-msgstr "Į apačią"
+msgstr "Žemyn"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "Perkelti turinį į kitą skyrių"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "Ištrinti kartu su visu turiniu"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "Ištrinti skyrių „%s“?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Skyrius tuščias. Ištrynimas negrįžtamas."
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "Skyriuje yra poskyrių arba straipsnių. Ištrynimas negrįžtamas."
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "Įvertinimas: %s iš 5"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
-msgstr ""
+msgstr "Kolekcijos"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "Skyriai su bendruomenės straipsniais"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s skyrius"
+msgstr[1] "%s skyriai"
+msgstr[2] "%s skyriaus"
+msgstr[3] "%s skyrių"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "Bibliotekoje dar nėra skyrių"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "naujas bibliotekos skyrius"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "Komentarų dar nėra"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "Čia bus rodomi straipsnių komentarai."
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "Per pastarąsias tris dienas"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "Naujų straipsnių nėra"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "Čia bus rodomi per pastarąsias tris dienas paskelbti straipsniai."
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "Paskelbti visus straipsnius, laukiančius moderavimo?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
@@ -774,15 +774,15 @@ msgstr "Patvirtinti visus"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Laukia moderavimo"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "Straipsnių, laukiančių moderavimo, nėra."
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "Čia prieš paskelbiant rodomi vartotojų parašyti straipsniai."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
@@ -794,27 +794,27 @@ msgstr "Paieškos užklausa"
 
 #: modules/johncms/library/templates/public/search.twig:36
 msgid "Search in titles Articles"
-msgstr "Paieška pagal straipsnių pavadinimus"
+msgstr "Ieškoti straipsnių antraštėse"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "Rasta"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Nieko nerasta"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "Bandykite kitą žodį arba ieškokite tik antraštėse."
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "Ieškoti bibliotekoje"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Ieškoma straipsnių tekstuose arba antraštėse, neskiriant didžiųjų ir mažųjų raidžių. Įveskite nuo 4 iki 64 ženklų. Tinkamiausi rezultatai rodomi pirmiausia."
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
@@ -822,11 +822,11 @@ msgstr "Skyriaus aprašymas"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "Rodomas po pavadinimu sąraše ir po skyriaus antrašte."
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr "Perkelti į skyriu"
+msgstr "Perkelti į skyrių"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"
@@ -834,15 +834,15 @@ msgstr "Skyriaus tipas"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "Skyriuje yra poskyrių."
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "Skyriuje yra straipsnių."
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "Skyriaus turinio tipą galima pasirinkti, kol skyrius tuščias."
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
@@ -850,37 +850,37 @@ msgstr "Skyriai"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "Vartotojai čia gali rašyti straipsnius"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "Taikoma straipsnių skyriui. Vartotojų straipsnius skelbia moderatorius."
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s poskyris"
+msgstr[1] "%s poskyriai"
+msgstr[2] "%s poskyrio"
+msgstr[3] "%s poskyrių"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "Čia bus rodomi šio skyriaus poskyriai."
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "Straipsnių su šia žyma nėra"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
-msgstr "Rūšiuoti"
+msgstr "Rikiuoti"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "Populiariausi straipsniai"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "Čia bus rodomi skaitomi, vertinami ir aptariami straipsniai."
 

@@ -66,7 +66,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:19
 #: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
-msgstr "Siuntiniai"
+msgstr "Atsisiuntimai"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
@@ -74,12 +74,12 @@ msgstr "Aplankas sukurtas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
-msgstr ""
+msgstr "Skyrius išsaugotas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
 #: modules/johncms/downloads/templates/admin/sections.twig:17
 msgid "Add section"
-msgstr ""
+msgstr "Pridėti skyrių"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
@@ -92,25 +92,25 @@ msgstr "Skyriai"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:152
 msgid "Edit Folder"
-msgstr "Redaguoti Katalogą"
+msgstr "Redaguoti aplanką"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
-msgstr ""
+msgstr "Skyrius ištrintas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:92
 msgid "Delete Folder"
-msgstr "Ištrinti aplanka"
+msgstr "Ištrinti aplanką"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "KLAIDA: nepavyksta įrašyti į failą `system.local.php`"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
-msgstr "Nustatymai išsaugoti sėkmingai"
+msgstr "Nustatymai sėkmingai išsaugoti"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
@@ -120,136 +120,136 @@ msgstr "Nustatymai"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
 #: modules/johncms/downloads/templates/admin/file.twig:159
 msgid "Delete screenshot"
-msgstr ""
+msgstr "Ištrinti ekrano kopiją"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "Ekrano kopija ištrinta"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
 msgid "File attached"
-msgstr "Prisegtas failas"
+msgstr "Failas pridėtas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
 msgid "Rename the additional file"
-msgstr ""
+msgstr "Pervadinti papildomą failą"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
 msgid "The file is saved"
-msgstr ""
+msgstr "Failas išsaugotas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
 msgid "Delete the additional file"
-msgstr ""
+msgstr "Ištrinti papildomą failą"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
 msgid "The file was deleted"
-msgstr ""
+msgstr "Failas ištrintas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
 msgid "Choose the files and what to do with them."
-msgstr ""
+msgstr "Pasirinkite failus ir norimą veiksmą."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
 #: modules/johncms/downloads/templates/admin/files.twig:65
 #, php-format
 msgid "Select at most %d files."
-msgstr ""
+msgstr "Pasirinkite ne daugiau kaip %d failų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "Pasirinkite skyrių, į kurį norite perkelti failą."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
 msgid "The chosen files are gone: somebody has deleted them."
-msgstr ""
+msgstr "Pasirinktų failų nebėra, nes kažkas juos ištrynė."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
-msgstr ""
+msgstr "Priimti failus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
 msgid "Move the files"
-msgstr ""
+msgstr "Perkelti failus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
 msgid "Delete the files"
-msgstr ""
+msgstr "Ištrinti failus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
-msgstr ""
+msgstr "Grupiniai veiksmai"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
 msgid "%d file is accepted."
 msgid_plural "%d files are accepted."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Priimtas %d failas."
+msgstr[1] "Priimti %d failai."
+msgstr[2] "Priimta %d failo."
+msgstr[3] "Priimta %d failų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
 msgid "%d file is moved."
 msgid_plural "%d files are moved."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Perkeltas %d failas."
+msgstr[1] "Perkelti %d failai."
+msgstr[2] "Perkelta %d failo."
+msgstr[3] "Perkelta %d failų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
 msgid "%d file is deleted."
 msgid_plural "%d files are deleted."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Ištrintas %d failas."
+msgstr[1] "Ištrinti %d failai."
+msgstr[2] "Ištrinta %d failo."
+msgstr[3] "Ištrinta %d failų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
 #, php-format
 msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Nepakeistas %d failas."
+msgstr[1] "Nepakeisti %d failai."
+msgstr[2] "Nepakeista %d failo."
+msgstr[3] "Nepakeista %d failų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 msgid "The file is replaced."
-msgstr ""
+msgstr "Failas pakeistas."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Pridėta %d ekrano kopija."
+msgstr[1] "Pridėtos %d ekrano kopijos."
+msgstr[2] "Pridėta %d ekrano kopijos."
+msgstr[3] "Pridėta %d ekrano kopijų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "Delete file"
-msgstr ""
+msgstr "Ištrinti failą"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
-msgstr "Tokia yra dabartinė katalogas"
+msgstr "Tai dabartinis aplankas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "Failo diske nėra, todėl jo perkelti negalima."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "Failas perkeltas į „%s“."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
@@ -261,13 +261,13 @@ msgstr "Perkelti failą"
 #: modules/johncms/downloads/templates/admin/maintenance.twig:94
 #: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
-msgstr "Pašalinti trūkstamus failus"
+msgstr "Pašalinti trūkstamų failų įrašus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
 msgid "Maintenance"
-msgstr ""
+msgstr "Priežiūra"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
@@ -275,30 +275,30 @@ msgstr "Duomenų bazė sėkmingai atnaujinta"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
-msgstr ""
+msgstr "Skaitikliai atnaujinti"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "Failas „%s“ patvirtintas."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
-msgstr ""
+msgstr "Priimti visus failus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
-msgstr ""
+msgstr "Visi failai patvirtinti"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
 msgid "The file is added."
-msgstr ""
+msgstr "Failas pridėtas."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
-msgstr "Vaizdas nepridėtas"
+msgstr "Ekrano kopija nepridėta"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
@@ -307,12 +307,12 @@ msgstr "Vaizdas nepridėtas"
 #: modules/johncms/downloads/templates/admin/files/results.twig:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:62
 msgid "Add file"
-msgstr ""
+msgstr "Pridėti failą"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
-msgstr "Komentarai uždaryti"
+msgstr "Komentarai išjungti"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
@@ -322,18 +322,18 @@ msgstr "Peržiūrėti komentarus"
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr "Tik registruotiems Vartotojams"
+msgstr "Tik registruotiems vartotojams"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr "Mėgstami"
+msgstr "Mėgstamiausi"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
-msgstr "Katalogas neegzistuoja"
+msgstr "Aplankas neegzistuoja"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
@@ -346,30 +346,30 @@ msgstr "Prieiga uždrausta"
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/index.twig:27
 msgid "Upload File"
-msgstr "Įkelti Failą"
+msgstr "Įkelti failą"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Pasirinkite norimą įkelti failą."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Failas didesnis nei %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Šio tipo failų čia įkelti negalima."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
 #: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Nepavyko išsaugoti failo. Bandykite dar kartą."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
-msgstr "Įkelti Failą"
+msgstr "Įkelti failą"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:241
 msgid "Back"
@@ -399,36 +399,36 @@ msgstr "Paieška"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Paieškos užklausoje turi būti nuo 2 iki 64 ženklų."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Paieškos rezultatai pagal: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr "Dauguma Komentarų"
+msgstr "Daugiausia komentarų"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr "Labiausiai Atsisiųsti"
+msgstr "Daugiausia atsisiuntimų"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr "Populiarus Failai"
+msgstr "Populiarūs failai"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr "Top vartotoju"
+msgstr "Aktyviausi vartotojai"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
-msgstr "Tokio vartotojo nėra"
+msgstr "Vartotojas neegzistuoja"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
@@ -437,7 +437,7 @@ msgstr "Vartotojo failai"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Failas laukia moderavimo"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
 #: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
@@ -445,32 +445,32 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:31
 #: modules/johncms/downloads/templates/public/view.twig:117
 msgid "Download"
-msgstr "Atsiųsti"
+msgstr "Atsisiųsti"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
-msgstr "Balsavimas priimtas"
+msgstr "Balsas priimtas"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Failas pridėtas prie mėgstamiausių"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Failas pašalintas iš mėgstamiausių"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "šiandien pridėti failai"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
-msgstr "Siuntiniai laukia moderacijos"
+msgstr "Atsisiuntimai, laukiantys moderavimo"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr "Siuntiniai yra uždarytos"
+msgstr "Atsisiuntimų skyrius uždarytas"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
@@ -482,7 +482,7 @@ msgstr "pagal pavadinimą"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "Aukščiausias lygis"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
@@ -492,19 +492,19 @@ msgstr "Redaguoti"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
-msgstr ""
+msgstr "Pridėti poskyrį"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
-msgstr "Į viršų"
+msgstr "Aukštyn"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
-msgstr "Į apačią"
+msgstr "Žemyn"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "Nuskaityti skyrių"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
@@ -535,23 +535,23 @@ msgstr "Failai"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Atverti atsisiuntimus"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Tvarkyti aplankus ir failus"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Perkelti failą į kitą aplanką"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Nustatyti, kas gali įkelti failus į aplanką ir kokie formatai leidžiami"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Skaityti failų komentarus, net kai jie išjungti"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
 #: modules/johncms/downloads/templates/admin/file.twig:197
@@ -562,7 +562,7 @@ msgstr "Autorius"
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
-msgstr ""
+msgstr "Bet kuris"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
 #: modules/johncms/downloads/templates/admin/file-new.twig:105
@@ -571,19 +571,19 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:96
 #: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
-msgstr ""
+msgstr "Skyrius"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
-msgstr ""
+msgstr "Paskelbta"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
 #: modules/johncms/downloads/templates/admin/file.twig:199
 #: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Laukia moderavimo"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
@@ -604,12 +604,12 @@ msgstr "Kanalai"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr "Mėginių ėmimo dažnumas"
+msgstr "Diskretizavimo dažnis"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr "Kokybė"
+msgstr "Bitų sparta"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
@@ -638,7 +638,7 @@ msgstr "Metai"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "Kodekas"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
@@ -647,212 +647,212 @@ msgstr "Kadrų dažnis"
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr "Rezoliucija"
+msgstr "Skiriamoji geba"
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
 #, php-format
 msgid "The file is larger than the server accepts (%s)."
-msgstr ""
+msgstr "Failas viršija serverio leidžiamą dydį (%s)."
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
 msgid "The file did not arrive whole. Try again."
-msgstr ""
+msgstr "Gautas ne visas failas. Bandykite dar kartą."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
 msgid "Choose the section of the file."
-msgstr ""
+msgstr "Pasirinkite failo skyrių."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
-msgstr "Jus galite įrašyti tik šiuos plėtinius"
+msgstr "Galite įvesti tik šiuos plėtinius"
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
 msgid "Another file of this section already has this address."
-msgstr ""
+msgstr "Kitas šio skyriaus failas jau naudoja šį adresą."
 
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
 msgid "File not attached"
-msgstr "Failas neprisegtas"
+msgstr "Failas nepridėtas"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr "Prieš ištrinima, ištrinkite visus katalogus viduje"
+msgstr "Prieš pašalindami ištrinkite poaplankius"
 
 #: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
 msgid "The required fields are not filled"
-msgstr "Privalomi laukai neužpildyti"
+msgstr "Neužpildyti privalomi laukai"
 
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
 msgid "The file could not be replaced."
-msgstr ""
+msgstr "Nepavyko pakeisti failo."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"
-msgstr ""
+msgstr "Leidžiamos tik lotyniškos raidės, skaitmenys, brūkšneliai ir pabraukimo ženklai"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "Aplankas tokiu pavadinimu jau yra arba jo negalima sukurti"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
 msgid "This address belongs to a page of the downloads: choose another one."
-msgstr ""
+msgstr "Šis adresas priklauso atsisiuntimų puslapiui. Pasirinkite kitą."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
 msgid "Another section in the same place already has this address."
-msgstr ""
+msgstr "Kitas tos pačios vietos skyrius jau naudoja šį adresą."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "Išvardykite failų plėtinius, kuriuos vartotojai gali įkelti"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Muzika"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Demonstraciniai garso takeliai be honorarų"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Atmosferinis instrumentinis kūrinys vaizdo įrašams ir tinklalaidėms."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Energingas „chiptune“ kūrinys, tinkantis žaidimų projektams."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Rami foninė muzika transliacijoms ir vaizdo įrašams."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Vaizdo įrašai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Demonstraciniai vaizdo klipai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Ragasnapis džiunglėse"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Trumpas didžiojo ragasnapio įrašas atogrąžų miško fone."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Kalnas po audros debesimis"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Vienišas kalnas žalioje lygumoje po sunkiais audros debesimis."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Pūga kalnuose"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Snieguotus kalnų šlaitus gairina stiprus vėjas."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Paveikslėliai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Demonstracinės nuotraukos"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Kalnų ežeras"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Ramus ežeras, apsuptas kalnų."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Žiogas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Žiogas ant augalo iš labai arti."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Gaidys"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Ryškiaspalvis gaidys iš arti."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Gyslotasis baltukas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Gyslotasis baltukas ant gėlės."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Paukščiukas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Mažas paukščiukas žolėje."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Voverė"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Ruda voverė ant medžio šakos."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Dokumentai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Demonstraciniai dokumentai ir archyvai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Teksto dokumentas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Paprasto teksto failo pavyzdys."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Failų archyvas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "ZIP archyvo su failais poaplankiuose pavyzdys."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Iškart paskelbiamas %d moderatoriaus laukiantis failas."
+msgstr[1] "Iškart paskelbiami %d moderatoriaus laukiantys failai."
+msgstr[2] "Iškart paskelbiama %d moderatoriaus laukiančio failo."
+msgstr[3] "Iškart paskelbiama %d moderatoriaus laukiančių failų."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
@@ -869,27 +869,27 @@ msgstr "Atšaukti"
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
 #: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
-msgstr ""
+msgstr "Priimti visus"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
 msgid "The files will be published. Those already published are left as they are."
-msgstr ""
+msgstr "Failai bus paskelbti. Jau paskelbti failai liks nepakeisti."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr ""
+msgstr "Failai kartu su papildomais failais bus perkelti į skyrių „%s“."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
 msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Failai, jų papildomi failai, ekrano kopijos, komentarai ir žymelės bus ištrinti visam laikui."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr ""
+msgstr "Pasirinkta failų: %d"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
-msgstr ""
+msgstr "Užverti"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
 #: modules/johncms/downloads/templates/admin/file-move.twig:37
@@ -899,7 +899,7 @@ msgstr "Perkelti"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Skyrius neišsaugotas. Patikrinkite toliau pažymėtus laukus."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
@@ -907,21 +907,21 @@ msgstr "Rodomas pavadinimas"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "Palikus tuščią, skyrius rodomas aplanko pavadinimu."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:52
 #: modules/johncms/downloads/templates/admin/file-new.twig:56
 #: modules/johncms/downloads/templates/admin/file.twig:108
 msgid "Address"
-msgstr ""
+msgstr "Adresas"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:63
 msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Adreso dalis svetainėje, sudaryta iš lotyniškų raidžių, skaitmenų ir brūkšnelių. Kuriama iš pavadinimo, kol su juo susieta."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:64
 msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr ""
+msgstr "Adreso dalis svetainėje, sudaryta iš lotyniškų raidžių, skaitmenų ir brūkšnelių. Ją pakeitus pasikeičia poskyrių bei failų adresai ir senos nuorodos nebeveikia."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:67
 #: modules/johncms/downloads/templates/admin/file-new.twig:75
@@ -933,7 +933,7 @@ msgstr "Aprašymas"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
-msgstr ""
+msgstr "Vartotojų įkėlimai"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
@@ -945,19 +945,19 @@ msgstr "Leisti vartotojams įkelti failus"
 #: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr "Leistini plėtiniai"
+msgstr "Leidžiami plėtiniai"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Separated by commas, from these: %s"
-msgstr ""
+msgstr "Pasirinkite iš šių reikšmių, atskirdami kableliais: %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "Place in the tree"
-msgstr ""
+msgstr "Vieta medyje"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:105
 msgid "Parent section"
-msgstr ""
+msgstr "Pirminis skyrius"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
@@ -965,103 +965,103 @@ msgstr "Aplanko pavadinimas"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "The folder and the parent cannot be changed later."
-msgstr ""
+msgstr "Vėliau aplanko ir pirminio skyriaus pakeisti negalima."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:127
 msgid "About the section"
-msgstr ""
+msgstr "Apie skyrių"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:132
 msgid "Folder"
-msgstr ""
+msgstr "Aplankas"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "Poskyriai"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "Visame atsisiuntimų modulyje ištrinami visų diske trūkstamų failų ir aplankų įrašai kartu su komentarais ir žymelėmis. Ištrynimas negrįžtamas."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "Pašalinti"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "Papildomas failas bus visam laikui ištrintas iš disko."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Yra %d poskyris. Pirmiausia jį ištrinkite."
+msgstr[1] "Yra %d poskyriai. Pirmiausia juos ištrinkite."
+msgstr[2] "Yra %d poskyrio. Pirmiausia ištrinkite šį turinį."
+msgstr[3] "Yra %d poskyrių. Pirmiausia juos ištrinkite."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Kartu bus ištrintas %d failas su komentarais ir ekrano kopijomis. Ištrynimas negrįžtamas."
+msgstr[1] "Kartu bus ištrinti %d failai su komentarais ir ekrano kopijomis. Ištrynimas negrįžtamas."
+msgstr[2] "Kartu bus ištrinta %d failo su komentarais ir ekrano kopijomis. Ištrynimas negrįžtamas."
+msgstr[3] "Kartu bus ištrinta %d failų su komentarais ir ekrano kopijomis. Ištrynimas negrįžtamas."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Skyrius tuščias. Ištrynimas negrįžtamas."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Failas, jo papildomi failai, ekrano kopijos, komentarai ir žymelės bus ištrinti visam laikui."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Ekrano kopija bus ištrinta visam laikui."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "Failas „%s“ yra skyriuje „%s“."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 #: modules/johncms/downloads/templates/admin/files.twig:74
 #: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
-msgstr ""
+msgstr "Perkelti į"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
 #: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
-msgstr ""
+msgstr "Pasirinkti skyrių"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:23
 msgid "The file is not added: check the fields marked below."
-msgstr ""
+msgstr "Failas nepridėtas. Patikrinkite toliau pažymėtus laukus."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:36
 #: modules/johncms/downloads/templates/admin/file.twig:134
 #: modules/johncms/downloads/templates/admin/files/results.twig:95
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "Failas"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:40
 msgid "Drop the file here"
-msgstr ""
+msgstr "Nuvilkite failą čia"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:50
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Name for display"
-msgstr "Vardas rodymui"
+msgstr "Rodomas pavadinimas"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:53
 msgid "Left empty, it is the name of the file without its extension."
-msgstr ""
+msgstr "Palikus tuščią, naudojamas failo pavadinimas be plėtinio."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:66
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Adreso dalis prieš failo numerį, sudaryta iš lotyniškų raidžių, skaitmenų ir brūkšnelių. Kuriama iš pavadinimo, kol su juo susieta."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:69
 #: modules/johncms/downloads/templates/admin/file.twig:120
@@ -1069,93 +1069,93 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link text"
-msgstr ""
+msgstr "Nuorodos tekstas"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:72
 #: modules/johncms/downloads/templates/admin/file.twig:122
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr ""
+msgstr "Atsisiuntimo mygtuko tekstas, pvz., „WinAMP v1.10.233“. Palikus tuščią, rodoma „Atsisiųsti“."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:84
 #: modules/johncms/downloads/templates/admin/file.twig:150
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Ekrano kopijos"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:89
 #: modules/johncms/downloads/templates/admin/file.twig:169
 msgid "Add screenshots"
-msgstr ""
+msgstr "Pridėti ekrano kopijų"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:94
 #: modules/johncms/downloads/templates/admin/file.twig:174
 msgid "Drop the pictures here"
-msgstr ""
+msgstr "Nuvilkite paveikslėlius čia"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:95
 msgid "Optional. They are attached when the file is added."
-msgstr ""
+msgstr "Neprivaloma. Ekrano kopijos pridedamos kartu su failu."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:116
 msgid "The file is published at once: the upload rules of the section are for the members."
-msgstr ""
+msgstr "Failas paskelbiamas iškart. Skyriaus įkėlimo taisyklės taikomos įprastiems vartotojams."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:17
 #: modules/johncms/downloads/templates/admin/file.twig:42
 msgid "Up to %s per file."
-msgstr ""
+msgstr "Iki %s vienam failui."
 
 #: modules/johncms/downloads/templates/admin/file.twig:74
 msgid "Saved all the same:"
-msgstr ""
+msgstr "Išsaugota nepaisant įspėjimų:"
 
 #: modules/johncms/downloads/templates/admin/file.twig:79
 msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+msgstr "Failo diske nėra, todėl lankytojai negali jo atsisiųsti."
 
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
-msgstr ""
+msgstr "Failas laukia moderavimo ir lankytojams dar nerodomas."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr ""
+msgstr "Adreso dalis prieš failo numerį, sudaryta iš lotyniškų raidžių, skaitmenų ir brūkšnelių. Ją pakeitus senos nuorodos nebeveikia."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
 msgid "Replace the file"
-msgstr ""
+msgstr "Pakeisti failą"
 
 #: modules/johncms/downloads/templates/admin/file.twig:143
 msgid "Drop the new version here"
-msgstr ""
+msgstr "Nuvilkite naują versiją čia"
 
 #: modules/johncms/downloads/templates/admin/file.twig:144
 msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
-msgstr ""
+msgstr "Atsisiuntimų skaičius, įvertinimas, komentarai ir ekrano kopijos išsaugomi. Senas failas ištrinamas iš disko."
 
 #: modules/johncms/downloads/templates/admin/file.twig:175
 msgid "They are attached when the file is saved."
-msgstr ""
+msgstr "Ekrano kopijos pridedamos išsaugant failą."
 
 #: modules/johncms/downloads/templates/admin/file.twig:195
 msgid "Name on disk"
-msgstr ""
+msgstr "Pavadinimas diske"
 
 #: modules/johncms/downloads/templates/admin/file.twig:198
 #: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
-msgstr ""
+msgstr "Dydis"
 
 #: modules/johncms/downloads/templates/admin/file.twig:200
 #: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
-msgstr "Pridėjo"
+msgstr "Pridėta"
 
 #: modules/johncms/downloads/templates/admin/file.twig:201
 #: modules/johncms/downloads/templates/admin/files/results.twig:99
 msgctxt "column"
 msgid "Downloads"
-msgstr "Siuntiniai"
+msgstr "Atsisiuntimai"
 
 #: modules/johncms/downloads/templates/admin/file.twig:202
 #: modules/johncms/downloads/templates/public/view.twig:178
@@ -1184,59 +1184,59 @@ msgstr "Veiksmai"
 
 #: modules/johncms/downloads/templates/admin/file.twig:219
 msgid "Rename"
-msgstr ""
+msgstr "Pervadinti"
 
 #: modules/johncms/downloads/templates/admin/file.twig:230
 msgid "Select File"
-msgstr ""
+msgstr "Pasirinkti failą"
 
 #: modules/johncms/downloads/templates/admin/file.twig:237
 msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr ""
+msgstr "Nuorodos į šį failą tekstas pagrindinio failo puslapyje. Palikus tuščią, naudojamas failo pavadinimas."
 
 #: modules/johncms/downloads/templates/admin/file.twig:241
 msgid "Attach"
-msgstr ""
+msgstr "Pridėti"
 
 #: modules/johncms/downloads/templates/admin/files.twig:45
 msgid "Search files"
-msgstr ""
+msgstr "Ieškoti failų"
 
 #: modules/johncms/downloads/templates/admin/files.twig:46
 msgid "Title, name on disk or ID"
-msgstr ""
+msgstr "Antraštė, pavadinimas diske arba ID"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr ""
+msgstr "Pasirinkta: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
-msgstr ""
+msgstr "Nerodoma: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:87
 msgid "Clear selection"
-msgstr ""
+msgstr "Atšaukti pasirinkimą"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:21
 msgid "%s file is waiting for moderation."
 msgid_plural "%s files are waiting for moderation."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s failas laukia moderavimo."
+msgstr[1] "%s failai laukia moderavimo."
+msgstr[2] "%s failo laukia moderavimo."
+msgstr[3] "%s failų laukia moderavimo."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:28
 msgid "Show them"
-msgstr ""
+msgstr "Rodyti failus"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:56
 msgid "No files found"
-msgstr ""
+msgstr "Failų nerasta"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:57
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Pakeiskite paieškos užklausą arba išvalykite filtrus."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 msgid "Continue"
@@ -1244,11 +1244,11 @@ msgstr "Tęsti"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:92
 msgid "Select all files on this page"
-msgstr ""
+msgstr "Pasirinkti visus šio puslapio failus"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:93
 msgid "Select files"
-msgstr ""
+msgstr "Pasirinkti failus"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:100
 msgid "Date"
@@ -1256,15 +1256,15 @@ msgstr "Data"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:108
 msgid "Select file: %s"
-msgstr ""
+msgstr "Pasirinkti failą: %s"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:129
 msgid "%s download"
 msgid_plural "%s downloads"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s atsisiuntimas"
+msgstr[1] "%s atsisiuntimai"
+msgstr[2] "%s atsisiuntimo"
+msgstr[3] "%s atsisiuntimų"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:41
 msgid "Categories"
@@ -1276,28 +1276,28 @@ msgstr "Papildomi failai"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:54
 msgid "Scan the downloads directory"
-msgstr ""
+msgstr "Nuskaityti atsisiuntimų aplanką"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:57
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "Diske rasti nauji failai ir aplankai pridedami prie atsisiuntimų. Visos parinktys apima ir poaplankius."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:61
 msgid "This folder"
-msgstr ""
+msgstr "Šis aplankas"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:62
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "Šis aplankas su šalia failų esančiomis ekrano kopijomis ir aprašymais"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:64
 #: modules/johncms/downloads/templates/admin/maintenance.twig:67
 msgid "Entire Downloads"
-msgstr "Visi siuntiniai"
+msgstr "Visi atsisiuntimai"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:69
 msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
+msgstr "Norėdami nuskaityti vieną skyrių, atverkite jį iš jo meniu atsisiuntimų medyje."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:79
 #: modules/johncms/downloads/templates/admin/maintenance.twig:86
@@ -1306,15 +1306,15 @@ msgstr "Atnaujinti skaitiklius"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:82
 msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
+msgstr "Prie skyrių rodomas failų skaičius perskaičiuojamas."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:97
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
+msgstr "Iš viso atsisiuntimų modulio pašalinami iš disko ištrintų failų bei aplankų įrašai."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
 msgid "What the link to this file says on the page of the file."
-msgstr ""
+msgstr "Nuorodos į šį failą tekstas pagrindinio failo puslapyje."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
@@ -1322,68 +1322,68 @@ msgstr "Išsaugoti"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:28
 msgid "The downloads have no sections yet"
-msgstr ""
+msgstr "Atsisiuntimų skyrių dar nėra"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:29
 msgid "Add a section: the files of the downloads go into it."
-msgstr ""
+msgstr "Pridėkite skyrių, į kurį bus dedami atsisiųsti skirti failai."
 
 #: modules/johncms/downloads/templates/admin/sections.twig:50
 msgid "Members upload"
-msgstr ""
+msgstr "Vartotojai gali įkelti failus"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "%s file"
 msgid_plural "%s files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s failas"
+msgstr[1] "%s failai"
+msgstr[2] "%s failo"
+msgstr[3] "%s failų"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
-msgstr ""
+msgstr "Atsisiuntimų komentarai"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "Išjungus šį nustatymą failų komentarus mato tik vartotojai, kurių vaidmuo tai leidžia."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Komentarų dar nėra"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Čia bus rodomi failų komentarai."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "atnaujinta %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Kolekcijos"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr "Top Failų"
+msgstr "Populiariausi failai"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
-msgstr ""
+msgstr "Naujas"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Perkelti failą?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "Failas „%s“ perkeliamas į skyrių „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "Failas „%s“ perkeliamas į atvertą skyrių."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
@@ -1397,85 +1397,85 @@ msgstr "Prisijungę"
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d failas"
+msgstr[1] "%d failai"
+msgstr[2] "%d failo"
+msgstr[3] "%d failų"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Mėgstamiausių sąrašas tuščias"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Failo puslapyje pridėkite jį prie mėgstamiausių, kad rastumėte čia."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
-msgstr ""
+msgstr "Tvarkyti skydelyje"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Naršykite katalogą ir atsisiųskite reikiamus failus."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d poskyris"
+msgstr[1] "%d poskyriai"
+msgstr[2] "%d poskyrio"
+msgstr[3] "%d poskyrių"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d skyrius"
+msgstr[1] "%d skyriai"
+msgstr[2] "%d skyriaus"
+msgstr[3] "%d skyrių"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
-msgstr "Rūšiavimas"
+msgstr "Rikiavimas"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "ascending"
-msgstr "didėjimą"
+msgstr "didėjimo tvarka"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "descending"
-msgstr "mažėjimą"
+msgstr "mažėjimo tvarka"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Rikiuoti mažėjimo tvarka"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Rikiuoti didėjimo tvarka"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "Skyrius tuščias"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Čia bus rodomi skyriaus failai."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "Skyriuje"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Naujų failų nėra"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Čia rodomi per pastarąsias tris dienas pridėti failai."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
@@ -1483,19 +1483,19 @@ msgstr "Paieškos užklausa"
 
 #: modules/johncms/downloads/templates/public/search.twig:35
 msgid "Search in description"
-msgstr "Paiešką aprašyme"
+msgstr "Ieškoti aprašyme"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "Rasta"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "Nieko nerasta"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Bandykite kitą žodį arba ieškokite ir aprašymuose."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
@@ -1503,11 +1503,11 @@ msgstr "Nauja paieška"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "Ieškoti failų"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Ieškoma pagal failo pavadinimą, neskiriant didžiųjų ir mažųjų raidžių. Įveskite nuo 2 iki 64 ženklų."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
@@ -1516,7 +1516,7 @@ msgstr "Sąrašas tuščias"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Populiariausių failų sąrašas pildomas vartotojams atsisiunčiant failus."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
@@ -1524,23 +1524,23 @@ msgstr "Vartotojai"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Čia rodomi failus įkeliantys vartotojai."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "Failas „%s“ įkeltas"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "Jis bus rodomas atsisiuntimų skyriuje moderatoriui patvirtinus."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "Jis jau yra skyriuje „%s“."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:29
 msgid "Screenshot is attached"
-msgstr "Pridetas vaizdas"
+msgstr "Ekrano kopija pridėta"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
@@ -1548,27 +1548,27 @@ msgstr "Įkelti daugiau"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Atverti failą"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Pasirinkite failą iš naujo. Įvykus klaidai naršyklė pasirinkimo neišsaugo."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr "Pasirinkite failą"
+msgstr "Pasirinkti failą"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Iki %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Moderatorius patikrins failą prieš paskelbiant jį atsisiuntimų skyriuje."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Pavadinimai"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
@@ -1576,31 +1576,31 @@ msgstr "Failo pavadinimas"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Svetainėje rodoma antraštė. Palikus tuščią, naudojamas failo pavadinimas. Iki 200 ženklų."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr "Įrašyti kaip"
+msgstr "Išsaugoti kaip"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Failo pavadinimas diske be plėtinio. Palikus tuščią, naudojamas pradinis pavadinimas. Iki 100 ženklų."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Atsisiuntimo mygtuko tekstas, pvz., „WinAMP v1.10.233“. Palikus tuščią, rodoma „Atsisiųsti“. Iki 200 ženklų."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Ekrano kopija ir aprašymas"
 
 #: modules/johncms/downloads/templates/public/upload.twig:66
 msgid "Choose screenshot"
-msgstr "Pasirinkite ekrano"
+msgstr "Pasirinkti ekrano kopiją"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "Neprivaloma. Daugiau ekrano kopijų galima pridėti failo puslapyje."
 
 #: modules/johncms/downloads/templates/public/upload.twig:83
 msgid "Upload"
@@ -1608,68 +1608,68 @@ msgstr "Įkelti"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Failų dar nėra"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Čia bus rodomi šio vartotojo įkelti failai."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "paskelbta %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Laukia moderavimo"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "Tvarkyti"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr ""
+msgstr "Ekrano kopija:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Failo savybės"
 
 #: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Dar %d failas"
+msgstr[1] "Dar %d failai"
+msgstr[2] "Dar %d failo"
+msgstr[3] "Dar %d failų"
 
 #: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
-msgstr ""
+msgstr "Įkėlė"
 
 #: modules/johncms/downloads/templates/public/view.twig:182
 #: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
-msgstr ""
+msgstr "Patinka"
 
 #: modules/johncms/downloads/templates/public/view.twig:185
 #: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
-msgstr ""
+msgstr "Nepatinka"
 
 #: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% pritaria"
 
 #: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
-msgstr ""
+msgstr "Balsų dar nėra"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
-msgstr "Pašalinti iš mėgstamų"
+msgstr "Pašalinti iš mėgstamiausių"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
-msgstr "Įtraukti į mėgstamus"
+msgstr "Pridėti prie mėgstamiausių"
 

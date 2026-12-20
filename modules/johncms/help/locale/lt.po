@@ -34,7 +34,7 @@ msgstr "Prieiga uždrausta"
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
-msgstr "Informacija, klausimai ir atsakymai"
+msgstr "Informacija ir DUK"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
@@ -51,18 +51,18 @@ msgstr "Šypsenėlės"
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
-msgstr "Avatarai"
+msgstr "Profilio paveikslėliai"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
-msgstr "Klaidingi duomenys"
+msgstr "Netinkami duomenys"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
-msgstr "Katalogas neegzistuoja"
+msgstr "Aplankas neegzistuoja"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -82,11 +82,11 @@ msgstr "Forumo taisyklės"
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "Ką galima skelbti forume ir kas draudžiama"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "Paruošti paveikslėliai jūsų profiliui"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,10 +94,10 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s profilio paveikslėlis"
+msgstr[1] "%s profilio paveikslėliai"
+msgstr[2] "%s profilio paveikslėlio"
+msgstr[3] "%s profilio paveikslėlių"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
@@ -105,7 +105,7 @@ msgstr "Šypsenėlės"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "Šypsenėlės žinutėms ir asmeninis mėgstamiausių rinkinys"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -113,22 +113,22 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s šypsenėlė"
+msgstr[1] "%s šypsenėlės"
+msgstr[2] "%s šypsenėlės"
+msgstr[3] "%s šypsenėlių"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
-msgstr "Prieiga nesuteikta"
+msgstr "Prieiga uždrausta"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "Neprisijungėte"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
@@ -138,17 +138,17 @@ msgstr "Mano šypsenėlės"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr "Tokio failo nėra"
+msgstr "Failas neegzistuoja"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr "Nustatyti į anketą"
+msgstr "Nustatyti profilyje"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr "Avataras sėkmingai nustatytas"
+msgstr "Profilio paveikslėlis sėkmingai nustatytas"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
@@ -160,7 +160,7 @@ msgstr "Įvyko klaida"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Ar jūs tikrai norite nustatyti šį avatarą į jūsų anketą?"
+msgstr "Ar tikrai norite naudoti šį profilio paveikslėlį?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
@@ -174,19 +174,19 @@ msgstr "Sąrašas tuščias"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "Pasirinkite profilio paveikslėlį"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s rinkinys"
+msgstr[1] "%s rinkiniai"
+msgstr[2] "%s rinkinio"
+msgstr[3] "%s rinkinių"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr "Viso:"
+msgstr "Iš viso:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
@@ -202,110 +202,110 @@ msgstr "Reklaminiai pranešimai"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "Pranešimai, kurių sudėtyje yra rasinių, nacionalinų ir religinų propagandų"
+msgstr "Pranešimai, tiesiogiai kurstantys rasinę, tautinę ar religinę nesantaiką"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "Įžeidžiančių, nepadorių, vulgarinių, šmeižikiškų, bjaurių, grasinančių, seksualiai orientuotų pranešimų arba bet kurių kitų medžiagų, kurie galį pažeisti galiojančius įstatymus"
+msgstr "Įžeidžiantys, nepadorūs, vulgarūs, šmeižikiški, neapykantą kurstantys, grasinantys ar seksualinio pobūdžio pranešimai ir kita medžiaga, galinti pažeisti galiojančius įstatymus"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr "Pranešimai, kurios įžeidžia ka nors"
+msgstr "Pranešimai, akivaizdžiai įžeidžiantys kitus asmenis, ypač forumo vartotojus"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "Sąmoningai defarmuoti slapyvardžių kitų vartotojų kad kaip nors įžeisti juos"
+msgstr "Tyčinis kitų vartotojų slapyvardžių iškraipymas siekiant įžeisti"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "Pakartotinai publikuoti pranešimus, kurios jau trinė administracija"
+msgstr "Pakartotinis moderatoriaus ištrintų pranešimų skelbimas"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr "Publikuoti pranešimus, nesusijusęs su tema"
+msgstr "Su tema nesusijusių pranešimų skelbimas"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr "Testi tėmas, kurios buvo uždarytos administracija"
+msgstr "Moderatoriaus uždarytų temų tęsimas"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr "Visiškai draudžiama"
+msgstr "GRIEŽTAI DRAUDŽIAMA"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "Rašyti viėšai dėl blogio neadekvato elgesio kitu vartotojų ir administracijos darba. Naudokite pašto dežute svetainėje"
+msgstr "Viešose temose reikšti nepasitenkinimą kitų vartotojų veiksmais ir aptarinėti moderatorių darbą. Tam naudokite asmenines žinutes"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr "Slapyvaržių registravimas, kurie turi įžeidžiantį tona kitiems vartotojams"
+msgstr "Registruoti kitus vartotojus įžeidžiančius slapyvardžius"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr "Nereiketų"
+msgstr "NEPRIIMTINA"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Cituoti visą pranešimo buvusio vartotojo ir cituoti žinutes, jau turinčias kitų žinučių citavimą"
+msgstr "Cituoti visą ankstesnį pranešimą arba pranešimą, kuriame jau yra kitų citatų"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr "Rašyti žinutes, kurie turi išorine nuoroda"
+msgstr "Skelbti pranešimus, kuriuose yra tik išorinė nuoroda"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr "Rašyti žinutės parašytus translitų"
+msgstr "Skelbti transliteruotus pranešimus"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Rašyti žinutes beprasmius pranešimus turinčias tik šypsenėles arba pav.: \"ok\", \"kas?\", \"Kas čia\" ir t. t."
+msgstr "Skelbti beprasmius pranešimus, kuriuose yra tik šypsenėlės arba tokios frazės kaip „Gerai“, „Kas?“, „Ar yra kas nors?“ ir pan."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "Pranešimai paskelbti nepaisant minėtų įspėjimų bus pakeisti arba ištrinti."
+msgstr "Nepaisant šių įspėjimų paskelbti pranešimai bus pakeisti arba ištrinti."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "Ši taisyklė taikoma visiems vartotojams ir moderatoriams, pakartotinį veiksmai gali privesti prie bano, arba visiškam blokavimui jūsų profiliui."
+msgstr "Taisyklė taikoma visiems vartotojams ir moderatoriams. Pakartotiniai pažeidimai gali lemti blokavimą arba paskyros praradimą."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "Svetainės taisyklės ir paveikslėliai jūsų profiliui bei žinutėms"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "Šypsenėlės, kurias laikote po ranka redaktoriuje"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "Jūsų rinkinys tuščias"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "Pasirinkite šypsenėles iš katalogo, kad jos būtų rodomos čia"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr "Pridėti Šypsenėles"
+msgstr "Pridėti šypsenėlių"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "Pažymėkite šypsenėles, kurias norite pašalinti iš rinkinio"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "Pašalinti iš mano šypsenėlių"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "Pažymėkite šypsenėles, kurias norite pridėti prie rinkinio"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "Jūsų rinkinyje"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "Pridėti prie mano šypsenėlių"
 

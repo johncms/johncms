@@ -40,19 +40,19 @@ msgstr "Istorija"
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr "Kas Prisijungę?"
+msgstr "Kas prisijungę?"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
 #: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
-msgstr "IP Aktyvumas"
+msgstr "IP adreso aktyvumas"
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "IP adreso informacija"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
@@ -61,7 +61,7 @@ msgstr "Vartotojai"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
-msgstr "Prieiga nesuteikta"
+msgstr "Prieiga uždrausta"
 
 #: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
@@ -69,31 +69,31 @@ msgstr "Svečias"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "Visas sąrašas"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "Nėra prisijungusių vartotojų"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "Čia bus rodomi šiuo metu svetainėje naršantys vartotojai."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "Kopijuoti IP adresą"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "„Whois“ paieška nepasiekiama. Bandykite vėliau."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "Šio IP adreso „User-Agent“ antraštės per pastarąsias 5 minutes"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "Per pastarąsias 5 minutes neužregistruota nė viena „User-Agent“ antraštė."
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
@@ -101,31 +101,31 @@ msgstr "Paskutinis apsilankymas"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "Puslapių keitimas"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "Paskutinis aktyvumas prieš %s sek."
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "Puslapių užklausos ir skirtingos „User-Agent“ antraštės per pastarąsias 5 minutes."
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s užklausa / 5 min."
+msgstr[1] "%s užklausos / 5 min."
+msgstr[2] "%s užklausos / 5 min."
+msgstr[3] "%s užklausų / 5 min."
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "Skirtingos užklausų „User-Agent“ antraštės per 5 min.: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s UA / 5 min."
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
@@ -134,25 +134,25 @@ msgstr "Sąrašas tuščias"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr "Viso"
+msgstr "Iš viso"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "Nepavyko įkelti IP adreso informacijos."
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "Atverti IP adreso informacijos puslapį"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "Vartotojai, apsilankę per pastarąsias dvi dienas ir šiuo metu neprisijungę."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "Svečių sesijos, aktyvios per pastarąsias 5 minutes."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "Registruoti vartotojai, aktyvūs per pastarąsias 5 minutes."
 

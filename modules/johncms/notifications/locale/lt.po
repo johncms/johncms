@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
-msgstr "Pranešimai išvalytas!"
+msgstr "Pranešimai išvalyti!"
 
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
@@ -31,7 +31,7 @@ msgstr "Pranešimai"
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
-msgstr ""
+msgstr "Pranešimų nustatymai"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
@@ -40,49 +40,49 @@ msgstr "Nustatymai išsaugoti!"
 #: modules/johncms/notifications/templates/admin/actions.twig:10
 #: modules/johncms/notifications/templates/public/actions.twig:12
 msgid "Clear notifications"
-msgstr "Aišku pranešimų"
+msgstr "Išvalyti pranešimus"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr ""
+msgstr "Išvalyti visus asmeninius pranešimus? Jų atkurti nepavyks."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
 msgid "Could not clear notifications. Please try again."
-msgstr ""
+msgstr "Nepavyko išvalyti pranešimų. Bandykite dar kartą."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:24
 #: modules/johncms/notifications/templates/public/actions.twig:8
 msgid "Clear all"
-msgstr "Išvalyti viską"
+msgstr "Išvalyti visus"
 
 #: modules/johncms/notifications/templates/admin/content.twig:17
 #: modules/johncms/notifications/templates/admin/content.twig:18
 #: modules/johncms/notifications/templates/public/content.twig:18
 msgid "Needs attention"
-msgstr ""
+msgstr "Reikia dėmesio"
 
 #: modules/johncms/notifications/templates/admin/content.twig:35
 #: modules/johncms/notifications/templates/admin/content.twig:37
 #: modules/johncms/notifications/templates/public/content.twig:37
 msgid "Personal notifications"
-msgstr ""
+msgstr "Asmeniniai pranešimai"
 
 #: modules/johncms/notifications/templates/admin/content.twig:43
 #: modules/johncms/notifications/templates/public/content.twig:43
 msgid "No personal notifications."
-msgstr ""
+msgstr "Asmeninių pranešimų nėra."
 
 #: modules/johncms/notifications/templates/admin/content.twig:44
 #: modules/johncms/notifications/templates/public/content.twig:44
 msgid "New events will appear here."
-msgstr ""
+msgstr "Čia bus rodomi nauji įvykiai."
 
 #: modules/johncms/notifications/templates/admin/content.twig:56
 #: modules/johncms/notifications/templates/public/content.twig:57
 msgid "New"
-msgstr ""
+msgstr "Neskaityta"
 
 #: modules/johncms/notifications/templates/admin/index.twig:15
 #: modules/johncms/notifications/templates/public/index.twig:18
@@ -92,12 +92,12 @@ msgstr "Nustatymai"
 #: modules/johncms/notifications/templates/admin/settings.twig:22
 #: modules/johncms/notifications/templates/public/settings.twig:24
 msgid "Display the number of unread messages in the forum"
-msgstr "Rodyti neskaitytų žinučių skaičių forume"
+msgstr "Rodyti neskaitytų forumo pranešimų skaičių"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr ""
+msgstr "Pranešti, kai vartotojai sureaguoja į mano pranešimus"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"

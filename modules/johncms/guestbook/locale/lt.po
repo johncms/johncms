@@ -15,47 +15,47 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr "Ištrinti visi pranešimai, vyresni 1 savaitės"
+msgstr "Visos senesnės nei savaitės žinutės ištrintos"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr "Ištrinti visi pranešimai, vyresnieji už 1 dieną"
+msgstr "Visos senesnės nei dienos žinutės ištrintos"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr "Viskas išvalytą sėkmingai"
+msgstr "Svečių knyga išvalyta"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr "Pašalinti pranešimą"
+msgstr "Ištrinti žinutę"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr "Klaidingi duomenys"
+msgstr "Netinkami duomenys"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Žinutė ištrinta"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr "Redaguoti pranešimą"
+msgstr "Redaguoti žinutę"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Žinutė išsaugota"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr "Admin-Klubas"
+msgstr "Administratorių klubas"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -63,57 +63,57 @@ msgstr "Admin-Klubas"
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr "Svečių Knyga"
+msgstr "Svečių knyga"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
-msgstr "Svečių knygą uždarytą"
+msgstr "Svečių knyga uždaryta"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Jūsų žinutė sėkmingai pridėta"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Projekto komandos pokalbis. Čia aptarkite su darbu susijusius klausimus."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Viešas projekto pokalbis. Bendraukite pagarbiai ir nesiųskite perteklinių žinučių."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "šiandienos įrašai svečių knygoje"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr "Admin pokalbiai"
+msgstr "Administratorių pokalbis"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Skaityti svečių knygą"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Palikti įrašą svečių knygoje"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Redaguoti ir ištrinti kitų vartotojų įrašus"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Išvalyti svečių knygą"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Įeiti į administratorių klubą"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Sveiki atvykę į administratorių klubą!\nČia gali patekti tik moderatoriai ir administratoriai.\nKiti vartotojai prieigos neturi."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,15 +124,15 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Svečių knygoje tekstą galima formatuoti vaizdiniu redaktoriumi:<br>\n<span style=\"font-weight: bold\">pusjuodis</span><br>\n<span style=\"font-style:italic\">kursyvas</span><br>\n<span style=\"text-decoration:underline\">pabrauktas</span><br>\n<span style=\"color:red\">raudonas</span><br>\n<span style=\"color:green\">žalias</span><br>\n<span style=\"color:blue\">mėlynas</span><br>\nGalima įterpti nuorodas, pvz., <a href=\"https://johncms.com\">https://johncms.com</a>, paveikslėlius, lenteles, vaizdo įrašus ir kitą turinį"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Sveiki atvykę į svečių knygą!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Administratoriaus atsakymo pavyzdys"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
@@ -140,11 +140,11 @@ msgstr "Svečias"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr "Redaguoti:"
+msgstr "Redaguota:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr "Redaguoti:"
+msgstr "Redaguota"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
@@ -156,7 +156,7 @@ msgstr "Redaguoti"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Ištrinti šią žinutę?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -165,15 +165,15 @@ msgstr "Ištrinti"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "Svečių knyga tusčia.<br><strong>Buk pirmas</strong>"
+msgstr "Svečių knyga tuščia.<br><strong>Palikite pirmą įrašą! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d žinutė"
+msgstr[1] "%d žinutės"
+msgstr[2] "%d žinutės"
+msgstr[3] "%d žinučių"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -181,7 +181,7 @@ msgstr[3] ""
 #: modules/johncms/guestbook/templates/public/index.twig:64
 #: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
-msgstr "Pranešimas"
+msgstr "Žinutė"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
@@ -193,7 +193,7 @@ msgstr "Išsaugoti"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Neatsakyti į šį įrašą"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -206,11 +206,11 @@ msgstr "Rašyti"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr "Tik registruotiems Vartotojams"
+msgstr "Tik registruotiems vartotojams"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr "Aišku svečių"
+msgstr "Išvalyti svečių knygą"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
@@ -219,13 +219,13 @@ msgstr "Išvalyti"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr "Vyresni nei 1 savaite"
+msgstr "Senesnės nei savaitės"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr "Vyresni nei ą dieną"
+msgstr "Senesnės nei dienos"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr "Išvalyti viską"
+msgstr "Išvalyti visas"
 

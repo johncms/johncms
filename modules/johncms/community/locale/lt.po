@@ -25,12 +25,12 @@ msgstr "Bendruomenė"
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:35
 #: modules/johncms/community/templates/public/index.twig:15
 msgid "Administration"
-msgstr "Administravimas"
+msgstr "Administracija"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:35
 #: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
-msgstr "Gimtadienis"
+msgstr "Gimtadieniai"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:26
 #: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
@@ -44,7 +44,7 @@ msgstr "Vartotojai"
 #: modules/johncms/community/templates/public/components/back-links.twig:3
 #: modules/johncms/community/templates/public/index.twig:7
 msgid "User Search"
-msgstr "Vartotojo Paieška"
+msgstr "Vartotojų paieška"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:35
 msgid "List of users"
@@ -52,7 +52,7 @@ msgstr "Vartotojų sąrašas"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "Atverti bendruomenės sąrašus"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
@@ -62,7 +62,7 @@ msgstr "Slapyvardis"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
-msgstr "Neleistinas ilgis"
+msgstr "Netinkamas ilgis"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
@@ -70,7 +70,7 @@ msgstr "Forumas"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
 msgid "Guestbook"
-msgstr "Svečių Knyga"
+msgstr "Svečių knyga"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:32
 msgid "Comments"
@@ -78,23 +78,23 @@ msgstr "Komentarai"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
-msgstr "Aktyviausieji Svečių knygoje"
+msgstr "Aktyviausi svečių knygoje"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Dažniausi komentatoriai"
+msgstr "Daugiausia komentarų"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "Geriausia Karma"
+msgstr "Geriausia karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
-msgstr "Aktyviausi Forume"
+msgstr "Aktyviausi forume"
 
 #: modules/johncms/community/templates/public/components/back-links.twig:2
 #: modules/johncms/community/templates/public/search.twig:28
@@ -104,15 +104,15 @@ msgstr "Atgal"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:8
 msgid "Search"
-msgstr "Paieška"
+msgstr "Ieškoti"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Paieška atliekama pagal vartotojo slapyvardį, nejautrus didžiosioms arba mažosioms raidėms."
+msgstr "Ieškoma pagal slapyvardį, neskiriant didžiųjų ir mažųjų raidžių."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
-msgstr "Viso"
+msgstr "Iš viso"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
@@ -123,32 +123,32 @@ msgstr "Sąrašas tuščias"
 msgid "post"
 msgid_plural "posts"
 msgstr[0] "pranešimas"
-msgstr[1] "pareigybės"
-msgstr[2] "pareigybės"
-msgstr[3] "pareigybės"
+msgstr[1] "pranešimai"
+msgstr[2] "pranešimo"
+msgstr[3] "pranešimų"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] "Komentaras"
-msgstr[1] "Komentarai"
-msgstr[2] "Komentarai"
-msgstr[3] "Komentarai"
+msgstr[0] "komentaras"
+msgstr[1] "komentarai"
+msgstr[2] "komentaro"
+msgstr[3] "komentarų"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
 msgstr[0] "taškas"
 msgstr[1] "taškai"
-msgstr[2] "taškai"
-msgstr[3] "taškai"
+msgstr[2] "taško"
+msgstr[3] "taškų"
 
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr "Top Aktyvumas"
+msgstr "Aktyviausi vartotojai"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "Vartotojų nerasta"
 
