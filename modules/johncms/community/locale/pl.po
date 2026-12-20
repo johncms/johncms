@@ -52,13 +52,13 @@ msgstr "Lista użytkowników"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "Otwórz listy społeczności"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
 #: modules/johncms/community/templates/public/components/search-form.twig:6
 msgid "Nickname"
-msgstr "Nazwa użytkownika"
+msgstr "Pseudonim"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
@@ -66,7 +66,7 @@ msgstr "Nieprawidłowa długość"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
 msgid "Guestbook"
@@ -78,7 +78,7 @@ msgstr "Komentarze"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
@@ -86,11 +86,11 @@ msgstr "Najbardziej aktywni w księdze gości"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Większość komentatorów"
+msgstr "Najwięcej komentarzy"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "Najlepsza karma"
+msgstr "Najwyższa karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
@@ -108,11 +108,11 @@ msgstr "Szukaj"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Wyszukiwanie jest wykonywane przez nick i jest rozróżniana wielkość liter."
+msgstr "Wyszukiwanie po pseudonimie nie rozróżnia wielkości liter."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
-msgstr "Wszystkich"
+msgstr "Łącznie"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
@@ -122,18 +122,18 @@ msgstr "Lista jest pusta"
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "post"
+msgstr[1] "posty"
+msgstr[2] "postów"
+msgstr[3] "postów"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
 msgstr[0] "komentarz"
 msgstr[1] "komentarze"
-msgstr[2] "komentarze"
-msgstr[3] "komentarze"
+msgstr[2] "komentarzy"
+msgstr[3] "komentarzy"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
@@ -150,5 +150,5 @@ msgstr "Najbardziej aktywni"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "Nie znaleziono użytkowników"
 

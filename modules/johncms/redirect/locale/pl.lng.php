@@ -5,13 +5,13 @@
   array (
     '' => 
     array (
-      'Redirect to an external link' => 'Przekieruj na link zewnętrzny',
+      'Redirect to an external link' => 'Przekierowanie do strony zewnętrznej',
       'External Link' => 'Link zewnętrzny',
-      'ATTENTION!' => 'UWAGA!',
-      'You are going to leave our site and go to an external link' => 'Zamierzasz opuścić naszą stronę i przejść na link zewnętrzny',
-      'Administration of our site is not responsible for the content of external sites' => 'Administracja naszego serwisu nie ponosi odpowiedzialności za treści zewnętrznych stron internetowych',
-      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Zaleca się, aby nie podawać swoich danych, odnoszące się do %s (login, hasło), na innych stronach internetowych',
-      'Go to Link' => 'Przejdź do linku',
+      'ATTENTION!' => 'Uwaga!',
+      'You are going to leave our site and go to an external link' => 'Za chwilę opuścisz naszą stronę i otworzysz link zewnętrzny.',
+      'Administration of our site is not responsible for the content of external sites' => 'Administracja naszego serwisu nie ponosi odpowiedzialności za treści zewnętrznych stron internetowych.',
+      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Nie podawaj na innych stronach danych konta w serwisie %s, takich jak nazwa użytkownika czy hasło.',
+      'Go to Link' => 'Otwórz link',
       'Back' => 'Powrót',
     ),
   ),

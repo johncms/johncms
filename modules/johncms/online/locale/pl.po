@@ -30,7 +30,7 @@ msgstr "Goście"
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 #: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
@@ -52,7 +52,7 @@ msgstr "Aktywność IP"
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "Szczegóły adresu IP"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
@@ -69,31 +69,31 @@ msgstr "Gość"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "Pełna lista"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "Nikt nie jest online"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "Pojawią się tutaj użytkownicy, którzy właśnie przeglądają serwis."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "Skopiuj adres IP"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "Nie można pobrać danych Whois. Spróbuj ponownie później."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "Identyfikatory User-Agent dla tego adresu IP z ostatnich 5 minut"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "Brak zarejestrowanych identyfikatorów User-Agent z ostatnich 5 minut."
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
@@ -101,31 +101,31 @@ msgstr "Ostatnia wizyta"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "Zmiany stron"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "Ostatnia aktywność %s s temu"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "Żądania stron i różne identyfikatory User-Agent z ostatnich 5 minut."
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s żądanie / 5 min"
+msgstr[1] "%s żądania / 5 min"
+msgstr[2] "%s żądań / 5 min"
+msgstr[3] "%s żądań / 5 min"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "Różne identyfikatory UA w żądaniach z 5 min: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s UA / 5 min"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
@@ -134,25 +134,25 @@ msgstr "Lista jest pusta"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr "Wszystkich"
+msgstr "Łącznie"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "Nie udało się wczytać szczegółów adresu IP."
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "Otwórz stronę szczegółów adresu IP"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "Użytkownicy, którzy odwiedzili serwis w ciągu ostatnich dwóch dni i nie są już online."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "Sesje gości aktywne w ciągu ostatnich 5 minut."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "Zarejestrowani użytkownicy aktywni w ciągu ostatnich 5 minut."
 

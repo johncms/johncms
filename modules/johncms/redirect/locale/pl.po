@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr "Przekieruj na link zewnętrzny"
+msgstr "Przekierowanie do strony zewnętrznej"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
@@ -23,23 +23,23 @@ msgstr "Link zewnętrzny"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
-msgstr "UWAGA!"
+msgstr "Uwaga!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "Zamierzasz opuścić naszą stronę i przejść na link zewnętrzny"
+msgstr "Za chwilę opuścisz naszą stronę i otworzysz link zewnętrzny."
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Administracja naszego serwisu nie ponosi odpowiedzialności za treści zewnętrznych stron internetowych"
+msgstr "Administracja naszego serwisu nie ponosi odpowiedzialności za treści zewnętrznych stron internetowych."
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Zaleca się, aby nie podawać swoich danych, odnoszące się do %s (login, hasło), na innych stronach internetowych"
+msgstr "Nie podawaj na innych stronach danych konta w serwisie %s, takich jak nazwa użytkownika czy hasło."
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "Przejdź do linku"
+msgstr "Otwórz link"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"

@@ -16,7 +16,7 @@ msgstr ""
 #: public/install/index.php:95
 #: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
-msgstr "Przygotowywanie do instalacji"
+msgstr "Przygotowanie do instalacji"
 
 #: public/install/index.php:100
 #: public/install/steps/step_2.php:21
@@ -31,11 +31,11 @@ msgstr "Baza danych"
 #: public/install/index.php:110
 #: public/install/steps/step_4.php:40
 msgid "Setting"
-msgstr "Ustawienie"
+msgstr "Konfiguracja"
 
 #: public/install/index.php:115
 msgid "Completion"
-msgstr "Ukończenie"
+msgstr "Zakończenie"
 
 #: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
@@ -43,16 +43,16 @@ msgstr "Witaj w kreatorze instalacji JohnCMS"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr "Prawidłowa praca JohnCMS nie jest gwarantowana na Twoim serwerze mysql.<br>Możesz zignorować to ostrzeżenie na własne ryzyko."
+msgstr "JohnCMS może nie działać poprawnie z Twoją wersją serwera MySQL.<br>Możesz zignorować to ostrzeżenie na własne ryzyko."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr "Nazwa serwera: <b>%s</b>. <br>Twoja wersja serwera mysql to <b>%s</b>. Ale <b>%s</b> jest wymagana."
+msgstr "Nazwa serwera: <b>%s</b>. <br>Wersja Twojego serwera MySQL to <b>%s</b>. Wymagana wersja: <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr "System wymaga poprawnie skonfigurowanego <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
+msgstr "System wymaga poprawnie skonfigurowanego sterownika <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
@@ -60,7 +60,7 @@ msgstr "Skontaktuj się z pomocą techniczną dostawcy hostingu, aby rozwiązać
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr "BŁĄD: Nie można zapisać bazy danych local.php"
+msgstr "BŁĄD: nie można zapisać pliku database.local.php"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
@@ -68,7 +68,7 @@ msgstr "Nieprawidłowa nazwa hosta bazy danych"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr "Nieprawidłowy użytkownik bazy danych lub hasło"
+msgstr "Nieprawidłowy użytkownik lub hasło do bazy danych"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
@@ -76,11 +76,11 @@ msgstr "Baza danych nie istnieje"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Nazwa użytkownika musi zawierać co najmniej jedną literę lub cyfrę"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr "BŁĄD: Nie można zapisać system.local.php"
+msgstr "BŁĄD: nie można zapisać pliku system.local.php"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
@@ -88,11 +88,11 @@ msgstr "Zakończ instalację"
 
 #: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
-msgstr "Podczas procesu instalacji zostanie przeprowadzona podstawowa kontrola hostingu pod kątem zgodności z wymogami CMS."
+msgstr "W trakcie instalacji sprawdzimy, czy hosting spełnia podstawowe wymagania CMS."
 
 #: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr "Jeśli błędy wystąpiły podczas etapu instalacji i nie wiesz jak je rozwiązać, możesz poprosić o pomoc na <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">naszym forum.</a>"
+msgstr "Jeśli podczas instalacji pojawią się błędy i nie wiesz, jak je rozwiązać, poproś o pomoc na <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">naszym forum</a>."
 
 #: public/install/templates/step-1.twig:17
 msgid "Choose language"
@@ -108,7 +108,7 @@ msgstr "Kontynuuj"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr "Sprawdzanie rozszerzenia"
+msgstr "Sprawdzanie rozszerzeń"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
@@ -116,11 +116,11 @@ msgstr "Sprawdzanie uprawnień (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr "Wszystko OK!"
+msgstr "Wszystkie kontrole zakończyły się pomyślnie"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr "Dla określonych katalogów musisz ustawić uprawnienia, aby zezwolić na zapisywanie (777)."
+msgstr "Nadaj wskazanym katalogom uprawnienia do zapisu (777)."
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
@@ -132,7 +132,7 @@ msgstr "Host bazy danych"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
@@ -144,7 +144,7 @@ msgstr "Użytkownik bazy danych"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr "Hasło bazy danych"
+msgstr "Hasło do bazy danych"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
@@ -156,11 +156,11 @@ msgstr "Ustawienia witryny"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
-msgstr "Adres strony"
+msgstr "Adres witryny"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
-msgstr "Adres e-mail"
+msgstr "E-mail"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
@@ -168,7 +168,7 @@ msgstr "Dane administratora"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr "Logowanie administratora"
+msgstr "Nazwa użytkownika administratora"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
@@ -176,33 +176,33 @@ msgstr "Hasło administratora"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
-msgstr ""
+msgstr "Dodatkowe opcje"
 
 #: public/install/templates/step-4.twig:54
 msgid "Install demo data"
-msgstr ""
+msgstr "Zainstaluj dane demonstracyjne"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr ""
+msgstr "Gratulacje!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr ""
+msgstr "Instalacja JohnCMS %s zakończyła się pomyślnie."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Instalator nie jest już potrzebny. Zalecamy usunięcie folderu <b>public/install/</b>. Panel administracyjny będzie o tym przypominał, dopóki folder istnieje."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr ""
+msgstr "Jeśli potrzebujesz pomocy, odwiedź <a href=\"https://johncms.com/forum/\" class=\"text-underline\">nasze forum</a>."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "W razie potrzeby zapoznaj się też z %sdokumentacją%s."
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr ""
+msgstr "Przejdź do witryny"
 
