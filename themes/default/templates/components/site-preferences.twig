@@ -1,4 +1,4 @@
-{# Native disclosures keep the language links available without JavaScript. #}
+{# Native disclosures keep the languages available without JavaScript. #}
 {% set languages = config('johncms.lng_list')|default({}) %}
 {% if languages|length > 1 %}
     <details class="site-popover" data-site-popover>
@@ -11,23 +11,26 @@
             <span class="site-control__label">{{ languages[app.locale].name|default(app.locale) }}</span>
             {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 12} only %}
         </summary>
-        <ul class="site-popover__panel site-language-menu">
-            {% for code, language in languages %}
-                {# A page with translations leads to one, or to its page for everybody else; any other page switches its own language. #}
-                {% set language_href = language_url(code) %}
-                <li>
-                    <a class="site-popover__item" href="{{ language_href ?: '?setlng=' ~ code|url_encode }}" lang="{{ code }}"{% if not language_href %} data-site-language="{{ code }}"{% endif %}{% if code == app.locale %} aria-current="true"{% endif %}>
-                        {% if asset_exists('images/flags/' ~ code|lower ~ '.svg') %}
-                            <img class="site-flag" src="{{ asset('images/flags/' ~ code|lower ~ '.svg') }}" alt="" width="18" height="13">
+        {# Only a translation has an address, so only it is a link. Any other language is a button: a search engine
+           would crawl a link with ?setlng on every page, only to be redirected back to the page. #}
+        <form class="site-popover__panel" method="get"{% if language_switch_url() %} action="{{ language_switch_url() }}"{% endif %} data-site-language-form>
+            <ul class="site-language-menu list-unstyled mb-0">
+                {% for code, language in languages %}
+                    {% set language_href = language_url(code) %}
+                    <li>
+                        {% if language_href %}
+                            <a class="site-popover__item" href="{{ language_href }}" lang="{{ code }}"{% if code == app.locale %} aria-current="true"{% endif %}>
+                                {{ _self.language_label(code, language.name|default(code), code == app.locale) }}
+                            </a>
                         {% else %}
-                            {% include '@theme/components/icon.twig' with {name: 'languages'} only %}
+                            <button type="submit" class="site-popover__item" name="setlng" value="{{ code }}" lang="{{ code }}"{% if code == app.locale %} aria-current="true"{% endif %}>
+                                {{ _self.language_label(code, language.name|default(code), code == app.locale) }}
+                            </button>
                         {% endif %}
-                        <span>{{ language.name|default(code) }}</span>
-                        {% if code == app.locale %}{% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %}{% endif %}
-                    </a>
-                </li>
-            {% endfor %}
-        </ul>
+                    </li>
+                {% endfor %}
+            </ul>
+        </form>
     </details>
 {% endif %}
 <details class="site-popover" data-site-popover data-site-theme-picker data-current-theme="{{ app.color_scheme }}" data-icon-sprite="{{ asset('icons/public.svg', true) }}">
@@ -46,3 +49,12 @@
         {% endfor %}
     </ul>
 </details>
+{% macro language_label(code, name, current) %}
+    {% if asset_exists('images/flags/' ~ code|lower ~ '.svg') %}
+        <img class="site-flag" src="{{ asset('images/flags/' ~ code|lower ~ '.svg') }}" alt="" width="18" height="13">
+    {% else %}
+        {% include '@theme/components/icon.twig' with {name: 'languages'} only %}
+    {% endif %}
+    <span>{{ name }}</span>
+    {% if current %}{% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %}{% endif %}
+{% endmacro %}

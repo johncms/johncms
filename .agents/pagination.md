@@ -187,8 +187,9 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
   after each request): absolute addresses by language, plus `AlternateLinks::DEFAULT` for the page
   of a visitor whose language none of them is. The layout prints `<link rel="alternate" hreflang>`
   and `og:locale:alternate` on a page with a canonical, and the language menu leads to a
-  translation instead of `?setlng=`; a language without one leads to the `DEFAULT` page with
-  `?setlng=`, since a translated address would override the choice. Every translation lists the
+  translation; a language without one is a button of a GET form that opens the `DEFAULT` page with
+  `?setlng=`, since a translated address would override the choice. Never print a link with
+  `?setlng=` on a public page: a search engine crawls it on every page of the site. Every translation lists the
   same set, itself included, `DEFAULT` too. The menu turns an address of the site into its path,
   so the visitor keeps the host and the port they opened the site at; `hreflang` stays absolute.
 * The sitemap names them too: `SitemapUrlEntry::$alternates`, the same set on every translation.

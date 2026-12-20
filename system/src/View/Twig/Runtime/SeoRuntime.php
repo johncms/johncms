@@ -104,11 +104,8 @@ final readonly class SeoRuntime implements RuntimeExtensionInterface
     }
 
     /**
-     * Where the language menu leads on a page with translations: the translation into this
-     * language, or, for a language the page is not translated into, the page for everybody else
-     * (x-default) switched to it with ?setlng — the language of a translated address would
-     * override the choice. Null on a page without translations, or without x-default among them,
-     * where the menu switches the language of the address the visitor is on.
+     * Where the language menu leads for a language the page is translated into; null for any other,
+     * which is switched by the form of the menu instead (see languageSwitchUrl()).
      *
      * An address of this site comes as a path: the visitor stays on the host, the port and the
      * scheme they opened the site at, whatever address the settings give it.
@@ -116,16 +113,18 @@ final readonly class SeoRuntime implements RuntimeExtensionInterface
     public function languageUrl(string $language): ?string
     {
         $translation = $this->alternateLinks->urlOf($language);
-        if ($translation !== null) {
-            return $this->pathOnThisSite($translation);
-        }
 
-        $default = $this->alternateLinks->all()[AlternateLinks::DEFAULT] ?? null;
-        if ($default === null) {
-            return null;
-        }
+        return $translation !== null ? $this->pathOnThisSite($translation) : null;
+    }
 
-        return $this->pathOnThisSite($default) . (str_contains($default, '?') ? '&' : '?') . http_build_query(['setlng' => $language]);
+    /**
+     * The page the form of the language menu switches with ?setlng: on a page with translations,
+     * the one for everybody else (x-default), since the language of a translated address would
+     * override the choice. Empty for the address the visitor is on.
+     */
+    public function languageSwitchUrl(): string
+    {
+        return $this->pathOnThisSite($this->alternateLinks->all()[AlternateLinks::DEFAULT] ?? '');
     }
 
     /** An absolute address of this site as its path; one of another site stays as it is. */

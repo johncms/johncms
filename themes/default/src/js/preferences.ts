@@ -53,11 +53,18 @@ if (pickers.length) {
   update();
 }
 
-const current = new URL(window.location.href);
-document.querySelectorAll('a[data-site-language]').forEach(link => {
-  const url = new URL(current);
-  url.searchParams.set('setlng', link.dataset.siteLanguage ?? '');
-  link.href = url.toString();
+// Sending the form of the languages replaces the query of its address; here the address keeps it
+// (the page of a list, its filters) and its anchor. The address is never written into the page:
+// a search engine runs the script and would crawl it.
+document.querySelectorAll('form[data-site-language-form]').forEach(form => {
+  form.addEventListener('submit', event => {
+    const button = event.submitter;
+    if (!(button instanceof HTMLButtonElement)) return;
+    event.preventDefault();
+    const url = new URL(form.getAttribute('action') ?? window.location.href, window.location.href);
+    url.searchParams.set('setlng', button.value);
+    window.location.assign(url.toString());
+  });
 });
 
 // Native disclosures also close on Escape and when clicking outside them.

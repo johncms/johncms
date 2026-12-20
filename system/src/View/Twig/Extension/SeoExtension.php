@@ -18,6 +18,7 @@ final class SeoExtension extends AbstractExtension
             new TwigFunction('og_locale', [SeoRuntime::class, 'openGraphLocale']),
             new TwigFunction('alternate_links', [SeoRuntime::class, 'alternateLinks']),
             new TwigFunction('language_url', [SeoRuntime::class, 'languageUrl']),
+            new TwigFunction('language_switch_url', [SeoRuntime::class, 'languageSwitchUrl']),
             new TwigFunction('structured_data', [SeoRuntime::class, 'structuredData']),
         ];
     }

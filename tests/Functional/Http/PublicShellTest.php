@@ -104,12 +104,14 @@ final class PublicShellTest extends FunctionalTestCase
             self::assertSame('dark', $page->querySelector('[data-site-theme-picker]')?->getAttribute('data-current-theme'));
             self::assertSame('true', $page->querySelector('[data-site-theme="dark"]')?->getAttribute('aria-pressed'));
             self::assertNotNull($page->querySelector('[data-site-theme="auto"]'));
-            self::assertSame('?setlng=ru', $page->querySelector('[data-site-language="ru"]')?->getAttribute('href'));
-            self::assertStringEndsWith('/images/flags/ru.svg', $page->querySelector('[data-site-language="ru"] .site-flag')?->getAttribute('src'));
-            self::assertStringEndsWith('/images/flags/en.svg', $page->querySelector('[data-site-language="en"] .site-flag')?->getAttribute('src'));
+            self::assertSame('get', $page->querySelector('[data-site-language-form]')?->getAttribute('method'));
+            self::assertNotNull($page->querySelector('[data-site-language-form] button[name="setlng"][value="ru"]'));
+            self::assertNull($page->querySelector('a[href*="setlng"]'), 'A search engine would crawl the link on every page.');
+            self::assertStringEndsWith('/images/flags/ru.svg', $page->querySelector('.site-language-menu [value="ru"] .site-flag')?->getAttribute('src'));
+            self::assertStringEndsWith('/images/flags/en.svg', $page->querySelector('.site-language-menu [value="en"] .site-flag')?->getAttribute('src'));
             self::assertNotNull($page->querySelector('.site-topbar summary .site-flag'));
-            self::assertNotNull($page->querySelector('[data-site-language="zz"] svg'));
-            self::assertNull($page->querySelector('[data-site-language="zz"] img'));
+            self::assertNotNull($page->querySelector('.site-language-menu [value="zz"] svg'));
+            self::assertNull($page->querySelector('.site-language-menu [value="zz"] img'));
         });
     }
 

@@ -55,8 +55,12 @@ beforeAll(async () => {
         <header>${picker('topbar')}
             <details class="site-popover" id="languages" data-site-popover>
                 <summary>Language</summary>
-                <a href="?setlng=en" data-site-language="en">English</a>
-                <a href="?setlng=uk" data-site-language="uk">Українська</a>
+                <form method="get" data-site-language-form>
+                    <button type="submit" name="setlng" value="uk">Українська</button>
+                </form>
+                <form method="get" action="/about/?tab=team" data-site-language-form id="translated">
+                    <button type="submit" name="setlng" value="uk">Українська</button>
+                </form>
             </details>
         </header>
         <aside>${picker('sidebar')}</aside>
@@ -134,9 +138,32 @@ describe('the theme', () => {
 });
 
 describe('the languages', () => {
-    it('are offered on the page the visitor is on, with its address kept', () => {
-        expect(document.querySelector('[data-site-language="uk"]').getAttribute('href'))
-            .toBe('https://site.test/forum/7?page=2&setlng=uk#post-3');
+    /** Chooses a language, with the location replaced: jsdom does not navigate. */
+    const opened = form => {
+        const assign = vi.fn();
+        vi.stubGlobal('location', {href: window.location.href, assign});
+        try {
+            form.querySelector('button').click();
+        } finally {
+            vi.stubGlobal('location', original);
+        }
+
+        return assign.mock.calls;
+    };
+    const original = window.location;
+
+    it('are switched on the page the visitor is on, with its address kept', () => {
+        expect(opened(document.querySelector('[data-site-language-form]')))
+            .toEqual([['https://site.test/forum/7?page=2&setlng=uk#post-3']]);
+    });
+
+    it('are switched on the page the form names, with its query kept', () => {
+        expect(opened(document.getElementById('translated')))
+            .toEqual([['https://site.test/about/?tab=team&setlng=uk']]);
+    });
+
+    it('put no address with setlng into the page', () => {
+        expect(document.querySelector('[href*="setlng"]')).toBeNull();
     });
 });
 

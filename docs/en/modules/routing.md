@@ -1,5 +1,5 @@
 ---
-source: f063cb67b6
+source: 87b1e9cb7e
 ---
 
 # Routing
@@ -139,7 +139,7 @@ See `modules/*/*/config/routes.php` for examples.
 
 ## Language in the address
 
-Usually, visitors choose the page language with the `?setlng=` link, in their profile, or through their browser settings. The page has one address for all languages. If the page text is translated and each translation needs its own address so search engines can index every language, you can specify the language in the path with the `{_locale}` parameter (the `Route::LOCALE_PARAMETER` constant):
+Usually, visitors choose the page language in the language menu (the `?setlng=` parameter), in their profile, or through their browser settings. The page has one address for all languages. If the page text is translated and each translation needs its own address so search engines can index every language, you can specify the language in the path with the `{_locale}` parameter (the `Route::LOCALE_PARAMETER` constant):
 
 ```php
 use Johncms\Router\Route;
@@ -165,7 +165,7 @@ foreach (['en', 'ru', 'uk'] as $language) {
 $this->alternateLinks->add(AlternateLinks::DEFAULT, $this->canonicalUrls->build($request, '/about/'));
 ```
 
-For a language the page is not translated into, the menu links to the `AlternateLinks::DEFAULT` page with `?setlng=`: on a translated address, the language in the path would override the visitor's choice. Therefore, `DEFAULT` is always needed; without it, the menu switches the language of the current address.
+For a language the page is not translated into, the menu has a form button rather than a link: search engines would crawl a `?setlng=` link on every page. The form opens the `AlternateLinks::DEFAULT` page with `?setlng=`: on a translated address, the language in the path would override the visitor's choice. Therefore, `DEFAULT` is always needed; without it, the menu switches the language of the current address.
 
 ::: warning
 Each translation lists the same set of addresses, including its own: a search engine considers the association only when both pages confirm it. Do not create separate addresses for pages where only the interface is translated and the text is the same in all languages; search engines will consider them duplicates.
