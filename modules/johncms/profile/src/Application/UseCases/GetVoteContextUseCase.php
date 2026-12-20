@@ -74,7 +74,7 @@ final readonly class GetVoteContextUseCase
         if (($config['karma_points'] - $sum) <= 0) {
             $errors[] = sprintf(
                 __('You have exceeded the limit of votes. New voices will be added %s'),
-                date('d.m.y в H:i:s', ($voter->karma_time + 86400))
+                date('d.m.y H:i:s', ($voter->karma_time + 86400))
             );
         }
 
