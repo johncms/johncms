@@ -1894,7 +1894,7 @@ msgstr "Bu yerdə hələ keçid yoxdur."
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr "Göstərilir"
+msgstr "Kimə göstərilir"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92

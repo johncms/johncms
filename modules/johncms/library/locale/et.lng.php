@@ -153,7 +153,7 @@
         1 => '%d tärni',
       ),
       'click a star to change the score' => 'hinnangu muutmiseks klõpsa tärnil',
-      'click a star from 1 to 5' => 'klõpsa ühel kuni viiel tärnil',
+      'click a star from 1 to 5' => 'klõpsa ühel viiest tärnist',
       'Articles' => 'Artiklid',
       'open for writing' => 'kirjutamiseks avatud',
       'Up' => 'Üles',

@@ -92,10 +92,10 @@ msgstr "Ištrinti šį įrašą?"
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] "Ištrinti %d vartotojo %s įrašą šiame puslapyje?"
-msgstr[1] "Ištrinti visus %d vartotojo %s įrašus šiame puslapyje?"
-msgstr[2] "Ištrinti %d vartotojo %s įrašo šiame puslapyje?"
-msgstr[3] "Ištrinti visus %d vartotojo %s įrašų šiame puslapyje?"
+msgstr[0] "Ištrinti %d vartotojo %s įrašą čia?"
+msgstr[1] "Ištrinti visus %d vartotojo %s įrašus čia?"
+msgstr[2] "Ištrinti %d vartotojo %s įrašo čia?"
+msgstr[3] "Ištrinti visus %d vartotojo %s įrašų čia?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format

@@ -79,7 +79,7 @@ msgstr "Mesajul nu poate fi gol"
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
 #, php-format
 msgid "The message is too long: at most %d characters."
-msgstr "Mesajul este prea lung. Sunt permise cel mult %d caractere."
+msgstr "Mesajul este prea lung. Sunt permise cel mult %d de caractere."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
 msgid "Access forbidden"

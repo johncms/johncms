@@ -880,7 +880,7 @@ msgstr "Proprietarul v-a adăugat pe lista celor ignorați."
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr "Scrieți prea des. Așteptați %d secunde."
+msgstr "Scrieți prea des. Așteptați %d s."
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
@@ -889,7 +889,7 @@ msgstr "Mesajul există deja"
 #: system/src/Comments/Application/CommentsService.php:463
 #, php-format
 msgid "The comment is too long: at most %d characters."
-msgstr "Comentariul este prea lung. Sunt permise cel mult %d caractere."
+msgstr "Comentariul este prea lung. Sunt permise cel mult %d de caractere."
 
 #: system/src/Comments/CommentWordingDTO.php:58
 #, php-format
@@ -1450,7 +1450,7 @@ msgstr "Sunteți banat"
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr "Trimiteți mesaje prea des. Așteptați %value% secunde."
+msgstr "Trimiteți mesaje prea des. Așteptați %value% s."
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"

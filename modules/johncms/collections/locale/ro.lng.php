@@ -231,7 +231,7 @@
       'This field cannot be cleared.' => 'Acest câmp nu poate fi golit.',
       'Choose an existing item of the target collection.' => 'Alegeți un element existent din colecția țintă.',
       'A section cannot be moved into itself or its descendants.' => 'O secțiune nu poate fi mutată în ea însăși sau în subsecțiunile sale.',
-      'The short description must not exceed %d characters.' => 'Descrierea scurtă poate avea cel mult %d caractere.',
+      'The short description must not exceed %d characters.' => 'Descrierea scurtă poate avea cel mult %d de caractere.',
       'The section description must not exceed 65535 bytes.' => 'Descrierea secțiunii nu poate depăși 65535 de octeți.',
       'The identity of a module-owned collection cannot be changed here.' => 'Identitatea unei colecții gestionate de un modul nu poate fi schimbată aici.',
       'Choose a valid content permission.' => 'Alegeți o permisiune validă pentru conținut.',

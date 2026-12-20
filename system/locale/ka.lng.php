@@ -232,8 +232,8 @@ The number is shown so that support for the old scheme is not removed while it i
       'Delete this comment?' => 'წაიშალოს ეს კომენტარი?',
       'Delete %d comment of %s here?' => 
       array (
-        0 => 'წაიშალოს აქ მომხმარებლის %2$s კომენტარები? რაოდენობა: %1$d',
-        1 => 'წაიშალოს აქ მომხმარებლის %2$s ყველა კომენტარი? რაოდენობა: %1$d',
+        0 => 'წაიშალოს აქ მომხმარებლის %2$s %1$d კომენტარი?',
+        1 => 'წაიშალოს აქ მომხმარებლის %2$s ყველა %1$d კომენტარი?',
       ),
       '%d comment was deleted' => 
       array (

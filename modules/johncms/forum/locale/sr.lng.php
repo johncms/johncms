@@ -82,7 +82,7 @@
       'The topic is restored' => 'Tema je vraćena',
       'You have not selected any author' => 'Niste izabrali nijednog autora',
       'Vote accepted' => 'Glas je prihvaćen',
-      'All for period %d hours' => 'Sve u periodu od %d sati',
+      'All for period %d hours' => 'Sve u periodu od %d h',
       'There is nothing new in this forum for selected period' => 'Na forumu nema novosti za izabrani period',
       'Unread' => 'Nepročitano',
       'Who in Forum' => 'Ko je na forumu',

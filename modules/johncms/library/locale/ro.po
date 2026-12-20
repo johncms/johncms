@@ -76,7 +76,7 @@ msgstr "Nu ați introdus numele"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr "Adăugați articole prea des. Așteptați %value% secunde."
+msgstr "Adăugați articole prea des. Așteptați %value% s."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
@@ -263,7 +263,7 @@ msgstr "Căutare"
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr "Introduceți între %d și %d caractere."
+msgstr "Introduceți între %d și %d de caractere."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format

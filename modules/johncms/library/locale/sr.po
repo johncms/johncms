@@ -76,7 +76,7 @@ msgstr "Niste uneli naziv"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr "Ne možete dodavati članke tako često. Sačekajte %value% sekundi."
+msgstr "Ne možete dodavati članke tako često. Sačekajte %value% s."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164

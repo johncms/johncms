@@ -746,7 +746,7 @@
       'Written as' => 'اس طرح لکھیں',
       'Colors' => 'رنگ',
       'Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one.' => 'ہر رنگ ایک حسب ضرورت پراپرٹی ہے۔ روشن اور گہری تھیم میں صرف ان کی قدریں مختلف ہیں، اس لیے انہیں استعمال کرنے والے صفحے کو گہری تھیم کے لیے الگ اسٹائل نہیں چاہیے۔',
-      'Type' => 'خطاطی',
+      'Type' => 'فونٹس',
       'The system font of the device, and a monospaced one for code, identifiers and meta information.' => 'آلے کا سسٹم فونٹ، اور کوڈ، شناختی کوڈز اور میٹا معلومات کے لیے یکساں چوڑائی کا فونٹ۔',
       'Icons' => 'آئیکنز',
       'Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include.' => 'پینل کی اسپرائٹ سے Lucide آئیکنز۔ آئیکن اپنے آس پاس کے متن کا رنگ لیتا ہے۔ اس کا include کاپی کرنے کے لیے اس پر کلک کریں۔',

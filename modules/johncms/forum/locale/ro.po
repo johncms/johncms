@@ -516,7 +516,7 @@ msgstr "Vot înregistrat"
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr "Toate din ultimele %d ore"
+msgstr "Toate subiectele din intervalul selectat (%d h)"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"

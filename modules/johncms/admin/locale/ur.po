@@ -3342,7 +3342,7 @@ msgstr "ہر رنگ ایک حسب ضرورت پراپرٹی ہے۔ روشن او
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "خطاطی"
+msgstr "فونٹس"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."

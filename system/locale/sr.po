@@ -880,7 +880,7 @@ msgstr "Vlasnik vas je dodao na listu ignorisanih."
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr "Ne možete pisati tako često. Sačekajte %d sekundi."
+msgstr "Ne možete pisati tako često. Sačekajte %d s."
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
@@ -1450,7 +1450,7 @@ msgstr "Zabranjen vam je pristup"
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr "Ne možete slati poruke tako često. Sačekajte %value% sekundi."
+msgstr "Ne možete slati poruke tako često. Sačekajte %value% s."
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"

@@ -668,7 +668,7 @@ msgstr "hinnangu muutmiseks klõpsa tärnil"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr "klõpsa ühel kuni viiel tärnil"
+msgstr "klõpsa ühel viiest tärnist"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55

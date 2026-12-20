@@ -435,7 +435,7 @@
       'Operation mode' => 'Mod de funcționare',
       'Time limit' => 'Interval de așteptare',
       'seconds' => 'secunde',
-      'From %d to %d seconds' => 'Între %d și %d secunde',
+      'From %d to %d seconds' => 'Între %d și %d de secunde',
       'The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here.' => 'Membrii echipei care pot publica mai des așteaptă doar câteva secunde, indiferent de valoarea aleasă aici.',
       'Day mode' => 'Mod de zi',
       'For the "Day / Night" mode' => 'Pentru modul „Zi / noapte”',

@@ -17,7 +17,7 @@
       'Yesterday' => 'Ieri',
       'You cannot block yourself' => 'Nu vă puteți bloca propriul cont',
       'Message cannot be empty' => 'Mesajul nu poate fi gol',
-      'The message is too long: at most %d characters.' => 'Mesajul este prea lung. Sunt permise cel mult %d caractere.',
+      'The message is too long: at most %d characters.' => 'Mesajul este prea lung. Sunt permise cel mult %d de caractere.',
       'Access forbidden' => 'Acces interzis',
       'User does not exists' => 'Utilizatorul nu există',
       'You cannot send messages to yourself' => 'Nu vă puteți trimite mesaje singur',

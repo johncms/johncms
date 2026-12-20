@@ -419,7 +419,7 @@
       'Hits are not counted' => 'Kliknięcia nie są liczone',
       '%1$s of %2$s hit' => 
       array (
-        0 => '%1$s z %2$s kliknięć',
+        0 => '%1$s z %2$s kliknięcia',
         1 => '%1$s z %2$s kliknięć',
         2 => '%1$s z %2$s kliknięć',
         3 => '%1$s z %2$s kliknięć',

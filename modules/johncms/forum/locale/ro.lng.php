@@ -82,7 +82,7 @@
       'The topic is restored' => 'Subiectul a fost restaurat',
       'You have not selected any author' => 'Nu ați selectat niciun autor',
       'Vote accepted' => 'Vot înregistrat',
-      'All for period %d hours' => 'Toate din ultimele %d ore',
+      'All for period %d hours' => 'Toate subiectele din intervalul selectat (%d h)',
       'There is nothing new in this forum for selected period' => 'Nu există noutăți pe forum în perioada selectată',
       'Unread' => 'Necitite',
       'Who in Forum' => 'Cine este pe forum',

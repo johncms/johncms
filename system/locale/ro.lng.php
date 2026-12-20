@@ -217,9 +217,9 @@ Numărul este afișat pentru a păstra suportul pentru metoda veche cât timp ac
       'The comments are closed.' => 'Comentariile sunt închise.',
       'You are banned and cannot write comments here.' => 'Sunteți banat și nu puteți scrie comentarii aici.',
       'The owner has added you to the ignore list.' => 'Proprietarul v-a adăugat pe lista celor ignorați.',
-      'You cannot write so often. Wait %d seconds.' => 'Scrieți prea des. Așteptați %d secunde.',
+      'You cannot write so often. Wait %d seconds.' => 'Scrieți prea des. Așteptați %d s.',
       'Message already exists' => 'Mesajul există deja',
-      'The comment is too long: at most %d characters.' => 'Comentariul este prea lung. Sunt permise cel mult %d caractere.',
+      'The comment is too long: at most %d characters.' => 'Comentariul este prea lung. Sunt permise cel mult %d de caractere.',
       'Comments: %s' => 'Comentarii: %s',
       '%d comment' => 
       array (
@@ -367,7 +367,7 @@ Numărul este afișat pentru a păstra suportul pentru metoda veche cât timp ac
       'The input is more than %max% characters long' => 'Valoarea introdusă are mai mult de %max% caractere',
       'Enter a full address that starts with http:// or https://' => 'Introduceți o adresă completă care începe cu http:// sau https://',
       'You have a ban' => 'Sunteți banat',
-      'You cannot add the message so often. Please, wait %value% seconds.' => 'Trimiteți mesaje prea des. Așteptați %value% secunde.',
+      'You cannot add the message so often. Please, wait %value% seconds.' => 'Trimiteți mesaje prea des. Așteptați %value% s.',
       'The input was not found in the haystack' => 'Valoarea introdusă nu se află printre valorile permise',
       'No record matching the input was found' => 'Nu a fost găsită nicio înregistrare care să corespundă valorii introduse',
       'A record matching the input was found' => 'A fost găsită o înregistrare care corespunde valorii introduse',

@@ -482,7 +482,7 @@ msgstr "Descriere"
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
-msgstr "Cel mult %d caractere."
+msgstr "Cel mult %d de caractere."
 
 #: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8

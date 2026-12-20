@@ -940,10 +940,10 @@ msgstr "Ištrinti šį komentarą?"
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] "Ištrinti %d vartotojo %s komentarą šiame puslapyje?"
-msgstr[1] "Ištrinti visus %d vartotojo %s komentarus šiame puslapyje?"
-msgstr[2] "Ištrinti %d vartotojo %s komentaro šiame puslapyje?"
-msgstr[3] "Ištrinti visus %d vartotojo %s komentarų šiame puslapyje?"
+msgstr[0] "Ištrinti %d vartotojo %s komentarą čia?"
+msgstr[1] "Ištrinti visus %d vartotojo %s komentarus čia?"
+msgstr[2] "Ištrinti %d vartotojo %s komentaro čia?"
+msgstr[3] "Ištrinti visus %d vartotojo %s komentarų čia?"
 
 #: system/src/Comments/CommentWordingDTO.php:72
 #, php-format

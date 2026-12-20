@@ -82,7 +82,7 @@
       'The topic is restored' => 'Temat został przywrócony',
       'You have not selected any author' => 'Nie wybrano żadnego autora',
       'Vote accepted' => 'Głos został zapisany',
-      'All for period %d hours' => 'Wszystko z ostatnich %d godzin',
+      'All for period %d hours' => 'Tematy z ostatniego okresu (%d godz.)',
       'There is nothing new in this forum for selected period' => 'W wybranym okresie na forum nie było nowych wpisów',
       'Unread' => 'Nieprzeczytane',
       'Who in Forum' => 'Kto jest na forum',

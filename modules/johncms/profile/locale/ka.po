@@ -90,8 +90,8 @@ msgstr "წაიშალოს ეს ჩანაწერი?"
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] "წაიშალოს მომხმარებლის %2$s ჩანაწერები აქ? რაოდენობა: %1$d"
-msgstr[1] "წაიშალოს მომხმარებლის %2$s ყველა ჩანაწერი აქ? რაოდენობა: %1$d"
+msgstr[0] "წაიშალოს აქ მომხმარებლის %2$s %1$d ჩანაწერი?"
+msgstr[1] "წაიშალოს აქ მომხმარებლის %2$s ყველა %1$d ჩანაწერი?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format

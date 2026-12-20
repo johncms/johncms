@@ -14,7 +14,7 @@
       'The directory does not exist' => 'Fascikla ne postoji',
       'Back' => 'Nazad',
       'Forum rules' => 'Pravila foruma',
-      'What may and may not be posted on the forum' => 'Šta je dozvoljeno objavljivati na forumu',
+      'What may and may not be posted on the forum' => 'Šta je dozvoljeno, a šta zabranjeno objavljivati na forumu',
       'Ready-made pictures for the photo of your profile' => 'Gotove slike za vaš profil',
       '%s avatar' => 
       array (

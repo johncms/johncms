@@ -399,7 +399,7 @@
       'Underline' => 'Altıxətli',
       'The list is empty' => 'Siyahı boşdur',
       'There are no links in this place yet.' => 'Bu yerdə hələ keçid yoxdur.',
-      'Shown to' => 'Göstərilir',
+      'Shown to' => 'Kimə göstərilir',
       'Status' => 'Status',
       'Actions' => 'Əməliyyatlar',
       'Hits are not counted' => 'Kliklər sayılmır',

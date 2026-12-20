@@ -106,7 +106,7 @@
       'Drop a photo here or choose a file' => 'Trageți o fotografie aici sau alegeți un fișier',
       'JPG, PNG or GIF. Maximum file size: %d KB.' => 'JPG, PNG sau GIF. Dimensiunea maximă a fișierului: %d KB.',
       'Description' => 'Descriere',
-      'Up to %d characters.' => 'Cel mult %d caractere.',
+      'Up to %d characters.' => 'Cel mult %d de caractere.',
       'Add image' => 'Adaugă imaginea',
       'Cancel' => 'Anulează',
       'Access' => 'Acces',

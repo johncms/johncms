@@ -1107,7 +1107,7 @@ msgstr "O secțiune nu poate fi mutată în ea însăși sau în subsecțiunile 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
 #, php-format
 msgid "The short description must not exceed %d characters."
-msgstr "Descrierea scurtă poate avea cel mult %d caractere."
+msgstr "Descrierea scurtă poate avea cel mult %d de caractere."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
 msgid "The section description must not exceed 65535 bytes."

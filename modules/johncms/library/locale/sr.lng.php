@@ -10,7 +10,7 @@
       'Write Article' => 'Napiši članak',
       'Access denied' => 'Pristup je odbijen',
       'You have not entered the name' => 'Niste uneli naziv',
-      'You cannot add the Article so often. Please, wait %value% seconds.' => 'Ne možete dodavati članke tako često. Sačekajte %value% sekundi.',
+      'You cannot add the Article so often. Please, wait %value% seconds.' => 'Ne možete dodavati članke tako često. Sačekajte %value% s.',
       'You have not entered text' => 'Niste uneli tekst',
       'Invalid file format allowed * .txt' => 'Neispravan format datoteke. Dozvoljen je *.txt',
       'The file is invalid encoding, preferably UTF-8' => 'Datoteka ima neispravno kodiranje. Preporučuje se UTF-8',

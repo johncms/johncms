@@ -516,7 +516,7 @@ msgstr "Balsas priimtas"
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr "Visi per %d val."
+msgstr "Visos temos per %d val."
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"

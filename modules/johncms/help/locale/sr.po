@@ -82,7 +82,7 @@ msgstr "Pravila foruma"
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr "Šta je dozvoljeno objavljivati na forumu"
+msgstr "Šta je dozvoljeno, a šta zabranjeno objavljivati na forumu"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"

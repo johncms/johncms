@@ -932,8 +932,8 @@ msgstr "წაიშალოს ეს კომენტარი?"
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] "წაიშალოს აქ მომხმარებლის %2$s კომენტარები? რაოდენობა: %1$d"
-msgstr[1] "წაიშალოს აქ მომხმარებლის %2$s ყველა კომენტარი? რაოდენობა: %1$d"
+msgstr[0] "წაიშალოს აქ მომხმარებლის %2$s %1$d კომენტარი?"
+msgstr[1] "წაიშალოს აქ მომხმარებლის %2$s ყველა %1$d კომენტარი?"
 
 #: system/src/Comments/CommentWordingDTO.php:72
 #, php-format

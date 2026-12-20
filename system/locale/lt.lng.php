@@ -240,10 +240,10 @@ Skaičius rodomas, kad senasis metodas nebūtų pašalintas, kol jis vis dar nau
       'Delete this comment?' => 'Ištrinti šį komentarą?',
       'Delete %d comment of %s here?' => 
       array (
-        0 => 'Ištrinti %d vartotojo %s komentarą šiame puslapyje?',
-        1 => 'Ištrinti visus %d vartotojo %s komentarus šiame puslapyje?',
-        2 => 'Ištrinti %d vartotojo %s komentaro šiame puslapyje?',
-        3 => 'Ištrinti visus %d vartotojo %s komentarų šiame puslapyje?',
+        0 => 'Ištrinti %d vartotojo %s komentarą čia?',
+        1 => 'Ištrinti visus %d vartotojo %s komentarus čia?',
+        2 => 'Ištrinti %d vartotojo %s komentaro čia?',
+        3 => 'Ištrinti visus %d vartotojo %s komentarų čia?',
       ),
       '%d comment was deleted' => 
       array (

@@ -516,7 +516,7 @@ msgstr "Głos został zapisany"
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr "Wszystko z ostatnich %d godzin"
+msgstr "Tematy z ostatniego okresu (%d godz.)"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"

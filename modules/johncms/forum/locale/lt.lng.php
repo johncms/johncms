@@ -82,7 +82,7 @@
       'The topic is restored' => 'Tema atkurta',
       'You have not selected any author' => 'Nepasirinkote nė vieno autoriaus',
       'Vote accepted' => 'Balsas priimtas',
-      'All for period %d hours' => 'Visi per %d val.',
+      'All for period %d hours' => 'Visos temos per %d val.',
       'There is nothing new in this forum for selected period' => 'Pasirinktu laikotarpiu forume naujienų nėra',
       'Unread' => 'Neskaityta',
       'Who in Forum' => 'Kas forume',

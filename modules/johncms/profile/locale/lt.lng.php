@@ -26,10 +26,10 @@
       'Delete this entry?' => 'Ištrinti šį įrašą?',
       'Delete %d entry of %s here?' => 
       array (
-        0 => 'Ištrinti %d vartotojo %s įrašą šiame puslapyje?',
-        1 => 'Ištrinti visus %d vartotojo %s įrašus šiame puslapyje?',
-        2 => 'Ištrinti %d vartotojo %s įrašo šiame puslapyje?',
-        3 => 'Ištrinti visus %d vartotojo %s įrašų šiame puslapyje?',
+        0 => 'Ištrinti %d vartotojo %s įrašą čia?',
+        1 => 'Ištrinti visus %d vartotojo %s įrašus čia?',
+        2 => 'Ištrinti %d vartotojo %s įrašo čia?',
+        3 => 'Ištrinti visus %d vartotojo %s įrašų čia?',
       ),
       '%d entry was deleted' => 
       array (
