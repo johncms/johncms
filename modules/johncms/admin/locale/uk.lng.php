@@ -944,6 +944,10 @@
       ),
       'Confirm all' => 'Підтвердити всі',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'День',
+    ),
     'session' => 
     array (
       'End' => 'Завершити',

@@ -147,7 +147,7 @@
       'Personal info' => 'Data pribadi',
       'Your name' => 'Nama Anda',
       'Date of birth (d.m.y)' => 'Tanggal lahir (h.b.t)',
-      'Day' => 'Siang',
+      'Day' => 'Tanggal',
       'Month' => 'Bulan',
       'Year' => 'Tahun',
       'City, Country' => 'Kota, Negara',

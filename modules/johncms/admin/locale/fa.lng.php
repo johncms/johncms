@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'تأیید همه',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'روز',
+    ),
     'session' => 
     array (
       'End' => 'بستن نشست',

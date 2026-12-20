@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'सभी की पुष्टि करें',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'दिन',
+    ),
     'session' => 
     array (
       'End' => 'समाप्त करें',

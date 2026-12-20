@@ -779,7 +779,6 @@ msgstr "Podešavanja zaštite od poplave poruka"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "Dan"
 
@@ -3746,6 +3745,11 @@ msgstr "Prikaži adresu e-pošte svima"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "Rođendan"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "Dan"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

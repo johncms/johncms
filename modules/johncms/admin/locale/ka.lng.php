@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'ყველას დადასტურება',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'დღე',
+    ),
     'session' => 
     array (
       'End' => 'დასრულება',

@@ -777,7 +777,6 @@ msgstr "অতিরিক্ত পোস্ট প্রতিরোধের 
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "দিন"
 
@@ -3736,6 +3735,11 @@ msgstr "ইমেইল সবার কাছে দেখান"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "জন্মদিন"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "দিন"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

@@ -777,9 +777,8 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr ""
+msgstr "Gündiz"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
@@ -3736,6 +3735,11 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "Gün"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

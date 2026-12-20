@@ -697,7 +697,7 @@ msgstr "Tanggal lahir (h.b.t)"
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
-msgstr "Siang"
+msgstr "Tanggal"
 
 #: modules/johncms/profile/templates/public/edit.twig:146
 msgid "Month"

@@ -775,7 +775,6 @@ msgstr "การตั้งค่าป้องกันสแปม"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "กลางวัน"
 
@@ -3726,6 +3725,11 @@ msgstr "แสดงอีเมลให้ทุกคนเห็น"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "วันเกิด"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "วัน"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

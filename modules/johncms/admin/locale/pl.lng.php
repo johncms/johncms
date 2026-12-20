@@ -944,6 +944,10 @@
       ),
       'Confirm all' => 'Potwierdź wszystkie',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Dzień',
+    ),
     'session' => 
     array (
       'End' => 'Zakończ',

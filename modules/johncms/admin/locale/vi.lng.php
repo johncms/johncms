@@ -872,6 +872,10 @@
       '%d message' => '%d tin nhắn',
       'Confirm all' => 'Xác nhận tất cả',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Ngày',
+    ),
     'session' => 
     array (
       'End' => 'Kết thúc',

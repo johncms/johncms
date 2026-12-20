@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'Баарын тастыктоо',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Күн',
+    ),
     'session' => 
     array (
       'End' => 'Аяктоо',

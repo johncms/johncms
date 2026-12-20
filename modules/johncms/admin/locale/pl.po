@@ -781,7 +781,6 @@ msgstr "Ustawienia ochrony przed spamem"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "Dzień"
 
@@ -3756,6 +3755,11 @@ msgstr "Pokaż adres e-mail wszystkim"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "Urodziny"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "Dzień"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

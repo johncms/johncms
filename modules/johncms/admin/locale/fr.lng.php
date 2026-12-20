@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'Tout confirmer',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Jour',
+    ),
     'session' => 
     array (
       'End' => 'Fermer la session',

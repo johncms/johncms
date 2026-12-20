@@ -775,7 +775,6 @@ msgstr "Pengaturan Antiflood"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "Siang"
 
@@ -3726,6 +3725,11 @@ msgstr "Tampilkan alamat email kepada semua orang"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "Ulang Tahun"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "Tanggal"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

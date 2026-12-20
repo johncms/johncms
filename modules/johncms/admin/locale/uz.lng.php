@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'Barchasini tasdiqlash',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Kun',
+    ),
     'session' => 
     array (
       'End' => 'Yakunlash',

@@ -777,7 +777,6 @@ msgstr "تنظیمات محدودیت ارسال پیاپی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "روز"
 
@@ -3736,6 +3735,11 @@ msgstr "نمایش ایمیل به همه"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "زادروز"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "روز"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

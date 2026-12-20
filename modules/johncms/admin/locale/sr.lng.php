@@ -932,6 +932,10 @@
       ),
       'Confirm all' => 'Potvrdi sve',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Dan',
+    ),
     'session' => 
     array (
       'End' => 'Kraj',

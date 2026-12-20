@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'Hamısını təsdiqlə',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Gün',
+    ),
     'session' => 
     array (
       'End' => 'Bağla',

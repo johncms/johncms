@@ -944,6 +944,10 @@
       ),
       'Confirm all' => 'Patvirtinti visus',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Diena',
+    ),
     'session' => 
     array (
       'End' => 'Pabaiga',

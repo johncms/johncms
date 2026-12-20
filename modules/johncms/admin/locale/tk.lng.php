@@ -5,7 +5,12 @@
   array (
     '' => 
     array (
+      'Day' => 'Gündiz',
       'seconds' => 'sekunt',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Gün',
     ),
   ),
 );

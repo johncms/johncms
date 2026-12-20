@@ -872,6 +872,10 @@
       '%d message' => '%d ข้อความ',
       'Confirm all' => 'ยืนยันทั้งหมด',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'วัน',
+    ),
     'session' => 
     array (
       'End' => 'สิ้นสุด',

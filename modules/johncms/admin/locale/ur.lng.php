@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'سب کی تصدیق کریں',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'دن',
+    ),
     'session' => 
     array (
       'End' => 'ختم کریں',

@@ -779,7 +779,6 @@ msgstr "Setările protecției împotriva mesajelor repetitive"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "Zi"
 
@@ -3746,6 +3745,11 @@ msgstr "Afișează adresa de e-mail tuturor"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "Zi de naștere"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "Zi"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

@@ -775,7 +775,6 @@ msgstr "防刷屏设置"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "白天"
 
@@ -3726,6 +3725,11 @@ msgstr "向所有人显示电子邮箱"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "生日"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "日"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

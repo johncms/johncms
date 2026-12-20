@@ -932,6 +932,10 @@
       ),
       'Confirm all' => 'Confirmă toate înregistrările',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Zi',
+    ),
     'session' => 
     array (
       'End' => 'Sfârșit',

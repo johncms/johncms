@@ -968,6 +968,10 @@
       ),
       'Confirm all' => 'تأكيد الجميع',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'يوم',
+    ),
     'session' => 
     array (
       'End' => 'إنهاء',

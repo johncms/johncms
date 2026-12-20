@@ -54,7 +54,7 @@
                 <div class="col-md-6">
                     <span class="form-label d-block">{{ __('Birthday') }}</span>
                     <div class="admin-user-form__birthday">
-                        <input type="number" class="form-control{{ errors.dayb is defined ? ' is-invalid' }}" name="dayb" value="{{ form.dayb ?: '' }}" min="1" max="31" placeholder="{{ __('Day') }}" aria-label="{{ __('Day') }}">
+                        <input type="number" class="form-control{{ errors.dayb is defined ? ' is-invalid' }}" name="dayb" value="{{ form.dayb ?: '' }}" min="1" max="31" placeholder="{{ p__('birthday', 'Day') }}" aria-label="{{ p__('birthday', 'Day') }}">
                         <input type="number" class="form-control{{ errors.monthb is defined ? ' is-invalid' }}" name="monthb" value="{{ form.monthb ?: '' }}" min="1" max="12" placeholder="{{ __('Month') }}" aria-label="{{ __('Month') }}">
                         <input type="number" class="form-control{{ errors.yearofbirth is defined ? ' is-invalid' }}" name="yearofbirth" value="{{ form.yearofbirth ?: '' }}" min="1900" placeholder="{{ __('Year') }}" aria-label="{{ __('Year') }}">
                     </div>

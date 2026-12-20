@@ -872,6 +872,10 @@
       '%d message' => '%d pesan',
       'Confirm all' => 'Konfirmasi semua',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Tanggal',
+    ),
     'session' => 
     array (
       'End' => 'Akhiri',

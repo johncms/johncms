@@ -785,7 +785,6 @@ msgstr "إعدادات مكافحة الإغراق"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "نهاري"
 
@@ -3776,6 +3775,11 @@ msgstr "إظهار البريد الإلكتروني للجميع"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "عيد ميلاد"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "يوم"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

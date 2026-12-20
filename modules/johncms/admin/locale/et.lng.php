@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'Kinnita kõik',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'Päev',
+    ),
     'session' => 
     array (
       'End' => 'Lõpp',

@@ -781,7 +781,6 @@ msgstr "Налаштування антифлуду"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "День"
 
@@ -3756,6 +3755,11 @@ msgstr "Показувати e-mail усім"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "День народження"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "День"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

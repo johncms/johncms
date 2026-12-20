@@ -920,6 +920,10 @@
       ),
       'Confirm all' => 'সব নিবন্ধন অনুমোদন করুন',
     ),
+    'birthday' => 
+    array (
+      'Day' => 'দিন',
+    ),
     'session' => 
     array (
       'End' => 'শেষ করুন',

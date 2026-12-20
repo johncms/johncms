@@ -777,7 +777,6 @@ msgstr "Paramètres de limitation de la fréquence de publication"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
-#: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
 msgstr "Jour"
 
@@ -3736,6 +3735,11 @@ msgstr "Afficher l’adresse e-mail publiquement"
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr "Anniversaire"
+
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgctxt "birthday"
+msgid "Day"
+msgstr "Jour"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"

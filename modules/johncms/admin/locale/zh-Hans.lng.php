@@ -872,6 +872,10 @@
       '%d message' => '%d 条消息',
       'Confirm all' => '全部确认',
     ),
+    'birthday' => 
+    array (
+      'Day' => '日',
+    ),
     'session' => 
     array (
       'End' => '结束',

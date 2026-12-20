@@ -701,7 +701,7 @@ msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
-msgstr ""
+msgstr "Gün"
 
 #: modules/johncms/profile/templates/public/edit.twig:146
 msgid "Month"
