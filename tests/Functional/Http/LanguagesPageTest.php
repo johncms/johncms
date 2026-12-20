@@ -46,6 +46,30 @@ final class LanguagesPageTest extends FunctionalTestCase
         self::assertStringNotContainsString('ajax_modal', $content);
     }
 
+    public function testTheListLeadsToTheCoverageOfALanguageAndEnglishHasNone(): void
+    {
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        $list = (string) $this->handleRequest('/admin/languages', cookies: $cookies)->getContent();
+        self::assertMatchesRegularExpression('#href="/admin/languages/de" aria-label="[^"]+, \d+%"#', $list);
+        self::assertStringNotContainsString('href="/admin/languages/en"', $list);
+
+        $language = $this->handleRequest('/admin/languages/de', cookies: $cookies);
+        self::assertSame(Response::HTTP_OK, $language->getStatusCode());
+        self::assertStringContainsString('<code class="text-body-secondary small ms-1">forum</code>', (string) $language->getContent());
+
+        self::assertSame(Response::HTTP_OK, $this->handleRequest('/admin/languages/de/forum', cookies: $cookies)->getStatusCode());
+    }
+
+    public function testTheCoverageOfAnUnknownLanguageOrModuleIsNotFound(): void
+    {
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        foreach (['/admin/languages/en', '/admin/languages/xx', '/admin/languages/de/nothing'] as $address) {
+            self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest($address, cookies: $cookies)->getStatusCode(), $address);
+        }
+    }
+
     public function testTheManagementOfLanguagePacksIsGone(): void
     {
         $response = $this->handleRequest('/admin/languages/manage', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));

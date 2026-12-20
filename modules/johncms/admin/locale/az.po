@@ -529,6 +529,12 @@ msgstr "Faktiki IP ünvanı"
 msgid "IP history"
 msgstr "IP tarixçəsi"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "Tərcümə: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2749,6 +2755,10 @@ msgstr "Standart"
 msgid "On the site"
 msgstr "Saytda"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "Mənbə dili"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Necə işləyir"
@@ -2990,6 +3000,54 @@ msgstr "Heç bir modul quraşdırılmayıb."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "Modul"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Tərcümə edilmiş sətirlər"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Tərcüməsiz"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Şablon yoxdur"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s / %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Tərcümə faylı yoxdur"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Rəqəm tərcümənin keyfiyyətini yox, neçə sətrin tərcümə edildiyini göstərir. Tərcüməsi olmayan sətir ingiliscə göstərilir."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Modulun sətirləri onun şablonu ilə müqayisə edilir. Kodu dəyişdikdən sonra onları yenidən toplayın:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Bütün sətirlər tərcümə edilib"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Sətir"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "İstifadə yeri"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Kontekst"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

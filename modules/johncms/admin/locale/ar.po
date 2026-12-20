@@ -537,6 +537,12 @@ msgstr "IP الفعلي"
 msgid "IP history"
 msgstr "سجل IP"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "الترجمة: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2789,6 +2795,10 @@ msgstr "افتراضي"
 msgid "On the site"
 msgstr "على الموقع"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "اللغة الأصلية"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "طريقة العمل"
@@ -3030,6 +3040,54 @@ msgstr "لا توجد وحدات مثبتة."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "الوحدة"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "النصوص المترجمة"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "بلا ترجمة"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "لا يوجد قالب"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s من %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "لا يوجد ملف ترجمة"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "يوضح الرقم عدد النصوص المترجمة، لا جودة ترجمتها. يظهر النص غير المترجم بالإنجليزية."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "تُقارَن نصوص الوحدة بقالبها. بعد تغيير الشيفرة، اجمع النصوص من جديد:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "جميع النصوص مترجمة"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "النص"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "موضع الاستخدام"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "السياق"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

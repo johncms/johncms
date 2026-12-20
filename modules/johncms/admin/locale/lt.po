@@ -533,6 +533,12 @@ msgstr "Tikrasis IP adresas"
 msgid "IP history"
 msgstr "IP adresų istorija"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "Vertimas: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2769,6 +2775,10 @@ msgstr "Numatytoji"
 msgid "On the site"
 msgstr "Svetainėje"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "Pradinė kalba"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Kaip tai veikia"
@@ -3010,6 +3020,54 @@ msgstr "Neįdiegtas nė vienas modulis."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "Modulis"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Išverstos eilutės"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Be vertimo"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Nėra šablono"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s iš %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Nėra vertimo failo"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Skaičius rodo, kiek eilučių išversta, o ne vertimo kokybę. Neišversta eilutė rodoma anglų kalba."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Modulio eilutės lyginamos su jo šablonu. Pakeitę kodą, surinkite jas iš naujo:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Visos eilutės išverstos"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Eilutė"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Kur naudojama"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Kontekstas"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

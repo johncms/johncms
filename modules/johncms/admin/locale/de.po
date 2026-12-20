@@ -529,6 +529,12 @@ msgstr "Aktuelle IP"
 msgid "IP history"
 msgstr "IP-Verlauf"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "Übersetzung: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2749,6 +2755,10 @@ msgstr "Standard"
 msgid "On the site"
 msgstr "Auf der Website"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "Ausgangssprache"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Wie es funktioniert"
@@ -2990,6 +3000,54 @@ msgstr "Es sind keine Module installiert."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "Modul"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Übersetzte Texte"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Ohne Übersetzung"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Keine Vorlage"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s von %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Keine Übersetzungsdatei"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Die Zahl zeigt, wie viele Texte übersetzt sind, nicht wie gut die Übersetzung ist. Ein Text ohne Übersetzung wird auf Englisch angezeigt."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Die Texte eines Moduls werden mit seiner Vorlage verglichen. Sammle sie nach Änderungen am Code neu:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Alle Texte sind übersetzt"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Text"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Verwendet in"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Kontext"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

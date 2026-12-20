@@ -2,7 +2,8 @@
     The languages of the site: which of them are on offer and which is the default.
 
     @var array  languages       Every language whose files are on the disk: code, name, localized (its name
-                                in the language of the panel, or null), default, enabled.
+                                in the language of the panel, or null), default, enabled, percent (the share of
+                                the interface translated, null for the source language), coverage_url.
     @var string form_action
     @var string error_message   Empty unless the last save failed.
     @var string success_message Empty unless a save has just succeeded.
@@ -27,6 +28,7 @@
                         <thead>
                         <tr>
                             <th>{{ __('Language') }}</th>
+                            <th class="d-none d-sm-table-cell">{{ __('Strings translated') }}</th>
                             <th class="text-center">{{ __('Default') }}</th>
                             <th class="text-center">{{ __('On the site') }}</th>
                         </tr>
@@ -44,9 +46,22 @@
                                             {% if language.localized %}
                                                 <span class="text-body-secondary small">{{ language.localized }}</span>
                                             {% endif %}
+                                            {# A phone has no room for the column: the number goes under the name. #}
+                                            {% if language.percent is not null %}
+                                                <a class="d-sm-none small mt-1" href="{{ language.coverage_url }}" aria-label="{{ __('Strings translated') }}: {{ language.name }}, {{ language.percent }}%">{{ language.percent }}%</a>
+                                            {% endif %}
                                         </span>
                                         <code class="text-body-secondary small text-nowrap ms-auto">{{ language.code }}</code>
                                     </div>
+                                </td>
+                                <td class="d-none d-sm-table-cell">
+                                    {% if language.percent is null %}
+                                        <span class="text-body-secondary small">{{ __('Source language') }}</span>
+                                    {% else %}
+                                        <a class="text-decoration-none" href="{{ language.coverage_url }}" aria-label="{{ __('Strings translated') }}: {{ language.name }}, {{ language.percent }}%">
+                                            {% include '@admin/components/coverage-bar.twig' with {percent: language.percent} only %}
+                                        </a>
+                                    {% endif %}
                                 </td>
                                 <td class="text-center">
                                     <input type="radio" class="form-check-input" name="lng" value="{{ language.code }}" id="default-{{ language.code }}"{% if language.default %} checked{% endif %} aria-label="{{ __('Default') }}: {{ language.name }}" data-language-default>

@@ -529,6 +529,12 @@ msgstr "Haqiqiy IP"
 msgid "IP history"
 msgstr "IP tarixi"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "Tarjima: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2749,6 +2755,10 @@ msgstr "Standart"
 msgid "On the site"
 msgstr "Saytda"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "Manba tili"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Qanday ishlaydi"
@@ -2990,6 +3000,54 @@ msgstr "Birorta modul oʻrnatilmagan."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "Modul"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Tarjima qilingan satrlar"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Tarjimasiz"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Andoza yoʻq"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s / %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Tarjima fayli yoʻq"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Son tarjima sifatini emas, nechta satrning tarjimasi borligini koʻrsatadi. Tarjimasi yoʻq satr inglizcha koʻrsatiladi."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Modul satrlari uning andozasi bilan solishtiriladi. Kodni oʻzgartirgandan keyin ularni qayta yigʻing:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Barcha satrlar tarjima qilingan"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Satr"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Ishlatilgan joyi"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Kontekst"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

@@ -531,6 +531,12 @@ msgstr "Adresa IP reală"
 msgid "IP history"
 msgstr "Istoricul adreselor IP"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "Traducere: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2759,6 +2765,10 @@ msgstr "Implicită"
 msgid "On the site"
 msgstr "Pe site"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "Limba sursă"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Cum funcționează"
@@ -3000,6 +3010,54 @@ msgstr "Nu este instalat niciun modul."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "Modul"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Texte traduse"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Fără traducere"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Fără șablon"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s din %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Fără fișier de traducere"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Numărul arată câte texte au traducere, nu cât de bună este aceasta. Un text fără traducere este afișat în engleză."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Textele unui modul sunt comparate cu șablonul acestuia. După modificarea codului, colectați-le din nou:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Toate textele sunt traduse"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Text"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Folosit în"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Context"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

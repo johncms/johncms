@@ -527,6 +527,12 @@ msgstr "IP จริง"
 msgid "IP history"
 msgstr "ประวัติ IP"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "การแปล: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2739,6 +2745,10 @@ msgstr "ค่าเริ่มต้น"
 msgid "On the site"
 msgstr "บนเว็บไซต์"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "ภาษาต้นฉบับ"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "วิธีทำงาน"
@@ -2980,6 +2990,54 @@ msgstr "ยังไม่มีโมดูลที่ติดตั้ง"
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "โมดูล"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "สตริงที่แปลแล้ว"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "ยังไม่ได้แปล"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "ไม่มีเทมเพลต"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s จาก %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "ไม่มีไฟล์คำแปล"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "ตัวเลขนี้บอกว่ามีสตริงที่แปลแล้วกี่รายการ ไม่ได้บอกคุณภาพของคำแปล สตริงที่ยังไม่ได้แปลจะแสดงเป็นภาษาอังกฤษ"
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "ระบบเปรียบเทียบสตริงของโมดูลกับเทมเพลตของโมดูล หลังแก้ไขโค้ด ให้รวบรวมสตริงใหม่:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "แปลครบทุกสตริงแล้ว"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "สตริง"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "ใช้ใน"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "บริบท"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

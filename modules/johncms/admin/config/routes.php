@@ -11,6 +11,7 @@ use Johncms\Modules\Admin\Application\Controllers\DashboardController;
 use Johncms\Modules\Admin\Application\Controllers\LogoutController;
 use Johncms\Modules\Admin\Application\Controllers\Ip\IpSearchController;
 use Johncms\Modules\Admin\Application\Controllers\Ip\IpWhoisController;
+use Johncms\Modules\Admin\Application\Controllers\Languages\LanguageCoverageController;
 use Johncms\Modules\Admin\Application\Controllers\Languages\LanguagesController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\AdsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\AntifloodSettingsController;
@@ -239,6 +240,8 @@ return static function (RouteCollection $router): void {
 
             $sr->get('/admin/languages', [LanguagesController::class, 'index'])->name('admin.languages');
             $sr->post('/admin/languages', [LanguagesController::class, 'save'])->name('admin.languages.save');
+            $sr->get('/admin/languages/{code}', [LanguageCoverageController::class, 'language'])->name('admin.languages.coverage');
+            $sr->get('/admin/languages/{code}/{domain}', [LanguageCoverageController::class, 'domain'])->name('admin.languages.coverage.domain');
         });
         $superGroup->addMiddleware(SuperAdminAccessMiddleware::class)->adminArea();
     });

@@ -1,5 +1,5 @@
 ---
-source: d6e52b4ac4
+source: 0bb1e71db9
 ---
 
 # Console commands
@@ -38,6 +38,7 @@ Commands available in the current version:
 * `make:migration` — create a migration
 * `i18n:scan` — scan source files and generate POT files
 * `i18n:translate` — generate `*.lng.php` from `*.po`
+* `i18n:status` — how many strings of the interface are translated into each language; `--module` and `--locale` narrow the report, `--missing` lists the strings without a translation, `--strict` makes the command fail when a translation is incomplete (for CI)
 * `mail:send-pending` — send the pending mail queue
 * `mail:cleanup` — delete old delivered messages from the queue
 * `module:list` — list all modules known to the site and their status (see [Installing and removing modules](../modules/installation.md))

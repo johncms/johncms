@@ -411,6 +411,11 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/System/i18n/TwigScanner.php',
                 ROOT_PATH . 'system/src/System/i18n/ScanDomain.php',
                 ROOT_PATH . 'system/src/System/i18n/AdminTaskScanner.php',
+                // Counts of the translated strings: values, not services.
+                ROOT_PATH . 'system/src/System/i18n/Coverage/CoveragePercent.php',
+                ROOT_PATH . 'system/src/System/i18n/Coverage/DomainCoverageDTO.php',
+                ROOT_PATH . 'system/src/System/i18n/Coverage/LocaleCoverageDTO.php',
+                ROOT_PATH . 'system/src/System/i18n/Coverage/MissingTranslationDTO.php',
             ]
         )
         ->autowire()

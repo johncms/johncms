@@ -529,6 +529,12 @@ msgstr "اصل IP"
 msgid "IP history"
 msgstr "IP کی تاریخ"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "ترجمہ: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2749,6 +2755,10 @@ msgstr "طے شدہ"
 msgid "On the site"
 msgstr "سائٹ پر"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "اصل زبان"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "یہ کیسے کام کرتا ہے"
@@ -2990,6 +3000,54 @@ msgstr "کوئی ماڈیول انسٹال نہیں ہے۔"
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "ماڈیول"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "ترجمہ شدہ اسٹرنگز"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "بغیر ترجمہ"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "ٹیمپلیٹ نہیں ہے"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%2$s میں سے %1$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "ترجمے کی فائل نہیں ہے"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "یہ عدد بتاتا ہے کہ کتنی اسٹرنگز کا ترجمہ موجود ہے، یہ نہیں کہ ترجمہ کتنا اچھا ہے۔ جس اسٹرنگ کا ترجمہ نہ ہو وہ انگریزی میں دکھائی جاتی ہے۔"
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "ماڈیول کی اسٹرنگز کا موازنہ اس کے ٹیمپلیٹ سے کیا جاتا ہے۔ کوڈ بدلنے کے بعد انہیں دوبارہ جمع کریں:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "تمام اسٹرنگز کا ترجمہ ہو چکا ہے"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "اسٹرنگ"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "استعمال کی جگہ"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "سیاق"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

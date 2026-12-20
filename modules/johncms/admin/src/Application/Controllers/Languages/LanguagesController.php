@@ -11,6 +11,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\System\i18n\Coverage\TranslationCoverage;
 use Johncms\System\i18n\LanguageName;
 use Johncms\System\i18n\Translator;
 
@@ -24,6 +25,7 @@ final readonly class LanguagesController
         private LanguageFilesManagerInterface $filesManager,
         private Session $session,
         private Translator $translator,
+        private TranslationCoverage $coverage,
     ) {
     }
 
@@ -66,24 +68,32 @@ final readonly class LanguagesController
     /**
      * Every language whose files are on the disk, read afresh: one that came with an update of
      * the site shows up here, turned off until it is turned on. Beside its own name a language
-     * carries its name in the language of the panel, when that is another one.
+     * carries its name in the language of the panel, when that is another one, and the share of the
+     * interface translated into it; English is what the interface is written in and has none.
      *
-     * @return list<array{code: string, name: string, localized: string|null, default: bool, enabled: bool}>
+     * @return list<array{code: string, name: string, localized: string|null, default: bool, enabled: bool, percent: int|null, coverage_url: string}>
      */
     private function languages(): array
     {
         $default = (string) config('johncms.lng', '');
         $enabled = (array) config('johncms.lng_list', []);
 
+        $installed = $this->filesManager->getInstalled();
+        $coverage = $this->coverage->forLocales(
+            array_values(array_diff(array_map(strval(...), array_keys($installed)), [TranslationCoverage::SOURCE_LOCALE]))
+        );
+
         $languages = [];
-        foreach ($this->filesManager->getInstalled() as $code => $language) {
+        foreach ($installed as $code => $language) {
             $code = (string) $code;
             $languages[] = [
-                'code'      => $code,
-                'name'      => $language['name'],
-                'localized' => LanguageName::inInterface($code, $language['name'], $this->translator->getLocale()),
-                'default'   => $code === $default,
-                'enabled'   => $code === $default || isset($enabled[$code]),
+                'code'         => $code,
+                'name'         => $language['name'],
+                'localized'    => LanguageName::inInterface($code, $language['name'], $this->translator->getLocale()),
+                'default'      => $code === $default,
+                'enabled'      => $code === $default || isset($enabled[$code]),
+                'percent'      => ($coverage[$code] ?? null)?->percent(),
+                'coverage_url' => self::URL . '/' . $code,
             ];
         }
 

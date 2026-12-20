@@ -1,0 +1,75 @@
+{#
+    How much of every module is translated into one language, the least translated first.
+
+    @var \Johncms\System\i18n\Coverage\LocaleCoverageDTO coverage
+    @var array rows Each domain: label, code, total (null without a template), translated, missing,
+                    percent, has_file, url (null when nothing is missing).
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    <div class="row g-3 align-items-start">
+        <div class="col-lg-8">
+            <section class="card">
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0">
+                        <thead>
+                        <tr>
+                            <th scope="col">{{ __('Module') }}</th>
+                            <th scope="col">{{ __('Strings translated') }}</th>
+                            <th scope="col" class="text-end">{{ __('Without translation') }}</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        {% for row in rows %}
+                            <tr>
+                                <td>
+                                    {% if row.url %}
+                                        <a href="{{ row.url }}">{{ row.label }}</a>
+                                    {% else %}
+                                        {{ row.label }}
+                                    {% endif %}
+                                    <code class="text-body-secondary small ms-1">{{ row.code }}</code>
+                                </td>
+                                <td>
+                                    {% if row.total is null %}
+                                        <span class="badge text-bg-light">{{ __('No template') }}</span>
+                                    {% else %}
+                                        {% include '@admin/components/coverage-bar.twig' with {percent: row.percent} only %}
+                                        <span class="text-body-secondary small">{{ __('%1$s of %2$s')|format(row.translated, row.total) }}</span>
+                                        {% if not row.has_file %}
+                                            <span class="badge bg-warning-subtle text-warning-emphasis ms-1">{{ __('No translation file') }}</span>
+                                        {% endif %}
+                                    {% endif %}
+                                </td>
+                                <td class="text-end">
+                                    {% if row.url %}
+                                        <a href="{{ row.url }}">{{ row.missing }}</a>
+                                    {% else %}
+                                        <span class="text-body-tertiary">{{ row.total is null ? '—' : '0' }}</span>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <div class="col-lg-4">
+            <section class="card">
+                <div class="card-body d-flex flex-column gap-3">
+                    <div>
+                        <div class="h4 mb-2">{{ __('%1$s of %2$s')|format(coverage.translated, coverage.total) }}</div>
+                        {% include '@admin/components/coverage-bar.twig' with {percent: coverage.percent} only %}
+                    </div>
+                    <div class="d-flex flex-column gap-2 small">
+                        <p class="mb-0">{{ __('The number says how many strings have a translation, not how good it is. A string without one is shown in English.') }}</p>
+                        <p class="mb-0">{{ __('The strings of a module are compared with its template. After changing the code, collect them again:') }} <code>i18n:scan</code></p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+{% endblock %}

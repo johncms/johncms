@@ -527,6 +527,12 @@ msgstr "目前的 IP"
 msgid "IP history"
 msgstr "IP 歷史記錄"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "翻譯：%s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2739,6 +2745,10 @@ msgstr "預設"
 msgid "On the site"
 msgstr "網站啟用"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "來源語言"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "運作方式"
@@ -2980,6 +2990,54 @@ msgstr "尚未安裝任何模組。"
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "模組"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "已翻譯字串"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "未翻譯"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "無範本"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s／%2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "無翻譯檔案"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "此數字表示有多少字串已翻譯，不代表翻譯品質。未翻譯的字串以英文顯示。"
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "模組的字串會與其範本比對。修改程式碼後，請重新收集："
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "所有字串皆已翻譯"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "字串"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "使用位置"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "上下文"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

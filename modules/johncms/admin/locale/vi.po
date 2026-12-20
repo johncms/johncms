@@ -527,6 +527,12 @@ msgstr "IP hiện tại"
 msgid "IP history"
 msgstr "Lịch sử IP"
 
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:44
+#, php-format
+msgid "Translation: %s"
+msgstr "Bản dịch: %s"
+
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
@@ -2739,6 +2745,10 @@ msgstr "Mặc định"
 msgid "On the site"
 msgstr "Trên trang web"
 
+#: modules/johncms/admin/templates/languages.twig:59
+msgid "Source language"
+msgstr "Ngôn ngữ gốc"
+
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Cách hoạt động"
@@ -2980,6 +2990,54 @@ msgstr "Chưa cài mô-đun nào."
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
 msgstr "Mô-đun"
+
+#: modules/johncms/admin/templates/language-coverage.twig:19
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:51
+#: modules/johncms/admin/templates/languages.twig:61
+msgid "Strings translated"
+msgstr "Chuỗi đã dịch"
+
+#: modules/johncms/admin/templates/language-coverage.twig:20
+msgid "Without translation"
+msgstr "Chưa có bản dịch"
+
+#: modules/johncms/admin/templates/language-coverage.twig:36
+msgid "No template"
+msgstr "Không có mẫu"
+
+#: modules/johncms/admin/templates/language-coverage.twig:39
+#: modules/johncms/admin/templates/language-coverage.twig:64
+msgid "%1$s of %2$s"
+msgstr "%1$s trên %2$s"
+
+#: modules/johncms/admin/templates/language-coverage.twig:41
+msgid "No translation file"
+msgstr "Không có tập tin bản dịch"
+
+#: modules/johncms/admin/templates/language-coverage.twig:68
+msgid "The number says how many strings have a translation, not how good it is. A string without one is shown in English."
+msgstr "Con số này cho biết bao nhiêu chuỗi đã có bản dịch, không phải chất lượng bản dịch. Chuỗi chưa có bản dịch được hiển thị bằng tiếng Anh."
+
+#: modules/johncms/admin/templates/language-coverage.twig:69
+msgid "The strings of a module are compared with its template. After changing the code, collect them again:"
+msgstr "Các chuỗi của mô-đun được so sánh với mẫu của mô-đun đó. Sau khi thay đổi mã, hãy thu thập lại:"
+
+#: modules/johncms/admin/templates/language-missing.twig:15
+msgid "Every string is translated"
+msgstr "Tất cả các chuỗi đã được dịch"
+
+#: modules/johncms/admin/templates/language-missing.twig:23
+msgid "String"
+msgstr "Chuỗi"
+
+#: modules/johncms/admin/templates/language-missing.twig:24
+msgid "Used in"
+msgstr "Được dùng trong"
+
+#: modules/johncms/admin/templates/language-missing.twig:36
+msgid "Context"
+msgstr "Ngữ cảnh"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"

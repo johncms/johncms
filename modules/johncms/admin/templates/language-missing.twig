@@ -1,0 +1,55 @@
+{#
+    The strings of one module that have no translation into a language.
+
+    @var list<\Johncms\System\i18n\Coverage\MissingTranslationDTO> strings The strings of this page.
+    @var int          total      On all the pages.
+    @var \Twig\Markup pagination
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    <div class="card">
+        {% if strings is empty %}
+            {% include '@admin/components/ui/empty-state.twig' with {
+                icon: 'languages',
+                title: __('Every string is translated'),
+                description: '',
+            } only %}
+        {% else %}
+            <div class="table-responsive">
+                <table class="table mb-0">
+                    <thead>
+                    <tr>
+                        <th scope="col">{{ __('String') }}</th>
+                        <th scope="col">{{ __('Used in') }}</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    {% for string in strings %}
+                        <tr>
+                            <td>
+                                <div lang="en" dir="ltr">{{ string.original }}</div>
+                                {% if string.plural %}
+                                    <div class="text-body-secondary" lang="en" dir="ltr">{{ string.plural }}</div>
+                                {% endif %}
+                                {% if string.context %}
+                                    <span class="badge text-bg-light">{{ __('Context') }}: {{ string.context }}</span>
+                                {% endif %}
+                            </td>
+                            <td class="small">
+                                {% for reference in string.references %}
+                                    <div><code class="text-break" dir="ltr">{{ reference }}</code></div>
+                                {% endfor %}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            <div class="card-footer admin-list-footer">
+                <span class="admin-list-footer__total">{{ __('Found: %s')|format(total|format_number) }}</span>
+                <div class="pagination-no-padding">{{ pagination }}</div>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

@@ -13,6 +13,8 @@ Crowdin is synced **manually, via CLI commands only**. There is no automatic syn
 * `composer translate-scan` (`i18n:scan`) — regenerates `<domain>.pot` templates. Module domains come from the modules themselves (see Domains); `system` and `install` are described in `ScanDomainResolver`. `--module=<alias|key>` or `--domain=<name>` writes just that template (every domain is still scanned, so cross-domain `d__()` strings are not lost).
 * `composer translate` (`i18n:translate`) — converts every `.po` file (`system/locale/*.po`, `modules/*/*/locale/*.po`, `public/install/locale/*.po`) into `.lng.php` dictionaries used at runtime.
 
+* `i18n:status` — how much of each template is translated, by language and module: `--module=<alias>`, `--locale=<code>`, `--missing` to list the strings, `--strict` to fail on an incomplete translation. `/admin/languages` shows the same numbers (`Johncms\System\i18n\Coverage\TranslationCoverage`). Both compare `.po` with `.pot`, so run `translate-scan` first.
+
 Run both via the php-fpm container:
 
 ```bash

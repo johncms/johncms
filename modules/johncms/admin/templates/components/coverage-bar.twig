@@ -1,0 +1,11 @@
+{#
+    The share of the strings translated: a thin bar and the number beside it.
+
+    @param int percent
+#}
+<span class="d-flex align-items-center gap-2">
+    <span class="progress flex-grow-1" style="height: 6px; min-width: 60px" aria-hidden="true">
+        <span class="progress-bar{{ percent == 100 ? ' bg-success' }}" style="width: {{ percent }}%"></span>
+    </span>
+    <span class="small text-end" style="min-width: 2.75rem">{{ percent }}%</span>
+</span>
