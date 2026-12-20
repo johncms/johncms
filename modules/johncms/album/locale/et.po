@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:39
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
 msgid "Photo albums"
-msgstr ""
+msgstr "Fotoalbumid"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:75
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:89
@@ -28,7 +28,7 @@ msgstr ""
 #: modules/johncms/album/templates/public/edit-photo.twig:6
 #: modules/johncms/album/templates/public/move-photo.twig:10
 msgid "Photo"
-msgstr ""
+msgstr "Foto"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:83
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:32
@@ -48,7 +48,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
 msgid "Albums"
-msgstr ""
+msgstr "Albumid"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -61,7 +61,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "Your albums"
-msgstr ""
+msgstr "Sinu albumid"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -73,100 +73,100 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr ""
+msgstr "Kasutajate albumid"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
-msgstr ""
+msgstr "Fotod teisaldatud"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
 msgid "Previews used in place of originals"
-msgstr ""
+msgstr "Originaalide asemel kasutatud eelvaated"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
 msgid "Photos without files"
-msgstr ""
+msgstr "Failita fotod"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
 msgid "File operations failed"
-msgstr ""
+msgstr "Failitoimingud ebaõnnestusid"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
 msgid "Old copies removed"
-msgstr ""
+msgstr "Vanad koopiad eemaldatud"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files deleted"
-msgstr ""
+msgstr "Viiteta failid kustutatud"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files found"
-msgstr ""
+msgstr "Leitud viiteta failid"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Move album photos to private storage"
-msgstr ""
+msgstr "Teisalda albumifotod privaatsesse salvestusruumi"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Moves the photos and removes old public copies that are no longer referenced."
-msgstr ""
+msgstr "Teisaldab fotod ja eemaldab vanad avalikud koopiad, millele enam ei viidata."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
-msgstr ""
+msgstr "Liiga palju katseid. Proovi hiljem uuesti."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr ""
+msgstr "Vale parool"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"
-msgstr ""
+msgstr "Album kustutati"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:37
 msgid "Image successfully deleted"
-msgstr ""
+msgstr "Pilt kustutati"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:61
 msgid "Delete image"
-msgstr ""
+msgstr "Kustuta pilt"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully changed"
-msgstr ""
+msgstr "Albumit muudeti"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully created"
-msgstr ""
+msgstr "Album loodi"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 msgid "Edit Album"
-msgstr ""
+msgstr "Muuda albumit"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 #: modules/johncms/album/templates/public/index.twig:36
 #: modules/johncms/album/templates/public/list.twig:8
 #: modules/johncms/album/templates/public/list.twig:11
 msgid "Create Album"
-msgstr ""
+msgstr "Loo album"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
 msgid "Image successfully changed"
-msgstr ""
+msgstr "Pilti muudeti"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
 msgid "Edit image"
-msgstr ""
+msgstr "Muuda pilti"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
 msgid "Move image"
-msgstr ""
+msgstr "Teisalda pilt"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:95
 msgid "Image successfully moved to the selected album"
-msgstr ""
+msgstr "Pilt teisaldati valitud albumisse"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:35
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:56
@@ -177,316 +177,316 @@ msgstr ""
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:52
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
 msgid "Wrong data"
-msgstr ""
+msgstr "Sobimatud andmed"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:37
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:59
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:69
 msgid "Access denied"
-msgstr ""
+msgstr "Juurdepääs keelatud"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:41
 msgid "The photo could not be copied to the profile."
-msgstr ""
+msgstr "Fotot ei saanud profiilile kopeerida."
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:44
 msgid "Photo added to the profile"
-msgstr ""
+msgstr "Foto lisati profiilile"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:52
 #: modules/johncms/album/templates/public/components/photo-actions.twig:6
 #: modules/johncms/album/templates/public/components/photo-actions.twig:9
 msgid "Add to Profile"
-msgstr ""
+msgstr "Lisa profiilile"
 
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:62
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:72
 msgid "Album List"
-msgstr ""
+msgstr "Albumite nimekiri"
 
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:133
 #: modules/johncms/album/templates/public/components/profile-preview.twig:11
 msgid "View photo"
-msgstr ""
+msgstr "Vaata fotot"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:57
 msgid "An error occurred"
-msgstr ""
+msgstr "Ilmnes viga"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:64
 msgid "Image uploaded"
-msgstr ""
+msgstr "Pilt laaditi üles"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:74
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:117
 msgid "Upload image"
-msgstr ""
+msgstr "Laadi pilt üles"
 
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
-msgstr ""
+msgstr "Kasutaja albumid:"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
 #: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
 #: modules/johncms/album/templates/public/index.twig:45
 #: modules/johncms/album/templates/public/users.twig:6
 msgid "Album owners"
-msgstr ""
+msgstr "Albumite omanikud"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
 msgid "All"
-msgstr ""
+msgstr "Kõik"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:57
 msgid "Guys"
-msgstr ""
+msgstr "Mehed"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:58
 msgid "Girls"
-msgstr ""
+msgstr "Naised"
 
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
 msgid "You cannot vote for this photo."
-msgstr ""
+msgstr "Sa ei saa selle foto üle hääletada."
 
 #: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
 msgid "photos added today"
-msgstr ""
+msgstr "täna lisatud fotod"
 
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
-msgstr ""
+msgstr "Fotoalbumid"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
-msgstr ""
+msgstr "Kommentaarid"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
 msgid "Manage the albums and the photos of another account"
-msgstr ""
+msgstr "Halda teise konto albumeid ja fotosid"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
 msgid "Read the comments of the photos while they are switched off"
-msgstr ""
+msgstr "Loe fotode kommentaare ka siis, kui need on välja lülitatud"
 
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:43
 #: modules/johncms/album/templates/public/index.twig:16
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d foto avalikes albumites"
+msgstr[1] "%d fotot avalikes albumites"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
 msgid "Album photo storage"
-msgstr ""
+msgstr "Albumifotode salvestusruum"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
 #, php-format
 msgid "%d legacy photos, %d pending cleanups"
-msgstr ""
+msgstr "Vanu fotosid: %d, ootel puhastustoiminguid: %d"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
 msgid "All existing files referenced by albums have left the public directory."
-msgstr ""
+msgstr "Kõik albumites kasutatavad failid on avalikust kaustast teisaldatud."
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
 msgid "Run the album file migration. Existing public photo URLs can still be opened."
-msgstr ""
+msgstr "Käivita albumifailide migreerimine. Fotode senised avalikud aadressid töötavad endiselt."
 
 #: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
 msgid "Photo from %s"
-msgstr ""
+msgstr "Foto kasutajalt %s"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/templates/public/album-form.twig:12
 msgid "Title"
-msgstr ""
+msgstr "Pealkiri"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 msgid "Invalid length"
-msgstr ""
+msgstr "Sobimatu pikkus"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "You have not entered password"
-msgstr ""
+msgstr "Sa ei sisestanud parooli"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 #: modules/johncms/album/templates/public/album-form.twig:37
 #: modules/johncms/album/templates/public/enter-password.twig:24
 #: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Password"
-msgstr ""
+msgstr "Parool"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:81
 #: modules/johncms/album/templates/public/list.twig:12
 #, php-format
 msgid "You can have up to %d albums."
-msgstr ""
+msgstr "Sul võib olla kuni %d albumit."
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
 msgid "The album already exists"
-msgstr ""
+msgstr "Album on juba olemas"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:43
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "Faili maht ületab piirangu"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:87
 msgid "The photo could not be uploaded."
-msgstr ""
+msgstr "Foto üleslaadimine ebaõnnestus."
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
 msgid "New photos"
-msgstr ""
+msgstr "Uued fotod"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:44
 msgid "Recent comments"
-msgstr ""
+msgstr "Hiljutised kommentaarid"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:45
 msgid "Top Views"
-msgstr ""
+msgstr "Enim vaadatud"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:46
 msgid "Top Downloads"
-msgstr ""
+msgstr "Enim alla laaditud"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:47
 msgid "Top Comments"
-msgstr ""
+msgstr "Enim kommenteeritud"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:48
 msgid "Top Votes"
-msgstr ""
+msgstr "Enim hääli"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:49
 msgid "Top Worst"
-msgstr ""
+msgstr "Madalaimad hinnangud"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"
-msgstr ""
+msgstr "Lugemata kommentaarid"
 
 #: modules/johncms/album/src/Install/Installer.php:57
 msgid "Nature"
-msgstr ""
+msgstr "Loodus"
 
 #: modules/johncms/album/src/Install/Installer.php:58
 msgid "Landscapes and nature views"
-msgstr ""
+msgstr "Maastikud ja loodusvaated"
 
 #: modules/johncms/album/src/Install/Installer.php:62
 msgid "A mountain lake surrounded by peaks"
-msgstr ""
+msgstr "Tippudega ümbritsetud mägijärv"
 
 #: modules/johncms/album/src/Install/Installer.php:63
 msgid "A tiny bird chick in the grass"
-msgstr ""
+msgstr "Tilluke linnupoeg rohus"
 
 #: modules/johncms/album/src/Install/Installer.php:69
 msgid "Animals"
-msgstr ""
+msgstr "Loomad"
 
 #: modules/johncms/album/src/Install/Installer.php:70
 msgid "Photos of animals and insects"
-msgstr ""
+msgstr "Fotod loomadest ja putukatest"
 
 #: modules/johncms/album/src/Install/Installer.php:74
 msgid "A bright rooster in close-up"
-msgstr ""
+msgstr "Värvikirev kukk lähivaates"
 
 #: modules/johncms/album/src/Install/Installer.php:75
 msgid "A red squirrel on a tree branch"
-msgstr ""
+msgstr "Punane orav puuoksal"
 
 #: modules/johncms/album/src/Install/Installer.php:81
 msgid "My photos"
-msgstr ""
+msgstr "Minu fotod"
 
 #: modules/johncms/album/src/Install/Installer.php:82
 msgid "A personal collection of favorite shots"
-msgstr ""
+msgstr "Isiklik lemmikfotode kogumik"
 
 #: modules/johncms/album/src/Install/Installer.php:86
 msgid "A butterfly on a flower"
-msgstr ""
+msgstr "Liblikas lillel"
 
 #: modules/johncms/album/src/Install/Installer.php:87
 msgid "A grasshopper on a plant"
-msgstr ""
+msgstr "Rohutirts taimel"
 
 #: modules/johncms/album/src/Install/Installer.php:93
 msgid "Private album"
-msgstr ""
+msgstr "Privaatne album"
 
 #: modules/johncms/album/src/Install/Installer.php:94
 msgid "A private album visible to its owner only"
-msgstr ""
+msgstr "Ainult omanikule nähtav privaatne album"
 
 #: modules/johncms/album/src/Install/Installer.php:98
 msgid "A shot from a private album"
-msgstr ""
+msgstr "Foto privaatsest albumist"
 
 #: modules/johncms/album/src/Install/Installer.php:104
 msgid "Password-protected album"
-msgstr ""
+msgstr "Parooliga kaitstud album"
 
 #: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
-msgstr ""
+msgstr "Parooliga kaitstud album (parool: demo)"
 
 #: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
-msgstr ""
+msgstr "Parooliga kaitstud foto"
 
 #: modules/johncms/album/src/Install/Installer.php:203
 msgid "A beautiful lake, such an atmospheric shot!"
-msgstr ""
+msgstr "Ilus järv, nii meeleolukas foto!"
 
 #: modules/johncms/album/src/Install/Installer.php:204
 msgid "I would love to visit this place."
-msgstr ""
+msgstr "Tahaksin seda kohta külastada."
 
 #: modules/johncms/album/src/Install/Installer.php:205
 msgid "Great shot of the squirrel!"
-msgstr ""
+msgstr "Suurepärane foto oravast!"
 
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
-msgstr ""
+msgstr "Kaunis liblikas."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"
-msgstr ""
+msgstr "Vali fail"
 
 #: modules/johncms/album/templates/public/add-photo.twig:16
 msgid "Drop a photo here or choose a file"
-msgstr ""
+msgstr "Lohista foto siia või vali fail"
 
 #: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
-msgstr ""
+msgstr "JPG, PNG või GIF. Faili suurim maht: %d KB."
 
 #: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
 #: modules/johncms/album/templates/public/edit-photo.twig:8
 msgid "Description"
-msgstr ""
+msgstr "Kirjeldus"
 
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
-msgstr ""
+msgstr "Kuni %d märki."
 
 #: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8
 msgid "Add image"
-msgstr ""
+msgstr "Lisa pilt"
 
 #: modules/johncms/album/templates/public/add-photo.twig:33
 #: modules/johncms/album/templates/public/album-form.twig:50
@@ -494,96 +494,96 @@ msgstr ""
 #: modules/johncms/album/templates/public/move-photo.twig:21
 #: modules/johncms/album/templates/public/move-photo.twig:27
 msgid "Cancel"
-msgstr ""
+msgstr "Loobu"
 
 #: modules/johncms/album/templates/public/album-form.twig:20
 msgid "Access"
-msgstr ""
+msgstr "Juurdepääs"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Everyone"
-msgstr ""
+msgstr "Kõik"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Every visitor of the site sees the photos."
-msgstr ""
+msgstr "Fotosid näevad kõik saidi külastajad."
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 #: modules/johncms/album/templates/public/components/access-label.twig:4
 msgid "With Password"
-msgstr ""
+msgstr "Parooliga"
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 msgid "Only those you tell the password to."
-msgstr ""
+msgstr "Ainult need, kellele parooli annad."
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only for me"
-msgstr ""
+msgstr "Ainult mulle"
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only you and the moderators."
-msgstr ""
+msgstr "Ainult sina ja moderaatorid."
 
 #: modules/johncms/album/templates/public/album-form.twig:42
 msgid "Leave blank to keep the current password."
-msgstr ""
+msgstr "Praeguse parooli säilitamiseks jäta väli tühjaks."
 
 #: modules/johncms/album/templates/public/album-form.twig:44
 msgid "Enter a password for a password-protected album."
-msgstr ""
+msgstr "Sisesta parool, et albumit kaitsta."
 
 #: modules/johncms/album/templates/public/album-form.twig:49
 #: modules/johncms/album/templates/public/edit-photo.twig:14
 msgid "Save"
-msgstr ""
+msgstr "Salvesta"
 
 #: modules/johncms/album/templates/public/components/access-label.twig:8
 msgid "Private"
-msgstr ""
+msgstr "Privaatne"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:4
 #: modules/johncms/album/templates/public/components/photo-actions.twig:15
 msgid "Edit"
-msgstr ""
+msgstr "Muuda"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Earlier"
-msgstr ""
+msgstr "Varasem"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Later"
-msgstr ""
+msgstr "Hilisem"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr ""
+msgstr "Kas kustutada album koos selle %d foto, häälte ja kommentaaridega?"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
 #: modules/johncms/album/templates/public/components/photo-actions.twig:22
 #: modules/johncms/album/templates/public/components/photo-actions.twig:25
 msgid "Delete"
-msgstr ""
+msgstr "Kustuta"
 
 #: modules/johncms/album/templates/public/components/filters.twig:2
 msgid "Photo collections"
-msgstr ""
+msgstr "Fotokogumikud"
 
 #: modules/johncms/album/templates/public/components/filters.twig:8
 msgid "+%d over 3 days"
-msgstr ""
+msgstr "+%d kolme päevaga"
 
 #: modules/johncms/album/templates/public/components/owner.twig:17
 msgid "No public photos"
-msgstr ""
+msgstr "Avalikke fotosid pole"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d album"
+msgstr[1] "%d albumit"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
@@ -591,138 +591,138 @@ msgstr[1] ""
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d foto"
+msgstr[1] "%d fotot"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:5
 msgid "This will create a separate copy visible according to your profile settings."
-msgstr ""
+msgstr "Luuakse eraldi koopia, mis on nähtav sinu profiili seadete järgi."
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:18
 #: modules/johncms/album/templates/public/move-photo.twig:20
 msgid "Move"
-msgstr ""
+msgstr "Teisalda"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:21
 msgid "Are you sure you want to delete this image?"
-msgstr ""
+msgstr "Kas soovid kindlasti selle pildi kustutada?"
 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
 msgid_plural "%d more photos"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Veel %d foto"
+msgstr[1] "Veel %d fotot"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:9
 msgid "Like"
-msgstr ""
+msgstr "Meeldib"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:10
 msgid "Dislike"
-msgstr ""
+msgstr "Ei meeldi"
 
 #: modules/johncms/album/templates/public/enter-password.twig:18
 msgid "Albums of %s"
-msgstr ""
+msgstr "Kasutaja %s albumid"
 
 #: modules/johncms/album/templates/public/enter-password.twig:20
 msgid "The owner has protected this album with a password. Enter it to see the photos."
-msgstr ""
+msgstr "Omanik on albumi parooliga kaitsnud. Fotode nägemiseks sisesta parool."
 
 #: modules/johncms/album/templates/public/enter-password.twig:32
 msgid "Open the album"
-msgstr ""
+msgstr "Ava album"
 
 #: modules/johncms/album/templates/public/index.twig:7
 msgid "My Albums"
-msgstr ""
+msgstr "Minu albumid"
 
 #: modules/johncms/album/templates/public/index.twig:14
 msgid "%d public album"
 msgid_plural "%d public albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d avalik album"
+msgstr[1] "%d avalikku albumit"
 
 #: modules/johncms/album/templates/public/index.twig:24
 msgid "Latest photos"
-msgstr ""
+msgstr "Uusimad fotod"
 
 #: modules/johncms/album/templates/public/index.twig:26
 msgid "All photos"
-msgstr ""
+msgstr "Kõik fotod"
 
 #: modules/johncms/album/templates/public/index.twig:33
 msgid "There are no public photos yet."
-msgstr ""
+msgstr "Avalikke fotosid veel pole."
 
 #: modules/johncms/album/templates/public/index.twig:46
 msgid "All owners"
-msgstr ""
+msgstr "Kõik omanikud"
 
 #: modules/johncms/album/templates/public/list.twig:51
 #: modules/johncms/album/templates/public/show-one.twig:45
 #: modules/johncms/album/templates/public/show.twig:11
 msgid "Actions"
-msgstr ""
+msgstr "Toimingud"
 
 #: modules/johncms/album/templates/public/list.twig:61
 msgid "No albums yet."
-msgstr ""
+msgstr "Albumeid veel pole."
 
 #: modules/johncms/album/templates/public/move-photo.twig:12
 msgid "Select Album"
-msgstr ""
+msgstr "Vali album"
 
 #: modules/johncms/album/templates/public/move-photo.twig:26
 msgid "There is no other album to move this photo to."
-msgstr ""
+msgstr "Pole teist albumit, kuhu seda fotot teisaldada."
 
 #: modules/johncms/album/templates/public/show-one.twig:21
 msgid "Previous"
-msgstr ""
+msgstr "Eelmine"
 
 #: modules/johncms/album/templates/public/show-one.twig:27
 msgid "Next"
-msgstr ""
+msgstr "Järgmine"
 
 #: modules/johncms/album/templates/public/show-one.twig:31
 msgid "%d of %d"
-msgstr ""
+msgstr "%d / %d"
 
 #: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
-msgstr ""
+msgstr "Vaatamised"
 
 #: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
-msgstr ""
+msgstr "Allalaadimised"
 
 #: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
-msgstr ""
+msgstr "Hinnang"
 
 #: modules/johncms/album/templates/public/show-one.twig:69
 msgid "Download original"
-msgstr ""
+msgstr "Laadi originaal alla"
 
 #: modules/johncms/album/templates/public/show.twig:21
 msgid "Close access"
-msgstr ""
+msgstr "Piira juurdepääsu"
 
 #: modules/johncms/album/templates/public/show.twig:41
 msgid "There are no photos in this album yet."
-msgstr ""
+msgstr "Selles albumis pole veel fotosid."
 
 #: modules/johncms/album/templates/public/top.twig:12
 msgid "%d–%d of %d"
-msgstr ""
+msgstr "%d–%d / %d"
 
 #: modules/johncms/album/templates/public/top.twig:15
 #: modules/johncms/album/templates/public/users.twig:22
 msgid "The list is empty"
-msgstr ""
+msgstr "Nimekiri on tühi"
 
 #: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
-msgstr ""
+msgstr "Kokku:"
 

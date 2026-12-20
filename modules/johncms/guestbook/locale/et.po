@@ -15,47 +15,47 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr ""
+msgstr "Kõik üle nädala vanad sõnumid kustutati"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr ""
+msgstr "Kõik üle päeva vanad sõnumid kustutati"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr ""
+msgstr "Külalisteraamat on tühjendatud"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr ""
+msgstr "Kustuta sõnum"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr ""
+msgstr "Sobimatud andmed"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Sõnum kustutati"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr ""
+msgstr "Muuda sõnumit"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Sõnum salvestati"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr ""
+msgstr "Haldajate klubi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -63,57 +63,57 @@ msgstr ""
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr ""
+msgstr "Külalisteraamat"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
-msgstr ""
+msgstr "Külalisteraamat on suletud"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Sinu sõnum lisati"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Projektimeeskonna vestlus. Arutage siin tööasju."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Projekti avalik vestlus. Ole teiste vastu viisakas ja väldi sõnumitega üleujutamist."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "tänased külalisteraamatu sissekanded"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr ""
+msgstr "Haldajate vestlus"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Loe külalisteraamatut"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Lisa külalisteraamatusse sissekanne"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Muuda ja kustuta teiste sissekandeid"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Tühjenda külalisteraamat"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Sisene haldajate klubisse"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Tere tulemast haldajate klubisse!\nSiia pääsevad ainult moderaatorid ja haldajad.\nTeistel kasutajatel pole juurdepääsu."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,54 +124,54 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Külalisteraamatu visuaalredaktoris saab teksti vormindada:<br>\n<span style=\"font-weight: bold\">paks kiri</span><br>\n<span style=\"font-style:italic\">kaldkiri</span><br>\n<span style=\"text-decoration:underline\">allajoonitud</span><br>\n<span style=\"color:red\">punane</span><br>\n<span style=\"color:green\">roheline</span><br>\n<span style=\"color:blue\">sinine</span><br>\nLisada saab linke, näiteks <a href=\"https://johncms.com\">https://johncms.com</a>, pilte, tabeleid, videoid ja palju muud"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Tere tulemast külalisteraamatusse!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Haldaja näidisvastus"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
-msgstr ""
+msgstr "Külaline"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr ""
+msgstr "Muudetud:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr ""
+msgstr "Muudetud"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
-msgstr ""
+msgstr "Vasta"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
-msgstr ""
+msgstr "Muuda"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Kas kustutada see sõnum?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
 msgid "Delete"
-msgstr ""
+msgstr "Kustuta"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr ""
+msgstr "Külalisteraamat on tühi.<br><strong>Tee esimene sissekanne! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d sõnum"
+msgstr[1] "%d sõnumit"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -179,51 +179,51 @@ msgstr[1] ""
 #: modules/johncms/guestbook/templates/public/index.twig:64
 #: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
-msgstr ""
+msgstr "Sõnum"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
-msgstr ""
+msgstr "Tagasi"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
-msgstr ""
+msgstr "Salvesta"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Ära vasta sellele sissekandele"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
 msgid "Name"
-msgstr ""
+msgstr "Nimi"
 
 #: modules/johncms/guestbook/templates/public/index.twig:74
 msgid "Write"
-msgstr ""
+msgstr "Kirjuta"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr ""
+msgstr "Ainult registreeritud kasutajatele"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr ""
+msgstr "Tühjenda külalisteraamat"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr ""
+msgstr "Tühjenda"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr ""
+msgstr "Üle nädala vanad"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr ""
+msgstr "Üle päeva vanad"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr ""
+msgstr "Tühjenda kõik"
 

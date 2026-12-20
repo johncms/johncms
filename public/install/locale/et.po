@@ -31,44 +31,44 @@ msgstr "Andmebaas"
 #: public/install/index.php:110
 #: public/install/steps/step_4.php:40
 msgid "Setting"
-msgstr "Seaded"
+msgstr "Seadistamine"
 
 #: public/install/index.php:115
 msgid "Completion"
-msgstr "Edenemine"
+msgstr "Lõpetamine"
 
 #: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
-msgstr "Teretulemast JohnCMS paigaldamise juhendajasse"
+msgstr "Tere tulemast JohnCMS-i paigaldusviisardisse"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr ""
+msgstr "JohnCMS ei pruugi sinu MySQL-i serveri versiooniga õigesti töötada.<br>Võid seda hoiatust omal vastutusel eirata."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr ""
+msgstr "Serveri nimi: <b>%s</b>. <br>Sinu MySQL-i serveri versioon on <b>%s</b>. Nõutav versioon on <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr ""
+msgstr "Süsteem vajab õigesti seadistatud draiverit <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
-msgstr ""
+msgstr "Selle probleemi lahendamiseks pöördu oma veebimajutuse pakkuja tehnilise toe poole."
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr "VIGA: Faili database.local.php ei saa kirjutada"
+msgstr "VIGA: faili database.local.php ei saa kirjutada"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr "Vigane andmebaasi hostinimi"
+msgstr "Vigane andmebaasiserveri nimi"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr "Vigane andmebaas või parool"
+msgstr "Vigane andmebaasi kasutajanimi või parool"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
@@ -76,11 +76,11 @@ msgstr "Andmebaasi pole olemas"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Kasutajanimi peab sisaldama vähemalt üht tähte või numbrit"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr "VIGA: Faili system.local.php ei saa kirjutada"
+msgstr "VIGA: faili system.local.php ei saa kirjutada"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
@@ -88,11 +88,11 @@ msgstr "Lõpeta paigaldamine"
 
 #: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
-msgstr "Paigaldamise ajal kontrollitakse veebimajutuse pakkuja serverit, et kas see vastab CMS-i nõuetele."
+msgstr "Paigaldamisel kontrollitakse, kas veebimajutus vastab sisuhaldussüsteemi põhinõuetele."
 
 #: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr "Kui paigaldamise ajal tekib tõrkeid ning sa ei tea, kuidas neid lahendada, siis küsi abi <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">meie foorumist.</a>"
+msgstr "Kui paigaldamisel tekib vigu ja sa ei tea, kuidas neid lahendada, võid küsida abi <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">meie foorumist.</a>"
 
 #: public/install/templates/step-1.twig:17
 msgid "Choose language"
@@ -108,11 +108,11 @@ msgstr "Jätka"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr "Laiendite kontrollimine"
+msgstr "Laienduste kontrollimine"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
-msgstr "Õiguste (chmod) kontroll"
+msgstr "Õiguste kontroll (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
@@ -120,19 +120,19 @@ msgstr "Kõik on korras"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr "Teatud kaustadel peab olema kirjutusõigus (777)."
+msgstr "Määra näidatud kaustadele kirjutusõigused (777)."
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr "Andmebaasi ühenduse seaded"
+msgstr "Andmebaasiühenduse seaded"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr "Andmebaasi host"
+msgstr "Andmebaasiserver"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
@@ -148,11 +148,11 @@ msgstr "Andmebaasi parool"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
-msgstr ""
+msgstr "Jätka ikkagi"
 
 #: public/install/templates/step-4.twig:16
 msgid "Website settings"
-msgstr "Veebisaidi seaded"
+msgstr "Saidi seaded"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
@@ -164,15 +164,15 @@ msgstr "E-post"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr "Administraatori andmed"
+msgstr "Haldaja andmed"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr "Administraatori kasutajanimi"
+msgstr "Haldaja kasutajanimi"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr "Administraatori parool"
+msgstr "Haldaja parool"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
@@ -184,25 +184,25 @@ msgstr "Paigalda näidisandmed"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr "Õnnitlused!"
+msgstr "Palju õnne!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr "JohnCMS %s paigaldamine on lõpetatud."
+msgstr "JohnCMS-i %s paigaldamine õnnestus."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Paigaldusprogrammi pole enam vaja. Soovitame kustutada kausta <b>public/install/</b>. Halduspaneel tuletab seda meelde, kuni kaust on alles."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr "Kui vajad abi, siis külasta <a href=\"https://johncms.com/forum/\" class=\"text-underline\">meie foorumit</a>."
+msgstr "Kui vajad abi, külasta <a href=\"https://johncms.com/forum/\" class=\"text-underline\">meie foorumit</a>."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "Vajadusel tutvu ka %sametliku dokumentatsiooniga%s"
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr "Mine veebileheküljele"
+msgstr "Ava sait"
 

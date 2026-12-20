@@ -23,59 +23,59 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
 msgid "Admin Panel"
-msgstr ""
+msgstr "Halduspaneel"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "Süsteemi uuendamine pole lõppenud"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Saidi failid eeldavad üht andmebaasimuudatust, mida pole veel rakendatud."
+msgstr[1] "Saidi failid eeldavad %d andmebaasimuudatust, mida pole veel rakendatud."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "Käivita süsteemi uuendus deklaratsioonide sünkroonimiseks ja moodulite uuendamise lõpetamiseks."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "Uuenda süsteemi"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "Üldine"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
-msgstr ""
+msgstr "E-post"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "Pildid redaktoris"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "CAPTCHA"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "Mainimised"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "Reaktsioonid"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "Sisselogimisteenused"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -100,7 +100,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:4
 msgid "Users"
-msgstr ""
+msgstr "Kasutajad"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:40
 #: themes/default/templates/admin/components/ui/filter-dropdown.twig:22
@@ -112,14 +112,14 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:8
 msgid "Search"
-msgstr ""
+msgstr "Otsing"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:41
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpWhoisController.php:26
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "IP-aadressi Whois"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -139,20 +139,20 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "Rollid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "Sisselogimislogi"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/BanListController.php:66
 msgid "Ban Panel"
-msgstr ""
+msgstr "Bännide paneel"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
@@ -161,17 +161,17 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 #: modules/johncms/admin/templates/users/delete-dialog.twig:41
 msgid "Comments"
-msgstr ""
+msgstr "Kommentaarid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:47
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:34
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:60
 msgid "Database cleanup"
-msgstr ""
+msgstr "Andmebaasi puhastamine"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr ""
+msgstr "Kaitse sõnumitulva eest"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -179,7 +179,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:61
 #: modules/johncms/admin/templates/users/results.twig:28
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
@@ -187,18 +187,18 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:120
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:228
 msgid "Modules"
-msgstr ""
+msgstr "Moodulid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:56
 #: modules/johncms/admin/templates/user/view.twig:53
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 #: modules/johncms/admin/templates/users/delete-dialog.twig:47
 msgid "Forum"
-msgstr ""
+msgstr "Foorum"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
-msgstr ""
+msgstr "Kogumikud"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
@@ -207,21 +207,21 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:352
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:431
 msgid "Advertisement"
-msgstr ""
+msgstr "Reklaam"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
-msgstr ""
+msgstr "Nõusolekud"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 #: modules/johncms/admin/templates/user/edit.twig:75
 msgid "Contacts"
-msgstr ""
+msgstr "Kontaktid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/counter-form.twig:94
 msgid "Cookie banner"
-msgstr ""
+msgstr "Küpsiseriba"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
@@ -229,17 +229,17 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:166
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:208
 msgid "Counters"
-msgstr ""
+msgstr "Loendurid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "Halda mooduleid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
-msgstr ""
+msgstr "Süsteem"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:70
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:63
@@ -258,47 +258,47 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
-msgstr ""
+msgstr "Seaded"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
 msgid "Smilies"
-msgstr ""
+msgstr "Emotikonid"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
-msgstr ""
+msgstr "Keele seaded"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
-msgstr ""
+msgstr "Süsteemi kontroll"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
 msgid "Maintenance"
-msgstr ""
+msgstr "Hooldus"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "Stiilijuhend"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "Menüü"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "Minu profiil"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "Tagasi saidile"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -307,43 +307,43 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "Sulge"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:21
 msgid "Remove: %s"
-msgstr ""
+msgstr "Eemalda: %s"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:22
 msgid "%s is larger than %s: the server does not take it."
-msgstr ""
+msgstr "Fail %s ületab serveri lubatud mahu (%s)."
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:31
 msgid "Drop the files here"
-msgstr ""
+msgstr "Lohista failid siia"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose files"
-msgstr ""
+msgstr "Vali failid"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose a file"
-msgstr ""
+msgstr "Vali fail"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Add more"
-msgstr ""
+msgstr "Lisa veel"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Replace"
-msgstr ""
+msgstr "Asenda"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "Eemalda filter"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "Lähtesta filtrid"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -364,50 +364,50 @@ msgstr ""
 #: modules/johncms/admin/templates/users/delete-dialog.twig:54
 #: modules/johncms/notifications/templates/admin/actions.twig:20
 msgid "Cancel"
-msgstr ""
+msgstr "Loobu"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:28
 #: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
-msgstr ""
+msgstr "Salvesta"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
-msgstr ""
+msgstr "Rohkem salvestusvalikuid"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:41
 msgid "Save and add another"
-msgstr ""
+msgstr "Salvesta ja lisa järgmine"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
-msgstr ""
+msgstr "Salvesta ja sulge"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "Külastajad näevad seda teksti oma kasutajaliidese keeles. Kui selles keeles tekst puudub, kuvatakse saidi vaikekeele (%s) tekst."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "Kui ka vaikekeele tekst puudub, kuvatakse ingliskeelne tekst."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "Piisab vaikekeele teksti täitmisest. Täida muud keeled ainult seal, kus tekst peab erinema."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "Muuda vaikekeelt"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
-msgstr ""
+msgstr "Keeled"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "vaikimisi"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -418,41 +418,41 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:18
 #: modules/johncms/admin/templates/users/results.twig:53
 msgid "Online"
-msgstr ""
+msgstr "Võrgus"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "Laienda menüüd"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "Ahenda menüüd"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "Laadimine"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "Kustuta roll"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "Sisseehitatud rolli ei saa kustutada"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Roll „%s“ kustutatakse jäädavalt."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "See on ühel kontol, mis kaotab kõik rolliga antud õigused."
+msgstr[1] "See on %d kontol, mis kaotavad kõik rolliga antud õigused."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -473,11 +473,11 @@ msgstr[1] ""
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:28
 #: modules/johncms/admin/templates/users/delete-dialog.twig:57
 msgid "Delete"
-msgstr ""
+msgstr "Kustuta"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "Roll kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -485,49 +485,49 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Muudatused on salvestatud"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "Sellise tunnusega roll on juba olemas"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "Tunnus peab algama tähega ja võib sisaldada väiketähti, numbreid ja sidekriipse"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "Uus roll"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "Roll:"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "Aegumiskuupäev ei ole kehtiv"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "Kasutaja rollid"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
-msgstr ""
+msgstr "Töölaud"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
 #: modules/johncms/admin/templates/ip-search.twig:31
 msgid "Search IP"
-msgstr ""
+msgstr "Otsi IP-aadressi järgi"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:93
 msgid "Actual IP"
-msgstr ""
+msgstr "Tegelik IP-aadress"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
 msgid "IP history"
-msgstr ""
+msgstr "IP-aadresside ajalugu"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
@@ -537,7 +537,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "VIGA: faili `system.local.php` ei saa kirjutada"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
@@ -549,38 +549,38 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "Seaded on salvestatud"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "Paigalda moodul failist"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "Vali moodulit sisaldav ZIP-fail"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "Valmis"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
 msgid "An error occurred"
-msgstr ""
+msgstr "Ilmnes viga"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "Paigaldatud moodulid"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "Uued moodulid"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "Vajavad tähelepanu"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -597,442 +597,442 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
 msgid "Wrong data"
-msgstr ""
+msgstr "Sobimatud andmed"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
 msgid "The task has been queued and will start within a minute"
-msgstr ""
+msgstr "Ülesanne lisati järjekorda ja käivitub minuti jooksul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "Paigalda moodul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "Lülita moodul sisse"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "Lülita moodul välja"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "Uuenda moodulit"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "Eemalda moodul"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
-msgstr ""
+msgstr "Linki muudeti"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully added"
-msgstr ""
+msgstr "Link lisati"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "Linki kuvatakse"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "Link on peidetud"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "Lingi kliki- või päevapiir on täis. Selle uuesti kuvamiseks tõsta seadetes piirangut või alusta loendamist uuesti."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "Lingi kuvamine algas uuesti. Klikke ja päevi loendatakse algusest."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "Kustuta link"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "Link kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
 #: modules/johncms/admin/templates/ads.twig:22
 msgid "Delete inactive links"
-msgstr ""
+msgstr "Kustuta passiivsed lingid"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr ""
+msgstr "Kas soovid kindlasti kõik passiivsed lingid kustutada?"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
-msgstr ""
+msgstr "Passiivsed lingid kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "Sisesta lingi pealkiri"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "Sisesta värv kuue kuueteistkümnendsüsteemi märgina, näiteks FF0000"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
-msgstr ""
+msgstr "Muuda linki"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 #: modules/johncms/admin/templates/ads.twig:26
 #: modules/johncms/admin/templates/ads.twig:46
 msgid "Add link"
-msgstr ""
+msgstr "Lisa link"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 msgid "Everyone"
-msgstr ""
+msgstr "Kõik"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 msgid "Visitors who are signed in and guests can see this link."
-msgstr ""
+msgstr "Seda linki näevad nii sisse logitud külastajad kui ka külalised."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:57
 msgid "Guests"
-msgstr ""
+msgstr "Külalised"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 msgid "Show this link only to visitors who are not signed in."
-msgstr ""
+msgstr "Kuva seda linki ainult sisse logimata külastajatele."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 msgid "Show this link only to signed-in users."
-msgstr ""
+msgstr "Kuva seda linki ainult sisse logitud kasutajatele."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Before the menu"
-msgstr ""
+msgstr "Enne menüüd"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Above the site menu."
-msgstr ""
+msgstr "Saidi menüü kohal."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "After the menu"
-msgstr ""
+msgstr "Pärast menüüd"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "Below the site menu."
-msgstr ""
+msgstr "Saidi menüü all."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the top of the page"
-msgstr ""
+msgstr "Lehe ülaosas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the start of the page content."
-msgstr ""
+msgstr "Lehe sisu alguses."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "At the bottom of the page"
-msgstr ""
+msgstr "Lehe alaosas"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "After the page content."
-msgstr ""
+msgstr "Lehe sisu järel."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "All pages"
-msgstr ""
+msgstr "Kõik lehed"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 msgid "Show on the homepage and every other page."
-msgstr ""
+msgstr "Kuva avalehel ja kõigil muudel lehtedel."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "Only on Homepage"
-msgstr ""
+msgstr "Ainult avalehel"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
-msgstr ""
+msgstr "Kuva ainult avalehel."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "On all, except Homepage"
-msgstr ""
+msgstr "Kõigil lehtedel peale avalehe"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
-msgstr ""
+msgstr "Kuva kõigil lehtedel peale avalehe."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
-msgstr ""
+msgstr "Sõnumitulva kaitse seaded"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr ""
+msgstr "Päev"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "Päevane ooteaeg kehtib kogu aeg."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
 msgid "Night"
-msgstr ""
+msgstr "Öö"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "Öine ooteaeg kehtib kogu aeg."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
-msgstr ""
+msgstr "Päev / öö"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "Päevane ooteaeg kehtib allpool määratud kellaaegadel, öine ülejäänud ajal."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
-msgstr ""
+msgstr "Kohanduv"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "Päevane ooteaeg kehtib, kui saidil viibib mõni meeskonnaliige, ja öine siis, kui ühtegi meeskonnaliiget pole."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "VIGA: faili `captcha.local.php` ei saa kirjutada"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "Sisesta loenduri nimi"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "Kleebi loenduri kood"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "Loendur salvestati"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "Loendur lisati"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "Loendur lülitati sisse"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "Loendur lülitati välja"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "Kustuta loendur"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "Loendur kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "Muuda loendurit"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "Lisa loendur"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "Säilita algne vorming"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "Piiridesse mahtuv pilt salvestatakse täpselt üleslaaditud kujul."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "Kolmest valikust väikseim failimaht. Iga üleslaaditud pilt kodeeritakse uuesti."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "Iga üleslaaditud pilt kodeeritakse uuesti. Läbipaistev taust muutub ühevärviliseks."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "VIGA: faili `mail.local.php` ei saa kirjutada"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "Testkiri"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "Kui loed seda kirja, toimivad sinu saidi e-posti seaded."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
-msgstr ""
+msgstr "Vigane e-posti aadress"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "Testkirja ei õnnestunud saata."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "Testkiri saadeti aadressile %s."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "E-posti seaded"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "Mainimisi ühes sõnumis"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "kasutajat"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "Kui sõnumis mainitakse rohkem inimesi, palub vorm enne saatmist osa mainimisi eemaldada."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "Teavitusi tunnis"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "tunnis"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "Mitut kasutajat võib üks autor tunnis mainimisega teavitada. Sõnum avaldatakse ikkagi, kuid üle piiri jäävaid kasutajaid ei teavitata."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "Konto vanus"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "tundi"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "Uuemate kontode mainimised ei saada teavitusi. Nii ei saa äsja registreerunud robotid kasutajaid häirida."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "Seaded salvestati, kuid logo ei jõudnud kohale. Vali fail uuesti."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "Seaded salvestati, kuid logo on suurem kui %d MB."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "Seaded salvestati, kuid logo peab olema PNG-, JPEG-, WebP- või GIF-pilt."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "Seaded salvestati, kuid logopilti ei õnnestunud töödelda."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
-msgstr ""
+msgstr "Süsteemi seaded"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
-msgstr ""
+msgstr "Vahemälu uuendamine ebaõnnestus"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Kaustad muutusid ja emotikonide loend loodi uuesti. Pilte: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Emotikonide loend loodi uuesti. Pilte: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
-msgstr ""
+msgstr "Ülesanne lõpetati"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
 msgid "The task has failed"
-msgstr ""
+msgstr "Ülesanne ebaõnnestus"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
 msgid "The task is already running"
-msgstr ""
+msgstr "Ülesanne juba töötab"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "Korraline hooldus"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "Andmete ja vahemälu puhastamine. Võib ohutult käivitada igal ajal."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "Pärast uuendamist"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "Käivita need selles järjekorras, kui saidi failid on uuendatud."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
-msgstr ""
+msgstr "Järjekorras"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
 msgid "Running"
-msgstr ""
+msgstr "Töötab"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
 msgid "Completed"
-msgstr ""
+msgstr "Lõpetatud"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
 msgid "Failed"
-msgstr ""
+msgstr "Ebaõnnestus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
 #: modules/johncms/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:30
 #: modules/johncms/admin/templates/bans.twig:22
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:10
 msgid "Amnesty"
-msgstr ""
+msgstr "Amnestia"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:58
 msgid "Amnesty has been successful"
-msgstr ""
+msgstr "Amnestia rakendati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "Kõik kehtivad bännid peale tähtajatute lõpetati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1042,12 +1042,12 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:9
 #: modules/johncms/admin/templates/users/delete-dialog.twig:14
 msgid "Delete user"
-msgstr ""
+msgstr "Kustuta kasutaja"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:94
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:96
 msgid "User deleted"
-msgstr ""
+msgstr "Kasutaja kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:102
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:57
@@ -1059,140 +1059,140 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "User does not exists"
-msgstr ""
+msgstr "Kasutajat pole olemas"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:103
 msgid "You cannot delete higher administration"
-msgstr ""
+msgstr "Sa ei saa kustutada kõrgema tasemega haldajaid"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:71
 #: modules/johncms/admin/templates/karma.twig:82
 #: modules/johncms/admin/templates/karma.twig:87
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:10
 msgid "Clear Karma"
-msgstr ""
+msgstr "Lähtesta karma"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr ""
+msgstr "Karma on lähtestatud"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
 msgid "Registration is confirmed"
-msgstr ""
+msgstr "Registreerimine kinnitati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "E-posti aadress kinnitati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "Konto ei oota enam heakskiitu"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "Kustuta registreerimine"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "Konto eemaldatakse jäädavalt. Seda ei ole veel heaks kiidetud, seega pole kontoga sisu loodud."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "Ükski konto ei oota heakskiitu"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "Kustuta kõik registreerimised"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eemaldatakse jäädavalt %d heakskiitu ootav konto."
+msgstr[1] "Eemaldatakse jäädavalt %d heakskiitu ootavat kontot."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
 msgid "Delete all"
-msgstr ""
+msgstr "Kustuta kõik"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
 msgid "All unconfirmed registrations were removed"
-msgstr ""
+msgstr "Kõik kinnitamata registreerimised eemaldati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "Sellelt aadressilt pole ühtegi heakskiitu ootavat kontot"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "Kustuta aadressilt pärit registreerimised"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Aadressilt %2$s registreeritud %1$d heakskiitu ootav konto eemaldatakse jäädavalt."
+msgstr[1] "Aadressilt %2$s registreeritud %1$d heakskiitu ootavat kontot eemaldatakse jäädavalt."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr ""
+msgstr "Kõik valitud IP-aadressilt pärit kinnitamata registreerimised kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "Pole midagi kustutada"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
-msgstr ""
+msgstr "Kasutaja bänniti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:121
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:124
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "Lõpeta bänn"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "Bänn lõpeb kohe. Selle kirje jääb ajalukku."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
-msgstr ""
+msgstr "Bänn lõpetati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "Kustuta bänni kirje"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "Bänn eemaldatakse koos ajalookirjega ja selle tõttu kaotatud karmapunktid tagastatakse."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
-msgstr ""
+msgstr "Bänn kustutati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "Tühjenda ajalugu"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "Kõik aegunud ja lõpetatud bännid eemaldatakse ning nende tõttu kaotatud karmapunktid tagastatakse. Kehtivad bännid jäävad alles."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 msgid "Clear"
-msgstr ""
+msgstr "Tühjenda"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:168
 msgid "Violations history cleared"
-msgstr ""
+msgstr "Rikkumiste ajalugu tühjendati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:223
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:225
@@ -1203,13 +1203,13 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:41
 msgid "Ban"
-msgstr ""
+msgstr "Bänn"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:312
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "Sa ei saa seda kontot muuta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1218,45 +1218,45 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "Bännid"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "Kustuta passiivsed kontod"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kustutati %d konto"
+msgstr[1] "Kustutati %d kontot"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "Profiil salvestati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "Parool muudeti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "Lähtesta seaded"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "Konto ja selle foorumi eelistused taastatakse vaikeväärtustele."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "Lähtesta"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "Seaded lähtestati"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1273,7 +1273,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:36
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:47
 msgid "Edit"
-msgstr ""
+msgstr "Muuda"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
@@ -1281,52 +1281,52 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
-msgstr ""
+msgstr "Parool"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "Seansid"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "Seanss suleti"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Suleti %d seanss"
+msgstr[1] "Suleti %d seanssi"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr ""
+msgstr "Turvakood on vale"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "Liiga palju katseid. Proovi uuesti %s pärast."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr ""
+msgstr "Sisselogimine ebaõnnestus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr ""
+msgstr "Sa ei sisestanud kasutajanime"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
-msgstr ""
+msgstr "Sa ei sisestanud parooli"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d minut"
+msgstr[1] "%d minutit"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1334,90 +1334,90 @@ msgstr[1] ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:6
 msgid "Access denied"
-msgstr ""
+msgstr "Juurdepääs keelatud"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:175
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
 #: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
-msgstr ""
+msgstr "Sisselogimine"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "Aadressid, millelt võidi proovida paroole ära arvata"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr ""
+msgstr "Registreerimist ootavad kasutajad"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "Ülesannete ajastaja (cron) pole kunagi käivitunud"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "Ülesannete ajastaja (cron) on peatunud"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "Kettal hakkab vaba ruum lõppema"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "Kriitilised süsteemikontrollid ebaõnnestusid"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "Süsteemi kontrolli soovitused"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "Mõnda süsteemikontrolli ei õnnestunud lõpetada"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
-msgstr ""
+msgstr "tänased registreeritud külastajad"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:31
 msgid "users registered today"
-msgstr ""
+msgstr "täna registreerunud kasutajad"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "Leia kasutaja"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "Otsi IP-aadressi järgi"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "Lisa reklaam"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "Saidi seaded"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "Sirvimine kasutajana"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "Ava paigalduse oleku aruanne"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "Loe sisselogimislogi"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "Halda reklaame"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "Loo emotikonide kataloog uuesti"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1428,7 +1428,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:5
 #: modules/johncms/admin/templates/users/results.twig:25
 msgid "User"
-msgstr ""
+msgstr "Kasutaja"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:72
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:97
@@ -1438,54 +1438,54 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "Ükskõik milline"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "Sündmus"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "Igal ajal"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "Viimase 24 tunni jooksul"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "Viimase 7 päeva jooksul"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "Viimase 30 päeva jooksul"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
-msgstr ""
+msgstr "Ajavahemik"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "Praegu bännitud"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "Kõik rikkujad"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "Liik"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
-msgstr ""
+msgstr "Rikkumiste ajalugu"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:54
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:50
@@ -1493,101 +1493,101 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:50
 #: modules/johncms/admin/templates/user/view.twig:106
 msgid "Profile"
-msgstr ""
+msgstr "Profiil"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:33
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "Teisalda üles"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "Teisalda alla"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "Lülita välja"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "Lülita sisse"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "Kõigil lehtedel"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "Ainult avalehel"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "Kõigil lehtedel, avalehel eraldi kood"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
 msgid "Invalid IP"
-msgstr ""
+msgstr "Vigane IP-aadress"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:48
 msgid "First IP is entered incorrectly"
-msgstr ""
+msgstr "Esimene IP-aadress on valesti sisestatud"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:56
 msgid "Second IP is entered incorrectly"
-msgstr ""
+msgstr "Teine IP-aadress on valesti sisestatud"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "Lülita sisse"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "Lülita välja"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Update"
-msgstr ""
+msgstr "Uuenda"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "Eemalda"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "Sisse lülitatud"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "Välja lülitatud"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
-msgstr ""
+msgstr "Paigaldamata"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "Katki"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "Ühildumatu"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "Paigaldamine pooleli"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "Kõik sisse logitud kasutajad"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1596,76 +1596,76 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:47
 #: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
-msgstr ""
+msgstr "Ava saidil"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "Sirvi selle kasutajana"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
-msgstr ""
+msgstr "Eemalda IP-aadress"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:109
 msgid "Approve"
-msgstr ""
+msgstr "Kinnita"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "Kinnita e-posti aadress"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "Kustuta kirje"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "Ülevaade"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "Tundmatu"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "Teenuse %s kaudu"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
-msgstr ""
+msgstr "Registreerimisvorm"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "Paigaldusprogramm"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
 #: modules/johncms/admin/templates/user/view.twig:50
 #: modules/johncms/admin/templates/users/results.twig:26
 msgid "Activity"
-msgstr ""
+msgstr "Tegevus"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
 #: modules/johncms/admin/templates/settings.twig:142
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:6
 #: modules/johncms/admin/templates/users/results.twig:29
 msgid "Registration"
-msgstr ""
+msgstr "Registreerimine"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:116
 #: modules/johncms/admin/templates/style-guide/examples/pills.twig:3
 msgid "All"
-msgstr ""
+msgstr "Kõik"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:117
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:4
@@ -1673,13 +1673,13 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "Ootab heakskiitu"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "E-posti aadress kinnitamata"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1692,14 +1692,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "Bännitud"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "Meeskond"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1707,7 +1707,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "Roll"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1715,187 +1715,187 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "Praegu võrgus"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "Pole pool aastat külastanud"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "Viimase aasta jooksul"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "Vaba kettaruum"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "Vaba ruum: %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "Jäta vähemalt %d%% failisüsteemist vabaks üleslaadimiste, vahemälu ja logide jaoks."
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "Ülesannete ajastaja (cron)"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "Pole kunagi käivitunud"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "Cron peaks iga minut käivitama käsu php system/bin/console schedule:run. Kui viimane elumärk on vanem kui %d minutit, võivad taustatoimingud olla peatunud."
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
-msgstr ""
+msgstr "Paroolikinnitus ei ühti"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "Sa ei saa hallata enda rollist kõrgemat rolli"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "Sa ei saa paigutada rolli oma rollist kõrgemale"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "Sa ei saa muuta endast kõrgema tasemega kasutaja rolle"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "Teenus: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr ""
+msgstr "Kas soovid kindlasti lingi kustutada?"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
 msgid "Link"
-msgstr ""
+msgstr "Link"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr ""
+msgstr "Aadress"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:10
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:20
 msgid "Title"
-msgstr ""
+msgstr "Pealkiri"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "Märgiga | eraldatud pealkirju kuvatakse kordamööda, üks iga lehevaatamise kohta."
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
-msgstr ""
+msgstr "Värv"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "Vali värv"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "Kuus kuueteistkümnendsüsteemi märki. Kujunduse värvi säilitamiseks jäta väli tühjaks."
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "Piirangud"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
-msgstr ""
+msgstr "Klikid"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "Link peidetakse pärast seda arvu klikke. Väärtus 0 tähendab piirangu puudumist."
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
-msgstr ""
+msgstr "Päevad"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "Link peidetakse nii mitu päeva pärast lisamist. Väärtus 0 tähendab piirangu puudumist."
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
-msgstr ""
+msgstr "Otselink"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "Link viib otse aadressile. Selle klikke ei loendata ja klikipiirang ei kehti."
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
 #: modules/johncms/admin/templates/counter-form.twig:67
 msgid "Preview"
-msgstr ""
+msgstr "Eelvaade"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "Lingi pealkiri"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "Selline näeb link saidil välja. Kujunduse värvid võivad erineda."
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "Kes näeb"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "Asukoht lehel"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "Lehed"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
-msgstr ""
+msgstr "Linkide stiil"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Bold"
-msgstr ""
+msgstr "Paks kiri"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Italic"
-msgstr ""
+msgstr "Kaldkiri"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Underline"
-msgstr ""
+msgstr "Allajoonitud"
 
 #: modules/johncms/admin/templates/ads.twig:40
 #: modules/johncms/admin/templates/external-providers.twig:22
 msgid "The list is empty"
-msgstr ""
+msgstr "Nimekiri on tühi"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "Selles asukohas pole veel linke."
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "Kellele kuvatakse"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1906,7 +1906,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:65
 #: modules/johncms/admin/templates/users/results.twig:27
 msgid "Status"
-msgstr ""
+msgstr "Olek"
 
 #: modules/johncms/admin/templates/ads.twig:58
 #: modules/johncms/admin/templates/ads.twig:121
@@ -1927,73 +1927,73 @@ msgstr ""
 #: modules/johncms/admin/templates/users/results.twig:33
 #: modules/johncms/admin/templates/users/results.twig:94
 msgid "Actions"
-msgstr ""
+msgstr "Toimingud"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "Klikke ei loendata"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1$s / %2$s klikk"
+msgstr[1] "%1$s / %2$s klikki"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s klikk"
+msgstr[1] "%s klikki"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "Lõpeb: %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "Alustati: %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "Kuvatud"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "Piir täis"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "Peidetud"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
-msgstr ""
+msgstr "Peida"
 
 #: modules/johncms/admin/templates/ads.twig:115
 msgid "Show"
-msgstr ""
+msgstr "Kuva"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "Alusta uuesti"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
 #: modules/johncms/admin/templates/modules.twig:122
 msgid "Total:"
-msgstr ""
+msgstr "Kokku:"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "Sõnumitulva kaitse nõuab külastajalt kahe postituse vahel ootamist. Päevane ja öine ooteaeg erinevad ning režiim määrab, kumb kehtib."
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
-msgstr ""
+msgstr "Töörežiim"
 
 #: modules/johncms/admin/templates/antiflood.twig:49
 msgid "Time limit"
-msgstr ""
+msgstr "Ooteaeg"
 
 #: modules/johncms/admin/templates/antiflood.twig:60
 msgid "seconds"
@@ -2001,67 +2001,67 @@ msgstr "sekundit"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "%d kuni %d sekundit"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "Täieliku ooteaja nõudest vabastatud meeskonnaliikmed ootavad mõne sekundi olenemata siin valitud väärtusest."
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
-msgstr ""
+msgstr "Päevarežiim"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "Režiimi „Päev / öö“ jaoks"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
-msgstr ""
+msgstr "Päeva algus"
 
 #: modules/johncms/admin/templates/antiflood.twig:81
 msgid "End of day"
-msgstr ""
+msgstr "Päeva lõpp"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "%d:00 kuni %d:00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "Otsi logist"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "Hüüdnimi, ID või IP-aadress"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "Logi on tühi"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Muuda otsingut või lähtesta filtrid."
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
 msgid "Time"
-msgstr ""
+msgstr "Aeg"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "Tegija"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "Üksikasjad"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "Kõik sellelt aadressilt"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2071,577 +2071,577 @@ msgstr ""
 #: modules/johncms/admin/templates/users/results.twig:103
 #: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
-msgstr ""
+msgstr "Leitud: %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "Otsi bännitud kasutajaid"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "Hüüdnimi või ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr ""
+msgstr "Lõpeta kõik bännid"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "Kõik kehtivad bännid peale tähtajatute lõpevad kohe. Rikkumiste ajalugu säilib."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
-msgstr ""
+msgstr "Tühjenda bännide andmebaas"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "Kõik bännid lõpevad ja rikkumiste ajalugu kustutatakse jäädavalt. Bännide tõttu kaotatud karmapunktid tagastatakse."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "Rakenda amnestia"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "Keegi pole bännitud"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
 #: modules/johncms/admin/templates/user/bans.twig:42
 msgid "Reason"
-msgstr ""
+msgstr "Põhjus"
 
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "Määratud"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
-msgstr ""
+msgstr "Rikkumised"
 
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "jäänud %s"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "kuni %s"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "Vali saidi vormides kasutatav CAPTCHA. Enne teenuse valimist sisesta selle võtmed."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "CAPTCHA teenused"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "Iga teenus vajab oma paneelis väljastatud võtmeid."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "Kasutusel"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "Seadistamata"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "Teenusepakkuja pole veel seadistatud. Seni kasutavad vormid koodiga pilti."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "Midagi pole vaja seadistada."
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "Failide, artiklite, fotode ja uudiste kommentaarid, uusimad eespool. Kommentaari link viib selle asukohta saidil, kus saab vastata või kommentaari eemaldada."
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "Kommentaare veel pole"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "Siin kuvatakse ainult sinu modereeritavate jaotiste kommentaarid."
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "Kustutatud konto"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "Ava kommentaarid"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "Salvestatud. Asendamiseks täida väli."
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "Loenduri kood eemaldatakse saidi kõigilt lehtedelt."
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "Loendur"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
 #: modules/johncms/admin/templates/user/view.twig:109
 msgid "Name"
-msgstr ""
+msgstr "Nimi"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "Yandex Metrica"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "Nähtav ainult paneelis."
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Code"
-msgstr ""
+msgstr "Kood"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "Kleebi analüüsiteenuse antud kood. See lisatakse lehe alaossa muutmata kujul."
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "Teine kood"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "Vajalik ainult siis, kui avalehel on oma kood. Esimene kood läheb avalehele ja teine muudele lehtedele."
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "Salvestatud kood töötab paneelist eraldi. Ainult statistikat saatev loendur ei kuva siin midagi."
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "Kuvamine"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Enabled"
-msgstr ""
+msgstr "Sisse lülitatud"
 
 #: modules/johncms/admin/templates/counter-form.twig:88
 msgid "Load only after cookie consent"
-msgstr ""
+msgstr "Laadi alles pärast küpsiste nõusolekut"
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "Kood käivitub alles pärast seda, kui külastaja on küpsiseribal nõusoleku andnud."
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "Küpsiseriba on välja lülitatud. Külastajad ei saa nõusolekut anda ja nõusolekut ootavat loendurit ei laadita."
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "Kus"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "Kood igal lehel"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "Tavaline valik analüüsiteenuse jaoks."
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "Avalehel eraldi kood"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "Esimene kood avalehel, teine muudel lehtedel. Ilma teise koodita kuvatakse loendurit ainult avalehel."
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "Teine kood igal lehel"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "Loendureid veel pole"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "Loendur on analüüsiteenuse, näiteks Yandex Metrica või Google Analyticsi kood, mis lisatakse lehtede alaossa."
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "Pärast küpsiste nõusolekut"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
-msgstr ""
+msgstr "Sees"
 
 #: modules/johncms/admin/templates/counters.twig:61
 msgid "Off"
-msgstr ""
+msgstr "Väljas"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "Sait lisab loendurid selles järjekorras."
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "Päev varem: %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "sama palju kui päev varem"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "%d päeva jooksul: %d kuni %d päevas"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
-msgstr ""
+msgstr "Turvalisus"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "Tänased ebaõnnestunud sisselogimised"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "Kehtivad bännid"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "Täna määratud bännid"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "Täna enim tagasi lükatud"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "Tagasi lükatud katsed"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "Ühtegi sisselogimist ei lükatud tagasi."
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "Meeskonna sisselogimised"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "Ükski meeskonnaliige pole veel sisse loginud."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "Töötab"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "Pole kunagi käivitunud"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "Peatunud"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
 msgid "Last run"
-msgstr ""
+msgstr "Viimane käivitus"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "mitte kunagi"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "E-post, puhastustoimingud ja paneeli ülesanded sõltuvad ajastajast. Lisa see rida serveri crontab-faili:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "Kuidas ajastajat seadistada"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "Versioonid"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
-msgstr ""
+msgstr "Andmebaas"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "Ketas"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "Vaba %s / %s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "Veebimajutus seda teavet ei anna."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "Vahemälu ja logid"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "Vahemälu"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "Logid"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "Silumisrežiim"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
-msgstr ""
+msgstr "Välja lülitatud"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "Tühjenda vahemälu"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "Üleslaadimispiirang"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "Pildi suurim maht"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "Server võtab vastu kuni %s."
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "See piirang ületab serveri piiri, mistõttu serveri piirangust suurema faili üleslaadimine nurjub enne saidile jõudmist. Suurenda failis php.ini väärtusi upload_max_filesize ja post_max_size või vähenda siinset väärtust."
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
-msgstr ""
+msgstr "Eraldusvõime"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "Suurim laius"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "Suurim kõrgus"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "Suuremat pilti vähendatakse nii, et see mahuks piiridesse, säilitades proportsioonid. Väiksemat pilti ei muudeta. Null tähendab, et vastav külg on piiramata."
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "Salvestusvorming"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "Kvaliteet"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "Rakendatakse pildi vähendamisel või uuesti kodeerimisel."
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "Kasutajad saavad sisse logida siin sisse lülitatud teenuse kontoga. Registreeri rakendus teenuse paneelis, anna sellele tagasisuunamise aadress ja sisesta väljastatud võtmed."
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "Sisse lülitatud"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "Teenus on sisse lülitatud, kuid selle nupp ilmub saidile alles pärast mõlema võtme sisestamist."
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "Selle teenuse kaudu logib sisse %d kasutajat. Neist %d kasutajal pole teist sisselogimisviisi. Kui teenuse välja lülitad, ei saa nad enam sisse logida."
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "Selle teenuse kaudu logib sisse %d kasutajat."
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "Kliendi ID"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "Kliendi saladus"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "Tagasisuunamise URL"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "Kopeeri"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "Anna see aadress teenusele rakenduse registreerimisel."
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "Kiirtoimingud"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "Vajab tähelepanu"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "Järjekorrad on tühjad ja server töötab tavapäraselt."
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
-msgstr ""
+msgstr "Uusimad kommentaarid"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "Kõik kommentaarid"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "Aadress, vahemik või mask"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
-msgstr ""
+msgstr "või"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "Aadress on veel puudulik"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "Kes tuli sellelt aadressilt"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "Sisesta aadress, aadressivahemik või mask, milles number on asendatud märgiga *."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "Ühtegi kasutajat ei leitud"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "Vaata aadresside ajalugu. Kontod võivad nüüd kasutada teisi aadresse."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "Brauser"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "Tuli sellelt aadressilt"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "Last visit"
-msgstr ""
+msgstr "Viimane külastus"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "kaudu"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
-msgstr ""
+msgstr "IP-aadress"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "Otsi"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 või IPv6. Vastus tuleb piirkondlikust internetiregistrist, kuhu aadress kuulub."
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "See pole IP-aadress."
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "See on kohalik või reserveeritud aadress ega kuulu registrite võrkudesse."
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "Registritel pole selle aadressi kohta andmeid."
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "Register ei vastanud. Proovi hiljem uuesti. Kui register kunagi ei vasta, võib veebimajutus välispäringuid blokeerida."
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "Selle aadressiga kasutajad"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "Võrk"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "Vahemik"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "Valdaja"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "Riik"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "Kuritarvitusest teatamise kontakt"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2649,1402 +2649,1402 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
-msgstr ""
+msgstr "Registreeritud"
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "Uuendatud"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "Allikas"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "Registri täielik vastus"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "Karma näitab, kuidas kasutajad üksteist hindavad. Hääl lisab kontole punkte või võtab neid ära ning võib sisaldada põhjendust."
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
-msgstr ""
+msgstr "Üldseaded"
 
 #: modules/johncms/admin/templates/karma.twig:37
 msgid "Switch module ON"
-msgstr ""
+msgstr "Lülita moodul sisse"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "Väljalülitatud karmat profiilides ei kuvata ja selle üle ei saa hääletada."
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "Luba meeskonnaliikmete üle hääletada"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "Väljalülitamisel ei saa keegi hääletada rolliga konto üle."
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "Hääletamine"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "Punkte päevas"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "punkti"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "Mitu punkti saab kasutaja päevas anda ühe või mitme häälega. Bänn võtab bännitud kasutaja karmast kaks korda nii palju punkte."
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
-msgstr ""
+msgstr "Foorumipostitused"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "postitust"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "Mitu foorumipostitust peab kasutajal hääletamiseks olema. Lisaks peab konto olema vähemalt nädala vanune."
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "Kõik hääled kustutatakse ja kõigi kontode karma lähtestatakse nulli."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kustutatakse %d hääl ja kõigi kontode karma lähtestatakse nulli."
+msgstr[1] "Kustutatakse %d häält ja kõigi kontode karma lähtestatakse nulli."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "Seda ei saa tagasi võtta."
 
 #: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
-msgstr ""
+msgstr "Saidi keeled"
 
 #: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
-msgstr ""
+msgstr "Keel"
 
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
-msgstr ""
+msgstr "Vaikimisi"
 
 #: modules/johncms/admin/templates/languages.twig:31
 #: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
-msgstr ""
+msgstr "Saidil"
 
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
-msgstr ""
+msgstr "Kuidas see toimib"
 
 #: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "Vaikekeel on keel, mida külaline näeb esimesena. See on saidil alati saadaval."
 
 #: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "Väljalülitatud keelt ei pakuta keelevalikus, profiilis ega paneeli vormidel. Failid säilivad, seega saab selle igal ajal uuesti sisse lülitada."
 
 #: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "Väljalülitatud keele valinud kasutaja näeb saiti vaikekeeles."
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
 msgid "Authorization"
-msgstr ""
+msgstr "Sisselogimine"
 
 #: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
 msgid "Continue"
-msgstr ""
+msgstr "Jätka"
 
 #: modules/johncms/admin/templates/login.twig:19
 msgid "Username"
-msgstr ""
+msgstr "Kasutajanimi"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "Veebimajutuse, Yandexi, Gmaili või muu teenuse e-posti serveri kaudu. Kõige töökindlam viis."
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "Saidi serveri programmi sendmail kaudu."
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "PHP funktsiooni mail() kaudu vastavalt faili php.ini seadetele."
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "Kirju ei saadeta üldse. Sobib saidi koopiale, millest ei tohi kirju välja saata."
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "Ära saada"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "Saatmisviis"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "Server"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "Kasutajanimi"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "Krüptimine"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "Krüptimata"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl – krüptimine esimesest baidist, tavaliselt pordil 465. tls – STARTTLS, tavaliselt pordil 587."
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "Käsk"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "Failis php.ini oleva seade kasutamiseks jäta väli tühjaks."
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "Ühendussõne"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "Kui see on täidetud, eiratakse ülal valitud saatmisviisi. See on ainus viis kasutada oma API-ga teenusepakkujat, näiteks Mailguni, Postmarki või SES-i."
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "Arendus"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "Saada kõik kirjad sellele aadressile"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "Iga kiri saadetakse tegelike saajate asemel sellele aadressile. Kasuta seda saidi testkoopias ja jäta tootmissaidil tühjaks. Eralda mitu aadressi komadega."
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "Saada testkiri aadressile"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "Kiri saadetakse kohe järjekorda läbimata, et e-posti serveri vastus kuvataks siin. Salvesta kõigepealt seaded."
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
-msgstr ""
+msgstr "Saada"
 
 #: modules/johncms/admin/templates/maintenance.twig:19
 msgid "There are no available tasks"
-msgstr ""
+msgstr "Saadaolevaid ülesandeid pole"
 
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
+msgstr "Ajastaja käivitab taustatoimingud minuti jooksul. Käsk „schedule:run“ peab olema cronis seadistatud. Oleku värskendamiseks laadi leht uuesti."
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
-msgstr ""
+msgstr "Taustal"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Queue the task"
-msgstr ""
+msgstr "Lisa ülesanne järjekorda"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Run"
-msgstr ""
+msgstr "Käivita"
 
 #: modules/johncms/admin/templates/maintenance.twig:65
 msgid "Last output"
-msgstr ""
+msgstr "Viimane väljund"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "Kui kasutaja kirjutab postitusesse või kommentaari @login, saab nimetatud kasutaja teavituse. Piirangud hoiavad ära mainimiste kasutamise rämpsuks."
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "Väärtus 0 lülitab piirangu välja. Meeskonnale ei kehti tunni- ega konto vanuse piirang."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "Moodul eemaldatakse saidilt. Failid jäävad alles ja tabelid säilitatakse, kui sa nende eemaldamist ei taotle."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "Moodul lakkab töötamast ning selle lehed ja menüüpunktid kaovad. Tabelid ja andmed säilivad."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "Mooduli lehed ja menüüpunktid muutuvad taas kättesaadavaks."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "Mooduli migratsioonid rakendatakse ja paigaldusprogramm käivitatakse."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "Mooduli uued migratsioonid rakendatakse."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "Paigalda ka näidisandmed"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "Kustuta jäädavalt ka mooduli tabelid, andmed ja õigused."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "Käivita taustal"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "Mahukate migratsioonidega moodulile. Ajastaja käivitab toimingu minuti jooksul."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
 #: modules/johncms/admin/templates/modules.twig:108
 msgid "Install"
-msgstr ""
+msgstr "Paigalda"
 
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "Moodulit sisaldav ZIP-arhiiv"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "Arhiiv sisaldab üht kausta failiga module.php. Kui moodul on juba paigaldatud, siis seda uuendatakse."
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "Suurim serveri lubatud arhiiv: %s."
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "Moodul on sinu saidi õigustega töötav kood. Paigalda ainult usaldusväärseid mooduleid."
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "Tehtud toimingud"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "Moodulite kaustast leiti uusi mooduleid. Need ei tööta enne paigaldamist."
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "Kuva uued moodulid"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "Ühtegi moodulit pole paigaldatud."
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "Moodul"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
-msgstr ""
+msgstr "Versioon"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "Süsteemimoodulit ei saa välja lülitada ega eemaldada."
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "Kiirreaktsioon"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "Kasutajad reageerivad postitustele emotikonidega nagu sõnumirakenduses. Iga kasutaja saab lisada ühe reaktsiooni ja teise valimine asendab eelmise."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "Reaktsioonid on sisse lülitatud"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "Väljalülitamisel reaktsioone ei kuvata ega saa lisada. Olemasolevad reaktsioonid säilivad."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "Erinevaid reaktsioone postituse kohta"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "Piirini jõudnud postituse puhul saavad kasutajad valida ainult olemasolevaid reaktsioone."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "Kuvatakse enne märget „+N“"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "Harvemad reaktsioonid koondatakse nupu alla, mis need avab."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "Reaktsioonide komplekt"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "Valikus kuvatakse reaktsioonid selles järjestuses. Esimene on kiirreaktsioon, mis lisatakse postituse topeltpuudutusega."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "Kuni %d."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "Ühtegi reaktsiooni pole valitud, seega kasutajad ei saa reageerida."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "Lisa emotikon"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "Otsi koodi järgi"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
-msgstr ""
+msgstr "Tagasi"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "Põhiline"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "Rolli nimi"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "Tunnus"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "Tase"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "See on sisseehitatud roll. Selle nimi ja tase on fikseeritud, sest kood viitab neile. Rolli õigusi saad muuta."
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "Kasutatakse koodis ja hiljem ei saa seda muuta, näiteks news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "Määrab rollide hierarhia. Rolli ei saa paigutada enda rollist kõrgemale."
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
 msgid "Permissions"
-msgstr ""
+msgstr "Õigused"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "Selle taseme rollil on kõik õigused märkeruutude olekust sõltumata, seetõttu neid õigusi siin ei kuvata. Nii säilib juurdepääs saidi halduspaneelile."
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "Rollil on ka õigusi, mida ükski paigaldatud moodul ei deklareeri. Need säilitatakse:"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "Rolliga kaasnevad õigused, mida rakenduse kood kontrollib. Roll „Külaline“ määrab, mida kuvatakse sisselogimata kasutajale. Roll „Kasutaja“ kehtib kõigile sisse logitud kasutajatele."
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "Kontod"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "Täielik juurdepääs"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "Sisseehitatud"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "kõik"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "See roll on sinu rollist kõrgem"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
 #: modules/johncms/admin/templates/user/view.twig:116
 msgid "Site"
-msgstr ""
+msgstr "Sait"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "Saidi aadress"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "Ilma kaldkriipsuta lõpus."
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "Kujundus"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
-msgstr ""
+msgstr "Saidi e-posti aadress"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "Sellelt aadressilt saadetakse saidi kirjad. Tagasisidevormi sõnumid saabuvad samuti siia, kui kontaktide seadetes pole määratud muud aadressi."
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
-msgstr ""
+msgstr "Saidi autoriõigus"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "Kuvatakse päises saidi nime esimese tähe asemel. Ruudukujuline PNG-, JPEG-, WebP- või GIF-pilt, kuni %d MB."
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "Eemalda logo"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "Avalehe tervitustekst"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "Valikuline lihttekst avalehel saidi nime all. Ei sõltu otsingumootoritele mõeldud kirjeldusest."
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "Otsingumootorid"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
-msgstr ""
+msgstr "Märksõnad"
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
 msgid "Description"
-msgstr ""
+msgstr "Kirjeldus"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "Avalehe pealkiri, märksõnad ja kirjeldus."
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
-msgstr ""
+msgstr "Õigusdokumendid"
 
 #: modules/johncms/admin/templates/settings.twig:124
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Privaatsuspoliitika"
 
 #: modules/johncms/admin/templates/settings.twig:125
 msgid "Terms of Use"
-msgstr ""
+msgstr "Kasutustingimused"
 
 #: modules/johncms/admin/templates/settings.twig:126
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "Isikuandmete töötlemise põhimõtted"
 
 #: modules/johncms/admin/templates/settings.twig:127
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Küpsiste kasutamise põhimõtted"
 
 #: modules/johncms/admin/templates/settings.twig:134
 msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
+msgstr "Kui link on sisestatud, kuvatakse see saidi jaluses."
 
 #: modules/johncms/admin/templates/settings.twig:144
 msgid "E-mail is required for registration"
-msgstr ""
+msgstr "Registreerimiseks on vaja e-posti aadressi"
 
 #: modules/johncms/admin/templates/settings.twig:145
 msgid "Request a confirmation email to activate the user's account."
-msgstr ""
+msgstr "Kasutaja konto aktiveerimiseks nõua kinnitamist e-posti teel."
 
 #: modules/johncms/admin/templates/settings.twig:146
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "Uued kontod ootavad kinnitamist"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "Haldaja kiidab iga uue konto käsitsi heaks."
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "Kommentaarid raamatukogus"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "Kommentaarid albumites"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "Rolliõigused määravad, kes tohib moodulit avada ja sinna kirjutada."
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "Saidi kellaaeg"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "Vali kellaaeg, mida sait peaks praegu kuvama. Kasutaja saab oma profiilil määrata isikliku ajanihke."
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
-msgstr ""
+msgstr "Failid"
 
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
-msgstr ""
+msgstr "Faili suurim maht"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "Kehtib kasutajate üleslaadimistele: allalaaditavad failid, albumifotod ja foorumi manused."
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "Server võtab vastu kuni %s suuruseid faile. Siin suurema piiri määramine serveri piirangut ei muuda."
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "Kataloog saidil"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "Loend luuakse lehe avamisel uuesti. Kui mõni pilt ei ilmu, loo loend kohe uuesti."
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "Loo loend uuesti"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "Kuidas emotikoni lisada"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "Pane pilt (GIF, PNG või JPG) ühte kausta asukohas %s. Faili nimest saab kood. Sait leiab uue pildi selle lehe avamisel."
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "lihtsaimad koodid ilma lõpetava koolonita: smile.gif kirjutatakse kujul :smile."
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "neid saab kasutada ainult meeskond."
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "kataloogi kategooriad. Koodi saab kirjutada ladina tähtedega või nende kirillitsavastega: kot.gif on :kot: või :кот:."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "Meeskonnale"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "Lihtsad"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "Kataloogi kategooriad"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "Kaust on tühi."
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "Kirjutatakse kujul"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "Värvid"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "Iga värv on kohandatud CSS-i omadus. Hele ja tume kujundus erinevad ainult omaduste väärtuste poolest, nii et neid kasutav leht ei vaja tumeda kujunduse jaoks lisastiile."
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr ""
+msgstr "Tüpograafia"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "Seadme süsteemifont ja püsisammuga font koodi, tunnuste ja metaandmete jaoks."
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "Ikoonid"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "Halduspaneeli ikoonikogumi Lucide'i ikoonid. Ikoon võtab ümbritseva teksti värvi. Kaasamiskoodi kopeerimiseks klõpsa ikoonil."
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "Nupud"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "Üks põhitoiming kuva kohta, teisesed nupud ülejäänud toimingutele ja ohunupp pöördumatule toimingule."
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "Märgid"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "Täisvärviga märk näitab arvu ja maheda taustaga märk olekut."
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "Teavitused"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "Sõnum lehe või toimingu tulemuse kohta."
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "Kaardid"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "Esiletõstetud pind sisurühma jaoks. Otse kaardile paigutatud tabel või loend ulatub kaardi servadeni."
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "Vormid"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "Iga välja kohal on silt ning all abitekst ja vead."
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Tabelid"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "Kirjed kuvatakse kaardil olevas tabelis, leheküljevalik kaardi jaluses."
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "Navigeerimine"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "Vahekaardid vahetavad sama lehe vaateid, ümardatud nupud filtreerivad loendit."
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "Menüüd ja dialoogid"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "Mõlemad avanevad lehe kohal ning on Bootstrapi andmeatribuutidega juhitavad komponendid. Serverist saadud sisuga dialoog avaneb lingilt atribuudiga data-admin-modal. Ilma skriptita avaneb see eraldi lehena."
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "Kirjete loendid"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "Paneeli loendi osad. Lisa loendi piirkonnad elemendile data-live-list, et otsing ja filtrid rakenduksid lehte uuesti laadimata. Vaata faili src/admin/js/live-list.ts."
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "Loendid ja edenemine"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "Linkide või seadete loend ja pikema ülesande edenemine."
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "Leht"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "Kaardid, paneelid, menüüd"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "Kõrgem pind kursori all"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "Väljad, kood, süvendatud plokid"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:8
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "Teisene tekst"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "Sildid, metaandmed, kohatäited"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "Peened jooned ja raamid"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "Raam kursori all, menüü"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "Põhitoimingud, lingid, fookus"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "Rõhuvärvi toon"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "Tekst rõhuvärvi peal"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "Vead ja kustutamine"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "Hoiatused ja ootel olekud"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "Neutraalsed teated"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "Sisu"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "Kopeeri kaasamiskood"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "Kopeeritud"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
-msgstr ""
+msgstr "Viga"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "Märgistus"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "Hoiatus"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "Vahemälu pole kaua tühjendatud."
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "Avaldatud"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "Ajastatud"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "Mustand"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
-msgstr ""
+msgstr "Lisa"
 
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "Lehe tekst: kirjeldus, vihje või abiteksti lõik. Seadme süsteemifont, 14 px."
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Konto kustutatakse jäädavalt."
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "E-post"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
 #: modules/johncms/admin/templates/user/view.twig:97
 #: modules/johncms/admin/templates/users/results.twig:47
 msgid "hidden"
-msgstr ""
+msgstr "peidetud"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:53
 #: modules/johncms/admin/templates/user/view.twig:112
 msgid "City, Country"
-msgstr ""
+msgstr "Linn, riik"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:11
 #: modules/johncms/admin/templates/user/edit.twig:27
 msgid "Nickname"
-msgstr ""
+msgstr "Hüüdnimi"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "Seda näevad ainult haldajad."
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "Moderaator"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "Sisesta pealkiri"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
 msgid "Total"
-msgstr ""
+msgstr "Kokku"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "Konto ja kogu selle loodud sisu eemaldatakse jäädavalt."
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "Kõik kontod"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "Otsi kasutajaid"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "Hüüdnimi, e-post, ID või IP-aadress"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "Kontrollitud %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "Kontrolli vahemälu ja salvestusruumi"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "Testi lugemist ja kirjutamist ajutiste andmetega ning eemalda need seejärel. See võib võtta mõne sekundi."
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "Mõned kohustuslikud kontrollid ebaõnnestusid. Sait ei pruugi enne probleemide lahendamist korralikult töötada."
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "Kriitilisi probleeme ei leitud. Vaata allolevaid soovitusi."
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "Lõpetatud kontrollid ei leidnud kriitilisi probleeme ega hoiatusi."
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "Diagnostika on pooleli, sest osa kontrolle ei saanud käivitada. Vaata nende tulemusi ja kontrolli rakenduse logi."
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "Läbitud"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "Kriitiline"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
-msgstr ""
+msgstr "Teave"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "Vahele jäetud"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "Kontrollimine ebaõnnestus"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
-msgstr ""
+msgstr "Dokumentatsioon"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "Iga rolli õigused"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "Kõigil sisse logitud kasutajatel on roll „%s“. Seda ei anta käsitsi."
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "Kehtib kuni"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "Aegunud"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "Tähtajatu rolli andmiseks jäta kuupäev tühjaks."
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "Millise juurdepääsu bänn piirab"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "Kestus"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "Mõõtühik"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "Bänne veel pole"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "Kestus"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "Konto"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
 msgid "Gender"
-msgstr ""
+msgstr "Sugu"
 
 #: modules/johncms/admin/templates/user/edit.twig:31
 msgid "Not specified"
-msgstr ""
+msgstr "Määramata"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "Kuva e-posti aadressi kõigile"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
-msgstr ""
+msgstr "Sünnipäev"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"
-msgstr ""
+msgstr "Kuu"
 
 #: modules/johncms/admin/templates/user/edit.twig:59
 msgid "Year"
-msgstr ""
+msgstr "Aasta"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "Sünnikuupäeva jaoks on vaja päeva, kuud ja aastat"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "Kasutajast"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
 msgid "Phone number"
-msgstr ""
+msgstr "Telefoninumber"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "Selle konto karma üle ei saa hääletada"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
-msgstr ""
+msgstr "Haldaja märkmed"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "Nähtav ainult märkmete lugemise õigusega meeskonnaliikmetele."
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "Uus parool"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "Vähemalt 6 märki."
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "Sisesta parool uuesti"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "Logi minu teistest seadmetest välja"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "Logi konto kõigist seadmetest välja"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "Muuda parooli"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "Aktiivsed seansid"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "Sulge kõik seansid"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "Kontole pole üheski seadmes sisse logitud"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "Seade"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "Sisselogimisviis"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "Sisse logitud"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
-msgstr ""
+msgstr "Viimane tegevus"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "Aegub"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "Tundmatu seade"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "See seade"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "avas %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "meelde jäetud"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "Lõpp"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
 msgid "Active"
-msgstr ""
+msgstr "Aktiivne"
 
 #: modules/johncms/admin/templates/user/view.twig:54
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "Guestbook"
-msgstr ""
+msgstr "Külalisteraamat"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "väljas"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "Ajalugu: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
-msgstr ""
+msgstr "Ajalugu"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "Kehtivaid bänne pole"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "kinnitas %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "Registreeritud kaudu"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "Saidil veedetud aeg"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "Kasutaja pole enda kohta midagi kirjutanud"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "Seotud kontod"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "Ühtegi teenust pole seotud"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "Teenus"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "Konto teenuses"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "Seotud"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "Viimane sisselogimine"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "Päritolu"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "Puhverserveri kaudu"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "Teised sellelt aadressilt"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "Varasemad aadressid"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
-msgstr ""
+msgstr "Kuupäev"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "Puhastus eemaldab ammu registreeritud kontod, mis pole kuid saiti külastanud ja pole peaaegu mingit sisu jätnud."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "Eemaldatavad kontod"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "rohkem kui 6 kuud tagasi"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "rohkem kui 5 kuud tagasi"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "postitusi pole"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "vähem kui 10 postitust"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "vähem kui 10"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "Rolliga konto kuulub meeskonnale ja seda ei eemaldata ka pika passiivsuse korral."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "Koos kontoga eemaldatakse"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "Konto, selle bännid ja aadresside ajalugu"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "Fotoalbum koos failidega"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "Konto külalisteraamat"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "Isiklikud sõnumid ja kontaktid"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "Kontole antud karmahääled"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "Konto kommentaarid ja külalisteraamatu sissekanded"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "Foorumi lugemismärked"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "Eemaldamisele kuuluvad"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Kontod kustutatakse jäädavalt."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "Midagi pole puhastada"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "Praegu ei vasta ükski konto tingimustele."
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "Täna registreeritud"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eemaldatakse %d konto koos kogu selle saidile jäetud sisuga."
+msgstr[1] "Eemaldatakse %d kontot koos kogu nende saidile jäetud sisuga."
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "Peida ka kasutaja kirjutatud sisu"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
-msgstr ""
+msgstr "Kõik kasutaja loodud teemad ja postitused peidetakse"
 
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d sõnum"
+msgstr[1] "%d sõnumit"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
-msgstr ""
+msgstr "Kinnita kõik"
 

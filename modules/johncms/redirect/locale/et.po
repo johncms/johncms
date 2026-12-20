@@ -15,11 +15,11 @@ msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr ""
+msgstr "Suunamine välislingile"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
-msgstr "Väline link"
+msgstr "Välislink"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
@@ -27,19 +27,19 @@ msgstr "TÄHELEPANU!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr ""
+msgstr "Oled lahkumas meie saidilt ja avamas välislinki"
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr ""
+msgstr "Meie saidi haldajad ei vastuta väliste saitide sisu eest"
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr ""
+msgstr "Soovitame mitte sisestada teistele saitidele oma %s sisselogimisandmeid (kasutajanime ja parooli)"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "Mine lingile"
+msgstr "Ava link"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"

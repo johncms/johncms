@@ -66,20 +66,20 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:19
 #: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
-msgstr ""
+msgstr "Allalaadimised"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
-msgstr ""
+msgstr "Kaust loodi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
-msgstr ""
+msgstr "Jaotis salvestati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
 #: modules/johncms/downloads/templates/admin/sections.twig:17
 msgid "Add section"
-msgstr ""
+msgstr "Lisa jaotis"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
@@ -88,207 +88,207 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:42
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Sections"
-msgstr ""
+msgstr "Jaotised"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:152
 msgid "Edit Folder"
-msgstr ""
+msgstr "Muuda kausta"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
-msgstr ""
+msgstr "Jaotis kustutati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:92
 msgid "Delete Folder"
-msgstr ""
+msgstr "Kustuta kaust"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "VIGA: faili `system.local.php` ei saa kirjutada"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "Seaded on salvestatud"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
 msgid "Settings"
-msgstr ""
+msgstr "Seaded"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
 #: modules/johncms/downloads/templates/admin/file.twig:159
 msgid "Delete screenshot"
-msgstr ""
+msgstr "Kustuta kuvatõmmis"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "Kuvatõmmis kustutati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
 msgid "File attached"
-msgstr ""
+msgstr "Fail manustati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
 msgid "Rename the additional file"
-msgstr ""
+msgstr "Nimeta lisafail ümber"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
 msgid "The file is saved"
-msgstr ""
+msgstr "Fail salvestati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
 msgid "Delete the additional file"
-msgstr ""
+msgstr "Kustuta lisafail"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
 msgid "The file was deleted"
-msgstr ""
+msgstr "Fail kustutati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
 msgid "Choose the files and what to do with them."
-msgstr ""
+msgstr "Vali failid ja nendega tehtav toiming."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
 #: modules/johncms/downloads/templates/admin/files.twig:65
 #, php-format
 msgid "Select at most %d files."
-msgstr ""
+msgstr "Vali kuni %d faili."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "Vali jaotis, kuhu fail teisaldada."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
 msgid "The chosen files are gone: somebody has deleted them."
-msgstr ""
+msgstr "Valitud faile pole enam, sest keegi kustutas need."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
-msgstr ""
+msgstr "Võta failid vastu"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
 msgid "Move the files"
-msgstr ""
+msgstr "Teisalda failid"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
 msgid "Delete the files"
-msgstr ""
+msgstr "Kustuta failid"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
-msgstr ""
+msgstr "Hulgitoimingud"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
 msgid "%d file is accepted."
 msgid_plural "%d files are accepted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Võeti vastu %d fail."
+msgstr[1] "Võeti vastu %d faili."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
 msgid "%d file is moved."
 msgid_plural "%d files are moved."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Teisaldati %d fail."
+msgstr[1] "Teisaldati %d faili."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
 msgid "%d file is deleted."
 msgid_plural "%d files are deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kustutati %d fail."
+msgstr[1] "Kustutati %d faili."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
 #, php-format
 msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Muutmata jäi %d fail."
+msgstr[1] "Muutmata jäi %d faili."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 msgid "The file is replaced."
-msgstr ""
+msgstr "Fail asendati."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Manustati %d kuvatõmmis."
+msgstr[1] "Manustati %d kuvatõmmist."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "Delete file"
-msgstr ""
+msgstr "Kustuta fail"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
-msgstr ""
+msgstr "See on praegune kaust"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "Fail puudub kettalt, seega ei saa seda teisaldada."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "Fail teisaldati jaotisse „%s“."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
 #: modules/johncms/downloads/templates/admin/file.twig:52
 msgid "Move File"
-msgstr ""
+msgstr "Teisalda fail"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:67
 #: modules/johncms/downloads/templates/admin/maintenance.twig:94
 #: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
-msgstr ""
+msgstr "Eemalda puuduvate failide kirjed"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
 msgid "Maintenance"
-msgstr ""
+msgstr "Hooldus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
-msgstr ""
+msgstr "Andmebaas uuendati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
-msgstr ""
+msgstr "Loendurid uuendati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "Fail „%s“ kinnitati."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
-msgstr ""
+msgstr "Võta kõik failid vastu"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
-msgstr ""
+msgstr "Kõik failid kinnitati"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
 msgid "The file is added."
-msgstr ""
+msgstr "Fail lisati."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
-msgstr ""
+msgstr "Kuvatõmmist ei manustatud"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
@@ -297,37 +297,37 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:62
 msgid "Add file"
-msgstr ""
+msgstr "Lisa fail"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
-msgstr ""
+msgstr "Kommentaarid on välja lülitatud"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr ""
+msgstr "Vaata kommentaare"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr ""
+msgstr "Ainult registreeritud kasutajatele"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr ""
+msgstr "Lemmikud"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
-msgstr ""
+msgstr "Kausta pole olemas"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
-msgstr ""
+msgstr "Juurdepääs keelatud"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:80
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:99
@@ -336,48 +336,48 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/index.twig:27
 msgid "Upload File"
-msgstr ""
+msgstr "Laadi fail üles"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Vali üleslaaditav fail."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Fail on suurem kui %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Seda tüüpi faile ei saa siia üles laadida."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
 #: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Faili salvestamine ebaõnnestus. Proovi uuesti."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
-msgstr ""
+msgstr "Laadi fail üles"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:241
 msgid "Back"
-msgstr ""
+msgstr "Tagasi"
 
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:258
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
-msgstr ""
+msgstr "Faili ei leitud"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr ""
+msgstr "Uued failid"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
@@ -385,49 +385,49 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
-msgstr ""
+msgstr "Otsing"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Päring peab olema 2 kuni 64 märki pikk."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Otsingutulemused päringule: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr ""
+msgstr "Enim kommenteeritud"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Enim alla laaditud"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr ""
+msgstr "Populaarsed failid"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr ""
+msgstr "Aktiivseimad kasutajad"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
-msgstr ""
+msgstr "Kasutajat pole olemas"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
-msgstr ""
+msgstr "Kasutaja failid"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Fail ootab modereerimist"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
 #: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
@@ -435,66 +435,66 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:31
 #: modules/johncms/downloads/templates/public/view.twig:117
 msgid "Download"
-msgstr ""
+msgstr "Laadi alla"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
-msgstr ""
+msgstr "Hääl on arvestatud"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Fail lisati lemmikutesse"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Fail eemaldati lemmikutest"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "täna lisatud failid"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
-msgstr ""
+msgstr "Modereerimist ootavad allalaadimised"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr ""
+msgstr "Allalaadimiste jaotis on suletud"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
-msgstr ""
+msgstr "aja järgi"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by name"
-msgstr ""
+msgstr "nime järgi"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "Ülatasand"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
 #: modules/johncms/downloads/templates/admin/files/results.twig:46
 msgid "Edit"
-msgstr ""
+msgstr "Muuda"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
-msgstr ""
+msgstr "Lisa alajaotis"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
-msgstr ""
+msgstr "Üles"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
-msgstr ""
+msgstr "Alla"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "Skanni jaotist"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
@@ -508,7 +508,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files.twig:84
 #: modules/johncms/downloads/templates/admin/files/results.twig:74
 msgid "Delete"
-msgstr ""
+msgstr "Kustuta"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:41
 #: modules/johncms/downloads/templates/admin/category-form.twig:134
@@ -521,38 +521,38 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/top-files.twig:18
 #: modules/johncms/downloads/templates/public/user-files.twig:20
 msgid "Files"
-msgstr ""
+msgstr "Failid"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Ava allalaadimised"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Halda kaustu ja faile"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Teisalda fail teise kausta"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Määra, kes saab kausta faile üles laadida ja millised vormingud on lubatud"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Loe failide kommentaare ka siis, kui need on välja lülitatud"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
 #: modules/johncms/downloads/templates/admin/file.twig:197
 #: modules/johncms/downloads/templates/admin/files/results.twig:97
 msgid "Author"
-msgstr ""
+msgstr "Autor"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
-msgstr ""
+msgstr "Ükskõik milline"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
 #: modules/johncms/downloads/templates/admin/file-new.twig:105
@@ -561,24 +561,24 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:96
 #: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
-msgstr ""
+msgstr "Jaotis"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
-msgstr ""
+msgstr "Avaldatud"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
 #: modules/johncms/downloads/templates/admin/file.twig:199
 #: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Ootab modereerimist"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
-msgstr ""
+msgstr "Olek"
 
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
@@ -586,261 +586,261 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files.twig:70
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
-msgstr ""
+msgstr "Võta vastu"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
-msgstr ""
+msgstr "Kanalid"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr ""
+msgstr "Diskreetimissagedus"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr ""
+msgstr "Bitikiirus"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
 msgid "Duration"
-msgstr ""
+msgstr "Kestus"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Artist"
-msgstr ""
+msgstr "Esitaja"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Title"
-msgstr ""
+msgstr "Pealkiri"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Genre"
-msgstr ""
+msgstr "Žanr"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Year"
-msgstr ""
+msgstr "Aasta"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "Koodek"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr ""
+msgstr "Kaadrisagedus"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr ""
+msgstr "Eraldusvõime"
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
 #, php-format
 msgid "The file is larger than the server accepts (%s)."
-msgstr ""
+msgstr "Fail ületab serveri lubatud mahu (%s)."
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
 msgid "The file did not arrive whole. Try again."
-msgstr ""
+msgstr "Fail ei jõudnud tervikuna kohale. Proovi uuesti."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
 msgid "Choose the section of the file."
-msgstr ""
+msgstr "Vali faili jaotis."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
-msgstr ""
+msgstr "Sisestada saab ainult järgmised laiendid"
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
 msgid "Another file of this section already has this address."
-msgstr ""
+msgstr "Teine fail selles jaotises kasutab juba seda aadressi."
 
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
 msgid "File not attached"
-msgstr ""
+msgstr "Faili ei manustatud"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr ""
+msgstr "Enne eemaldamist kustuta alamkaustad"
 
 #: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "Kohustuslikud väljad on täitmata"
 
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
 msgid "The file could not be replaced."
-msgstr ""
+msgstr "Faili asendamine ebaõnnestus."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"
-msgstr ""
+msgstr "Lubatud on ainult ladina tähed, numbrid, sidekriipsud ja alakriipsud"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "Selle nimega kaust on juba olemas või seda ei saa luua"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
 msgid "This address belongs to a page of the downloads: choose another one."
-msgstr ""
+msgstr "See aadress kuulub allalaadimiste lehele. Vali muu aadress."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
 msgid "Another section in the same place already has this address."
-msgstr ""
+msgstr "Teine jaotis samas kohas kasutab juba seda aadressi."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "Loetle faililaiendid, mida kasutajad võivad üles laadida"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Muusika"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Litsentsitasuta näidisheliribad"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Meeleolukas instrumentaalpala videotele ja taskuhäälingutele."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Energiline kiibimuusika pala, mis sobib hästi mänguprojektidele."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Rahulik taustamuusika voogedastustele ja videotele."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Videod"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Näidisvideoklipid"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Sarvlind džunglis"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Lühike klipp suurest sarvlinnust troopilise metsa taustal."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Mägi tormipilvede all"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Üksik mägi rohelisel tasandikul raskete tormipilvede all."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Lumetorm mägedes"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Tugevas tuules lumised mäenõlvad."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Pildid"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Näidisfotod"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Mägijärv"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Rahulik mägedega ümbritsetud järv."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Rohutirts"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Makrofoto rohutirtsust taimel."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Kukk"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Värvikirev kukk lähivaates."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Naeriliblikas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Naeriliblikas lillel."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Linnupoeg"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Tilluke linnupoeg rohus."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Orav"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Punane orav puuoksal."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Dokumendid"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Näidisdokumendid ja -arhiivid"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Tekstidokument"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Lihttekstifaili näide."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Failiarhiiv"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "Näidis-ZIP-arhiiv failidega alamkaustades."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Kohe avaldatakse %d moderaatori ootel fail."
+msgstr[1] "Kohe avaldatakse %d moderaatori ootel faili."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
@@ -852,64 +852,64 @@ msgstr[1] ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:18
 #: modules/johncms/downloads/templates/public/upload.twig:80
 msgid "Cancel"
-msgstr ""
+msgstr "Loobu"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
 #: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
-msgstr ""
+msgstr "Võta kõik vastu"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
 msgid "The files will be published. Those already published are left as they are."
-msgstr ""
+msgstr "Failid avaldatakse. Juba avaldatud failid jäävad muutmata."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr ""
+msgstr "Failid teisaldatakse koos lisafailidega jaotisse „%s“."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
 msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Failid, nende lisafailid, kuvatõmmised, kommentaarid ja järjehoidjad kustutatakse jäädavalt."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr ""
+msgstr "Valitud faile: %d"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
-msgstr ""
+msgstr "Sulge"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
 #: modules/johncms/downloads/templates/admin/file-move.twig:37
 #: modules/johncms/downloads/templates/admin/files/results.twig:73
 msgid "Move"
-msgstr ""
+msgstr "Teisalda"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Jaotist ei salvestatud. Kontrolli allpool märgitud välju."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
-msgstr ""
+msgstr "Kuvatav pealkiri"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "Kui jätad välja tühjaks, kuvatakse jaotis kausta nime all."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:52
 #: modules/johncms/downloads/templates/admin/file-new.twig:56
 #: modules/johncms/downloads/templates/admin/file.twig:108
 msgid "Address"
-msgstr ""
+msgstr "Aadress"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:63
 msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Luuakse pealkirjast, kuni seos pealkirjaga on aktiivne."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:64
 msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr ""
+msgstr "Saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Selle muutmisel muutuvad ka alajaotiste ja failide aadressid ning vanad lingid lakkavad töötamast."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:67
 #: modules/johncms/downloads/templates/admin/file-new.twig:75
@@ -917,15 +917,15 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
-msgstr ""
+msgstr "Kirjeldus"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
-msgstr ""
+msgstr "Kasutajate üleslaadimised"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
-msgstr ""
+msgstr "Luba kasutajatel faile üles laadida"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:86
 #: modules/johncms/downloads/templates/admin/file-new.twig:42
@@ -933,119 +933,119 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr ""
+msgstr "Lubatud laiendid"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Separated by commas, from these: %s"
-msgstr ""
+msgstr "Vali järgmistest ja eralda komadega: %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "Place in the tree"
-msgstr ""
+msgstr "Asukoht puus"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:105
 msgid "Parent section"
-msgstr ""
+msgstr "Ülemjaotis"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
-msgstr ""
+msgstr "Kausta nimi"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "The folder and the parent cannot be changed later."
-msgstr ""
+msgstr "Kausta ja ülemjaotist ei saa hiljem muuta."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:127
 msgid "About the section"
-msgstr ""
+msgstr "Jaotisest"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:132
 msgid "Folder"
-msgstr ""
+msgstr "Kaust"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "Alajaotised"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "Kõigi kettalt puuduvate failide ja kaustade kirjed kustutatakse kogu allalaadimiste moodulist koos kommentaaride ja järjehoidjatega. Seda ei saa tagasi võtta."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "Eemalda"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "Lisafail kustutatakse kettalt jäädavalt."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "See sisaldab %d alajaotist. Kustuta see kõigepealt."
+msgstr[1] "See sisaldab %d alajaotist. Kustuta need kõigepealt."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Koos jaotisega kustutatakse jäädavalt %d fail ning selle kommentaarid ja kuvatõmmised."
+msgstr[1] "Koos jaotisega kustutatakse jäädavalt %d faili ning nende kommentaarid ja kuvatõmmised."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Jaotis on tühi. Kustutamist ei saa tagasi võtta."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Fail, selle lisafailid, kuvatõmmised, kommentaarid ja järjehoidjad kustutatakse jäädavalt."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Kuvatõmmis kustutatakse jäädavalt."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "Fail „%s“ asub jaotises „%s“."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 #: modules/johncms/downloads/templates/admin/files.twig:74
 #: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
-msgstr ""
+msgstr "Teisalda jaotisse"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
 #: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
-msgstr ""
+msgstr "Vali jaotis"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:23
 msgid "The file is not added: check the fields marked below."
-msgstr ""
+msgstr "Faili ei lisatud. Kontrolli allpool märgitud välju."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:36
 #: modules/johncms/downloads/templates/admin/file.twig:134
 #: modules/johncms/downloads/templates/admin/files/results.twig:95
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "Fail"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:40
 msgid "Drop the file here"
-msgstr ""
+msgstr "Lohista fail siia"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:50
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Name for display"
-msgstr ""
+msgstr "Kuvatav nimi"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:53
 msgid "Left empty, it is the name of the file without its extension."
-msgstr ""
+msgstr "Kui jätad välja tühjaks, kasutatakse faili nime ilma laiendita."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:66
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Faili numbri ees olev saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Luuakse pealkirjast, kuni seos pealkirjaga on aktiivne."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:69
 #: modules/johncms/downloads/templates/admin/file.twig:120
@@ -1053,110 +1053,110 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link text"
-msgstr ""
+msgstr "Lingi tekst"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:72
 #: modules/johncms/downloads/templates/admin/file.twig:122
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr ""
+msgstr "Allalaadimisnupu tekst, näiteks „WinAMP v1.10.233“. Tühja välja korral kuvatakse „Laadi alla“."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:84
 #: modules/johncms/downloads/templates/admin/file.twig:150
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Kuvatõmmised"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:89
 #: modules/johncms/downloads/templates/admin/file.twig:169
 msgid "Add screenshots"
-msgstr ""
+msgstr "Lisa kuvatõmmised"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:94
 #: modules/johncms/downloads/templates/admin/file.twig:174
 msgid "Drop the pictures here"
-msgstr ""
+msgstr "Lohista pildid siia"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:95
 msgid "Optional. They are attached when the file is added."
-msgstr ""
+msgstr "Valikuline. Kuvatõmmised manustatakse faili lisamisel."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:116
 msgid "The file is published at once: the upload rules of the section are for the members."
-msgstr ""
+msgstr "Fail avaldatakse kohe. Jaotise üleslaadimisreeglid kehtivad tavakasutajatele."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:17
 #: modules/johncms/downloads/templates/admin/file.twig:42
 msgid "Up to %s per file."
-msgstr ""
+msgstr "Kuni %s faili kohta."
 
 #: modules/johncms/downloads/templates/admin/file.twig:74
 msgid "Saved all the same:"
-msgstr ""
+msgstr "Salvestati hoiatusest hoolimata:"
 
 #: modules/johncms/downloads/templates/admin/file.twig:79
 msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+msgstr "Fail puudub kettalt ja külastajad ei saa seda alla laadida."
 
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
-msgstr ""
+msgstr "Fail ootab modereerimist ega ole külastajatele veel nähtav."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr ""
+msgstr "Faili numbri ees olev saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Selle muutmisel lakkavad vanad lingid töötamast."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
 msgid "Replace the file"
-msgstr ""
+msgstr "Asenda fail"
 
 #: modules/johncms/downloads/templates/admin/file.twig:143
 msgid "Drop the new version here"
-msgstr ""
+msgstr "Lohista uus versioon siia"
 
 #: modules/johncms/downloads/templates/admin/file.twig:144
 msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
-msgstr ""
+msgstr "Allalaadimiste arv, hinnang, kommentaarid ja kuvatõmmised säilivad. Vana fail kustutatakse kettalt."
 
 #: modules/johncms/downloads/templates/admin/file.twig:175
 msgid "They are attached when the file is saved."
-msgstr ""
+msgstr "Kuvatõmmised manustatakse faili salvestamisel."
 
 #: modules/johncms/downloads/templates/admin/file.twig:195
 msgid "Name on disk"
-msgstr ""
+msgstr "Nimi kettal"
 
 #: modules/johncms/downloads/templates/admin/file.twig:198
 #: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
-msgstr ""
+msgstr "Maht"
 
 #: modules/johncms/downloads/templates/admin/file.twig:200
 #: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
-msgstr ""
+msgstr "Lisatud"
 
 #: modules/johncms/downloads/templates/admin/file.twig:201
 #: modules/johncms/downloads/templates/admin/files/results.twig:99
 msgctxt "column"
 msgid "Downloads"
-msgstr ""
+msgstr "Allalaadimised"
 
 #: modules/johncms/downloads/templates/admin/file.twig:202
 #: modules/johncms/downloads/templates/public/view.twig:178
 msgid "Rating"
-msgstr ""
+msgstr "Hinnang"
 
 #: modules/johncms/downloads/templates/admin/file.twig:203
 #: modules/johncms/downloads/templates/admin/settings.twig:25
 #: modules/johncms/downloads/templates/public/components/file-row.twig:22
 #: modules/johncms/downloads/templates/public/view.twig:169
 msgid "Comments"
-msgstr ""
+msgstr "Kommentaarid"
 
 #: modules/johncms/downloads/templates/admin/file.twig:209
 #: modules/johncms/downloads/templates/public/view.twig:132
 msgid "Additional files"
-msgstr ""
+msgstr "Lisafailid"
 
 #: modules/johncms/downloads/templates/admin/file.twig:218
 #: modules/johncms/downloads/templates/admin/files/results.twig:101
@@ -1164,482 +1164,482 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/sections.twig:38
 #: modules/johncms/downloads/templates/admin/sections.twig:63
 msgid "Actions"
-msgstr ""
+msgstr "Toimingud"
 
 #: modules/johncms/downloads/templates/admin/file.twig:219
 msgid "Rename"
-msgstr ""
+msgstr "Nimeta ümber"
 
 #: modules/johncms/downloads/templates/admin/file.twig:230
 msgid "Select File"
-msgstr ""
+msgstr "Vali fail"
 
 #: modules/johncms/downloads/templates/admin/file.twig:237
 msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr ""
+msgstr "Sellele failile viiva lingi tekst põhifaili lehel. Tühja välja korral kasutatakse faili nime."
 
 #: modules/johncms/downloads/templates/admin/file.twig:241
 msgid "Attach"
-msgstr ""
+msgstr "Manusta"
 
 #: modules/johncms/downloads/templates/admin/files.twig:45
 msgid "Search files"
-msgstr ""
+msgstr "Otsi faile"
 
 #: modules/johncms/downloads/templates/admin/files.twig:46
 msgid "Title, name on disk or ID"
-msgstr ""
+msgstr "Pealkiri, nimi kettal või ID"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr ""
+msgstr "Valitud: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
-msgstr ""
+msgstr "Kuvamata: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:87
 msgid "Clear selection"
-msgstr ""
+msgstr "Tühjenda valik"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:21
 msgid "%s file is waiting for moderation."
 msgid_plural "%s files are waiting for moderation."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s fail ootab modereerimist."
+msgstr[1] "%s faili ootab modereerimist."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:28
 msgid "Show them"
-msgstr ""
+msgstr "Kuva failid"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:56
 msgid "No files found"
-msgstr ""
+msgstr "Faile ei leitud"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:57
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Muuda otsingut või lähtesta filtrid."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 msgid "Continue"
-msgstr ""
+msgstr "Jätka"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:92
 msgid "Select all files on this page"
-msgstr ""
+msgstr "Vali kõik selle lehe failid"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:93
 msgid "Select files"
-msgstr ""
+msgstr "Vali failid"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:100
 msgid "Date"
-msgstr ""
+msgstr "Kuupäev"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:108
 msgid "Select file: %s"
-msgstr ""
+msgstr "Vali fail: %s"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:129
 msgid "%s download"
 msgid_plural "%s downloads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s allalaadimine"
+msgstr[1] "%s allalaadimist"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:41
 msgid "Categories"
-msgstr ""
+msgstr "Kategooriad"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:43
 msgid "Additional Files"
-msgstr ""
+msgstr "Lisafailid"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:54
 msgid "Scan the downloads directory"
-msgstr ""
+msgstr "Skanni allalaadimiste kausta"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:57
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "Kettalt leitud uued failid ja kaustad lisatakse allalaadimistesse. Kõik valikud hõlmavad ka alamkaustu."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:61
 msgid "This folder"
-msgstr ""
+msgstr "See kaust"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:62
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "See kaust koos failide kõrval olevate kuvatõmmiste ja kirjeldustega"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:64
 #: modules/johncms/downloads/templates/admin/maintenance.twig:67
 msgid "Entire Downloads"
-msgstr ""
+msgstr "Kogu allalaadimiste moodul"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:69
 msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
+msgstr "Ühe jaotise skannimiseks ava see allalaadimiste puus jaotise menüüst."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:79
 #: modules/johncms/downloads/templates/admin/maintenance.twig:86
 msgid "Update counters"
-msgstr ""
+msgstr "Uuenda loendureid"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:82
 msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
+msgstr "Jaotiste kõrval kuvatavad failide arvud arvutatakse uuesti."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:97
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
+msgstr "Kettalt kustutatud failide ja kaustade kirjed eemaldatakse kogu allalaadimiste moodulist."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
 msgid "What the link to this file says on the page of the file."
-msgstr ""
+msgstr "Sellele failile viiva lingi tekst põhifaili lehel."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
-msgstr ""
+msgstr "Salvesta"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:28
 msgid "The downloads have no sections yet"
-msgstr ""
+msgstr "Allalaadimistel pole veel jaotisi"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:29
 msgid "Add a section: the files of the downloads go into it."
-msgstr ""
+msgstr "Lisa jaotis, kuhu panna allalaaditavad failid."
 
 #: modules/johncms/downloads/templates/admin/sections.twig:50
 msgid "Members upload"
-msgstr ""
+msgstr "Kasutajad saavad üles laadida"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "%s file"
 msgid_plural "%s files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s fail"
+msgstr[1] "%s faili"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
-msgstr ""
+msgstr "Allalaadimiste kommentaarid"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "Kui kommentaarid on välja lülitatud, näevad failide kommentaare ainult vastava õigusega kasutajad."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Kommentaare veel pole"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Failide kommentaarid ilmuvad siia."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "uuendatud %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Kogumikud"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr ""
+msgstr "Populaarseimad failid"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
-msgstr ""
+msgstr "Uus"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Kas teisaldada fail?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "Fail „%s“ teisaldatakse jaotisse „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "Fail „%s“ teisaldatakse avatud jaotisse."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
-msgstr ""
+msgstr "Teisalda fail"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
 msgid "Online"
-msgstr ""
+msgstr "Võrgus"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:20
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fail"
+msgstr[1] "%d faili"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Lemmikute nimekiri on tühi"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Lisa fail selle lehel lemmikutesse, et see siit leida."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
-msgstr ""
+msgstr "Halda paneelis"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Sirvi kataloogi ja laadi alla vajalikud failid."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d alajaotis"
+msgstr[1] "%d alajaotist"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d jaotis"
+msgstr[1] "%d jaotist"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
-msgstr ""
+msgstr "Sortimine"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "ascending"
-msgstr ""
+msgstr "kasvavalt"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "descending"
-msgstr ""
+msgstr "kahanevalt"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Sordi kahanevalt"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Sordi kasvavalt"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "Jaotis on tühi"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Jaotise failid ilmuvad siia."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "Jaotises"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Uusi faile pole"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Viimase kolme päeva jooksul lisatud failid ilmuvad siia."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
-msgstr ""
+msgstr "Otsingupäring"
 
 #: modules/johncms/downloads/templates/public/search.twig:35
 msgid "Search in description"
-msgstr ""
+msgstr "Otsi kirjeldusest"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "Leitud"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "Midagi ei leitud"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Proovi teist sõna või otsi ka kirjeldustest."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
-msgstr ""
+msgstr "Uus otsing"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "Otsi faile"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Faili nime järgi, suur- ja väiketähti eristamata. Sisesta 2 kuni 64 märki."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "List is empty"
-msgstr ""
+msgstr "Nimekiri on tühi"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Edetabel täieneb vastavalt failide allalaadimisele."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
-msgstr ""
+msgstr "Kasutajad"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Faile üles laadivad kasutajad ilmuvad siia."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "Fail „%s“ laaditi üles"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "See ilmub allalaadimiste jaotisse, kui moderaator selle kinnitab."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "See on juba jaotises „%s“."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:29
 msgid "Screenshot is attached"
-msgstr ""
+msgstr "Kuvatõmmis manustati"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
-msgstr ""
+msgstr "Laadi veel üles"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Ava fail"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Vali fail uuesti. Brauser ei säilita seda pärast viga."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr ""
+msgstr "Vali fail"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Kuni %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Moderaator kontrollib faili enne selle ilmumist allalaadimistesse."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Nimed"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
-msgstr ""
+msgstr "Faili nimi"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Pealkiri saidil. Tühja välja korral kasutatakse faili nime. Kuni 200 märki."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr ""
+msgstr "Salvesta nimega"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Faili nimi kettal ilma laiendita. Tühja välja korral kasutatakse algset nime. Kuni 100 märki."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Allalaadimisnupu tekst, näiteks „WinAMP v1.10.233“. Tühja välja korral kuvatakse „Laadi alla“. Kuni 200 märki."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Kuvatõmmis ja kirjeldus"
 
 #: modules/johncms/downloads/templates/public/upload.twig:66
 msgid "Choose screenshot"
-msgstr ""
+msgstr "Vali kuvatõmmis"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "Valikuline. Rohkem kuvatõmmiseid saab lisada faili lehel."
 
 #: modules/johncms/downloads/templates/public/upload.twig:83
 msgid "Upload"
-msgstr ""
+msgstr "Laadi üles"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Faile veel pole"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Selle kasutaja üles laaditud failid ilmuvad siia."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "avaldatud %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Ootab modereerimist"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "Halda"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr ""
+msgstr "Kuvatõmmis:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Faili omadused"
 
 #: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Veel üks fail"
+msgstr[1] "Veel %d faili"
 
 #: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
-msgstr ""
+msgstr "Üles laadis"
 
 #: modules/johncms/downloads/templates/public/view.twig:182
 #: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
-msgstr ""
+msgstr "Meeldib"
 
 #: modules/johncms/downloads/templates/public/view.twig:185
 #: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
-msgstr ""
+msgstr "Ei meeldi"
 
 #: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% pooldab"
 
 #: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
-msgstr ""
+msgstr "Hääli veel pole"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "Eemalda lemmikutest"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
-msgstr ""
+msgstr "Lisa lemmikutesse"
 
