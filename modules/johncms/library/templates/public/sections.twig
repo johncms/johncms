@@ -12,6 +12,14 @@
 
 {% block content_class %}site-content--contained{% endblock %}
 
+{% block page_actions %}
+    {% if manage_url %}
+        <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
+            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
+        </a>
+    {% endif %}
+{% endblock %}
+
 {% block page_subtitle %}
     <p class="site-page-heading__subtitle">
         {% if summary %}<span>{{ summary }}</span>{% endif %}
@@ -41,14 +49,6 @@
                 title: __('The section is empty'),
                 description: __('Its subsections will appear here.'),
             } only %}
-        {% endif %}
-
-        {% if manage_url %}
-            <div class="site-library__manage">
-                <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
-                    {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
-                </a>
-            </div>
         {% endif %}
     </div>
 {% endblock %}

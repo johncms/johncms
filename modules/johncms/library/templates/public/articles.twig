@@ -15,6 +15,14 @@
 
 {% block content_class %}site-content--contained{% endblock %}
 
+{% block page_actions %}
+    {% if manage_url %}
+        <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
+            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
+        </a>
+    {% endif %}
+{% endblock %}
+
 {% block page_subtitle %}
     <p class="site-page-heading__subtitle">
         {% if summary %}<span>{{ summary }}</span>{% endif %}
@@ -49,22 +57,13 @@
             } only %}
         {% endif %}
 
-        {% if write_url or manage_url %}
+        {% if write_url %}
             <div class="site-library__manage">
-                <div class="site-library__manage-group">
-                    {% if write_url %}
-                        <a class="btn btn-primary btn-sm" href="{{ write_url }}">
-                            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Write Article') }}
-                        </a>
-                    {% endif %}
-                    {% if manage_url %}
-                        <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
-                            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
-                        </a>
-                    {% endif %}
-                </div>
+                <a class="btn btn-primary btn-sm" href="{{ write_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Write Article') }}
+                </a>
             </div>
-        {% elseif closed %}
+        {% elseif closed and not manage_url %}
             <p class="site-library__note">{{ __('Only the moderators write articles in this section.') }}</p>
         {% endif %}
     </div>
