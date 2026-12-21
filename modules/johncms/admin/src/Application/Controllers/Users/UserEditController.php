@@ -233,8 +233,7 @@ final readonly class UserEditController
     }
 
     /**
-     * The values the form opens with. What the profile of the site saved escaped is shown as the
-     * text it stands for, and saved back as typed.
+     * The values the form opens with.
      *
      * @return array<string, mixed>
      */
@@ -242,20 +241,20 @@ final readonly class UserEditController
     {
         return [
             'name'        => $user->name,
-            'mail'        => $this->card->text($user->mail),
+            'mail'        => (string) $user->mail,
             'mailvis'     => (bool) $user->mailvis,
             'sex'         => (string) $user->sex,
-            'imname'      => $this->card->text($user->imname),
-            'live'        => $this->card->text($user->live),
+            'imname'      => (string) $user->imname,
+            'live'        => (string) $user->live,
             'dayb'        => (int) $user->dayb,
             'monthb'      => (int) $user->monthb,
             'yearofbirth' => (int) $user->yearofbirth,
-            'about'       => $this->card->text($user->about),
-            'mibile'      => $this->card->text($user->mibile),
-            'skype'       => $this->card->text($user->skype),
-            'jabber'      => $this->card->text($user->jabber),
-            'www'         => $this->card->text($user->www),
-            'status'      => $this->card->text($user->status),
+            'about'       => (string) $user->about,
+            'mibile'      => (string) $user->mibile,
+            'skype'       => (string) $user->skype,
+            'jabber'      => (string) $user->jabber,
+            'www'         => (string) $user->www,
+            'status'      => (string) $user->status,
             'karma_off'   => (bool) $user->karma_off,
             'admin_notes' => (string) $user->admin_notes,
         ];

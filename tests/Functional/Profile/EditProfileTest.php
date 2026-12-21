@@ -4,6 +4,10 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Profile;
 
+use Dom\HTMLDocument;
+use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Database\ConnectionInterface;
+use Johncms\Database\Schema\SchemaInterface;
 use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
@@ -71,5 +75,63 @@ final class EditProfileTest extends FunctionalTestCase
         self::assertSame('f', $owner->sex);
         self::assertFalse($owner->karma_off);
         self::assertNull($owner->admin_notes);
+    }
+
+    public function testWhatIsTypedIsStoredAsTypedAndEscapedOnce(): void
+    {
+        $owner = FunctionalUserFactory::create(['name' => 'Pippin', 'sex' => 'm', 'mail' => 'pippin@example.com']);
+        $status = '\'Fool\' & <b>"Took"</b>';
+        $form = [
+            'imname'      => 'O\'Took',
+            'live'        => 'Tuckborough & Co',
+            'about'       => '<b>Second</b> "breakfast"',
+            'mail'        => 'pippin@example.com',
+            'www'         => 'https://example.com/?a=1&b=2',
+            'status'      => $status,
+            'dayb'        => '1',
+            'monthb'      => '1',
+            'yearofbirth' => '1990',
+        ];
+
+        // Saved twice: the second time what the form showed comes back.
+        foreach ([1, 2] as $ignored) {
+            $this->withConfig(['johncms' => ['user_email_confirmation' => 0]], fn (): Response => $this->postForm('/profile/' . $owner->id . '/edit', $form, $owner));
+            $page = HTMLDocument::createFromString(
+                (string) $this->handleRequest('/profile/' . $owner->id . '/edit', cookies: $this->actingAs($owner))->getContent(),
+                LIBXML_NOERROR
+            );
+            $form['status'] = (string) $page->querySelector('#status')?->getAttribute('value');
+            $form['about'] = (string) $page->querySelector('#about')?->textContent;
+        }
+
+        $stored = User::query()->findOrFail($owner->id);
+        self::assertSame($status, $stored->status);
+        self::assertSame('O\'Took', $stored->imname);
+        self::assertSame('Tuckborough & Co', $stored->live);
+        self::assertSame('<b>Second</b> "breakfast"', $stored->about);
+        self::assertSame('https://example.com/?a=1&b=2', $stored->www);
+
+        $profile = HTMLDocument::createFromString((string) $this->handleRequest('/profile/' . $owner->id, cookies: $this->actingAs($owner))->getContent(), LIBXML_NOERROR);
+        self::assertSame($status, trim((string) $profile->querySelector('.site-profile__status span')?->textContent));
+        $about = $profile->querySelector('.site-profile__about-body');
+        self::assertSame('<b>Second</b> "breakfast"', trim((string) $about?->textContent));
+        self::assertNull($about?->querySelector('b'), 'The field is text, not markup.');
+    }
+
+    public function testTheMigrationGivesTheEscapedFieldsTheirTextBack(): void
+    {
+        $escaped = FunctionalUserFactory::create(['name' => 'Merry']);
+        $plain = FunctionalUserFactory::create(['name' => 'Sam']);
+        Capsule::table('users')->where('id', $escaped->id)->update(['status' => '&macr;\\_(o)_/&amp;macr;', 'live' => 'A &amp;amp;#039;B&amp;amp;#039;', 'imname' => 'Merry']);
+        Capsule::table('users')->where('id', $plain->id)->update(['status' => 'Salt & pepper; both', 'www' => 'https://example.com/?a=1&copy=2']);
+
+        $migration = require ROOT_PATH . 'system/migrations/2026_12_21_221114_unescape_profile_fields.php';
+        $migration->bind($this->container()->get(SchemaInterface::class), $this->container()->get(ConnectionInterface::class));
+        $migration->up();
+
+        $row = Capsule::table('users')->where('id', $escaped->id)->first(['status', 'live', 'imname']);
+        self::assertSame(['status' => '¯\\_(o)_/¯', 'live' => "A 'B'", 'imname' => 'Merry'], (array) $row);
+        $row = Capsule::table('users')->where('id', $plain->id)->first(['status', 'www']);
+        self::assertSame(['status' => 'Salt & pepper; both', 'www' => 'https://example.com/?a=1&copy=2'], (array) $row);
     }
 }

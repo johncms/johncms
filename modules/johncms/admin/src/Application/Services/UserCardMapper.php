@@ -65,7 +65,7 @@ final readonly class UserCardMapper
             'online'        => $user->is_online,
             'state'         => $this->actions->state($user, $card->activeBans !== []),
             'roles'         => array_map(static fn (Role $role): string => $role->display_name, $card->roles),
-            'custom_status' => $this->text($user->status),
+            'custom_status' => (string) $user->status,
             'photo'         => $user->photo,
             'account'       => $this->account($user),
             'profile'       => $this->profile($user),
@@ -89,16 +89,6 @@ final readonly class UserCardMapper
             ],
             'notes'         => $this->access->mayReadNotes() ? (string) $user->admin_notes : '',
         ];
-    }
-
-    /**
-     * A text field of the profile as it is to be shown. The profile of the site stores what it is
-     * given escaped already; the panel stores it as typed. Both read back as the text itself here,
-     * and the template escapes it once.
-     */
-    public function text(mixed $value): string
-    {
-        return html_entity_decode((string) $value, ENT_QUOTES | ENT_HTML5, 'UTF-8');
     }
 
     /**
@@ -165,15 +155,15 @@ final readonly class UserCardMapper
     private function profile(User $user): array
     {
         return [
-            'full_name' => $this->text($user->imname),
+            'full_name' => (string) $user->imname,
             'gender'    => $user->gender?->title() ?? '',
             'birthday'  => $user->birthday_date,
-            'city'      => $this->text($user->live),
+            'city'      => (string) $user->live,
             'about'     => $user->formatted_about,
             'site'      => $user->website,
-            'phone'     => $this->text($user->mibile),
-            'skype'     => $this->text($user->skype),
-            'jabber'    => $this->text($user->jabber),
+            'phone'     => (string) $user->mibile,
+            'skype'     => (string) $user->skype,
+            'jabber'    => (string) $user->jabber,
         ];
     }
 

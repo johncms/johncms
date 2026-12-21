@@ -111,23 +111,23 @@ final readonly class EditProfileController
     private function buildCommand(Request $request): UpdateProfileCommand
     {
         return new UpdateProfileCommand(
-            imname: (string) $request->request->filter('imname', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            live: (string) $request->request->filter('live', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            dayb: htmlspecialchars($request->body('dayb', '')),
-            monthb: htmlspecialchars($request->body('monthb', '')),
-            yearofbirth: htmlspecialchars($request->body('yearofbirth', '')),
-            about: (string) $request->request->filter('about', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            mibile: (string) $request->request->filter('mibile', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            mail: (string) $request->request->filter('mail', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
+            imname: $request->body('imname', ''),
+            live: $request->body('live', ''),
+            dayb: $request->body('dayb', ''),
+            monthb: $request->body('monthb', ''),
+            yearofbirth: $request->body('yearofbirth', ''),
+            about: $request->body('about', ''),
+            mibile: $request->body('mibile', ''),
+            mail: $request->body('mail', ''),
             mailvis: $request->bodyInt('mailvis'),
-            skype: (string) $request->request->filter('skype', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            jabber: (string) $request->request->filter('jabber', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            www: (string) $request->request->filter('www', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
-            status: (string) $request->request->filter('status', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
+            skype: $request->body('skype', ''),
+            jabber: $request->body('jabber', ''),
+            www: $request->body('www', ''),
+            status: $request->body('status', ''),
             // The nickname as typed: the account signs in under what LoginName makes of it.
             name: $request->body('name', ''),
             karmaOff: $request->bodyInt('karma_off'),
-            sex: (string) $request->request->filter('sex', '', FILTER_SANITIZE_FULL_SPECIAL_CHARS),
+            sex: $request->body('sex', ''),
             adminNotes: $request->body('admin_notes', ''),
         );
     }

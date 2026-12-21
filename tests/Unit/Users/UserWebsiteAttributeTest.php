@@ -82,10 +82,9 @@ final class UserWebsiteAttributeTest extends TestCase
         self::assertStringContainsString('&quot;', $result);
     }
 
-    public function testAnAddressStoredEscapedIsNotEscapedTwice(): void
+    public function testAnAddressIsEscapedOnce(): void
     {
-        // The profile form escapes on input, so what is stored may already carry entities.
-        $result = (string) $this->website('https://example.test/?a=1&amp;b=2');
+        $result = (string) $this->website('https://example.test/?a=1&b=2');
 
         self::assertStringContainsString('href="https://example.test/?a=1&amp;b=2"', $result);
         self::assertStringNotContainsString('&amp;amp;', $result);

@@ -173,13 +173,13 @@ trait UserMutators
     }
 
     /**
-     * The "about" field, sanitized and with the smilies rendered: markup by contract, null when
-     * the user has written nothing.
+     * The "about" field with its links and smilies: markup by contract, null when the user has
+     * written nothing. The field is plain text, so a tag typed in it is shown, not rendered.
      */
     public function getFormattedAboutAttribute(): ?Markup
     {
         $sanitizer = di(HtmlSanitizerInterface::class);
-        $about = di(SmiliesRendererInterface::class)->render($sanitizer->sanitize((string) $this->about));
+        $about = di(SmiliesRendererInterface::class)->render($sanitizer->sanitize(htmlspecialchars((string) $this->about, ENT_QUOTES, 'UTF-8')));
 
         return $about === '' ? null : new Markup($about, 'UTF-8');
     }
@@ -193,8 +193,7 @@ trait UserMutators
      */
     public function getWebsiteAttribute(): ?Markup
     {
-        // The address is stored escaped by the profile form, and escaped again below on output.
-        $address = trim(html_entity_decode((string) $this->www, ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+        $address = trim((string) $this->www);
         if ($address === '') {
             return null;
         }
