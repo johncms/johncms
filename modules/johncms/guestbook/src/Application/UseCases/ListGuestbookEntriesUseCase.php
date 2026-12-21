@@ -9,9 +9,9 @@ use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\RoleLevels;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
-use Johncms\Comments\Application\CommentExcerpt;
 use Johncms\Comments\Application\MessageQuote;
 use Johncms\Comments\Application\QuoteKind;
+use Johncms\Comments\Application\ReplyExcerpt;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryMetaDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryReplyDTO;
@@ -36,7 +36,7 @@ final readonly class ListGuestbookEntriesUseCase
         private RoleLevels $roleLevels,
         private StaffTitles $staffTitles,
         private ProfileLinksInterface $profileLinks,
-        private CommentExcerpt $excerpt,
+        private ReplyExcerpt $excerpt,
         private MessageQuote $quote,
         private ReactionBarsInterface $reactions,
     ) {
@@ -65,6 +65,10 @@ final readonly class ListGuestbookEntriesUseCase
         $answered = $this->repository->getByIds(array_values(array_unique(array_filter(
             $entries->map(static fn (GuestbookEntry $entry): ?int => $entry->reply_to_id)->all()
         ))));
+        $this->staffTitles->preload([
+            ...$authorIds,
+            ...array_values(array_map(static fn (GuestbookEntry $entry): int => (int) $entry->user_id, $answered)),
+        ]);
 
         $bars = $this->reactions->bars(
             GuestbookEntryReactionSubject::TYPE,
@@ -126,7 +130,7 @@ final readonly class ListGuestbookEntriesUseCase
             id:         $answered->id,
             // The model hands the name out escaped; the template escapes the stored one.
             authorName: $answered->user->name ?? (string) $answered->getRawOriginal('name'),
-            excerpt:    $quoted === QuoteKind::None ? $this->excerpt->of($answered->text) : '',
+            excerpt:    $quoted === QuoteKind::None ? $this->excerpt->of($answered->text, $this->staffTitles->isStaff((int) $answered->user_id)) : null,
             url:        $url,
         );
     }

@@ -101,6 +101,19 @@ describe('answering a comment', () => {
         expect(focusEditor).toHaveBeenCalledWith(editor);
     });
 
+    it('keeps the smilies of the comment among its words', () => {
+        const body = commentOf(3).querySelector('[data-comment-body]');
+        const before = body.innerHTML;
+        body.innerHTML = '<p>Hi <img class="smiley" src="/a.gif" alt=""> you</p><p><img src="/photo.jpg"><img class="smiley" src="/b.gif" alt=""></p>';
+
+        click(commentOf(3).querySelector('[data-comment-reply]'));
+
+        expect(label('article').querySelector('[data-comment-reply-excerpt]').innerHTML)
+            .toBe('Hi <img class="smiley" src="/a.gif" alt=""> you<img class="smiley" src="/b.gif" alt="">');
+        expect(body.querySelectorAll('img')).toHaveLength(3);
+        body.innerHTML = before;
+    });
+
     it('cuts a long text short', () => {
         click(commentOf(2).querySelector('[data-comment-reply]'));
 

@@ -63,6 +63,13 @@
   .site-comment:target, .site-comment[data-live-list-target] { animation: none; }
 }
 
+// The smilies of a recalled message stay within its line, however large their pictures are.
+:is(.site-comment__reply-excerpt, .site-compose__reply-excerpt) img.smiley {
+  max-block-size: 1rem;
+  inline-size: auto;
+  vertical-align: text-bottom;
+}
+
 .site-compose {
   margin-block-start: 2rem;
   scroll-margin-block-start: 5rem;

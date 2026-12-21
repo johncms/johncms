@@ -16,6 +16,7 @@ use Johncms\Comments\Application\CommentReplyNotifier;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Comments\Application\DTO\CommentReplyDTO;
 use Johncms\Comments\Application\MessageQuote;
+use Johncms\Comments\Application\ReplyExcerpt;
 use Johncms\Comments\Application\DTO\CommentPageDTO;
 use Johncms\Comments\Application\Exceptions\CommentAccessDeniedException;
 use Johncms\Comments\Application\Exceptions\CommentNotFoundException;
@@ -39,6 +40,7 @@ use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\HtmlSanitizerInterface;
+use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\System\Utility\EditorContentNormalizer;
 use Johncms\Users\IgnoreListCheckerInterface;
 use Johncms\Users\Repository\UserRepositoryInterface;
@@ -429,12 +431,12 @@ final class CommentsServiceTest extends FunctionalTestCase
             normalizer: $container->get(EditorContentNormalizer::class),
             antiflood: $container->get(AntifloodCheckerInterface::class),
             dates: $container->get(DateFormatterInterface::class),
-            excerpt: $excerpt = new CommentExcerpt(new HtmlFragment()),
+            excerpt: new ReplyExcerpt(new CommentExcerpt(new HtmlFragment()), $container->get(SmiliesRendererInterface::class)),
             quote: new MessageQuote(new HtmlFragment()),
             replyNotifier: new CommentReplyNotifier(
                 notifications: $container->get(NotificationRepositoryInterface::class),
                 ignoreList: $container->get(IgnoreListCheckerInterface::class),
-                excerpt: $excerpt,
+                excerpt: new CommentExcerpt(new HtmlFragment()),
             ),
             mentionGuard: $container->get(MentionGuard::class),
             mentions: $container->get(CommentMentions::class),
@@ -509,7 +511,7 @@ final class CommentsServiceTest extends FunctionalTestCase
         self::assertSame($parent, $view->replyTo->id);
         self::assertSame($answered->name, $view->replyTo->authorName);
         // The quote is somebody else's words: the excerpt starts with the comment's own.
-        self::assertSame('The first words', $view->replyTo->excerpt);
+        self::assertSame('The first words', (string) $view->replyTo->excerpt);
         self::assertSame('/test/' . self::OBJECT . '/comments/comment/' . $parent, $view->replyTo->url);
         self::assertNull($this->comments->page($this->object(), 10, 0)->comments[0]->replyTo);
     }
@@ -531,7 +533,7 @@ final class CommentsServiceTest extends FunctionalTestCase
         $recalled = $this->recalledBySecond();
         self::assertNotNull($recalled);
         self::assertSame($answered->name, $recalled->authorName);
-        self::assertSame('', $recalled->excerpt);
+        self::assertNull($recalled->excerpt);
     }
 
     /**

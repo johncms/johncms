@@ -16,6 +16,8 @@ interface ReplyLabel {
   clear(): void;
 }
 
+const SMILEY_MARK = '\uE000';
+
 // A discussion of the core (components/comments/discussion.twig), on a page of its own or within
 // the page of a module, and the guestbook, whose entries answer one another the same way. The
 // comments are swapped by the live list, so the clicks are taken on the whole discussion.
@@ -91,19 +93,24 @@ function replyLabel(discussion: HTMLElement): ReplyLabel | null {
       // Built from text nodes: the name and the text are user content.
       input.value = comment.dataset.commentId ?? '';
       required(label, '[data-comment-reply-name]', HTMLElement).textContent = required(comment, '[data-comment-author]', HTMLElement).textContent.trim();
-      required(label, '[data-comment-reply-excerpt]', HTMLElement).textContent = ownWords(comment);
+      required(label, '[data-comment-reply-excerpt]', HTMLElement).replaceChildren(...ownWords(comment));
       label.hidden = false;
     },
     clear,
   };
 }
 
-// The start of the words of the comment, the quotes it holds left out.
-function ownWords(comment: HTMLElement): string {
+// The start of the words of the comment, the quotes it holds left out and its smilies kept: they
+// are drawn within the line. The words are text nodes, the pictures those of the page.
+function ownWords(comment: HTMLElement): (string | Element)[] {
   const body = required(comment, '[data-comment-body]', HTMLElement).cloneNode(true) as HTMLElement;
   body.querySelectorAll('blockquote').forEach(quote => quote.remove());
+  // A smiley counts as one character: a mark of the private area stands in for it until the text is cut.
+  const smilies = [...body.querySelectorAll('img.smiley')];
+  for (const smiley of smilies) smiley.replaceWith(SMILEY_MARK);
   const text = body.textContent.replace(/\s+/g, ' ').trim();
-  return text.length > 80 ? text.slice(0, 80).trimEnd() + '…' : text;
+  const cut = text.length > 80 ? text.slice(0, 80).trimEnd() + '…' : text;
+  return cut.split(SMILEY_MARK).flatMap((words, index) => index === 0 ? [words] : [smilies[index - 1] ?? '', words]);
 }
 
 // The words of the comment by paragraphs, the quotes it holds left out: under the name of its

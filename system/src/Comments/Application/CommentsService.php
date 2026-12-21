@@ -66,7 +66,7 @@ final readonly class CommentsService
         private EditorContentNormalizer $normalizer,
         private AntifloodCheckerInterface $antiflood,
         private DateFormatterInterface $dates,
-        private CommentExcerpt $excerpt,
+        private ReplyExcerpt $excerpt,
         private MessageQuote $quote,
         private CommentReplyNotifier $replyNotifier,
         private MentionGuard $mentionGuard,
@@ -255,7 +255,7 @@ final readonly class CommentsService
         return new CommentReplyDTO(
             id: $comment->id,
             authorName: $accountName ?? $comment->author_name,
-            excerpt: $quoted === QuoteKind::None ? $this->excerpt->of($comment->text) : '',
+            excerpt: $quoted === QuoteKind::None ? $this->excerpt->of($comment->text, $comment->staff_smilies) : null,
             url: $url,
         );
     }

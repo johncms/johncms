@@ -49,7 +49,7 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
         $messages = ForumMessage::query()
             ->withoutGlobalScope('access')
             ->whereIn('id', $ids)
-            ->get(['id', 'user_name', 'text', 'deleted'])
+            ->get(['id', 'user_id', 'user_name', 'text', 'deleted'])
             ->keyBy('id')
             ->all();
 

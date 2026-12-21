@@ -6,8 +6,9 @@ namespace Johncms\Modules\Forum\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
-use Johncms\Comments\Application\CommentExcerpt;
 use Johncms\Comments\Application\MessageQuote;
+use Johncms\Comments\Application\ReplyExcerpt;
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\Http\Environment;
@@ -55,7 +56,8 @@ final readonly class ReplyMessageController
         private ForumPostFiles $postFiles,
         private ForumPostChecks $checks,
         private UploadedFileMapper $uploadedFiles,
-        private CommentExcerpt $excerpt,
+        private ReplyExcerpt $excerpt,
+        private StaffTitles $staffTitles,
         private MessageQuote $quote,
         private NavChain $navChain,
     ) {
@@ -198,7 +200,10 @@ final readonly class ReplyMessageController
                 'reply_to'    => 0,
                 'answered'    => [
                     'name'    => $context->message->user_name,
-                    'excerpt' => $this->excerpt->of((string) $context->message->getRawOriginal('text')),
+                    'excerpt' => $this->excerpt->of(
+                        (string) $context->message->getRawOriginal('text'),
+                        $this->staffTitles->isStaff((int) $context->message->user_id)
+                    ),
                     'url'     => '/forum/post/' . $context->message->id . '/',
                 ],
                 'back_url'    => $backUrl,

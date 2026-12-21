@@ -8,9 +8,9 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
-use Johncms\Comments\Application\CommentExcerpt;
 use Johncms\Comments\Application\MessageQuote;
 use Johncms\Comments\Application\QuoteKind;
+use Johncms\Comments\Application\ReplyExcerpt;
 use Johncms\Content\ContentContext;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Modules\Forum\Application\DTO\ForumPostDTO;
@@ -51,7 +51,7 @@ final readonly class ForumPostRows
         private ProfileLinksInterface $profileLinks,
         private DateFormatterInterface $dateFormatter,
         private ForumMessageRepositoryInterface $messageRepository,
-        private CommentExcerpt $excerpt,
+        private ReplyExcerpt $excerpt,
         private MessageQuote $quote,
         private ReactionsService $reactions,
     ) {
@@ -68,13 +68,16 @@ final readonly class ForumPostRows
     public function present(iterable $messages, ForumTopic $topic, array $editableIds, bool $canReply, int $page): array
     {
         $messages = is_array($messages) ? $messages : iterator_to_array($messages, false);
-        $this->staffTitles->preload(array_map(static fn (ForumMessage $message): int => (int) $message->user_id, $messages));
 
         $seesOrigin = $this->accessChecker->allows(CorePermissions::USERS_ORIGIN_VIEW);
         $seesHidden = $this->accessChecker->allows(ForumPermissions::DELETED_VIEW);
         $answered = $this->messageRepository->getAnsweredByIds(array_values(array_unique(array_filter(
             array_map(static fn (ForumMessage $message): ?int => $message->reply_to_id, $messages)
         ))));
+        $this->staffTitles->preload(array_map(
+            static fn (ForumMessage $message): int => (int) $message->user_id,
+            [...$messages, ...array_values($answered)]
+        ));
 
         $open = [];
         foreach ($messages as $message) {
@@ -144,7 +147,7 @@ final readonly class ForumPostRows
     private function replyTo(ForumMessage $answered, string $text, bool $seesHidden): ?PostReplyDTO
     {
         if ($answered->deleted && ! $seesHidden) {
-            return new PostReplyDTO(id: $answered->id, authorName: '', excerpt: '', url: null);
+            return new PostReplyDTO(id: $answered->id, authorName: '', excerpt: null, url: null);
         }
 
         $url = '/forum/post/' . $answered->id . '/';
@@ -156,7 +159,7 @@ final readonly class ForumPostRows
         return new PostReplyDTO(
             id: $answered->id,
             authorName: $answered->user_name,
-            excerpt: $quoted === QuoteKind::None ? $this->excerpt->of($answered->text) : '',
+            excerpt: $quoted === QuoteKind::None ? $this->excerpt->of($answered->text, $this->staffTitles->isStaff((int) $answered->user_id)) : null,
             url: $url,
         );
     }

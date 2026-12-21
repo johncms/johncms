@@ -15,6 +15,7 @@ use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentExcerpt;
 use Johncms\Comments\Application\MessageQuote;
+use Johncms\Comments\Application\ReplyExcerpt;
 use Johncms\Config\ConfigRepository;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Content\Html\HtmlFragment;
@@ -24,6 +25,7 @@ use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Application\UseCases\ListGuestbookEntriesUseCase;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
+use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\Reactions\Application\ReactionBarsInterface;
 use Johncms\Users\User;
 use PHPUnit\Framework\MockObject\MockObject;
@@ -184,7 +186,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
             new RoleLevels($this->roles),
             new StaffTitles($this->roles),
             new FakeProfileLinks(),
-            new CommentExcerpt(new HtmlFragment()),
+            new ReplyExcerpt(new CommentExcerpt(new HtmlFragment()), $this->createStub(SmiliesRendererInterface::class)),
             new MessageQuote(new HtmlFragment()),
             $this->createStub(ReactionBarsInterface::class),
         );

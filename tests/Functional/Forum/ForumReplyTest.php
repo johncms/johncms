@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Forum;
 
+use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Http\Session;
@@ -11,6 +12,7 @@ use Johncms\Modules\Forum\Application\Services\ForumFormTokens;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
 use Johncms\Users\User;
+use Johncms\Smilies\SmiliesRendererInterface;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -134,6 +136,33 @@ final class ForumReplyTest extends FunctionalTestCase
         $page = $this->topicPage($this->writer);
         self::assertStringContainsString('site-comment__reply-name">Author</span>', $page);
         self::assertStringNotContainsString('site-comment__reply-excerpt', $page);
+    }
+
+    public function testAnAnswerRecallsTheSmiliesOfThePostAsPictures(): void
+    {
+        $code = (string) array_key_first($this->container()->get(SmiliesRendererInterface::class)->map());
+        $answered = $this->post($this->topic, $this->author, '<p>5 &lt; 6 &amp; ' . $code . '</p>');
+        $answer = $this->post($this->topic, $this->writer, '<p>Indeed.</p>', ['reply_to_id' => $answered]);
+
+        $page = HTMLDocument::createFromString($this->topicPage($this->writer), LIBXML_NOERROR);
+        $excerpt = $page->querySelector('#post-' . $answer . ' .site-comment__reply-excerpt');
+        self::assertSame('5 < 6 &', trim((string) $excerpt?->textContent));
+        self::assertNotNull($excerpt?->querySelector('img.smiley'));
+    }
+
+    public function testTheSmiliesOfTheStaffAreDrawnInTheRecalledPostsOfTheStaffAlone(): void
+    {
+        $smilies = $this->container()->get(SmiliesRendererInterface::class);
+        $code = (string) array_key_first(array_diff_key($smilies->map(true), $smilies->map()));
+        self::assertNotSame('', $code);
+
+        foreach ([[FunctionalUserFactory::createSupervisor(), true], [$this->author, false]] as [$author, $drawn]) {
+            $answered = $this->post($this->topic, $author, '<p>Look ' . $code . '</p>');
+            $answer = $this->post($this->topic, $this->writer, '<p>Indeed.</p>', ['reply_to_id' => $answered]);
+
+            $page = HTMLDocument::createFromString($this->topicPage($this->writer), LIBXML_NOERROR);
+            self::assertSame($drawn, $page->querySelector('#post-' . $answer . ' .site-comment__reply-excerpt img.smiley') !== null);
+        }
     }
 
     public function testAHiddenPostIsRecalledOnlyAsDeletedToWhoeverMayNotSeeIt(): void
