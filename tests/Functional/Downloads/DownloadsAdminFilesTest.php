@@ -548,7 +548,7 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
     private function titles(string $uri, User $user): array
     {
         $titles = [];
-        foreach ($this->document($uri, $user)->querySelectorAll('.admin-downloads-files__title') as $link) {
+        foreach ($this->document($uri, $user)->querySelectorAll('.admin-downloads-files .admin-list-name') as $link) {
             $titles[] = trim($link->textContent);
         }
 

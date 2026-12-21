@@ -45,7 +45,7 @@
                                     <div class="admin-downloads-tree__section" style="--depth: {{ row.depth }}">
                                         {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'admin-downloads-tree__icon'} only %}
                                         <div class="admin-downloads-tree__text">
-                                            <a class="admin-downloads-tree__name" href="{{ row.files_url }}">{{ row.title }}</a>
+                                            <a class="admin-list-name admin-list-name--row{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.files_url }}">{{ row.title }}</a>
                                             {% if row.uploads %}
                                                 <span class="badge rounded-pill badge-dot text-bg-light admin-downloads-tree__uploads">{{ __('Members upload') }}</span>
                                             {% endif %}

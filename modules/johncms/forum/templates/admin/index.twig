@@ -69,7 +69,7 @@
                                             class: 'admin-forum-tree__icon',
                                         } only %}
                                         <div class="admin-forum-tree__text">
-                                            <a class="admin-forum-tree__name" href="{{ row.edit_url }}">{{ row.name }}</a>
+                                            <a class="admin-list-name{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.edit_url }}">{{ row.name }}</a>
                                             {% if row.description %}
                                                 <div class="admin-forum-tree__description">{{ row.description }}</div>
                                             {% endif %}

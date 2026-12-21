@@ -12,16 +12,6 @@
   }
 }
 
-.admin-collections-table__name {
-  font-weight: 600;
-  color: var(--fg);
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
-  }
-}
-
 .admin-collections-table__code {
   margin-top: 2px;
   font-family: $ui-font-mono;
@@ -54,17 +44,6 @@
 
   // A box is sized by the font, and the head of a table has a smaller one than its rows.
   .form-check-input { font-size: 0.8125rem; }
-}
-
-.admin-collection-items__name {
-  font-weight: 600;
-  color: var(--fg);
-  overflow-wrap: anywhere;
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
-  }
 }
 
 .admin-collection-items__code {
@@ -112,15 +91,6 @@
   color: var(--fg-dim);
 }
 
-.admin-collection-tree__name {
-  color: var(--fg);
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
-  }
-}
-
 .admin-collection-tree__code {
   margin-top: 2px;
   font-family: $ui-font-mono;
@@ -134,10 +104,6 @@
 }
 
 .admin-collection-tree__root {
-  .admin-collection-tree__name {
-    font-weight: 600;
-  }
-
   .admin-collection-tree__icon {
     color: var(--fg-muted);
   }
@@ -154,16 +120,6 @@
     width: 100%;
     min-width: 9rem;
     white-space: normal;
-  }
-}
-
-.admin-collection-fields__name {
-  font-weight: 600;
-  color: var(--fg);
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
   }
 }
 

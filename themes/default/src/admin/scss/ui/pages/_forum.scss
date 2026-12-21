@@ -31,15 +31,6 @@
   min-width: 0;
 }
 
-.admin-forum-tree__name {
-  color: var(--fg);
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
-  }
-}
-
 .admin-forum-tree__description {
   margin-top: 2px;
   font-size: 0.75rem;
@@ -47,10 +38,6 @@
 }
 
 .admin-forum-tree__root {
-  .admin-forum-tree__name {
-    font-weight: 600;
-  }
-
   .admin-forum-tree__icon {
     color: var(--fg-muted);
   }
@@ -161,16 +148,6 @@
     width: 100%;
     min-width: 14rem;
     white-space: normal;
-  }
-}
-
-.admin-hidden-topics__name {
-  font-weight: 600;
-  color: var(--fg);
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
   }
 }
 

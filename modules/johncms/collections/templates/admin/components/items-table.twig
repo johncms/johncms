@@ -40,7 +40,7 @@
             <tr>
                 {% if bulk %}<td class="admin-collection-items__selection"><input class="form-check-input" type="checkbox" name="ids[]" value="{{ row.id }}" form="collection-bulk-form" aria-label="{{ __('Select record: %s')|format(row.name) }}"></td>{% endif %}
                 <td class="admin-collection-items__identity">
-                    {% if row.can_edit %}<a class="admin-collection-items__name" href="{{ row.edit_url }}">{{ row.name }}</a>{% else %}<span class="admin-collection-items__name">{{ row.name }}</span>{% endif %}
+                    {% if row.can_edit %}<a class="admin-list-name" href="{{ row.edit_url }}">{{ row.name }}</a>{% else %}<span class="admin-list-name">{{ row.name }}</span>{% endif %}
                     <div class="admin-collection-items__code">{{ row.code }}</div>
                 </td>
                 {% for key, title in meta_columns %}

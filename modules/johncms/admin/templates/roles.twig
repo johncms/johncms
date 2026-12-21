@@ -39,7 +39,7 @@
                             <td>
                                 <div class="admin-roles-table__name">
                                     {% if role.edit_url %}
-                                        <a href="{{ role.edit_url }}">{{ role.name }}</a>
+                                        <a class="admin-list-name" href="{{ role.edit_url }}">{{ role.name }}</a>
                                     {% else %}
                                         {{ role.name }}
                                     {% endif %}

@@ -45,15 +45,6 @@
   font-weight: 600;
 }
 
-.admin-user__link {
-  color: var(--fg);
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
-  }
-}
-
 .admin-user__role {
   padding: 1px 0.375rem;
   border: 1px solid color-mix(in oklab, var(--accent) 35%, transparent);

@@ -52,7 +52,7 @@
                             <td><code>{{ item.context }}</code></td>
                             <td>{{ item.language_name }} <span class="text-muted">({{ item.language }})</span></td>
                             <td>
-                                {% if item.view_url %}<a href="{{ item.view_url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}
+                                {% if item.view_url %}<a class="admin-list-name" href="{{ item.view_url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>{% else %}<span class="admin-list-name">{{ item.title }}</span>{% endif %}
                             </td>
                             <td>{{ item.version }}</td>
                             <td>

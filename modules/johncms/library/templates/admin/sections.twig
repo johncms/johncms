@@ -51,7 +51,7 @@
                                     <div class="admin-library-tree__section" style="--depth: {{ row.depth }}">
                                         {% include '@admin/components/ui/icon.twig' with {name: row.holds_sections ? 'folder' : 'book-open', size: 15, class: 'admin-library-tree__icon'} only %}
                                         <div class="admin-library-tree__text">
-                                            <a class="admin-library-tree__name" href="{{ row.url }}">{{ row.title }}</a>
+                                            <a class="admin-list-name admin-list-name--row{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.url }}">{{ row.title }}</a>
                                             {% if row.open_to_write %}
                                                 <span class="badge rounded-pill badge-dot text-bg-light admin-library-tree__open">{{ __('Members write') }}</span>
                                             {% endif %}

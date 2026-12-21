@@ -75,7 +75,7 @@ final class DownloadsAdminNavigationTest extends FunctionalTestCase
 
         $tree = $this->page('/admin/downloads/sections', $moderator);
         $names = [];
-        foreach ($tree->querySelectorAll('.admin-downloads-tree__name') as $link) {
+        foreach ($tree->querySelectorAll('.admin-list-name') as $link) {
             $names[trim($link->textContent)] = $link->getAttribute('href');
         }
         self::assertSame(['Music' => '/admin/downloads?section=' . $music, 'Rock' => '/admin/downloads?section=' . $rock], $names);

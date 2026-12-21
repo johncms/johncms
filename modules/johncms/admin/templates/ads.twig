@@ -64,7 +64,7 @@
                             <tr>
                                 <td class="admin-ads-table__link">
                                     <a href="/admin/ads/{{ item.id }}/edit"
-                                       class="admin-ads-table__name{{ item.bold ? ' fw-bold' }}{{ item.italic ? ' fst-italic' }}{{ item.underline ? ' text-decoration-underline' }}"
+                                       class="admin-list-name{{ item.bold ? ' fw-bold' }}{{ item.italic ? ' fst-italic' }}{{ item.underline ? ' text-decoration-underline' }}"
                                        {% if item.color %}style="color: #{{ item.color }}"{% endif %}>{{ item.name }}</a>
                                     {% if item.other_names is not empty %}
                                         <span class="badge rounded-pill text-bg-light border ms-1" title="{{ item.other_names|join('; ') }}">+{{ item.other_names|length }}</span>

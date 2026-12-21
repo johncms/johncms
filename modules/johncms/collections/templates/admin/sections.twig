@@ -49,7 +49,7 @@
                                     <div class="admin-collection-tree__section" style="--depth: {{ row.depth }}">
                                         {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'admin-collection-tree__icon'} only %}
                                         <div class="min-w-0">
-                                            <a class="admin-collection-tree__name" href="{{ row.edit_url }}">{{ row.name }}</a>
+                                            <a class="admin-list-name{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.edit_url }}">{{ row.name }}</a>
                                             <div class="admin-collection-tree__code">{{ row.code }}</div>
                                         </div>
                                     </div>

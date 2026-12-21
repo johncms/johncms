@@ -51,7 +51,7 @@
                         {% for item in items %}
                             <tr>
                                 <td>
-                                    <a class="admin-collections-table__name" href="{{ item.url }}">{{ item.name }}</a>
+                                    <a class="admin-list-name" href="{{ item.url }}">{{ item.name }}</a>
                                     <div class="admin-collections-table__code">{{ item.code }}</div>
                                 </td>
                                 <td class="text-end admin-collections-table__number d-none d-md-table-cell">{{ item.items|format_number }}</td>

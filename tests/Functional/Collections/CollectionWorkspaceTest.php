@@ -249,7 +249,7 @@ final class CollectionWorkspaceTest extends FunctionalTestCase
         $base = '/admin/collections/' . $collection . '/items';
         $html = (string) $this->handleRequest($base, cookies: $this->actingAs($user))->getContent();
         $document = HTMLDocument::createFromString($html, LIBXML_NOERROR);
-        self::assertSame('Many visits', trim($document->querySelector('.admin-collection-items tbody tr:first-child .admin-collection-items__name')->textContent));
+        self::assertSame('Many visits', trim($document->querySelector('.admin-collection-items tbody tr:first-child .admin-list-name')->textContent));
         self::assertSame((string) $itemId, trim($document->querySelector('.admin-collection-items tbody tr:first-child td:nth-child(3)')->textContent));
         self::assertSame('ID', trim($document->querySelector('.admin-collection-items th:nth-child(3)')->textContent));
         self::assertStringContainsString('order=id', $document->querySelector('.admin-collection-items th:nth-child(3) a')->getAttribute('href'));

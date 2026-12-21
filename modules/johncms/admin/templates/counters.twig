@@ -45,7 +45,7 @@
                         {% for row in rows %}
                             <tr>
                                 <td>
-                                    <a class="admin-counters-table__name" href="{{ row.edit_url }}">{{ row.name }}</a>
+                                    <a class="admin-list-name" href="{{ row.edit_url }}">{{ row.name }}</a>
                                     {% if row.cookie_consent %}
                                         <div class="admin-counters-table__sub">
                                             {% include '@admin/components/ui/icon.twig' with {name: 'cookie', size: 12} only %}

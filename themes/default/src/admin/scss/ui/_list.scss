@@ -41,6 +41,38 @@
   }
 }
 
+// The name of a record in a row: the text of the page, green only under the cursor, so the accent
+// keeps its meaning. A list has no name style of its own.
+.admin-list-name {
+  font-weight: 600;
+  color: var(--fg);
+  overflow-wrap: anywhere;
+}
+
+a.admin-list-name:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+// A section under another one in a tree.
+.admin-list-name--nested {
+  font-weight: 400;
+}
+
+// The link covers its row, which has to be positioned, so a click anywhere on it opens the record.
+// The row shows the focus instead of the link.
+.admin-list-name--row {
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &:focus-visible {
+    outline: none;
+  }
+}
+
 .admin-empty {
   padding: 4rem 1.5rem;
   text-align: center;

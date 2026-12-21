@@ -12,17 +12,6 @@
   }
 }
 
-.admin-ads-table__name {
-  color: var(--fg);
-  font-weight: 600;
-  overflow-wrap: anywhere;
-
-  &:hover {
-    color: var(--accent);
-    text-decoration: none;
-  }
-}
-
 .admin-ads-table__url {
   display: block;
   margin-top: .2rem;

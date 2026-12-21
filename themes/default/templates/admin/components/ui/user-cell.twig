@@ -20,9 +20,9 @@
     <span class="admin-user__main">
         <span class="admin-user__name">
             {% if url %}
-                <a class="admin-user__link" href="{{ url }}">{{ name }}</a>
+                <a class="admin-list-name" href="{{ url }}">{{ name }}</a>
             {% else %}
-                <span class="admin-user__link">{{ name }}</span>
+                <span class="admin-list-name">{{ name }}</span>
             {% endif %}
             {% for role in roles|default([]) %}
                 <span class="admin-user__role">{{ role }}</span>
