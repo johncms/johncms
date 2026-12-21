@@ -14,7 +14,6 @@ use Johncms\Modules\Profile\Application\Controllers\MentionProfileController;
 use Johncms\Modules\Profile\Application\Controllers\MentionSuggestionsController;
 use Johncms\Modules\Profile\Application\Controllers\PhotoController;
 use Johncms\Modules\Profile\Application\Controllers\ProfileController;
-use Johncms\Modules\Profile\Application\Controllers\ResetSettingsController;
 use Johncms\Modules\Profile\Application\Controllers\LinkedAccountsController;
 use Johncms\Modules\Profile\Application\Controllers\SessionsController;
 use Johncms\Modules\Profile\Application\Controllers\SettingsController;
@@ -47,7 +46,6 @@ return static function (RouteCollection $router): void {
         $r->post('/profile/password', [ChangePasswordController::class, 'change'])->name('profile.password.change');
         // The guestbook of a profile: the comments of the core, under the address it always had.
         CommentRoutes::register($r, '/profile/{id:number}/guestbook', ProfileGuestbookCommentSubject::TYPE, 'profile.guestbook');
-        $r->post('/profile/{id:number}/reset-settings', ResetSettingsController::class)->name('profile.reset-settings');
         $r->get('/profile/{id:number}/edit', [EditProfileController::class, 'form'])->name('profile.edit');
         $r->post('/profile/{id:number}/edit', [EditProfileController::class, 'save'])->name('profile.edit.save');
         $r->post('/profile/{id:number}/edit/delete-avatar', [EditProfileController::class, 'deleteAvatar'])->name('profile.edit.delete-avatar')

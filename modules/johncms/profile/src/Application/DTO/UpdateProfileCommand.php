@@ -20,11 +20,8 @@ final readonly class UpdateProfileCommand
         public string $whatsapp,
         public string $www,
         public string $status,
-        // Admin-only fields, applied only to an editor allowed to edit somebody else's profile
-        public string $name,
-        public int $karmaOff,
-        public string $sex,
-        public string $adminNotes,
+        /** Null when the form did not carry it: the stored one is kept. */
+        public ?string $sex,
     ) {
     }
 
@@ -49,10 +46,7 @@ final readonly class UpdateProfileCommand
             'whatsapp'    => $this->whatsapp,
             'www'         => $this->www,
             'status'      => $this->status,
-            'name'        => $this->name,
-            'karma_off'   => $this->karmaOff,
             'sex'         => $this->sex,
-            'admin_notes' => $this->adminNotes,
         ];
     }
 }

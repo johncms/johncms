@@ -430,6 +430,39 @@
   select.form-control { appearance: auto; }
 }
 
+// The form of a profile (profile::edit): a card for each group of fields, the buttons in sight all along.
+.site-profile-edit {
+  display: grid;
+  gap: 1rem;
+
+  &__head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .75rem; }
+  &__name { margin: 0; font-size: 1.25rem; font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; }
+  &__login { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .75rem; overflow-wrap: anywhere; }
+  &__title { margin-block: 0 1rem; font-size: 1.0625rem; font-weight: 700; }
+  &__title:has(+ &__note) { margin-block-end: .25rem; }
+  &__note { margin-block-end: 1rem; color: var(--fg-muted); font-size: .8125rem; }
+
+  &__pictures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin-block-start: 1rem; }
+  &__picture { display: flex; align-items: center; gap: 1rem; min-inline-size: 0; }
+  &__image { display: block; flex-shrink: 0; inline-size: 4.5rem; block-size: 4.5rem; border-radius: .75rem; object-fit: cover; }
+  &__image--round { border-radius: 50%; }
+  &__image--empty { display: grid; place-items: center; border: 1px dashed var(--border-strong); color: var(--fg-dim); }
+  &__caption { margin-block: 0 .5rem; font-size: .875rem; font-weight: 600; }
+  &__actions { display: flex; flex-wrap: wrap; gap: .375rem; }
+
+  &__footer {
+    position: sticky;
+    inset-block-end: 0;
+    z-index: 5;
+    display: flex;
+    gap: .5rem;
+    padding-block: .75rem calc(.75rem + env(safe-area-inset-bottom));
+    border-block-start: 1px solid var(--border);
+    background: color-mix(in oklab, var(--bg) 92%, transparent);
+    backdrop-filter: blur(8px);
+  }
+}
+
 // The personal account: who is signed in, their activity, and the sections they manage
 .site-account {
   &__head { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }

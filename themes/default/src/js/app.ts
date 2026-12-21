@@ -47,6 +47,7 @@ import './lightbox';
 import './album-gallery';
 import './profile-about';
 import './file-input';
+import './char-counter';
 import './main';
 
 import { createApp, type Component } from 'vue';

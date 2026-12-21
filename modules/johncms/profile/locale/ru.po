@@ -1219,3 +1219,26 @@ msgstr[3] "%s адреса"
 msgid "Admin Notes"
 msgstr "Заметки Администратора"
 
+#: modules/johncms/profile/templates/public/edit.twig:73
+msgid "Open in the admin panel"
+msgstr "Открыть в админке"
+
+#: modules/johncms/profile/templates/public/edit.twig:120
+msgid "Name"
+msgstr "Имя"
+
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "Контакты видят все, кому доступен профиль. Почта показывается, только если вы это разрешите."
+
+#: modules/johncms/profile/templates/public/edit.twig:156
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "Через этот адрес восстанавливается доступ к аккаунту, поэтому проверьте, что он указан верно."
+
+#: modules/johncms/profile/templates/public/edit.twig:166
+msgid "Show the e-mail in the profile"
+msgstr "Показывать почту в профиле"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "Не больше %d символов"

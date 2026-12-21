@@ -15,7 +15,6 @@ use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
 use Johncms\System\i18n\Translator;
 use Johncms\Users\Birthday;
 use Johncms\Users\Gender;
-use Johncms\Users\LoginName;
 use Johncms\Users\Messenger;
 use Johncms\Users\User;
 use Johncms\Validator\Rules\EmailAddress;
@@ -42,11 +41,8 @@ final readonly class UpdateProfileUseCase
 
         $formData = $command->toFormData();
 
-        // The gender is a field of the panel: the profile form of an ordinary user does not carry
-        // it, so an empty value keeps the stored one. An administrator who checks no radio keeps
-        // it as well — the legacy form defaulted to the stored value too.
-        if ($formData['sex'] === '') {
-            $formData['sex'] = $profileUser->sex;
+        if ($command->sex === null) {
+            unset($formData['sex']);
         }
 
         // Everything a visitor may leave blank says so explicitly: under the new null policy a
@@ -69,7 +65,6 @@ final readonly class UpdateProfileUseCase
                     allowEmpty: true,
                 ),
             ],
-            'sex'         => [new InArray(haystack: Gender::values())],
         ];
 
         // When email confirmation is enabled, the address becomes mandatory and its host has to
@@ -78,13 +73,11 @@ final readonly class UpdateProfileUseCase
             $validationRules['mail'][] = new EmailAddress(checkMxRecord: true);
         }
 
-        // A new nickname brings a new name to sign in under, and both have to be free.
-        if ($isAdmin) {
-            $formData['name_lat'] = LoginName::of((string) $formData['name']);
-            $validationRules = LoginName::rules($profileUser->id, 25) + $validationRules;
+        if ($command->sex !== null) {
+            $validationRules['sex'] = [new InArray(haystack: Gender::values(), allowEmpty: true)];
         }
 
-        $result = LoginName::errorsAtNickname($this->validator->validate($formData, $validationRules));
+        $result = $this->validator->validate($formData, $validationRules);
         $birthdayError = (new Birthday($command->dayb, $command->monthb, $command->yearofbirth))->error();
         if ($birthdayError !== null) {
             $result = $result->withError('birthday', $birthdayError);
@@ -101,15 +94,6 @@ final readonly class UpdateProfileUseCase
         $result->throwIfInvalid(
             static fn (array $errors): EditProfileException => new EditProfileException($errors)
         );
-
-        // Regular users cannot change administrative fields
-        if (! $isAdmin) {
-            unset($formData['name'], $formData['name_lat'], $formData['karma_off'], $formData['sex']);
-        }
-        // The notes have a permission of their own: whoever may not read them does not overwrite them
-        if (! $isAdmin || ! $this->accessChecker->allows(CorePermissions::USERS_NOTES_VIEW)) {
-            unset($formData['admin_notes']);
-        }
 
         // For regular users changing their email, defer the change until it is confirmed by email
         if (! empty($config['user_email_confirmation']) && $profileUser->mail !== $formData['mail'] && ! $isAdmin) {

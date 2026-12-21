@@ -350,6 +350,12 @@
         3 => '%s адреса',
       ),
       'Admin Notes' => 'Заметки Администратора',
+      'Open in the admin panel' => 'Открыть в админке',
+      'Name' => 'Имя',
+      'Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it.' => 'Контакты видят все, кому доступен профиль. Почта показывается, только если вы это разрешите.',
+      'Access to the account is restored through this address, so make sure it is correct.' => 'Через этот адрес восстанавливается доступ к аккаунту, поэтому проверьте, что он указан верно.',
+      'Show the e-mail in the profile' => 'Показывать почту в профиле',
+      'Max. %d' => 'Не больше %d символов',
     ),
     'device' => 
     array (

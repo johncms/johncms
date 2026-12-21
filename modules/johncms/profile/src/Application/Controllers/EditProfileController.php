@@ -125,11 +125,7 @@ final readonly class EditProfileController
             whatsapp: $request->body('whatsapp', ''),
             www: $request->body('www', ''),
             status: $request->body('status', ''),
-            // The nickname as typed: the account signs in under what LoginName makes of it.
-            name: $request->body('name', ''),
-            karmaOff: $request->bodyInt('karma_off'),
-            sex: $request->body('sex', ''),
-            adminNotes: $request->body('admin_notes', ''),
+            sex: $request->hasBody('sex') ? $request->body('sex') : null,
         );
     }
 
@@ -152,10 +148,7 @@ final readonly class EditProfileController
             'whatsapp'    => Messenger::WhatsApp->display((string) $user->whatsapp),
             'www'         => $user->www,
             'status'      => $user->status,
-            'name'        => $user->name,
-            'karma_off'   => $user->karma_off,
             'sex'         => $user->sex,
-            'admin_notes' => $user->admin_notes,
         ];
     }
 
@@ -189,9 +182,7 @@ final readonly class EditProfileController
                 'user'            => $userArray,
                 'form_data'       => $formData,
                 'genders'         => Gender::cases(),
-                'can_edit_admin_fields' => $context->canEditAdminFields,
-                'can_read_notes'        => $context->canReadNotes,
-                'can_reset_settings'    => $context->canResetSettings,
+                'admin_url'       => $context->hasAdminPage ? '/admin/users/' . $context->profileUser->id . '/edit' : '',
             ]
         );
     }

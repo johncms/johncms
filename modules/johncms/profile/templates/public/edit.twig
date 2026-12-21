@@ -1,20 +1,41 @@
 {#
     Editing a profile.
 
-    @param array  user            Attributes of the profile being edited.
-    @param array  form_data       Current values of the form.
-    @param array  errors          Validation messages, keyed by field.
-    @param string success_message
-    @param string form_action
-    @param string back_url
-    @param bool   has_avatar
-    @param int    field_height
+    @var user            array   Attributes of the profile being edited.
+    @var form_data       array   Current values of the form.
+    @var errors          array   Validation messages, keyed by field.
+    @var success_message ?string
+    @var form_action     string
+    @var back_url        string
+    @var admin_url       string  The account in the panel, where its nickname, karma and roles are changed; empty for whoever may not open it.
+    @var has_avatar      bool
+    @var field_height    int
+    @var genders         list<\Johncms\Users\Gender>
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content_class %}site-content--contained{% endblock %}
 
+{# A line of text of the form. The options: type, hint, max with a counter, and the attributes autocomplete and placeholder. #}
+{% macro field(name, label, form_data, errors, options) %}
+    {% set options = {type: 'text', hint: '', max: 0, autocomplete: '', placeholder: ''}|merge(options|default({})) %}
+    <label class="form-label" for="{{ name }}">{{ label }}</label>
+    <input type="{{ options.type }}" class="form-control{{ errors[name] is defined ? ' is-invalid' }}" id="{{ name }}" name="{{ name }}" value="{{ form_data[name] }}"
+           {%- if options.max %} maxlength="{{ options.max }}"{% endif %}
+           {%- if options.autocomplete %} autocomplete="{{ options.autocomplete }}"{% endif %}
+           {%- if options.placeholder %} placeholder="{{ options.placeholder }}"{% endif %}
+           {%- if options.hint or options.max %} aria-describedby="{{ name }}-hint"{% endif %}>
+    {% include '@theme/components/field-errors.twig' with {errors: errors[name]|default([])} only %}
+    {% if options.max %}
+        {# The script counts what is typed; without it the limit alone is named. #}
+        <div class="form-text" id="{{ name }}-hint" data-char-counter="{{ name }}">{{ __('Max. %d')|format(options.max) }}</div>
+    {% elseif options.hint %}
+        <div class="form-text" id="{{ name }}-hint">{{ options.hint }}</div>
+    {% endif %}
+{% endmacro %}
+
 {% block content %}
+    {% import _self as edit %}
     {% set is_self = app.user.isValid and app.user.id == user.id %}
 
     {% if success_message|default('') %}
@@ -37,243 +58,125 @@
         </form>
     {% endif %}
 
-    <div class="border-0">
-        <form class="site-profile-form" action="{{ form_action }}" method="post">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}"/>
-            <div class="pb-2">
-                <div>
-                    {{ __('Username') }}: <b>{{ user.name_lat }}</b>
-                </div>
+    <form class="site-profile-edit" action="{{ form_action }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
 
-                {% if can_edit_admin_fields %}
-                    <div class="mb-3">
-                        <label for="name">{{ __('Nickname') }}</label>
-                        <input type="text"
-                               class="form-control {{ errors.name is defined ? 'is-invalid' }}"
-                               name="name"
-                               id="name"
-                               value="{{ form_data.name }}"
-                               required
-                               placeholder="{{ __('Nickname') }}"
-                               maxlength="20"
-                               minlength="2"
-                        >
-                        {% include '@theme/components/field-errors.twig' with {errors: errors.name|default([])} only %}
-                        <div class="small text-muted">{{ __('Min.2, Max. 20') }}</div>
-                    </div>
-                {% else %}
+        <section class="card">
+            <div class="card-body">
+                <div class="site-profile-edit__head">
                     <div>
-                        {{ __('Nickname') }}: <b>{{ user.name }}</b>
+                        <h2 class="site-profile-edit__name">{{ user.name }}</h2>
+                        <div class="site-profile-edit__login">@{{ user.name_lat }}</div>
                     </div>
-                {% endif %}
-                <div class="mb-3">
-                    <label for="status">{{ __('Status') }}</label>
-                    <input type="text"
-                           class="form-control {{ errors.status is defined ? 'is-invalid' }}"
-                           name="status"
-                           id="status"
-                           value="{{ form_data.status }}"
-                           placeholder="{{ __('Status') }}"
-                           maxlength="50"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.status|default([])} only %}
-                    <div class="small text-muted">{{ __('Max. 50') }}</div>
-                </div>
-                <div class="mb-3">
-                    <div class="mb-2">
-                        {{ __('Avatar') }}
-                    </div>
-                    <div class="user-avatar">
-                        <div class="avatar-image rounded-circle overflow-hidden shadow">
-                            <img src="{{ avatar(user.id) }}" class="img-fluid" alt="">
-                        </div>
-                    </div>
-                    <div class="mt-2">
-                        <a href="/profile/{{ user.id }}/edit/avatar" class="btn btn-primary btn-sm">{{ __('Upload') }}</a>
-                        {% if is_self %}
-                            <a href="/help/avatars/" class="btn btn-primary btn-sm">{{ __('Select in Catalog') }}</a>
-                        {% endif %}
-                        {% if has_avatar %}
-                            <button type="submit" form="remove-profile-avatar" class="btn btn-danger btn-sm">{{ __('Delete') }}</button>
-                        {% endif %}
-                    </div>
-                </div>
-
-                <div class="mb-3">
-                    <div class="mb-2">
-                        {{ __('Photo') }}
-                    </div>
-                    {% if user.photo.photo_preview|default('') %}
-                        <div class="mb-2">
-                            <a href="{{ user.photo.photo }}" title="{{ __('Photo') }} "
-                               data-source="{{ user.photo.photo }}" class="image-preview">
-                                <img src="{{ user.photo.photo_preview }}" class="img-thumbnail" alt=".">
-                            </a>
-                        </div>
+                    {% if admin_url %}
+                        <a href="{{ admin_url }}" class="btn btn-outline-secondary btn-sm">
+                            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Open in the admin panel') }}
+                        </a>
                     {% endif %}
-                    <div class="mt-2">
-                        <a href="/profile/{{ user.id }}/edit/photo" class="btn btn-primary btn-sm">{{ __('Upload') }}</a>
+                </div>
+                <div class="site-profile-edit__pictures">
+                    <div class="site-profile-edit__picture">
+                        <img class="site-profile-edit__image site-profile-edit__image--round" src="{{ avatar(user.id) }}" alt="">
+                        <div>
+                            <h3 class="site-profile-edit__caption">{{ __('Avatar') }}</h3>
+                            <div class="site-profile-edit__actions">
+                                <a href="/profile/{{ user.id }}/edit/avatar" class="btn btn-outline-secondary btn-sm">{{ __('Upload') }}</a>
+                                {% if is_self %}
+                                    <a href="/help/avatars/" class="btn btn-outline-secondary btn-sm">{{ __('Select in Catalog') }}</a>
+                                {% endif %}
+                                {% if has_avatar %}
+                                    <button type="submit" form="remove-profile-avatar" class="btn btn-outline-danger btn-sm">{{ __('Delete') }}</button>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <div class="site-profile-edit__picture">
                         {% if user.photo.photo_preview|default('') %}
-                            <button type="submit" form="remove-profile-photo" class="btn btn-danger btn-sm">{{ __('Delete') }}</button>
+                            <a href="{{ user.photo.photo }}" title="{{ __('Photo') }}" data-source="{{ user.photo.photo }}" class="image-preview">
+                                <img class="site-profile-edit__image" src="{{ user.photo.photo_preview }}" alt="{{ __('Photo') }}">
+                            </a>
+                        {% else %}
+                            <span class="site-profile-edit__image site-profile-edit__image--empty">{% include '@theme/components/icon.twig' with {name: 'images', size: 24} only %}</span>
                         {% endif %}
+                        <div>
+                            <h3 class="site-profile-edit__caption">{{ __('Photo') }}</h3>
+                            <div class="site-profile-edit__actions">
+                                <a href="/profile/{{ user.id }}/edit/photo" class="btn btn-outline-secondary btn-sm">{{ __('Upload') }}</a>
+                                {% if user.photo.photo_preview|default('') %}
+                                    <button type="submit" form="remove-profile-photo" class="btn btn-outline-danger btn-sm">{{ __('Delete') }}</button>
+                                {% endif %}
+                            </div>
+                        </div>
                     </div>
-                </div>
-
-                <h3>{{ __('Personal info') }}</h3>
-
-                <div class="mb-3">
-                    <label for="imname">{{ __('Your name') }}</label>
-                    <input type="text"
-                           class="form-control {{ errors.imname is defined ? 'is-invalid' }}"
-                           name="imname"
-                           id="imname"
-                           value="{{ form_data.imname }}"
-                           placeholder="{{ __('Your name') }}"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.imname|default([])} only %}
-                </div>
-
-                <div class="mb-3">
-                    {% include '@theme/components/birthday-field.twig' with {
-                        label: __('Birthday'),
-                        day: form_data.dayb,
-                        month: form_data.monthb,
-                        year: form_data.yearofbirth,
-                        errors: errors.birthday|default([]),
-                    } only %}
-                </div>
-
-                <div class="mb-3">
-                    <label for="live">{{ __('City, Country') }}</label>
-                    <input type="text"
-                           class="form-control {{ errors.live is defined ? 'is-invalid' }}"
-                           name="live"
-                           id="live"
-                           value="{{ form_data.live }}"
-                           placeholder="{{ __('City, Country') }}"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.live|default([])} only %}
-                </div>
-                <div class="mb-3">
-                    <label for="about">{{ __('About myself') }}</label>
-                    <textarea id="about" rows="{{ field_height }}" class="form-control{{ errors.about is defined ? ' is-invalid' }}" name="about">{{ form_data.about }}</textarea>
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.about|default([])} only %}
-                </div>
-
-                <h3>{{ __('Contacts') }}</h3>
-                <div class="mb-3">
-                    <label for="mibile">{{ __('Phone number') }}</label>
-                    <input type="text"
-                           class="form-control {{ errors.mibile is defined ? 'is-invalid' }}"
-                           name="mibile"
-                           id="mibile"
-                           value="{{ form_data.mibile }}"
-                           placeholder="{{ __('Phone number') }}"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.mibile|default([])} only %}
-                </div>
-                <div class="mb-3">
-                    <label for="mail">{{ __('E-mail') }}</label>
-                    <input type="email"
-                           class="form-control {{ errors.mail is defined ? 'is-invalid' }}"
-                           name="mail"
-                           id="mail"
-                           value="{{ form_data.mail }}"
-                           placeholder="{{ __('E-mail') }}"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.mail|default([])} only %}
-                    {% if user.new_email|default('') %}
-                        <div class="alert alert-danger mt-3">
-                            {{ __('The new email address is:') }} <b>{{ user.new_email }}</b><br>
-                            {{ __('Please check your email and confirm it.') }}
-                        </div>
-                    {% endif %}
-                </div>
-                <div class="form-check mb-2">
-                    <input type="hidden" name="mailvis" value="0">
-                    <input type="checkbox" class="form-check-input" name="mailvis" value="1" id="mailvis"{% if form_data.mailvis %} checked{% endif %}>
-                    <label class="form-check-label" for="mailvis">{{ __('Show in Profile') }}</label>
-                </div>
-                <div class="small text-muted">{{ __('Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account.') }}</div>
-
-                <div class="mb-3 mt-2">
-                    <label for="telegram">Telegram</label>
-                    <input type="text"
-                           class="form-control {{ errors.telegram is defined ? 'is-invalid' }}"
-                           name="telegram"
-                           id="telegram"
-                           value="{{ form_data.telegram }}"
-                           placeholder="@username"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.telegram|default([])} only %}
-                </div>
-                <div class="mb-3">
-                    <label for="whatsapp">WhatsApp</label>
-                    <input type="text"
-                           class="form-control {{ errors.whatsapp is defined ? 'is-invalid' }}"
-                           name="whatsapp"
-                           id="whatsapp"
-                           value="{{ form_data.whatsapp }}"
-                           placeholder="@username / +12025550123"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.whatsapp|default([])} only %}
-                </div>
-
-                <div class="mb-3">
-                    <label for="www">{{ __('Site') }}</label>
-                    <input type="text"
-                           class="form-control {{ errors.www is defined ? 'is-invalid' }}"
-                           name="www"
-                           id="www"
-                           value="{{ form_data.www }}"
-                           placeholder="{{ __('Site') }}"
-                    >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.www|default([])} only %}
-                </div>
-
-                {% if can_edit_admin_fields %}
-                    <h3>{{ __('Administrative Functions') }}</h3>
-
-                    {% if can_read_notes %}
-                        <div class="mb-3">
-                            <label for="admin_notes">{{ __('Admin notes') }}</label>
-                            <textarea id="admin_notes" rows="{{ field_height }}" class="form-control" name="admin_notes">{{ form_data.admin_notes }}</textarea>
-                        </div>
-                    {% endif %}
-
-                    <div class="form-check mb-2">
-                        <input type="hidden" name="karma_off" value="0">
-                        <input type="checkbox" class="form-check-input" name="karma_off" value="1" id="karma_off"{% if form_data.karma_off %} checked{% endif %}>
-                        <label class="form-check-label" for="karma_off">{{ __('Prohibit Karma') }}</label>
-                    </div>
-                    {% if can_reset_settings %}
-                        <div class="mt-2 mb-3">
-                            <button type="submit" formaction="/profile/{{ user.id }}/reset-settings" formmethod="post" formnovalidate class="btn btn-outline-primary btn-sm">{{ __('Reset User options to default') }}</button>
-                        </div>
-                    {% endif %}
-
-                    <h3>{{ __('Select gender') }}</h3>
-                    {% for gender in genders %}
-                        <div class="form-check mb-2">
-                            <input type="radio" id="sex-{{ gender.value }}" name="sex" value="{{ gender.value }}" class="form-check-input"{% if form_data.sex == gender.value %} checked="checked"{% endif %}>
-                            <label class="form-check-label" for="sex-{{ gender.value }}">{{ gender.title }}</label>
-                        </div>
-                    {% endfor %}
-
-                    {# What an account may do is a matter of the roles it holds, and they are handed out on a screen of their own. #}
-                    {% if not is_self and can('admin.roles.manage') %}
-                        <h3 class="mt-3">{{ __('Position on the Site') }}</h3>
-                        <div class="mb-3">
-                            <a href="/admin/users/{{ user.id }}/roles" class="btn btn-outline-primary btn-sm">{{ __('Roles of the account') }}</a>
-                        </div>
-                    {% endif %}
-                {% endif %}
-
-                <div class="mt-3">
-                    <input type="submit" name="submit" value="{{ __('Save') }}" class="btn btn-primary"/>
-                    <a href="{{ back_url }}" class="btn btn-secondary">{{ __('Cancel') }}</a>
                 </div>
             </div>
-        </form>
-    </div>
+        </section>
+
+        <section class="card" aria-labelledby="profile-personal">
+            <div class="card-body">
+                <h2 class="site-profile-edit__title" id="profile-personal">{{ __('Personal info') }}</h2>
+                <div class="row g-3">
+                    <div class="col-12">{{ edit.field('status', __('Status'), form_data, errors, {max: 50}) }}</div>
+                    <div class="col-md-6">{{ edit.field('imname', __('Name'), form_data, errors, {autocomplete: 'name'}) }}</div>
+                    <div class="col-md-6">{{ edit.field('live', __('City, Country'), form_data, errors) }}</div>
+                    <div class="col-md-6">
+                        {% include '@theme/components/birthday-field.twig' with {
+                            label: __('Birthday'),
+                            day: form_data.dayb,
+                            month: form_data.monthb,
+                            year: form_data.yearofbirth,
+                            errors: errors.birthday|default([]),
+                        } only %}
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label" for="sex">{{ __('Gender') }}</label>
+                        <select class="form-select{{ errors.sex is defined ? ' is-invalid' }}" id="sex" name="sex">
+                            <option value="">{{ __('Not specified') }}</option>
+                            {% for gender in genders %}
+                                <option value="{{ gender.value }}"{% if form_data.sex == gender.value %} selected{% endif %}>{{ gender.title }}</option>
+                            {% endfor %}
+                        </select>
+                        {% include '@theme/components/field-errors.twig' with {errors: errors.sex|default([])} only %}
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label" for="about">{{ __('About myself') }}</label>
+                        <textarea class="form-control{{ errors.about is defined ? ' is-invalid' }}" id="about" name="about" rows="{{ max(field_height, 4) }}">{{ form_data.about }}</textarea>
+                        {% include '@theme/components/field-errors.twig' with {errors: errors.about|default([])} only %}
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card" aria-labelledby="profile-contacts">
+            <div class="card-body">
+                <h2 class="site-profile-edit__title" id="profile-contacts">{{ __('Contacts') }}</h2>
+                <p class="site-profile-edit__note">{{ __('Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it.') }}</p>
+                <div class="row g-3">
+                    <div class="col-12">
+                        {{ edit.field('mail', __('E-mail'), form_data, errors, {type: 'email', autocomplete: 'email', hint: __('Access to the account is restored through this address, so make sure it is correct.')}) }}
+                        {% if user.new_email|default('') %}
+                            <div class="alert alert-warning mt-2 mb-0">
+                                {{ __('The new email address is:') }} <b>{{ user.new_email }}</b><br>
+                                {{ __('Please check your email and confirm it.') }}
+                            </div>
+                        {% endif %}
+                        <div class="form-check mt-2">
+                            <input type="hidden" name="mailvis" value="0">
+                            <input type="checkbox" class="form-check-input" name="mailvis" value="1" id="mailvis"{% if form_data.mailvis %} checked{% endif %}>
+                            <label class="form-check-label" for="mailvis">{{ __('Show the e-mail in the profile') }}</label>
+                        </div>
+                    </div>
+                    <div class="col-md-6">{{ edit.field('telegram', 'Telegram', form_data, errors, {placeholder: '@username'}) }}</div>
+                    <div class="col-md-6">{{ edit.field('whatsapp', 'WhatsApp', form_data, errors, {placeholder: '@username / +12025550123'}) }}</div>
+                    <div class="col-md-6">{{ edit.field('mibile', __('Phone number'), form_data, errors, {type: 'tel', autocomplete: 'tel'}) }}</div>
+                    <div class="col-md-6">{{ edit.field('www', __('Site'), form_data, errors, {autocomplete: 'url', placeholder: 'https://'}) }}</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="site-profile-edit__footer">
+            <button type="submit" name="submit" value="1" class="btn btn-primary">{{ __('Save') }}</button>
+            <a href="{{ back_url }}" class="btn btn-outline-secondary">{{ __('Cancel') }}</a>
+        </div>
+    </form>
 {% endblock %}

@@ -53,9 +53,9 @@ final readonly class GetEditContextUseCase
         return new EditProfileContextDTO(
             profileUser: $profileUser,
             isSelf: $isSelf,
-            canEditAdminFields: $mayEditOthers,
-            canReadNotes: $mayEditOthers && $this->accessChecker->allows(CorePermissions::USERS_NOTES_VIEW),
-            canResetSettings: $this->accessChecker->allows(CorePermissions::USERS_SETTINGS_RESET) && $targetLevel < $ownLevel,
+            hasAdminPage: $mayEditOthers
+                && $this->accessChecker->allows(CorePermissions::ADMIN_ACCESS)
+                && $this->accessChecker->allows(CorePermissions::USERS_VIEW),
         );
     }
 }

@@ -15,17 +15,14 @@ use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * The owner of a profile edits the fields the form of the profile carries: the gender is a field
- * of the panel, so an ordinary user saves a profile without it.
+ * The form of a profile carries what its owner tells about themselves. The nickname, the karma and
+ * the notes are changed in the panel, whoever opens the form.
  */
 final class EditProfileTest extends FunctionalTestCase
 {
-    public function testAnOrdinaryUserSavesTheirProfileWithoutTheGender(): void
+    public function testAGenderTheFormDoesNotCarryIsKept(): void
     {
         $owner = FunctionalUserFactory::create(['name' => 'Bilbo', 'sex' => 'm', 'imname' => 'Baggins', 'live' => 'The Shire', 'mail' => 'bilbo@example.com']);
-
-        $form = (string) $this->handleRequest('/profile/' . $owner->id . '/edit', cookies: $this->actingAs($owner))->getContent();
-        self::assertStringNotContainsString('name="sex"', $form);
 
         $response = $this->withConfig(['johncms' => ['user_email_confirmation' => 0]], fn (): Response => $this->postForm(
             '/profile/' . $owner->id . '/edit',
@@ -45,10 +42,10 @@ final class EditProfileTest extends FunctionalTestCase
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
         $owner = User::query()->findOrFail($owner->id);
         self::assertSame('Bag End', $owner->live);
-        self::assertSame('m', $owner->sex, 'The stored gender is kept when the form of the profile does not carry it.');
+        self::assertSame('m', $owner->sex);
     }
 
-    public function testAnOrdinaryUserCannotResetTheirOwnGenderOrOtherAdminFields(): void
+    public function testTheFieldsOfThePanelAreNotTakenFromAHandMadeRequest(): void
     {
         $owner = FunctionalUserFactory::create(['name' => 'Frodo', 'sex' => 'f']);
 
@@ -73,7 +70,7 @@ final class EditProfileTest extends FunctionalTestCase
 
         $owner = User::query()->findOrFail($owner->id);
         self::assertSame('Frodo', $owner->name);
-        self::assertSame('f', $owner->sex);
+        self::assertSame('m', $owner->sex, 'The gender is the owner\'s to change.');
         self::assertFalse($owner->karma_off);
         self::assertNull($owner->admin_notes);
     }
@@ -170,23 +167,36 @@ final class EditProfileTest extends FunctionalTestCase
         self::assertSame(0, (int) User::query()->findOrFail($owner->id)->dayb);
     }
 
-    public function testTheNotesAreSeenAndChangedOnlyByWhoeverMayReadThem(): void
+    public function testTheStaffChangeTheirFieldsInThePanelAlone(): void
     {
         $member = FunctionalUserFactory::create(['name' => 'Ted', 'sex' => 'm', 'admin_notes' => 'Keeps arguing']);
-        $editor = FunctionalUserFactory::createWithPermissions([CorePermissions::USERS_PROFILE_EDIT], level: 20);
         $uri = '/profile/' . $member->id . '/edit';
+        $link = 'href="/admin/users/' . $member->id . '/edit"';
+        $supervisor = FunctionalUserFactory::createSupervisor();
 
-        $form = (string) $this->handleRequest($uri, cookies: $this->actingAs($editor))->getContent();
+        $form = (string) $this->handleRequest($uri, cookies: $this->actingAs($supervisor))->getContent();
+        self::assertStringContainsString($link, $form);
         self::assertStringNotContainsString('Keeps arguing', $form);
-        self::assertStringNotContainsString('name="admin_notes"', $form);
-        $this->save($member, ['name' => 'Ted', 'status' => 'Saved', 'admin_notes' => 'Gone'], $editor);
-        $stored = User::query()->findOrFail($member->id);
-        self::assertSame(['Saved', 'Keeps arguing'], [$stored->status, $stored->admin_notes]);
+        foreach (['name', 'admin_notes', 'karma_off'] as $field) {
+            self::assertStringNotContainsString('name="' . $field . '"', $form);
+        }
 
-        $reader = FunctionalUserFactory::createWithPermissions([CorePermissions::USERS_PROFILE_EDIT, CorePermissions::USERS_NOTES_VIEW], level: 20);
-        self::assertStringContainsString('Keeps arguing', (string) $this->handleRequest($uri, cookies: $this->actingAs($reader))->getContent());
-        $this->save($member, ['name' => 'Ted', 'admin_notes' => 'Changed'], $reader);
-        self::assertSame('Changed', User::query()->findOrFail($member->id)->admin_notes);
+        $this->save($member, ['name' => 'Sandyman', 'status' => 'Saved', 'sex' => '', 'admin_notes' => 'Gone'], $supervisor);
+        $stored = User::query()->findOrFail($member->id);
+        self::assertSame(['Ted', 'Saved', '', 'Keeps arguing'], [$stored->name, $stored->status, $stored->sex, $stored->admin_notes]);
+
+        // Whoever may not open the panel is not sent there.
+        $editor = FunctionalUserFactory::createWithPermissions([CorePermissions::USERS_PROFILE_EDIT], level: 20);
+        self::assertStringNotContainsString($link, (string) $this->handleRequest($uri, cookies: $this->actingAs($editor))->getContent());
+        self::assertStringNotContainsString($link, (string) $this->handleRequest($uri, cookies: $this->actingAs($member))->getContent());
+    }
+
+    public function testAnUnknownGenderIsRefused(): void
+    {
+        $owner = FunctionalUserFactory::create(['name' => 'Lotho', 'sex' => 'm']);
+
+        self::assertSame(Response::HTTP_OK, $this->save($owner, ['sex' => 'x'])->getStatusCode());
+        self::assertSame('m', User::query()->findOrFail($owner->id)->sex);
     }
 
     /** @param array<string, string> $fields */

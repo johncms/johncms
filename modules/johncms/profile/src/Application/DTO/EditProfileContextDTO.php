@@ -11,9 +11,8 @@ final readonly class EditProfileContextDTO
     public function __construct(
         public User $profileUser,
         public bool $isSelf,
-        public bool $canEditAdminFields,
-        public bool $canReadNotes,
-        public bool $canResetSettings,
+        /** The editor may open the account in the panel, where its nickname, karma and roles are changed. */
+        public bool $hasAdminPage,
     ) {
     }
 }

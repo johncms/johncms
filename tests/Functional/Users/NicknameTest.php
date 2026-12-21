@@ -57,17 +57,16 @@ final class NicknameTest extends FunctionalTestCase
         self::assertSame('vasya pupkin', User::query()->findOrFail($user->id)->name_lat, 'Only signing in renews the login name.');
     }
 
-    public function testRenamingAnAccountInItsProfileRenamesItsLogin(): void
+    public function testRenamingAnAccountRenamesItsLogin(): void
     {
         $member = FunctionalUserFactory::create(['name' => 'Smeagol', 'name_lat' => 'smeagol']);
         $supervisor = FunctionalUserFactory::createSupervisor();
 
-        // Without a confirmation of addresses the profile may be saved without one.
-        $response = $this->withConfig(['johncms' => ['user_email_confirmation' => 0]], fn (): Response => $this->postForm(
-            '/profile/' . $member->id . '/edit',
-            ['name' => 'Rock & Roll', 'sex' => 'm', 'imname' => 'Smeagol', 'dayb' => '1', 'monthb' => '1', 'yearofbirth' => '1990'],
+        $response = $this->postForm(
+            '/admin/users/' . $member->id . '/edit',
+            ['name' => 'Rock & Roll', 'sex' => 'm', 'imname' => 'Smeagol'],
             $supervisor
-        ));
+        );
 
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
         $member = User::query()->findOrFail($member->id);
