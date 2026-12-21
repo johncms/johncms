@@ -1,0 +1,30 @@
+{#
+    A section in the first cell of a tree (a table with .admin-tree): the icon, the name leading to
+    the section, a mark beside it and a line under it, all indented by the depth. The row of a top
+    section has .admin-tree__root.
+
+    @param int    depth       How deep the section stands, 0 at the top.
+    @param string icon        "folder" by default.
+    @param string name
+    @param string url
+    @param bool   covers_row  The link covers the whole row; the menu of the row is put into
+                              .admin-tree__actions to stay above it.
+    @param string badge       A short mark beside the name; empty for none.
+    @param string description The line under the name; empty for none.
+    @param string code        The code of the section, for that line instead.
+#}
+<div class="admin-tree__section" style="--depth: {{ depth }}">
+    {% include '@admin/components/ui/icon.twig' with {name: icon|default('folder'), size: 15, class: 'admin-tree__icon'} only %}
+    <div class="admin-tree__text">
+        <a class="admin-list-name{{ covers_row|default(false) ? ' admin-list-name--row' }}{{ depth ? ' admin-list-name--nested' }}" href="{{ url }}">{{ name }}</a>
+        {% if badge|default('') %}
+            <span class="badge rounded-pill badge-dot text-bg-light admin-tree__badge">{{ badge }}</span>
+        {% endif %}
+        {% if description|default('') %}
+            <div class="admin-tree__sub">{{ description }}</div>
+        {% endif %}
+        {% if code|default('') %}
+            <div class="admin-tree__sub admin-tree__sub--code">{{ code }}</div>
+        {% endif %}
+    </div>
+</div>

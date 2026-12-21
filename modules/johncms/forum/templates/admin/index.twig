@@ -48,7 +48,7 @@
             } only %}
         {% else %}
             <div class="table-responsive">
-                <table class="table table-hover admin-forum-tree">
+                <table class="table table-hover admin-tree">
                     <thead>
                         <tr>
                             <th scope="col">{{ __('Section') }}</th>
@@ -60,23 +60,17 @@
                     </thead>
                     <tbody>
                         {% for row in rows %}
-                            <tr class="{{ row.depth == 0 ? 'admin-forum-tree__root' }}">
+                            <tr class="{{ row.depth == 0 ? 'admin-tree__root' }}">
                                 <td>
-                                    <div class="admin-forum-tree__section" style="--depth: {{ row.depth }}">
-                                        {% include '@admin/components/ui/icon.twig' with {
-                                            name: row.holds_topics ? 'message-square' : 'folder',
-                                            size: 15,
-                                            class: 'admin-forum-tree__icon',
-                                        } only %}
-                                        <div class="admin-forum-tree__text">
-                                            <a class="admin-list-name{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.edit_url }}">{{ row.name }}</a>
-                                            {% if row.description %}
-                                                <div class="admin-forum-tree__description">{{ row.description }}</div>
-                                            {% endif %}
-                                        </div>
-                                    </div>
+                                    {% include '@admin/components/ui/tree-section.twig' with {
+                                        depth: row.depth,
+                                        icon: row.holds_topics ? 'message-square' : 'folder',
+                                        name: row.name,
+                                        url: row.edit_url,
+                                        description: row.description,
+                                    } only %}
                                 </td>
-                                <td class="admin-forum-tree__count">
+                                <td class="admin-tree__count">
                                     {% if row.holds_topics %}
                                         {{ n__('%d topic', '%d topics', row.count)|format(row.count) }}
                                     {% else %}
@@ -88,9 +82,9 @@
                                         <span class="badge rounded-pill badge-dot {{ row.read_only ? 'bg-warning-subtle text-warning-emphasis' : 'text-bg-light' }}">{{ row.access }}</span>
                                     {% endif %}
                                 </td>
-                                <td class="admin-forum-tree__sort text-end">{{ row.sort }}</td>
+                                <td class="admin-tree__count text-end">{{ row.sort }}</td>
                                 <td>
-                                    <div class="admin-forum-tree__actions">
+                                    <div class="admin-tree__actions">
                                         {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
                                     </div>
                                 </td>

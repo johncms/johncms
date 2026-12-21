@@ -1142,7 +1142,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:101
 #: modules/johncms/downloads/templates/admin/files/results.twig:173
 #: modules/johncms/downloads/templates/admin/sections.twig:38
-#: modules/johncms/downloads/templates/admin/sections.twig:63
+#: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "Actions"
 msgstr ""
 
@@ -1290,7 +1290,7 @@ msgstr ""
 msgid "Members upload"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/sections.twig:59
+#: modules/johncms/downloads/templates/admin/sections.twig:55
 msgid "%s file"
 msgid_plural "%s files"
 msgstr[0] ""

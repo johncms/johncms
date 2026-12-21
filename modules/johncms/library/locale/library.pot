@@ -658,7 +658,7 @@ msgstr ""
 #: modules/johncms/library/templates/admin/articles/results.twig:65
 #: modules/johncms/library/templates/admin/articles/results.twig:121
 #: modules/johncms/library/templates/admin/sections.twig:44
-#: modules/johncms/library/templates/admin/sections.twig:67
+#: modules/johncms/library/templates/admin/sections.twig:64
 msgid "Actions"
 msgstr ""
 
@@ -787,7 +787,7 @@ msgstr ""
 msgid "Create a section: the articles of the library go into it."
 msgstr ""
 
-#: modules/johncms/library/templates/admin/sections.twig:56
+#: modules/johncms/library/templates/admin/sections.twig:57
 msgid "Members write"
 msgstr ""
 

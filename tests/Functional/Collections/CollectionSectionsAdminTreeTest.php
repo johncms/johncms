@@ -41,7 +41,7 @@ final class CollectionSectionsAdminTreeTest extends FunctionalTestCase
         self::assertLessThan($this->position($content, $tech), $this->position($content, $life));
         self::assertLessThan($this->position($content, $php), $this->position($content, $tech));
         self::assertStringContainsString('--depth: 1', $this->row($content, $php));
-        self::assertStringContainsString('admin-collection-tree__root', $this->row($content, $tech));
+        self::assertStringContainsString('admin-tree__root', $this->row($content, $tech));
     }
 
     public function testASectionCountsTheItemsUnderItToo(): void

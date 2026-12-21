@@ -33,7 +33,7 @@
             </div>
         {% else %}
             <div class="table-responsive">
-                <table class="table table-hover align-middle admin-collection-tree">
+                <table class="table table-hover admin-tree">
                     <thead>
                         <tr>
                             <th scope="col">{{ __('Section') }}</th>
@@ -44,25 +44,24 @@
                     </thead>
                     <tbody>
                         {% for row in rows %}
-                            <tr class="{{ row.depth == 0 ? 'admin-collection-tree__root' }}">
+                            <tr class="{{ row.depth == 0 ? 'admin-tree__root' }}">
                                 <td>
-                                    <div class="admin-collection-tree__section" style="--depth: {{ row.depth }}">
-                                        {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'admin-collection-tree__icon'} only %}
-                                        <div class="min-w-0">
-                                            <a class="admin-list-name{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.edit_url }}">{{ row.name }}</a>
-                                            <div class="admin-collection-tree__code">{{ row.code }}</div>
-                                        </div>
-                                    </div>
+                                    {% include '@admin/components/ui/tree-section.twig' with {
+                                        depth: row.depth,
+                                        name: row.name,
+                                        url: row.edit_url,
+                                        code: row.code,
+                                    } only %}
                                 </td>
-                                <td class="text-end">
+                                <td class="admin-tree__count text-end">
                                     {# The link leads to the items of the section and of those under it, so the number counts them all. #}
                                     {% if row.items_in_subtree %}
-                                        <a class="admin-collection-tree__number" href="{{ row.items_url }}">{{ row.items_in_subtree|format_number }}</a>
+                                        <a href="{{ row.items_url }}">{{ row.items_in_subtree|format_number }}</a>
                                     {% else %}
-                                        <span class="admin-collection-tree__number text-body-tertiary">0</span>
+                                        <span class="text-body-tertiary">0</span>
                                     {% endif %}
                                     {% if row.items != row.items_in_subtree %}
-                                        <div class="admin-collection-tree__code">{{ __('Own: %s')|format(row.items|format_number) }}</div>
+                                        <div class="admin-tree__sub admin-tree__sub--code">{{ __('Own: %s')|format(row.items|format_number) }}</div>
                                     {% endif %}
                                 </td>
                                 <td>
@@ -72,8 +71,10 @@
                                         <span class="badge rounded-pill text-bg-light badge-dot">{{ __('Hidden') }}</span>
                                     {% endif %}
                                 </td>
-                                <td class="text-end">
-                                    {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
+                                <td>
+                                    <div class="admin-tree__actions">
+                                        {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
+                                    </div>
                                 </td>
                             </tr>
                         {% endfor %}

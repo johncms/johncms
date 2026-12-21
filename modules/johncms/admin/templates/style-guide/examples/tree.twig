@@ -1,0 +1,16 @@
+<div class="card">
+    <div class="table-responsive">
+        <table class="table table-hover admin-tree">
+            <tbody>
+                <tr class="admin-tree__root">
+                    <td>{% include '@admin/components/ui/tree-section.twig' with {depth: 0, name: 'PHP', url: '#lists-kit', covers_row: true, badge: __('Status'), description: 'JohnCMS'} only %}</td>
+                    <td class="admin-tree__count text-end">12</td>
+                </tr>
+                <tr>
+                    <td>{% include '@admin/components/ui/tree-section.twig' with {depth: 1, icon: 'book-open', name: 'Twig', url: '#lists-kit', covers_row: true, code: 'twig'} only %}</td>
+                    <td class="admin-tree__count text-end">3</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -879,7 +879,7 @@ msgid "Published"
 msgstr ""
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:91
-#: modules/johncms/collections/templates/admin/sections.twig:72
+#: modules/johncms/collections/templates/admin/sections.twig:71
 msgid "Hidden"
 msgstr ""
 
@@ -2109,11 +2109,11 @@ msgstr ""
 msgid "Sections group the items into a tree and become a part of their address on the site."
 msgstr ""
 
-#: modules/johncms/collections/templates/admin/sections.twig:65
+#: modules/johncms/collections/templates/admin/sections.twig:64
 msgid "Own: %s"
 msgstr ""
 
-#: modules/johncms/collections/templates/admin/sections.twig:70
+#: modules/johncms/collections/templates/admin/sections.twig:69
 msgid "Shown"
 msgstr ""
 

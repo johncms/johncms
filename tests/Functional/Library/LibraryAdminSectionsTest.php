@@ -24,8 +24,8 @@ final class LibraryAdminSectionsTest extends FunctionalTestCase
         $page = (string) $this->handleRequest('/admin/library', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
 
         self::assertStringContainsString('--depth: 1', $page, 'A subsection is indented under its parent.');
-        self::assertSame(2, preg_match_all('#admin-library-tree__count">\s*(<a[^>]*>)?2\s*<#', $page), 'The articles waiting for a moderator count too.');
-        self::assertSame(1, substr_count($page, 'admin-library-tree__open'));
+        self::assertSame(2, preg_match_all('#admin-tree__count text-end">\s*(<a[^>]*>)?2\s*<#', $page), 'The articles waiting for a moderator count too.');
+        self::assertSame(1, substr_count($page, 'admin-tree__badge'));
         self::assertStringContainsString('href="/admin/library/sections/new?parent=' . $folder . '"', $page);
         self::assertStringContainsString('href="/admin/library/articles/new?section=' . $php . '"', $page);
         self::assertStringNotContainsString('name="direction"', $page, 'A single section of a level has nowhere to move.');

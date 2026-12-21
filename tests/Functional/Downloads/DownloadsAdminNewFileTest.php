@@ -150,7 +150,7 @@ final class DownloadsAdminNewFileTest extends FunctionalTestCase
         self::assertNotNull($list->querySelector('a[href="' . $url . '"]'), 'The list narrowed to a section adds into it.');
 
         $tree = HTMLDocument::createFromString((string) $this->handleRequest('/admin/downloads/sections', cookies: $cookies)->getContent(), LIBXML_NOERROR);
-        self::assertNotNull($tree->querySelector('.admin-downloads-tree a[href="' . $url . '"]'), 'The menu of a section adds into it.');
+        self::assertNotNull($tree->querySelector('.admin-tree a[href="' . $url . '"]'), 'The menu of a section adds into it.');
 
         $catalog = HTMLDocument::createFromString((string) $this->handleRequest('/downloads/programs/players/', cookies: $cookies)->getContent(), LIBXML_NOERROR);
         self::assertNotNull($catalog->querySelector('a[href="' . $url . '"]'), 'Whoever the panel lets in adds a file there.');

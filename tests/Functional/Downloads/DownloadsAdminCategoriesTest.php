@@ -69,12 +69,12 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         $response = $this->handleRequest('/admin/downloads/sections', cookies: $this->actingAs($this->moderator));
         $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
 
-        $count = $page->querySelector('.admin-downloads-tree__count a[href="/admin/downloads?section=' . $open . '"]');
+        $count = $page->querySelector('.admin-tree__count a[href="/admin/downloads?section=' . $open . '"]');
         self::assertNotNull($count, 'The number of the files opens them.');
         self::assertSame('7', trim($count->textContent));
-        self::assertCount(1, $page->querySelectorAll('.admin-downloads-tree__uploads'), 'Only the section the members upload into says so.');
-        self::assertNotNull($page->querySelector('.admin-downloads-tree__text .admin-downloads-tree__uploads'), 'The badge stands beside the name.');
-        self::assertNotNull($page->querySelector('.admin-downloads-tree__count a[href="/admin/downloads?section=' . $closed . '"]'));
+        self::assertCount(1, $page->querySelectorAll('.admin-tree__badge'), 'Only the section the members upload into says so.');
+        self::assertNotNull($page->querySelector('.admin-tree__text .admin-tree__badge'), 'The badge stands beside the name.');
+        self::assertNotNull($page->querySelector('.admin-tree__count a[href="/admin/downloads?section=' . $closed . '"]'));
     }
 
     public function testANewCategoryIsAFolderInTheFolderOfItsParent(): void

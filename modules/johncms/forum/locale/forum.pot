@@ -1057,7 +1057,7 @@ msgstr ""
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
 #: modules/johncms/forum/templates/admin/hidden-results.twig:98
 #: modules/johncms/forum/templates/admin/index.twig:58
-#: modules/johncms/forum/templates/admin/index.twig:94
+#: modules/johncms/forum/templates/admin/index.twig:88
 msgid "Actions"
 msgstr ""
 
@@ -1129,12 +1129,12 @@ msgstr ""
 msgid "Order"
 msgstr ""
 
-#: modules/johncms/forum/templates/admin/index.twig:81
+#: modules/johncms/forum/templates/admin/index.twig:75
 msgid "%d topic"
 msgid_plural "%d topics"
 msgstr[0] ""
 
-#: modules/johncms/forum/templates/admin/index.twig:83
+#: modules/johncms/forum/templates/admin/index.twig:77
 msgid "%d section"
 msgid_plural "%d sections"
 msgstr[0] ""

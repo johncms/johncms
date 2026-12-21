@@ -104,6 +104,9 @@ The name of a record in a list or a tree of the panel is `.admin-list-name`: the
 text, green only under the cursor. A page adds no name style of its own; `--nested` is for a
 section under another one, `--row` for a link that covers its whole row.
 
+A tree of sections is a table with `.admin-tree`, whose first cell is
+`@admin/components/ui/tree-section.twig` (reference: `library::admin/sections`).
+
 The public theme has its own `/style-guide`, available with `admin.access`, rendered with the
 public layout and bundle. Add examples of new public components to
 `themes/default/templates/components/style-guide/examples/`; the guide shows their Twig source

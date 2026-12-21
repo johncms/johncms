@@ -36,7 +36,7 @@
             } only %}
         {% else %}
             <div class="table-responsive">
-                <table class="table table-hover admin-library-tree">
+                <table class="table table-hover admin-tree">
                     <thead>
                         <tr>
                             <th scope="col">{{ __('Section') }}</th>
@@ -46,24 +46,21 @@
                     </thead>
                     <tbody>
                         {% for row in rows %}
-                            <tr class="{{ row.depth == 0 ? 'admin-library-tree__root' }}">
+                            <tr class="{{ row.depth == 0 ? 'admin-tree__root' }}">
                                 <td>
-                                    <div class="admin-library-tree__section" style="--depth: {{ row.depth }}">
-                                        {% include '@admin/components/ui/icon.twig' with {name: row.holds_sections ? 'folder' : 'book-open', size: 15, class: 'admin-library-tree__icon'} only %}
-                                        <div class="admin-library-tree__text">
-                                            <a class="admin-list-name admin-list-name--row{{ row.depth ? ' admin-list-name--nested' }}" href="{{ row.url }}">{{ row.title }}</a>
-                                            {% if row.open_to_write %}
-                                                <span class="badge rounded-pill badge-dot text-bg-light admin-library-tree__open">{{ __('Members write') }}</span>
-                                            {% endif %}
-                                            {% if row.description %}
-                                                <div class="admin-library-tree__description">{{ row.description }}</div>
-                                            {% endif %}
-                                        </div>
-                                    </div>
+                                    {% include '@admin/components/ui/tree-section.twig' with {
+                                        depth: row.depth,
+                                        icon: row.holds_sections ? 'folder' : 'book-open',
+                                        name: row.title,
+                                        url: row.url,
+                                        covers_row: true,
+                                        badge: row.open_to_write ? __('Members write') : '',
+                                        description: row.description,
+                                    } only %}
                                 </td>
-                                <td class="admin-library-tree__count">{{ row.articles|format_number }}</td>
+                                <td class="admin-tree__count text-end">{{ row.articles|format_number }}</td>
                                 <td>
-                                    <div class="admin-library-tree__actions">
+                                    <div class="admin-tree__actions">
                                         {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
                                     </div>
                                 </td>

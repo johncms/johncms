@@ -1900,6 +1900,7 @@ msgstr ""
 #: modules/johncms/admin/templates/modules.twig:70
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:12
+#: modules/johncms/admin/templates/style-guide/examples/tree.twig:6
 #: modules/johncms/admin/templates/user/edit.twig:65
 #: modules/johncms/admin/templates/users/results.twig:27
 msgid "Status"
