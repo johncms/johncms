@@ -36,11 +36,9 @@
                            {%- if not user_login %} autofocus{% endif %}>
                 </div>
             </div>
-            <div>
-                <div class="site-auth__label-row">
-                    <label class="form-label" for="password">{{ __('Password') }}</label>
-                    <a href="/password-recovery" class="site-auth__aside-link">{{ __('Forgot password?') }}</a>
-                </div>
+            {# The link stands beside the label but follows the field, so Tab goes from the login to the password. #}
+            <div class="site-auth__labelled">
+                <label class="form-label" for="password">{{ __('Password') }}</label>
                 {% include '@auth/public/components/password-input.twig' with {
                     id: 'password',
                     name: 'p',
@@ -49,6 +47,7 @@
                     invalid: error is not empty,
                     autofocus: user_login is not empty,
                 } only %}
+                <a href="/password-recovery" class="site-auth__aside-link">{{ __('Forgot password?') }}</a>
             </div>
             <div class="form-check">
                 <input type="checkbox" class="form-check-input" name="remember" value="1" id="remember"{% if remember %} checked{% endif %}>

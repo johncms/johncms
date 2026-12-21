@@ -3,7 +3,7 @@ msgstr ""
 "X-Domain: auth\n"
 
 #: modules/johncms/admin/templates/login.twig:47
-#: modules/johncms/auth/templates/public/login.twig:55
+#: modules/johncms/auth/templates/public/login.twig:54
 msgid "Remember me"
 msgstr ""
 
@@ -25,7 +25,7 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:126
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:140
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:141
-#: modules/johncms/auth/templates/public/login.twig:58
+#: modules/johncms/auth/templates/public/login.twig:57
 msgid "Login"
 msgstr ""
 
@@ -204,19 +204,19 @@ msgid "Username"
 msgstr ""
 
 #: modules/johncms/auth/templates/public/login.twig:41
-#: modules/johncms/auth/templates/public/login.twig:48
+#: modules/johncms/auth/templates/public/login.twig:46
 msgid "Password"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login.twig:42
+#: modules/johncms/auth/templates/public/login.twig:50
 msgid "Forgot password?"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login.twig:66
+#: modules/johncms/auth/templates/public/login.twig:65
 msgid "No account yet?"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login.twig:67
+#: modules/johncms/auth/templates/public/login.twig:66
 msgid "Sign up"
 msgstr ""
 

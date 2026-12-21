@@ -14,21 +14,23 @@
   gap: 1.25rem;
 
   .form-label { display: block; font-weight: 600; font-size: .8125rem; }
-  .site-auth__label-row .form-label { display: inline-block; }
   .form-text { margin-block-start: .375rem; font-size: .75rem; line-height: 1.5; }
   .form-group { margin: 0; }
 }
 
 .site-auth__required { color: var(--danger); }
 
-.site-auth__label-row {
-  display: flex;
+// A field with a link beside its label: the link comes after the field in the markup, for the
+// order of the keyboard, and is put into the row of the label.
+.site-auth__labelled {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  justify-content: space-between;
-  gap: .75rem;
-  margin-block-end: .5rem;
+  gap: .5rem .75rem;
 
-  .form-label { margin: 0; }
+  > .form-label { margin: 0; }
+  > .site-auth-input { grid-row: 2; grid-column: 1 / -1; }
+  > .site-auth__aside-link { grid-row: 1; grid-column: 2; }
 }
 
 .site-auth__aside-link { font-size: .8125rem; }
