@@ -181,7 +181,7 @@ Never hand the image processor a path of your own and hope it lands on the disk.
 gives it a path to write to and stores the result:
 
 ```php
-$disk->storeGenerated('users/avatar/5.png', fn(string $target) => $processor->saveScaledDown($upload->tmpPath, $target, 150, 150));
+$disk->storeGenerated('users/avatar/5.webp', fn(string $target) => $processor->saveCroppedDown($upload->tmpPath, $target, 400, 400));
 ```
 
 ## Where the files of the CMS live

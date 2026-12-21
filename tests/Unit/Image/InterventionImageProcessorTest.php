@@ -158,6 +158,18 @@ final class InterventionImageProcessorTest extends TestCase
         self::assertSame([300, 300], $this->sizeOf($target));
     }
 
+    public function testCroppedDownNeverEnlargesTheSource(): void
+    {
+        $large = $this->createImage('large.jpg', 800, 600);
+        $small = $this->createImage('small.jpg', 120, 90);
+
+        $this->processor->saveCroppedDown($large, $first = $this->path('first.webp'), 400, 400);
+        $this->processor->saveCroppedDown($small, $second = $this->path('second.webp'), 400, 400);
+
+        self::assertSame([400, 400], $this->sizeOf($first));
+        self::assertSame([90, 90], $this->sizeOf($second));
+    }
+
     /**
      * A crop keeps the part of the picture it is pointed at. The source is red on the left
      * half and blue on the right, so which half survives says where the crop was taken from.

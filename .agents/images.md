@@ -13,15 +13,16 @@ HTMLPurifier.
 ```php
 use Johncms\Image\ImageProcessingException;
 use Johncms\Image\ImageProcessorInterface;
+use Johncms\Users\UserImages;
 
 final readonly class UploadAvatarUseCase
 {
-    public function __construct(private ImageProcessorInterface $imageProcessor) {}
+    public function __construct(private ImageProcessorInterface $imageProcessor, private UserImages $userImages) {}
 
     public function execute(int $userId, UploadedFileDTO $file): void
     {
         try {
-            $this->imageProcessor->saveScaledDown($file->tmpPath, UPLOAD_PATH . 'users/avatar/' . $userId . '.png', 150, 150);
+            $this->userImages->storeAvatar($userId, fn (string $target) => $this->imageProcessor->saveCroppedDown($file->tmpPath, $target, 400, 400));
         } catch (ImageProcessingException $exception) {
             throw new ImageUploadException($exception->getMessage());
         }
@@ -49,6 +50,7 @@ Arriving at an exact size — they differ in what they give up for it:
 | Method | What it writes | Gives up |
 | --- | --- | --- |
 | `saveCropped($source, $target, $width, $height, $position, $quality)` | fills the frame, cuts off what sticks out | the edges |
+| `saveCroppedDown($source, $target, $width, $height, $position, $quality)` | the same proportions, never enlarged: a small source gives a smaller frame | the edges, and the exact size |
 | `savePadded($source, $target, $width, $height, $background, $quality)` | the whole picture, the rest filled with the background | margins on two sides |
 | `saveBlurredThumbnail($source, $target, $width, $height, $quality)` | the source blurred to fill the frame, the scaled-down source centered on top | nothing, but the backdrop is blurred |
 | `saveStretched($source, $target, $width, $height, $quality)` | pulls the picture to the frame | **the proportions** |

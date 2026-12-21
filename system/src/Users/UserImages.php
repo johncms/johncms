@@ -32,7 +32,7 @@ final readonly class UserImages
 
     public function hasAvatar(int $userId): bool
     {
-        return $userId > 0 && $this->storage->exists($this->avatarPath($userId));
+        return $userId > 0 && $this->storedAvatarPath($userId) !== null;
     }
 
     /**
@@ -43,9 +43,8 @@ final readonly class UserImages
      */
     public function avatarUrl(int $userId): string
     {
-        $path = $this->avatarPath($userId);
-
-        if ($userId <= 0 || ! $this->storage->exists($path)) {
+        $path = $userId > 0 ? $this->storedAvatarPath($userId) : null;
+        if ($path === null) {
             return '';
         }
 
@@ -53,18 +52,21 @@ final readonly class UserImages
     }
 
     /**
-     * @param callable(string): void $generate Writes the avatar to the path it is given.
+     * @param callable(string): void $generate Writes the avatar to the path it is given, a WebP picture.
      * @throws StorageException
      * @throws \Throwable Whatever the handler throws.
      */
     public function storeAvatar(int $userId, callable $generate): void
     {
         $this->storage->storeGenerated($this->avatarPath($userId), $generate);
+        // Only once the new one is in place: a failure leaves the user with the avatar they had.
+        $this->storage->delete($this->legacyAvatarPath($userId));
     }
 
     public function deleteAvatar(int $userId): void
     {
         $this->storage->delete($this->avatarPath($userId));
+        $this->storage->delete($this->legacyAvatarPath($userId));
     }
 
     public function hasPhoto(int $userId): bool
@@ -150,7 +152,24 @@ final readonly class UserImages
         $this->storage->delete($this->photoPreviewPath($userId));
     }
 
+    private function storedAvatarPath(int $userId): ?string
+    {
+        foreach ([$this->avatarPath($userId), $this->legacyAvatarPath($userId)] as $path) {
+            if ($this->storage->exists($path)) {
+                return $path;
+            }
+        }
+
+        return null;
+    }
+
     private function avatarPath(int $userId): string
+    {
+        return 'users/avatar/' . $userId . '.webp';
+    }
+
+    /** Avatars were PNG files before: one stays as it is until its user replaces it. */
+    private function legacyAvatarPath(int $userId): string
     {
         return 'users/avatar/' . $userId . '.png';
     }

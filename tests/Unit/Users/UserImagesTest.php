@@ -34,18 +34,42 @@ final class UserImagesTest extends TestCase
     public function testStoresTheAvatarWhereTheThemeLooksForIt(): void
     {
         $this->images->storeAvatar(5, static function (string $target): void {
-            file_put_contents($target, 'png bytes');
+            file_put_contents($target, 'webp bytes');
         });
 
-        self::assertSame('png bytes', $this->disk->read('users/avatar/5.png'));
+        self::assertSame('webp bytes', $this->disk->read('users/avatar/5.webp'));
         self::assertTrue($this->images->hasAvatar(5));
     }
 
     public function testTheAvatarUrlCarriesTheTimeItWasWritten(): void
     {
-        $this->disk->store('users/avatar/5.png', 'png bytes');
+        $this->disk->store('users/avatar/5.webp', 'webp bytes');
 
-        self::assertMatchesRegularExpression('#^/upload/users/avatar/5\.png\?v=\d+$#', $this->images->avatarUrl(5));
+        self::assertMatchesRegularExpression('#^/upload/users/avatar/5\.webp\?v=\d+$#', $this->images->avatarUrl(5));
+    }
+
+    public function testAnAvatarStoredAsPngIsShownUntilItIsReplaced(): void
+    {
+        $this->disk->store('users/avatar/5.png', 'png bytes');
+        self::assertTrue($this->images->hasAvatar(5));
+        self::assertStringStartsWith('/upload/users/avatar/5.png?v=', $this->images->avatarUrl(5));
+
+        $this->images->storeAvatar(5, static function (string $target): void {
+            file_put_contents($target, 'webp bytes');
+        });
+
+        self::assertStringStartsWith('/upload/users/avatar/5.webp?v=', $this->images->avatarUrl(5));
+        self::assertFalse($this->disk->exists('users/avatar/5.png'));
+    }
+
+    public function testDeletingTheAvatarRemovesItInEitherFormat(): void
+    {
+        $this->disk->store('users/avatar/5.png', 'png bytes');
+        $this->disk->store('users/avatar/5.webp', 'webp bytes');
+
+        $this->images->deleteAvatar(5);
+
+        self::assertFalse($this->images->hasAvatar(5));
     }
 
     public function testWithoutAnAvatarThereIsNoUrl(): void

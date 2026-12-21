@@ -123,17 +123,17 @@ msgstr ""
 msgid "Guestbook entries"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:59
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
 msgid "An error occurred"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
 msgid "The avatar is successfully uploaded"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:79
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:115
 msgid "Upload Avatar"
 msgstr ""
 
@@ -422,10 +422,10 @@ msgid "Edit"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:226
-#: modules/johncms/profile/templates/public/edit.twig:50
-#: modules/johncms/profile/templates/public/edit.twig:56
-#: modules/johncms/profile/templates/public/edit.twig:88
-#: modules/johncms/profile/templates/public/edit.twig:106
+#: modules/johncms/profile/templates/public/edit.twig:49
+#: modules/johncms/profile/templates/public/edit.twig:54
+#: modules/johncms/profile/templates/public/edit.twig:86
+#: modules/johncms/profile/templates/public/edit.twig:103
 #: modules/johncms/profile/templates/public/karma.twig:52
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
@@ -478,7 +478,7 @@ msgstr ""
 msgid "The procedure for changing the email address was started"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
+#: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:30
 #: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
 msgid "The weight of the file exceeds"
 msgstr ""
@@ -587,7 +587,8 @@ msgid "Apply Ban"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/ban.twig:84
-#: modules/johncms/profile/templates/public/edit.twig:179
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:41
+#: modules/johncms/profile/templates/public/edit.twig:176
 #: modules/johncms/profile/templates/public/forum-settings.twig:30
 #: modules/johncms/profile/templates/public/images.twig:26
 #: modules/johncms/profile/templates/public/karma-vote.twig:36
@@ -603,6 +604,52 @@ msgstr ""
 msgid "Hidden"
 msgstr ""
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:42
+#: modules/johncms/profile/templates/public/edit.twig:175
+#: modules/johncms/profile/templates/public/forum-settings.twig:29
+#: modules/johncms/profile/templates/public/images.twig:25
+#: modules/johncms/profile/templates/public/mail-settings.twig:34
+#: modules/johncms/profile/templates/public/password.twig:52
+#: modules/johncms/profile/templates/public/settings.twig:98
+msgid "Save"
+msgstr ""
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr ""
@@ -612,122 +659,113 @@ msgstr ""
 msgid "To message"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:50
+#: modules/johncms/profile/templates/public/edit.twig:49
 msgid "Delete the avatar?"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:56
+#: modules/johncms/profile/templates/public/edit.twig:54
 msgid "Delete the photo?"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:73
+#: modules/johncms/profile/templates/public/edit.twig:71
 msgid "Open in the admin panel"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:81
+#: modules/johncms/profile/templates/public/edit.twig:79
 msgid "Avatar"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:83
-#: modules/johncms/profile/templates/public/edit.twig:104
+#: modules/johncms/profile/templates/public/edit.twig:81
+#: modules/johncms/profile/templates/public/edit.twig:101
 msgid "Upload"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:85
+#: modules/johncms/profile/templates/public/edit.twig:83
 msgid "Select in Catalog"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:95
-#: modules/johncms/profile/templates/public/edit.twig:96
-#: modules/johncms/profile/templates/public/edit.twig:102
+#: modules/johncms/profile/templates/public/edit.twig:92
+#: modules/johncms/profile/templates/public/edit.twig:93
+#: modules/johncms/profile/templates/public/edit.twig:99
 msgid "Photo"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:117
+#: modules/johncms/profile/templates/public/edit.twig:114
 msgid "Personal info"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:119
+#: modules/johncms/profile/templates/public/edit.twig:116
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:120
+#: modules/johncms/profile/templates/public/edit.twig:117
 msgid "Name"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:121
+#: modules/johncms/profile/templates/public/edit.twig:118
 #: modules/johncms/profile/templates/public/view.twig:154
 msgid "City, Country"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:124
+#: modules/johncms/profile/templates/public/edit.twig:121
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:132
+#: modules/johncms/profile/templates/public/edit.twig:129
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:134
+#: modules/johncms/profile/templates/public/edit.twig:131
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:142
+#: modules/johncms/profile/templates/public/edit.twig:139
 #: modules/johncms/profile/templates/public/view.twig:182
 msgid "About myself"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:152
+#: modules/johncms/profile/templates/public/edit.twig:149
 #: modules/johncms/profile/templates/public/view.twig:159
 msgid "Contacts"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:153
+#: modules/johncms/profile/templates/public/edit.twig:150
 msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:156
+#: modules/johncms/profile/templates/public/edit.twig:153
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "E-mail"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:156
+#: modules/johncms/profile/templates/public/edit.twig:153
 msgid "Access to the account is restored through this address, so make sure it is correct."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:159
+#: modules/johncms/profile/templates/public/edit.twig:156
 msgid "The new email address is:"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:160
+#: modules/johncms/profile/templates/public/edit.twig:157
 msgid "Please check your email and confirm it."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:166
+#: modules/johncms/profile/templates/public/edit.twig:163
 msgid "Show the e-mail in the profile"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:171
+#: modules/johncms/profile/templates/public/edit.twig:168
 #: modules/johncms/profile/templates/public/view.twig:162
 msgid "Phone number"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:172
+#: modules/johncms/profile/templates/public/edit.twig:169
 #: modules/johncms/profile/templates/public/view.twig:176
 msgid "Site"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/edit.twig:178
-#: modules/johncms/profile/templates/public/forum-settings.twig:29
-#: modules/johncms/profile/templates/public/images.twig:25
-#: modules/johncms/profile/templates/public/mail-settings.twig:34
-#: modules/johncms/profile/templates/public/password.twig:52
-#: modules/johncms/profile/templates/public/settings.twig:98
-msgid "Save"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:31

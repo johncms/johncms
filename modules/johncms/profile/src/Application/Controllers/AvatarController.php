@@ -16,7 +16,9 @@ use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
+use Johncms\Users\UserImages;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
+use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class AvatarController
@@ -28,6 +30,7 @@ final readonly class AvatarController
         private GetEditContextUseCase $getEditContextUseCase,
         private UploadAvatarUseCase $uploadAvatarUseCase,
         private UploadedFileMapper $uploadedFileMapper,
+        private UserImages $userImages,
     ) {
     }
 
@@ -41,7 +44,8 @@ final readonly class AvatarController
         return $this->renderForm($context);
     }
 
-    public function upload(Request $request, int $id): ViewResponse
+    /** The cropping dialog of the profile form sends the avatar by a script and stays on its page. */
+    public function upload(Request $request, int $id): JsonResponse|ViewResponse
     {
         $context = $this->resolveContext($id);
         if ($context instanceof ViewResponse) {
@@ -56,10 +60,17 @@ final readonly class AvatarController
             }
             $this->uploadAvatarUseCase->execute($context->profileUser->id, $this->uploadedFileMapper->fromUploadedFile($uploaded));
         } catch (ImageUploadException $e) {
-            return $this->renderForm($context, $e->getMessage());
+            return $request->isXmlHttpRequest()
+                ? new JsonResponse(['message' => $e->getMessage()], Response::HTTP_UNPROCESSABLE_ENTITY)
+                : $this->renderForm($context, $e->getMessage());
         }
 
-        $this->session->flash('success_message', __('The avatar is successfully uploaded'));
+        $message = __('The avatar is successfully uploaded');
+        if ($request->isXmlHttpRequest()) {
+            return new JsonResponse(['url' => $this->userImages->avatarUrl($context->profileUser->id), 'message' => $message]);
+        }
+
+        $this->session->flash('success_message', $message);
         redirect('/profile/' . $context->profileUser->id . '/edit');
     }
 

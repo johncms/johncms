@@ -45,12 +45,10 @@
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form} only %}
     {% endif %}
 
-    {% if has_avatar %}
-        <form id="remove-profile-avatar" method="post" action="/profile/{{ user.id }}/edit/delete-avatar"
-              data-confirm="{{ __('Delete the avatar?') }}" data-confirm-button="{{ __('Delete') }}">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        </form>
-    {% endif %}
+    <form id="remove-profile-avatar" method="post" action="/profile/{{ user.id }}/edit/delete-avatar"
+          data-confirm="{{ __('Delete the avatar?') }}" data-confirm-button="{{ __('Delete') }}">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+    </form>
     {% if user.photo.photo_preview|default('') %}
         <form id="remove-profile-photo" method="post" action="/profile/{{ user.id }}/edit/delete-photo"
               data-confirm="{{ __('Delete the photo?') }}" data-confirm-button="{{ __('Delete') }}">
@@ -76,17 +74,16 @@
                 </div>
                 <div class="site-profile-edit__pictures">
                     <div class="site-profile-edit__picture">
-                        <img class="site-profile-edit__image site-profile-edit__image--round" src="{{ avatar(user.id) }}" alt="">
+                        <img class="site-profile-edit__image site-profile-edit__image--round" src="{{ avatar(user.id) }}" alt="" data-avatar-image>
                         <div>
                             <h3 class="site-profile-edit__caption">{{ __('Avatar') }}</h3>
                             <div class="site-profile-edit__actions">
-                                <a href="/profile/{{ user.id }}/edit/avatar" class="btn btn-outline-secondary btn-sm">{{ __('Upload') }}</a>
+                                <a href="/profile/{{ user.id }}/edit/avatar" class="btn btn-outline-secondary btn-sm" data-avatar-upload>{{ __('Upload') }}</a>
                                 {% if is_self %}
                                     <a href="/help/avatars/" class="btn btn-outline-secondary btn-sm">{{ __('Select in Catalog') }}</a>
                                 {% endif %}
-                                {% if has_avatar %}
-                                    <button type="submit" form="remove-profile-avatar" class="btn btn-outline-danger btn-sm">{{ __('Delete') }}</button>
-                                {% endif %}
+                                {# Shown by the script once an avatar is uploaded. #}
+                                <button type="submit" form="remove-profile-avatar" class="btn btn-outline-danger btn-sm" data-avatar-delete{% if not has_avatar %} hidden{% endif %}>{{ __('Delete') }}</button>
                             </div>
                         </div>
                     </div>
@@ -179,4 +176,6 @@
             <a href="{{ back_url }}" class="btn btn-outline-secondary">{{ __('Cancel') }}</a>
         </div>
     </form>
+
+    {% include '@profile/public/components/avatar-cropper.twig' with {upload_url: '/profile/' ~ user.id ~ '/edit/avatar', own: is_self} only %}
 {% endblock %}

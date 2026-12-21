@@ -13,8 +13,9 @@ use Johncms\Users\UserImages;
 
 final readonly class UploadAvatarUseCase
 {
-    private const int AVATAR_WIDTH = 150;
-    private const int AVATAR_HEIGHT = 150;
+    /** Three times the largest avatar of the site, 128 pixels on the profile, for the screens of phones. */
+    private const int SIZE = 400;
+    private const int QUALITY = 90;
 
     public function __construct(
         private ImageProcessorInterface $imageProcessor,
@@ -32,11 +33,12 @@ final readonly class UploadAvatarUseCase
         try {
             $this->userImages->storeAvatar(
                 $userId,
-                fn(string $target) => $this->imageProcessor->saveScaledDown(
-                    $file->tmpPath,
-                    $target,
-                    self::AVATAR_WIDTH,
-                    self::AVATAR_HEIGHT
+                fn(string $target) => $this->imageProcessor->saveCroppedDown(
+                    source: $file->tmpPath,
+                    target: $target,
+                    width: self::SIZE,
+                    height: self::SIZE,
+                    quality: self::QUALITY,
                 )
             );
         } catch (ImageProcessingException | StorageException $exception) {

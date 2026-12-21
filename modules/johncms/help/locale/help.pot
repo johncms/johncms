@@ -18,7 +18,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:32
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:38
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:53
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:63
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:69
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:41
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
@@ -38,12 +38,12 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:32
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:54
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:70
 msgid "Avatars"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:57
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
 msgstr ""
@@ -55,9 +55,9 @@ msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:39
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:55
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:89
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:45
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
 msgid "Back"
@@ -102,13 +102,13 @@ msgid_plural "%s smilies"
 msgstr[0] ""
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
 msgstr ""
@@ -119,33 +119,33 @@ msgstr ""
 msgid "My smilies"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:59
 msgid "File does not exist"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:67
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
-msgid "Avatar has been successfully applied"
-msgstr ""
-
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
-msgid "Continue"
-msgstr ""
-
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:85
 msgid "An error occurred"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:97
+msgid "Avatar has been successfully applied"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:99
+msgid "Continue"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:110
 msgid "Are you sure you want to set yourself this avatar?"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:113
 msgid "Save"
 msgstr ""
 

@@ -107,6 +107,25 @@ interface ImageProcessorInterface
     ): void;
 
     /**
+     * Write a copy of the proportions of the given frame, no larger than it, cropping away what
+     * does not fit.
+     *
+     * saveCropped() for a picture whose size is not fixed: a source smaller than the frame is
+     * cropped to its proportions and never enlarged. What an uploaded avatar needs.
+     *
+     * @param ImagePosition $position The part of the picture the crop keeps.
+     * @throws ImageProcessingException
+     */
+    public function saveCroppedDown(
+        string $source,
+        string $target,
+        int $width,
+        int $height,
+        ImagePosition $position = ImagePosition::Center,
+        int $quality = self::DEFAULT_QUALITY,
+    ): void;
+
+    /**
      * Write a copy of exactly the given size with the whole picture inside it, filling what is
      * left over with the background.
      *

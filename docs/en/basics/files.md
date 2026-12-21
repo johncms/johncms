@@ -1,11 +1,11 @@
 ---
-source: 1d3c77d409
+source: 49cf2f2b76
 description: Uploading attachments, registering them in the database, and deleting them without orphaned files
 ---
 
 # Uploaded files (registry)
 
-For some files, knowing the path is enough: an avatar is stored at `users/avatar/5.png`, for example. Other files are attachments uploaded by a visitor through an editor. They need to appear in a list, be attached to a post, have their size counted, and be deleted with the post. The CMS has a **registry** for these files: the `files` table and the `Johncms\Files\FileStore` service.
+For some files, knowing the path is enough: an avatar is stored at `users/avatar/5.webp`, for example. Other files are attachments uploaded by a visitor through an editor. They need to appear in a list, be attached to a post, have their size counted, and be deleted with the post. The CMS has a **registry** for these files: the `files` table and the `Johncms\Files\FileStore` service.
 
 The registry handles two things together: the file on the [disk](storage.md) and its database row. They must not get out of sync. A row without a file produces broken links; a file without a row only takes up space.
 

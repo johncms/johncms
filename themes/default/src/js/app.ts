@@ -38,6 +38,9 @@ import './guestbook';
 if (document.querySelector('[data-site-icon-gallery]')) {
     import('./icon-gallery');
 }
+if (document.querySelector('[data-avatar-cropper]')) {
+    import('./avatar-cropper');
+}
 if (document.querySelector('[data-site-palette]')) {
     import('./palette-contrast');
 }

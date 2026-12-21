@@ -112,6 +112,7 @@ $this->imageProcessor->saveConverted($source, $dir . 'orig.png');
 | Метод | Что делает | Чем жертвует |
 |---|---|---|
 | `saveCropped($source, $target, $width, $height, $position, $quality)` | Заполняет кадр целиком, лишнее обрезает по краям | Краями картинки |
+| `saveCroppedDown($source, $target, $width, $height, $position, $quality)` | То же, но маленькую картинку не увеличивает: выходит кадр тех же пропорций, не больше заданного | Краями картинки |
 | `savePadded($source, $target, $width, $height, $background, $quality)` | Помещает картинку целиком, недостающее заливает фоном | Полями по двум сторонам |
 | `saveBlurredThumbnail($source, $target, $width, $height, $quality)` | Заполняет кадр размытой копией картинки, а сверху по центру кладёт её же уменьшенной | Ничем, но подложка размытая |
 | `saveStretched($source, $target, $width, $height, $quality)` | Растягивает картинку до кадра | **Пропорциями** — картинка деформируется |

@@ -1,5 +1,5 @@
 ---
-source: 9fa97ac95e
+source: 69c88de91c
 description: How to resize, crop, and cache previews of uploaded images
 ---
 
@@ -113,6 +113,7 @@ When an image must fill a fixed-size frame, such as a grid tile, cover, or catal
 | Method | Description | Sacrifice |
 |---|---|---|
 | `saveCropped($source, $target, $width, $height, $position, $quality)` | Fills the frame and crops the excess at the edges | Image edges |
+| `saveCroppedDown($source, $target, $width, $height, $position, $quality)` | The same, but never enlarges a small image: the result has the proportions of the frame and is no larger than it | Image edges |
 | `savePadded($source, $target, $width, $height, $background, $quality)` | Fits the whole image and fills the remaining area with a background | Margins on two sides |
 | `saveBlurredThumbnail($source, $target, $width, $height, $quality)` | Fills the frame with a blurred copy, then places a smaller copy in the center | Nothing, but the background is blurred |
 | `saveStretched($source, $target, $width, $height, $quality)` | Stretches the image to fit the frame | **Proportions** — the image is distorted |

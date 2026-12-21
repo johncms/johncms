@@ -1,0 +1,46 @@
+{#
+    The dialog that crops an avatar before it is sent (src/js/avatar-cropper.ts): the picture is moved
+    and zoomed under a round frame, and the square it shows goes to the server. A link marked
+    data-avatar-upload opens it; without the script the link leads to the page of the upload.
+
+    @var upload_url string
+    @var own        bool   The avatar of the visitor, which the header shows too.
+#}
+<div class="modal fade site-avatar-cropper" tabindex="-1" aria-labelledby="avatar-cropper-title" aria-hidden="true"
+     data-avatar-cropper="{{ upload_url }}" data-bs-backdrop="static"{% if own %} data-avatar-own{% endif %}
+     data-error-open="{{ __('The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.') }}"
+     data-error-upload="{{ __('The avatar could not be saved. Try again.') }}">
+    <input type="file" accept="image/*" hidden data-avatar-file>
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="avatar-cropper-title">{{ __('Crop the avatar') }}</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="{{ __('Close') }}"></button>
+            </div>
+            <div class="modal-body">
+                <div class="site-avatar-cropper__stage" tabindex="0" role="group" aria-describedby="avatar-cropper-hint" aria-label="{{ __('Position of the picture') }}" data-avatar-stage>
+                    <canvas aria-hidden="true"></canvas>
+                </div>
+                <p class="site-avatar-cropper__hint" id="avatar-cropper-hint">{{ __('Drag the picture to move it. The arrow keys and the plus and minus keys work too.') }}</p>
+                <div class="site-avatar-cropper__tools">
+                    <label class="visually-hidden" for="avatar-cropper-zoom">{{ __('Zoom') }}</label>
+                    <input type="range" class="form-range" id="avatar-cropper-zoom" min="0" max="100" step="1" value="0" data-avatar-zoom>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-avatar-rotate>
+                        {% include '@theme/components/icon.twig' with {name: 'rotate-ccw', size: 14} only %} {{ __('Rotate') }}
+                    </button>
+                </div>
+                <div class="site-avatar-cropper__previews" aria-hidden="true">
+                    <canvas class="site-avatar-cropper__preview" data-avatar-preview="80"></canvas>
+                    <canvas class="site-avatar-cropper__preview" data-avatar-preview="40"></canvas>
+                    <canvas class="site-avatar-cropper__preview" data-avatar-preview="24"></canvas>
+                    <span>{{ __('This is how the avatar will look on the site') }}</span>
+                </div>
+                <div class="alert alert-danger mt-3 mb-0" role="alert" hidden data-avatar-error></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</button>
+                <button type="button" class="btn btn-primary" data-avatar-save>{{ __('Save') }}</button>
+            </div>
+        </div>
+    </div>
+</div>

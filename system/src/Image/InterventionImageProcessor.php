@@ -115,6 +115,25 @@ final class InterventionImageProcessor implements ImageProcessorInterface
         }
     }
 
+    public function saveCroppedDown(
+        string $source,
+        string $target,
+        int $width,
+        int $height,
+        ImagePosition $position = ImagePosition::Center,
+        int $quality = self::DEFAULT_QUALITY,
+    ): void {
+        try {
+            $this->save(
+                $this->manager()->decodePath($source)->coverDown($width, $height, $this->alignment($position)),
+                $target,
+                $quality
+            );
+        } catch (InterventionException $exception) {
+            throw $this->failure($source, $exception);
+        }
+    }
+
     public function savePadded(
         string $source,
         string $target,

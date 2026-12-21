@@ -356,6 +356,15 @@
       'Access to the account is restored through this address, so make sure it is correct.' => 'Через этот адрес восстанавливается доступ к аккаунту, поэтому проверьте, что он указан верно.',
       'Show the e-mail in the profile' => 'Показывать почту в профиле',
       'Max. %d' => 'Не больше %d символов',
+      'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Не удалось открыть картинку. Выберите файл JPG, PNG, GIF или WebP.',
+      'The avatar could not be saved. Try again.' => 'Не удалось сохранить аватар. Попробуйте ещё раз.',
+      'Crop the avatar' => 'Кадрирование аватара',
+      'Close' => 'Закрыть',
+      'Position of the picture' => 'Положение картинки',
+      'Drag the picture to move it. The arrow keys and the plus and minus keys work too.' => 'Перетащите картинку, чтобы выбрать нужную часть. Можно и клавишами: стрелки, плюс и минус.',
+      'Zoom' => 'Масштаб',
+      'Rotate' => 'Повернуть',
+      'This is how the avatar will look on the site' => 'Так аватар будет выглядеть на сайте',
     ),
     'device' => 
     array (

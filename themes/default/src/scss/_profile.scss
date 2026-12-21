@@ -463,6 +463,50 @@
   }
 }
 
+// Cropping an avatar (profile/public/components/avatar-cropper.twig): the picture moves under a
+// round frame that stands still.
+.site-avatar-cropper {
+  --bs-modal-width: 26rem;
+
+  .modal-title { font-size: 1.0625rem; font-weight: 700; }
+
+  &__stage {
+    position: relative;
+    inline-size: min(100%, 20rem, 50vh);
+    aspect-ratio: 1;
+    margin-inline: auto;
+    border-radius: .5rem;
+    background: var(--bg-elev-2);
+    overflow: hidden;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+  }
+  &__stage:active { cursor: grabbing; }
+  &__stage:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  &__stage canvas { display: block; inline-size: 100%; block-size: 100%; }
+  // White on the shaded corners of any picture, in both themes.
+  &__stage::after {
+    position: absolute;
+    inset: 0;
+    border: 2px solid rgb(255 255 255 / 85%);
+    border-radius: 50%;
+    box-shadow: 0 0 0 10rem rgb(0 0 0 / 55%);
+    pointer-events: none;
+    content: "";
+  }
+
+  &__hint { margin-block: .75rem; color: var(--fg-dim); font-size: .75rem; text-align: center; }
+  &__tools { display: flex; align-items: center; gap: 1rem; }
+  &__tools .form-range { flex: 1; min-inline-size: 0; }
+  &__tools .btn { flex-shrink: 0; }
+  &__previews { display: flex; align-items: center; gap: .75rem; margin-block-start: 1rem; color: var(--fg-muted); font-size: .8125rem; }
+  &__preview { flex-shrink: 0; border-radius: 50%; background: var(--bg-elev-2); }
+  &__preview[data-avatar-preview="80"] { inline-size: 80px; block-size: 80px; }
+  &__preview[data-avatar-preview="40"] { inline-size: 40px; block-size: 40px; }
+  &__preview[data-avatar-preview="24"] { inline-size: 24px; block-size: 24px; }
+}
+
 // The personal account: who is signed in, their activity, and the sections they manage
 .site-account {
   &__head { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
