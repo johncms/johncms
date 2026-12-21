@@ -107,13 +107,19 @@ final class ExceptionResponseFactoryTest extends TestCase
         $render = $this->createMock(RendererInterface::class);
         $render->expects(self::once())
             ->method('render')
-            ->with('@theme/pages/errors/404.twig', ['title' => 'Custom title', 'message' => 'Custom message'])
+            ->with('@theme/pages/errors/404.twig', [
+                'title'      => 'Custom title',
+                'heading'    => 'Custom title',
+                'message'    => 'Custom message',
+                'back_url'   => '/downloads/',
+                'back_label' => 'Downloads',
+            ])
             ->willReturn('rendered 404');
 
         $factory = new ExceptionResponseFactory($render, $this->createMock(LoggerInterface::class));
 
         $response = $factory->fromPageNotFound(
-            (new PageNotFoundException('Custom message'))->setTitle('Custom title')
+            (new PageNotFoundException('Custom message'))->setTitle('Custom title')->setBackLink('/downloads/', 'Downloads')
         );
 
         self::assertSame(Response::HTTP_NOT_FOUND, $response->getStatusCode());
@@ -128,8 +134,11 @@ final class ExceptionResponseFactoryTest extends TestCase
             ->with(
                 '@theme/pages/errors/404.twig',
                 [
-                    'title'   => 'ERROR: 404 Not Found',
-                    'message' => 'You are looking for something that doesn\'t exist or may have moved',
+                    'title'      => 'ERROR: 404 Not Found',
+                    'heading'    => 'Page not found',
+                    'message'    => 'You are looking for something that doesn\'t exist or may have moved',
+                    'back_url'   => '',
+                    'back_label' => '',
                 ]
             )
             ->willReturn('rendered 404');

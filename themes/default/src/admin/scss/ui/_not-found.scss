@@ -1,0 +1,53 @@
+// The page of the panel that does not exist (admin/pages/errors/404).
+.admin-not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-block-size: min(60vh, 34rem);
+  padding: 2rem 1rem;
+  text-align: center;
+
+  // Digits read the same way in every language.
+  &__code {
+    display: flex;
+    align-items: center;
+    gap: .06em;
+    direction: ltr;
+    margin-block-end: 1.75rem;
+    font-size: clamp(6rem, 22vw, 10rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0;
+    color: var(--fg);
+    user-select: none;
+  }
+  // As large as a digit; the dashes are those of an empty list.
+  &__gap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: .62em;
+    block-size: .74em;
+    border: .025em dashed var(--accent);
+    border-radius: .16em;
+    background: color-mix(in oklab, var(--accent) 8%, transparent);
+    color: var(--accent);
+    transform: rotate(-6deg);
+  }
+  &__title {
+    margin: 0 0 .5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -.02em;
+    overflow-wrap: anywhere;
+  }
+  &__text {
+    max-inline-size: 28rem;
+    margin: 0 0 1.5rem;
+    font-size: .9375rem;
+    color: var(--fg-muted);
+    text-wrap: balance;
+  }
+  &__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+}

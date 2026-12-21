@@ -404,6 +404,11 @@ msgstr "Назад"
 msgid "File not found"
 msgstr "Файл не найден"
 
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
+msgstr "Файл удалён или его адрес изменился."
+
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69

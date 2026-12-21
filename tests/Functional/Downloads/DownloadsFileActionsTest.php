@@ -94,6 +94,22 @@ final class DownloadsFileActionsTest extends FunctionalTestCase
         self::assertNotNull($page->querySelector('.site-dlf__favorite[value="addBookmark"]'));
     }
 
+    public function testAMissingFileAnswersWithThePageOfTheSiteAndLeadsToTheDownloads(): void
+    {
+        // On the site, and gone from the disk: neither its page nor its download is there.
+        $id = Fixture::insert('download__files', ['type' => 2, 'name' => 'gone.zip', 'dir' => $this->directory, 'rus_name' => 'Gone', 'slug' => 'gone']);
+
+        foreach (['/downloads/gone-' . $id . '/', '/downloads/load/' . $id . '/', '/downloads/load/999999/', '/downloads/file-999999/'] as $url) {
+            $response = $this->handleRequest($url);
+            $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+
+            self::assertSame(404, $response->getStatusCode(), $url);
+            self::assertNotNull($page->querySelector('.site-not-found h1'), $url);
+            self::assertNotNull($page->querySelector('.site-not-found a[href="/downloads/"]'), $url);
+            self::assertNotNull($page->querySelector('.site-not-found a[href="/"]'), $url);
+        }
+    }
+
     public function testTheAdditionalFilesStandUnderTheDownloadAndThoseAfterTheFourthAreFolded(): void
     {
         $id = Fixture::insert('download__files', ['type' => 2, 'name' => 'file.zip', 'dir' => $this->directory, 'rus_name' => 'A file', 'slug' => 'a-file', 'rate' => '0|0', 'time' => time()]);

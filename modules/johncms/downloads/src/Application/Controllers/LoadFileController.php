@@ -10,9 +10,7 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
-use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\RedirectResponse;
-use Symfony\Component\HttpFoundation\Response;
 
 final readonly class LoadFileController
 {
@@ -22,7 +20,7 @@ final readonly class LoadFileController
     ) {
     }
 
-    public function __invoke(Request $request, int $id): RedirectResponse|ViewResponse
+    public function __invoke(Request $request, int $id): RedirectResponse
     {
         /** @var DownloadFile|null $file */
         $file = DownloadFile::query()
@@ -31,11 +29,11 @@ final readonly class LoadFileController
             ->first();
 
         if ($file === null || ! is_file($file->dir . '/' . $file->name)) {
-            return $this->notFound();
+            $this->notFound();
         }
 
         if (! $file->isPublished() && ! $this->accessChecker->allows(DownloadsPermissions::MODERATE)) {
-            return $this->notFound();
+            $this->notFound();
         }
 
         $link = '/' . $file->dir . '/' . $file->name;
@@ -48,7 +46,7 @@ final readonly class LoadFileController
                 ->first();
 
             if ($moreFile === null || ! is_file($file->dir . '/' . $moreFile->name)) {
-                return $this->notFound();
+                $this->notFound();
             }
 
             $link = '/' . $file->dir . '/' . $moreFile->name;
@@ -63,18 +61,13 @@ final readonly class LoadFileController
         return new RedirectResponse($link);
     }
 
-    private function notFound(): ViewResponse
+    private function notFound(): never
     {
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('File not found'),
-                'type'          => 'alert-danger',
-                'message'       => __('File not found'),
-                'back_url'      => '/downloads/',
-                'back_url_name' => __('Downloads'),
-            ],
-            Response::HTTP_NOT_FOUND
+        pageNotFound(
+            title: __('File not found'),
+            message: __('The file has been deleted or its address has changed.'),
+            backUrl: '/downloads/',
+            backLabel: __('Downloads'),
         );
     }
 }

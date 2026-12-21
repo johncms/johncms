@@ -106,6 +106,7 @@
       'Upload file' => 'Загрузка файла',
       'Back' => 'Назад',
       'File not found' => 'Файл не найден',
+      'The file has been deleted or its address has changed.' => 'Файл удалён или его адрес изменился.',
       'New Files' => 'Новые файлы',
       'Search' => 'Поиск',
       'The query has to be from 2 to 64 characters long.' => 'Запрос должен быть длиной от 2 до 64 символов.',

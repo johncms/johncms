@@ -26,7 +26,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/IndexController.php:45
 #: modules/johncms/downloads/src/Application/Controllers/IndexController.php:56
 #: modules/johncms/downloads/src/Application/Controllers/IndexController.php:62
-#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:74
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:55
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:66
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:70
@@ -45,7 +45,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:118
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:144
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:160
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:268
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:265
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:19
 #: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:32
 #: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:47
@@ -368,11 +368,14 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
-#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:264
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:266
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:67
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:262
 msgid "File not found"
+msgstr ""
+
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
@@ -440,15 +443,15 @@ msgstr ""
 msgid "Download"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:303
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:298
 msgid "Vote accepted"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:317
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:312
 msgid "The file is added to the favorites"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:317
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:312
 msgid "The file is removed from the favorites"
 msgstr ""
 

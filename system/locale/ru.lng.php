@@ -299,6 +299,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Error uploading file' => 'Ошибка при загрузке файла',
       'Method Not Allowed' => 'Метод не поддерживается',
       'ERROR: 404 Not Found' => 'Ошибка 404: страница не найдена',
+      'Page not found' => 'Страница не найдена',
       'You are looking for something that doesn\'t exist or may have moved' => 'Страница, которую Вы ищете, не существует или была перемещена',
       'The session has expired' => 'Сессия устарела',
       'Reload the page and submit the form again.' => 'Обновите страницу и отправьте форму заново.',

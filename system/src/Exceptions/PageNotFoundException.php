@@ -22,6 +22,10 @@ class PageNotFoundException extends RuntimeException
      */
     protected string $title = '';
 
+    protected string $backUrl = '';
+
+    protected string $backLabel = '';
+
     protected string $template = '@theme/pages/errors/404.twig';
 
     public function setTitle(string $title): PageNotFoundException
@@ -33,6 +37,24 @@ class PageNotFoundException extends RuntimeException
     public function getTitle(): string
     {
         return $this->title;
+    }
+
+    /** Where the page leads besides the home page: the section the missing thing belongs to. */
+    public function setBackLink(string $url, string $label): PageNotFoundException
+    {
+        $this->backUrl = $url;
+        $this->backLabel = $label;
+        return $this;
+    }
+
+    public function getBackUrl(): string
+    {
+        return $this->backUrl;
+    }
+
+    public function getBackLabel(): string
+    {
+        return $this->backLabel;
     }
 
     public function setTemplate(string $template): PageNotFoundException

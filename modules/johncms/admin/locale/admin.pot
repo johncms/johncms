@@ -425,6 +425,11 @@ msgstr ""
 msgid "Loading"
 msgstr ""
 
+#: themes/default/templates/admin/pages/errors/404.twig:29
+#: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
+msgid "Dashboard"
+msgstr ""
+
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
 msgstr ""
@@ -500,10 +505,6 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
-
-#: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
-msgid "Dashboard"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71

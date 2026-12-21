@@ -53,19 +53,25 @@ function pathToUrl(string $path): string
  * Throws instead of rendering and exiting: the HTTP layer catches the exception and builds
  * the response, so the page can be rendered once, in one place.
  *
+ * @param string $backUrl   The section the missing thing belongs to, offered beside the home page.
+ * @param string $backLabel Its name.
+ *
  * @throws PageNotFoundException
  * @throws HttpRedirectException if the current URI is listed in config/redirects.php
  */
 function pageNotFound(
     string $template = '@theme/pages/errors/404.twig',
     string $title = '',
-    string $message = ''
+    string $message = '',
+    string $backUrl = '',
+    string $backLabel = ''
 ): never {
     checkRedirect();
 
     throw (new PageNotFoundException($message))
         ->setTemplate($template)
-        ->setTitle($title);
+        ->setTitle($title)
+        ->setBackLink($backUrl, $backLabel);
 }
 
 /**

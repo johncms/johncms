@@ -1176,6 +1176,10 @@ msgstr "Метод не поддерживается"
 msgid "ERROR: 404 Not Found"
 msgstr "Ошибка 404: страница не найдена"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Страница не найдена"
+
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
 msgstr "Страница, которую Вы ищете, не существует или была перемещена"

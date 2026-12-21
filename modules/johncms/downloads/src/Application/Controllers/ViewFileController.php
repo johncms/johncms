@@ -76,7 +76,7 @@ final readonly class ViewFileController
         try {
             $result = $this->viewFileUseCase->execute($id);
         } catch (FileNotFoundException) {
-            return $this->fileNotFound();
+            $this->fileNotFound();
         }
 
         $file = $result->file;
@@ -100,12 +100,12 @@ final readonly class ViewFileController
         }
 
         if (! is_file($file->dir . '/' . $file->name)) {
-            return $this->fileNotFound();
+            $this->fileNotFound();
         }
 
         if (! $file->isPublished() && ! $this->accessChecker->allows(DownloadsPermissions::MODERATE)) {
             if ($file->isHidden()) {
-                return $this->fileNotFound();
+                $this->fileNotFound();
             }
 
             return new ViewResponse(
@@ -256,18 +256,13 @@ final readonly class ViewFileController
         );
     }
 
-    private function fileNotFound(): ViewResponse
+    private function fileNotFound(): never
     {
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('File not found'),
-                'type'          => 'alert-danger',
-                'message'       => __('File not found'),
-                'back_url'      => '/downloads/',
-                'back_url_name' => __('Downloads'),
-            ],
-            Response::HTTP_NOT_FOUND
+        pageNotFound(
+            title: __('File not found'),
+            message: __('The file has been deleted or its address has changed.'),
+            backUrl: '/downloads/',
+            backLabel: __('Downloads'),
         );
     }
 

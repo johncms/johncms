@@ -1,21 +1,33 @@
 {#
-    A page of the panel that does not exist.
+    A page of the panel that does not exist. The zero of the number is an empty frame: the place where
+    the page should have been.
 
-    @var string title
+    @var string title      Title of the document.
+    @var string heading    What is missing.
     @var string message
+    @var string back_url   The section the missing thing belongs to; empty when there is none.
+    @var string back_label
 #}
 {% extends '@admin/layouts/default.twig' %}
 
 {% block content %}
-    <div class="row">
-        <div class="col-md-6 m-auto">
-            <div class="m-auto" style="max-width: 350px;">
-                <img src="{{ asset('icons/404-error.svg') }}" alt="" class="img-fluid">
-            </div>
-            <div class="text-center">
-                <div class="fw-bold h1">{{ title }}</div>
-                <p class="h2">{{ message|default('') }}</p>
-            </div>
+    <div class="admin-not-found">
+        <div class="admin-not-found__code" aria-hidden="true">
+            <span>4</span><span class="admin-not-found__gap">{% include '@admin/components/ui/icon.twig' with {name: 'search', size: 32} only %}</span><span>4</span>
+        </div>
+        <h1 class="admin-not-found__title">{{ heading }}</h1>
+        <p class="admin-not-found__text">{{ message }}</p>
+        <div class="admin-not-found__actions">
+            {% if back_url %}
+                <a class="btn btn-primary" href="{{ back_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'arrow-left', size: 14} only %}
+                    {{ back_label }}
+                </a>
+            {% endif %}
+            <a class="btn {{ back_url ? 'btn-outline-secondary' : 'btn-primary' }}" href="/admin">
+                {% include '@admin/components/ui/icon.twig' with {name: 'layout-dashboard', size: 14} only %}
+                {{ d__('admin', 'Dashboard') }}
+            </a>
         </div>
     </div>
 {% endblock %}

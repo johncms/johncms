@@ -61,6 +61,9 @@ final readonly class ExceptionResponseFactory
         $title = $exception->getTitle();
         $message = $exception->getMessage();
 
+        // The page draws the number itself, so its heading goes without it; the title of the document keeps it.
+        $heading = $title !== '' ? $title : d__('system', 'Page not found');
+
         // The default translation domain is the one of the module that is handling the request,
         // so the system domain has to be named explicitly here.
         $title = $title !== '' ? $title : d__('system', 'ERROR: 404 Not Found');
@@ -69,7 +72,13 @@ final readonly class ExceptionResponseFactory
             : d__('system', 'You are looking for something that doesn\'t exist or may have moved');
 
         try {
-            $body = $this->renderer->render($exception->getTemplate(), ['title' => $title, 'message' => $message]);
+            $body = $this->renderer->render($exception->getTemplate(), [
+                'title'      => $title,
+                'heading'    => $heading,
+                'message'    => $message,
+                'back_url'   => $exception->getBackUrl(),
+                'back_label' => $exception->getBackLabel(),
+            ]);
         } catch (Throwable $throwable) {
             // A theme is free to override the error page, and a broken override would otherwise
             // turn every 404 into a 500 — the status a crawler and a browser act on is the one
