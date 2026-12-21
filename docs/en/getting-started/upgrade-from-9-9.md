@@ -1,5 +1,5 @@
 ---
-source: 14646b5012
+source: 314836ed86
 ---
 
 # Upgrading from version 9.9
@@ -209,7 +209,7 @@ After upgrading the CMS, run `system:update`: it applies migrations, synchronize
 The command is available in the console and as a background task under “Maintenance”. Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:migrate-legacy-access` and `auth:drop-legacy-columns` data migration commands are still run separately.
 :::
 
-The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Comment toggles for the library and downloads modules, and registration moderation settings, have moved to “System settings”.
+The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to “System settings”, and the comment switches of the library and the downloads to the settings of these modules in the admin panel: `/admin/library/settings` and `/admin/downloads/settings`.
 
 ## IP bans and “Antispy” have been removed
 
@@ -371,6 +371,18 @@ The old public URLs have been removed without redirects: they were forms, not pa
 The admin section opens to users who have both `admin.access` and `downloads.moderate`; the “Download moderator” role gets `admin.access` by default. Moving a file also requires `downloads.file.move`.
 
 The downloads comments switch has moved from the system settings to `/admin/downloads/settings`; the value is stored under the same `mod_down_comm` key. That key used to switch the album comments as well; albums now have their own `mod_album_comm` key, enabled by default. If the downloads comments were switched off on your site, the album comments will be switched on after the upgrade: switch them off in the system settings if needed.
+
+## The library is managed in the admin panel
+
+Management of the library has moved to the `/admin/library` section of the admin panel: the section tree with creating, editing, ordering and deleting, and the article list with search and filters, where articles are published, unpublished and deleted. The public part keeps reading, writing and editing articles; a moderator sees a “Manage in the panel” link there. The moderation queue is the same article list with a filter: `/admin/library/articles?status=awaiting`.
+
+A section now has an “Address” field, its part of the address on the site. Renaming a section no longer changes its address: if you change the address by hand, the addresses of its subsections and articles change with it, and the old links stop working.
+
+The old public URLs have been removed without redirects: `/library/premod`, the forms that created, edited, moved and deleted sections, and the deletion of an article and of its cover.
+
+The admin section opens to users who have both `admin.access` and `library.moderate`; the “Library moderator” role gets `admin.access` by default.
+
+The library comments switch has moved from the system settings to `/admin/library/settings`; the value is stored under the same `mod_lib_comm` key. Before, it was saved but had no effect. Now, when it is off, articles take no new comments, and those already written stay. Check its value after the upgrade.
 
 ## Chinese: two codes instead of `zh`
 

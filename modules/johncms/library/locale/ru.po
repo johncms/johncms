@@ -236,22 +236,10 @@ msgstr "Последние комментарии"
 msgid "New Articles"
 msgstr "Новые статьи"
 
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:43
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:62
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:63
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:103
-#: modules/johncms/library/templates/public/components/toolbar.twig:19
-msgid "Moderation Articles"
-msgstr "Модерация статей"
-
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "Статья «%s» опубликована."
-
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:93
-msgid "All Articles added in database"
-msgstr "Все статьи добавлены в базу данных"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
@@ -703,10 +691,6 @@ msgstr "Перенести содержимое в другой раздел"
 msgid "Delete together with all the contents"
 msgstr "Удалить вместе со всем содержимым"
 
-#: modules/johncms/library/templates/public/components/section-delete.twig:35
-msgid "Delete the section “%s”?"
-msgstr "Удалить раздел «%s»?"
-
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
 msgstr "Раздел пуст. Это нельзя отменить."
@@ -739,10 +723,6 @@ msgstr[3] "%s разделов"
 msgid "The library has no sections yet"
 msgstr "В библиотеке пока нет разделов"
 
-#: modules/johncms/library/templates/public/index.twig:53
-msgid "a new section of the library"
-msgstr "новый раздел библиотеки"
-
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
 msgstr "Комментариев пока нет"
@@ -763,30 +743,9 @@ msgstr "Новых статей нет"
 msgid "The articles published over the last three days will appear here."
 msgstr "Здесь появятся статьи, опубликованные за последние три дня."
 
-#: modules/johncms/library/templates/public/premod.twig:24
-msgid "Publish all the articles waiting for moderation?"
-msgstr "Опубликовать все статьи, ожидающие модерации?"
-
-#: modules/johncms/library/templates/public/premod.twig:26
-#: modules/johncms/library/templates/public/premod.twig:28
-msgid "Approve all"
-msgstr "Одобрить все"
-
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Ждут модерации"
-
-#: modules/johncms/library/templates/public/premod.twig:70
-msgid "No articles pending moderation."
-msgstr "Нет статей, ожидающих модерации."
-
-#: modules/johncms/library/templates/public/premod.twig:71
-msgid "The articles the members write appear here before they are published."
-msgstr "Статьи участников появляются здесь до публикации."
-
-#: modules/johncms/library/templates/public/premod.twig:47
-msgid "Approve"
-msgstr "Одобрить"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
@@ -823,10 +782,6 @@ msgstr "Описание раздела"
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Показывается под названием в списке и под заголовком раздела."
-
-#: modules/johncms/library/templates/public/section-form.twig:33
-msgid "Move to Section"
-msgstr "Переместить в раздел"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"

@@ -22,7 +22,7 @@
   &__error { flex-basis: 100%; margin: 0; color: var(--danger); font-size: .8125rem; }
   &__pagination { margin-block-start: .25rem; }
 
-  // What a moderator or a writer does with the page, below its listing.
+  // Writing an article and the way to the panel, below the listing.
   &__manage {
     display: flex;
     flex-wrap: wrap;
@@ -36,8 +36,6 @@
   }
   &__manage-group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
   &__manage .btn { display: inline-flex; align-items: center; gap: .375rem; }
-  &__manage form { display: flex; margin: 0; }
-  &__hint { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; letter-spacing: .08em; text-transform: uppercase; }
   &__total { display: flex; align-items: baseline; gap: .5rem; padding: .625rem .875rem 0; border-block-start: 1px solid var(--border); color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .71875rem; }
   &__total-label { font-size: .65625rem; letter-spacing: .08em; text-transform: uppercase; }
   &__total-value { color: var(--fg); font-size: .8125rem; font-weight: 600; }
@@ -107,9 +105,7 @@
   [dir="rtl"] &__chev { transform: scaleX(-1); }
   [dir="rtl"] &:hover &__chev { transform: scaleX(-1) translateX(2px); }
 
-  // What a moderator or a writer does with the section, the way the downloads lay it out.
-  &__actions { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .1875rem; }
-  &__actions form { display: flex; margin: 0; }
+  &__actions { position: relative; z-index: 2; display: flex; }
   &__actions .btn { display: inline-flex; align-items: center; gap: .25rem; margin-inline-end: .375rem; }
 }
 
@@ -146,9 +142,6 @@
   &__votes { font-size: .6875rem; }
   &__meta .site-icon { vertical-align: -.125em; }
   mark { padding: 0 .125rem; border-radius: .125rem; background: var(--warn-soft); color: inherit; }
-  &__actions { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: .375rem; margin-block-start: .875rem; padding-block-start: .75rem; border-block-start: 1px dashed var(--border); }
-  &__actions form { display: flex; margin: 0; }
-  &__actions .btn { display: inline-flex; align-items: center; gap: .25rem; }
 }
 
 // Five stars of a score; the filled copy of a star is laid over its outline, cut in half for half
@@ -176,7 +169,6 @@
   &__foot { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem; margin-block-start: 1.5rem; padding-block-start: 1.5rem; border-block-start: 1px solid var(--border); }
   &__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-inline-start: auto; }
   &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
-  &__actions form { display: flex; margin: 0; }
   &__divider { margin: 1.5rem 0; border-color: var(--border); opacity: 1; }
 }
 
@@ -277,7 +269,7 @@
   }
 }
 
-// The forms that write an article or a section: cards of fields, the actions in a row under them.
+// The form that writes an article: cards of fields, the actions in a row under them.
 .site-lib-form {
   display: flex;
   flex-direction: column;
