@@ -173,6 +173,18 @@ msgstr "«%s» سیکشن حذف کر دیا گیا اور اس کا مواد «
 msgid "Choose where the contents of the section go."
 msgstr "سیکشن کے مواد کی منزل منتخب کریں۔"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "سیکشن حذف کریں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "خرابی: فائل `system.local.php` میں نہیں لکھا جا سکا"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "ترتیبات محفوظ ہو گئیں"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "مصنف کا نام"
@@ -220,9 +232,21 @@ msgstr "سیکشن میں ترمیم کریں"
 msgid "Choose a section of sections"
 msgstr "ذیلی سیکشنز والا سیکشن منتخب کریں"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "یہ پتہ لائبریری کے ایک صفحے کا ہے۔ کوئی دوسرا پتہ منتخب کریں۔"
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "اسی سطح پر ایک دوسرے سیکشن کا پتہ پہلے سے یہی ہے۔"
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "لائبریری کی بالائی سطح"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "صرف «سیکشن» قسم کے سیکشن میں دوسرے سیکشنز رکھے جا سکتے ہیں۔"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "مضامین کا جائزہ"
 msgid "The article \"%s\" is published."
 msgstr "«%s» مضمون شائع ہو گیا۔"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "مضمون «%s» قارئین سے چھپا دیا گیا ہے اور دوبارہ جائزے کا منتظر ہے۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "سب شائع کریں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "جائزے کے منتظر تمام مضامین شائع کر دیے گئے۔"
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "ڈیٹابیس میں شامل تمام مضامین"
@@ -259,6 +298,11 @@ msgstr "ڈیٹابیس میں شامل تمام مضامین"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "تلاش کریں"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "کوئی بھی"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "جائزے کے منتظر مضامین"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "لائبریری بند ہے"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "ذیلی سیکشن شامل کریں"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>شکریہ، میں نے مضمون بُک مارک کر لیا۔</p>
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>خوشی ہوئی کہ یہاں اپنا مواد شائع کیا جا سکتا ہے۔</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "مضمون محفوظ نہیں ہوا۔ نیچے نشان زد خانے دیکھیں۔"
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "اس سیکشن میں"
@@ -454,6 +506,15 @@ msgstr "مضمون"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "عنوان"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "پتہ"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "سائٹ کے پتے میں مضمون کے نمبر سے پہلے آنے والا حصہ۔ لاطینی حروف، ہندسے اور ہائفن استعمال کریں۔ اسے بدلنے پر بھی پرانے لنکس کام کرتے رہیں گے۔"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr ".txt فائل اوپر کے متن کی جگہ لے گی۔"
 msgid "Separated by commas."
 msgstr "کوموں سے الگ کریں۔"
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "بند ہونے پر مضمون جائزے کا منتظر رہے گا اور اسے صرف ماڈریٹرز دیکھ سکیں گے۔"
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "سرورق"
@@ -508,6 +573,11 @@ msgstr "ترتیبات"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "سیکشن"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "شائع شدہ"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "محفوظ کریں"
 msgid "Delete the cover image?"
 msgstr "کیا سرورق کی تصویر حذف کر دیں؟"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "مضمون سرورق کے بغیر رہ جائے گا۔ یہ کارروائی واپس نہیں لی جا سکتی۔"
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "«%s» سیکشن سے"
@@ -573,6 +647,10 @@ msgstr "فائل ڈاؤن لوڈ کریں"
 msgid "Edit"
 msgstr "ترمیم کریں"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "اشاعت ختم کریں"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -586,6 +664,11 @@ msgstr "اس کے ساتھ تبصرے، ٹیگز اور درجہ بندی بھی
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "مضمون کے بارے میں"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "مصنف"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -611,6 +694,32 @@ msgstr "پڑھیں"
 msgid "Comments"
 msgstr "تبصرے"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "مضامین تلاش کریں"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "عنوان یا ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s مضمون جائزے کا منتظر ہے۔"
+msgstr[1] "%s مضامین جائزے کے منتظر ہیں۔"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "دکھائیں"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "کوئی مضمون نہیں ملا"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "تلاش بدلیں یا فلٹرز ری سیٹ کریں۔"
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -632,6 +741,12 @@ msgstr "سیکشن خالی ہے"
 msgid "Its articles will appear here."
 msgstr "اس کے مضامین یہاں دکھائی دیں گے۔"
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "پینل میں نظم کریں"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "اس سیکشن میں صرف ماڈریٹرز مضمون لکھ سکتے ہیں۔"
@@ -643,6 +758,13 @@ msgstr "مصنف:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "پڑھے جانے کی تعداد"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "کارروائیاں"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -695,6 +817,24 @@ msgstr "مواد دوسرے سیکشن میں منتقل کریں"
 msgid "Delete together with all the contents"
 msgstr "تمام مواد کے ساتھ حذف کریں"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "جائزے کا منتظر %s مضمون فوراً شائع ہو گا۔"
+msgstr[1] "جائزے کے منتظر %s مضامین فوراً شائع ہوں گے۔"
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "سیکشن محفوظ نہیں ہو سکا۔ نیچے نشان زد خانے دیکھیں۔"
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "سائٹ پر اس کے پتے کا حصہ۔ لاطینی حروف، ہندسے اور ہائفن استعمال کریں۔ عنوان کے ساتھ منسلک ہونے پر پتہ عنوان سے بنتا ہے۔"
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "سائٹ پر اس کے پتے کا حصہ۔ لاطینی حروف، ہندسے اور ہائفن استعمال کریں۔ اسے بدلنے پر ذیلی سیکشنز اور مضامین کے پتے بھی بدلیں گے اور پرانے لنکس کام نہیں کریں گے۔"
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "کیا «%s» سیکشن حذف کر دیں؟"
@@ -728,6 +868,22 @@ msgstr[1] "%s سیکشن"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "لائبریری میں ابھی کوئی سیکشن نہیں ہے"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "لائبریری کے مضامین رکھنے کے لیے سیکشن بنائیں۔"
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "اراکین لکھ سکتے ہیں"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "لائبریری میں تبصرے"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "بند ہونے پر مضامین پر نئے تبصرے نہیں کیے جا سکیں گے۔ پہلے سے لکھے گئے تبصرے مضامین کے نیچے موجود رہیں گے۔"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -765,6 +921,10 @@ msgstr "سب منظور کریں"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "جائزے کا منتظر"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "حالت"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -814,6 +974,14 @@ msgstr "سیکشن کی وضاحت"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "فہرست میں سیکشن کے نام کے نیچے اور سیکشن کے صفحے پر سرخی کے نیچے دکھائی دیتی ہے۔"
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "سیکشنز کی ساخت میں مقام"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "بالائی سیکشن"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "سیکشن میں منتقل کریں"
@@ -845,6 +1013,14 @@ msgstr "اراکین یہاں مضامین لکھ سکتے ہیں"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "مضامین والے سیکشن کے لیے۔ اراکین کی تحریریں ماڈریٹر شائع کرتا ہے۔"
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "سیکشن کے بارے میں"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "ذیلی سیکشن"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

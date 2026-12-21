@@ -173,6 +173,18 @@ msgstr "تم حذف القسم \"%s\" ونُقلت محتوياته إلى \"%s\
 msgid "Choose where the contents of the section go."
 msgstr "يرجى اختيار القسم الذي ستُنقل إليه المحتويات."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "حذف القسم"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "خطأ: تعذرت الكتابة في الملف `system.local.php`"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "تم حفظ الإعدادات بنجاح"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "اسم الكاتب"
@@ -220,9 +232,21 @@ msgstr "تعديل القسم"
 msgid "Choose a section of sections"
 msgstr "اختيار قسم يضم أقسامًا فرعية"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "هذا العنوان مستخدم لإحدى صفحات المكتبة. يرجى اختيار عنوان آخر."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "يستخدم قسم آخر في الموضع نفسه هذا العنوان."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "المستوى الرئيسي للمكتبة"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "لا يمكن أن يضم أقسامًا أخرى إلا قسم من نوع \"الأقسام\"."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "مراجعة المقالات"
 msgid "The article \"%s\" is published."
 msgstr "تم نشر المقالة \"%s\"."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "تم إخفاء المقالة \"%s\" عن القراء، وهي بانتظار المراجعة من جديد."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "نشر الكل"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "تم نشر جميع المقالات التي كانت بانتظار المراجعة."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "تمت إضافة جميع المقالات إلى قاعدة البيانات"
@@ -259,6 +298,11 @@ msgstr "تمت إضافة جميع المقالات إلى قاعدة البيا
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "بحث"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "الكل"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "مقالات بانتظار المراجعة"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "المكتبة مغلقة"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "إضافة قسم فرعي"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>شكرًا، أضفت المقالة إلى الإشارات المر
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>من الرائع أن يتيح هذا القسم نشر موادنا الخاصة.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "لم يتم حفظ المقالة. يرجى مراجعة الحقول المحددة أدناه."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "في القسم"
@@ -454,6 +506,15 @@ msgstr "مقالة"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "عنوان"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "العنوان"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "جزء عنوان المقالة على الموقع قبل رقمها. يُسمح بالأحرف اللاتينية والأرقام والشرطات. تظل الروابط القديمة تعمل عند تغييره."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr "يحل ملف .txt محل النص أعلاه."
 msgid "Separated by commas."
 msgstr "تُفصل بفواصل."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "عند التعطيل، تبقى المقالة بانتظار المراجعة ولا يراها إلا المشرفون."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "الغلاف"
@@ -508,6 +573,11 @@ msgstr "الإعدادات"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "القسم"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "منشورة"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "حفظ"
 msgid "Delete the cover image?"
 msgstr "هل تريد حذف صورة الغلاف؟"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "ستبقى المقالة بلا غلاف. لا يمكن التراجع عن الحذف."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "من قسم «%s»"
@@ -577,6 +651,10 @@ msgstr "تنزيل الملف"
 msgid "Edit"
 msgstr "تعديل"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "إلغاء النشر"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -590,6 +668,11 @@ msgstr "ستُحذف تعليقات المقالة ووسومها وتقييمه
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "نبذة عن المقالة"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "الكاتب"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -619,6 +702,36 @@ msgstr "قراءة"
 msgid "Comments"
 msgstr "التعليقات"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "البحث عن مقالات"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "العنوان أو المعرّف"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s مقالة بانتظار المراجعة."
+msgstr[1] "%s مقالة بانتظار المراجعة."
+msgstr[2] "%s مقالة بانتظار المراجعة."
+msgstr[3] "%s مقالات بانتظار المراجعة."
+msgstr[4] "%s مقالة بانتظار المراجعة."
+msgstr[5] "%s مقالة بانتظار المراجعة."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "عرض المقالات"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "لم يُعثر على مقالات"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "يمكن تغيير عبارة البحث أو إعادة ضبط عوامل التصفية."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -644,6 +757,12 @@ msgstr "القسم فارغ"
 msgid "Its articles will appear here."
 msgstr "ستظهر مقالات القسم هنا."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "الإدارة من لوحة الإدارة"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "لا يحق سوى للمشرفين كتابة المقالات في هذا القسم."
@@ -655,6 +774,13 @@ msgstr "الكاتب:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "القراءات"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "الإجراءات"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -711,6 +837,28 @@ msgstr "نقل المحتويات إلى قسم آخر"
 msgid "Delete together with all the contents"
 msgstr "الحذف مع جميع المحتويات"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "ستُنشر فورًا %s مقالة تنتظر المراجعة."
+msgstr[1] "ستُنشر فورًا %s مقالة تنتظر المراجعة."
+msgstr[2] "ستُنشر فورًا %s مقالة تنتظر المراجعة."
+msgstr[3] "ستُنشر فورًا %s مقالات تنتظر المراجعة."
+msgstr[4] "ستُنشر فورًا %s مقالة تنتظر المراجعة."
+msgstr[5] "ستُنشر فورًا %s مقالة تنتظر المراجعة."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "تعذر حفظ القسم. يرجى مراجعة الحقول المحددة أدناه."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "جزء عنوان القسم على الموقع. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يُشتق من اسم القسم ما دام مرتبطًا به."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "جزء عنوان القسم على الموقع. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يؤدي تغييره إلى تحديث عناوين الأقسام الفرعية والمقالات وتعطيل الروابط القديمة."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "هل تريد حذف قسم «%s»؟"
@@ -749,6 +897,22 @@ msgstr[5] "%s قسم"
 msgid "The library has no sections yet"
 msgstr "لا توجد أقسام في المكتبة بعد"
 
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "أنشئ قسمًا لوضع مقالات المكتبة فيه."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "يمكن للأعضاء الكتابة"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "التعليقات في المكتبة"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "عند التعطيل، لا تُقبل تعليقات جديدة على المقالات. وتبقى التعليقات المكتوبة سابقًا أسفلها."
+
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
 msgstr "قسم جديد في المكتبة"
@@ -785,6 +949,10 @@ msgstr "الموافقة على الكل"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "بانتظار المراجعة"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "الحالة"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -834,6 +1002,14 @@ msgstr "وصف القسم"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "يظهر تحت اسم القسم في القائمة وتحت عنوانه في صفحته."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "الموقع في شجرة الأقسام"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "القسم الرئيسي"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "نقل إلى قسم"
@@ -865,6 +1041,14 @@ msgstr "يمكن للأعضاء كتابة المقالات هنا"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "ينطبق على أقسام المقالات. يتولى أحد المشرفين نشر ما يكتبه الأعضاء."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "نبذة عن القسم"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "الأقسام الفرعية"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

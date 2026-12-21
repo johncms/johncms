@@ -173,6 +173,18 @@ msgstr "Jaotis „%s“ kustutati ja selle sisu teisaldati jaotisse „%s“."
 msgid "Choose where the contents of the section go."
 msgstr "Vali, kuhu jaotise sisu teisaldada."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Kustuta jaotis"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "VIGA: faili `system.local.php` ei saa kirjutada"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Seaded on salvestatud"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Autori eesnimi"
@@ -220,9 +232,21 @@ msgstr "Muuda jaotist"
 msgid "Choose a section of sections"
 msgstr "Vali alajaotistega jaotis"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "See aadress kuulub raamatukogu lehele. Vali muu aadress."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Teine jaotis samas kohas kasutab juba seda aadressi."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Raamatukogu ülatasand"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Teisi jaotisi saab paigutada ainult jaotisesse, mille tüüp on „Jaotised“."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Artiklite modereerimine"
 msgid "The article \"%s\" is published."
 msgstr "Artikkel „%s“ avaldati."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "Artikkel „%s“ on lugejate eest peidetud ja ootab taas modereerimist."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Avalda kõik"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Kõik modereerimist oodanud artiklid on avaldatud."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Kõik andmebaasis olevad artiklid"
@@ -259,6 +298,11 @@ msgstr "Kõik andmebaasis olevad artiklid"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Otsing"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "Ükskõik milline"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Modereerimist ootavad artiklid"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "Raamatukogu on suletud"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Lisa alajaotis"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Aitäh, lisasin artikli järjehoidjatesse.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>Tore, et siin saab oma materjale avaldada.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "Artiklit ei salvestatud. Kontrolli allpool märgitud välju."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "Jaotises"
@@ -454,6 +506,15 @@ msgstr "Artikkel"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Pealkiri"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Aadress"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Artikli numbri ees olev saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Selle muutmisel töötavad vanad lingid edasi."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr ".txt-fail asendab ülal oleva teksti."
 msgid "Separated by commas."
 msgstr "Eralda komadega."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Kui see on välja lülitatud, ootab artikkel modereerimist ja seda näevad ainult moderaatorid."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Kaanepilt"
@@ -508,6 +573,11 @@ msgstr "Seaded"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Jaotis"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Avaldatud"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Salvesta"
 msgid "Delete the cover image?"
 msgstr "Kas kustutada kaanepilt?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Artikkel jääb kaanepildita. Seda ei saa tagasi võtta."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "Jaotisest „%s“"
@@ -573,6 +647,10 @@ msgstr "Laadi fail alla"
 msgid "Edit"
 msgstr "Muuda"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Tühista avaldamine"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -586,6 +664,11 @@ msgstr "Koos artikliga kustutatakse selle kommentaarid, sildid ja hinnang. Seda 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "Artiklist"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Autor"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -611,6 +694,32 @@ msgstr "Loe"
 msgid "Comments"
 msgstr "Kommentaarid"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Otsi artikleid"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Pealkiri või ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s artikkel ootab modereerimist."
+msgstr[1] "%s artiklit ootab modereerimist."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Kuva artiklid"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Artikleid ei leitud"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Muuda otsingut või lähtesta filtrid."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -632,6 +741,12 @@ msgstr "Jaotis on tühi"
 msgid "Its articles will appear here."
 msgstr "Jaotise artiklid ilmuvad siia."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Halda paneelis"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "Selles jaotises kirjutavad artikleid ainult moderaatorid."
@@ -643,6 +758,13 @@ msgstr "Autor:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Lugemised"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Toimingud"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -695,6 +817,24 @@ msgstr "Teisalda sisu teise jaotisse"
 msgid "Delete together with all the contents"
 msgstr "Kustuta koos kogu sisuga"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "Kohe avaldatakse %s moderaatori ootel artikkel."
+msgstr[1] "Kohe avaldatakse %s moderaatori ootel artiklit."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "Jaotist ei salvestatud. Kontrolli allpool märgitud välju."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Luuakse pealkirjast, kuni seos pealkirjaga on aktiivne."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Saidi aadressi osa, mis koosneb ladina tähtedest, numbritest ja sidekriipsudest. Selle muutmisel muutuvad ka alajaotiste ja artiklite aadressid ning vanad lingid lakkavad töötamast."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "Kas kustutada jaotis „%s“?"
@@ -728,6 +868,22 @@ msgstr[1] "%s jaotist"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "Raamatukogus pole veel jaotisi"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Loo jaotis, kuhu panna raamatukogu artiklid."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Kasutajad saavad kirjutada"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Kommentaarid raamatukogus"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Kui see on välja lülitatud, ei saa artiklitele uusi kommentaare lisada. Juba kirjutatud kommentaarid jäävad artiklite alla alles."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -765,6 +921,10 @@ msgstr "Kinnita kõik"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Ootab modereerimist"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Olek"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -814,6 +974,14 @@ msgstr "Jaotise kirjeldus"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Kuvatakse nime all loendis ja jaotise pealkirja all."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Asukoht puus"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Ülemjaotis"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Teisalda jaotisse"
@@ -845,6 +1013,14 @@ msgstr "Kasutajad saavad siin artikleid kirjutada"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Kehtib artiklijaotisele. Kasutajate artiklid avaldab moderaator."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "Jaotisest"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Alajaotised"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

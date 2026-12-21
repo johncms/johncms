@@ -173,6 +173,18 @@ msgstr "La sezione «%s» è stata eliminata e i suoi contenuti sono stati spost
 msgid "Choose where the contents of the section go."
 msgstr "Scegli dove spostare i contenuti della sezione."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Elimina sezione"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ERRORE: impossibile scrivere il file `system.local.php`"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Impostazioni salvate correttamente"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Nome dell’autore"
@@ -220,9 +232,21 @@ msgstr "Modifica sezione"
 msgid "Choose a section of sections"
 msgstr "Scegli una sezione che contiene altre sezioni"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Questo indirizzo è già in uso da una pagina della biblioteca. Scegline un altro."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Un'altra sezione allo stesso livello usa già questo indirizzo."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Livello principale della biblioteca"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Solo una sezione di tipo «Sezioni» può contenere altre sezioni."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Articoli in moderazione"
 msgid "The article \"%s\" is published."
 msgstr "L’articolo «%s» è stato pubblicato."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "L’articolo «%s» è nascosto ai lettori ed è di nuovo in attesa di moderazione."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Pubblica tutti"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Tutti gli articoli in attesa di moderazione sono stati pubblicati."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Tutti gli articoli nel database"
@@ -259,6 +298,11 @@ msgstr "Tutti gli articoli nel database"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Cerca"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "Qualsiasi"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Articoli in moderazione"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "La biblioteca è chiusa"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Aggiungi sottosezione"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Grazie, ho salvato l’articolo tra i preferiti.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>È bello poter pubblicare i propri contenuti.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "L’articolo non è stato salvato. Controlla i campi evidenziati qui sotto."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "Nella sezione"
@@ -454,6 +506,15 @@ msgstr "Articolo"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Titolo"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Indirizzo"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Parte dell’indirizzo sul sito che precede il numero dell’articolo. Usa lettere dell’alfabeto latino, cifre e trattini. Se la modifichi, i vecchi link continueranno a funzionare."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr "Un file .txt sostituisce il testo inserito qui sopra."
 msgid "Separated by commas."
 msgstr "Separati da virgole."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Se disattivata, l’articolo resta in attesa di moderazione ed è visibile solo ai moderatori."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Copertina"
@@ -508,6 +573,11 @@ msgstr "Impostazioni"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Sezione"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Pubblicato"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Salva"
 msgid "Delete the cover image?"
 msgstr "Vuoi eliminare la copertina?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "L’articolo resterà senza copertina. Questa operazione non può essere annullata."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "Dalla sezione «%s»"
@@ -573,6 +647,10 @@ msgstr "Scarica il file"
 msgid "Edit"
 msgstr "Modifica"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Annulla pubblicazione"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -586,6 +664,11 @@ msgstr "Verranno eliminati anche i commenti, i tag e la valutazione. Questa oper
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "Informazioni sull’articolo"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Autore"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -611,6 +694,32 @@ msgstr "Letture"
 msgid "Comments"
 msgstr "Commenti"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Cerca articoli"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Titolo o ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s articolo in attesa di moderazione."
+msgstr[1] "%s articoli in attesa di moderazione."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Mostra gli articoli"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Nessun articolo trovato"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Modifica la ricerca o reimposta i filtri."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -632,6 +741,12 @@ msgstr "La sezione è vuota"
 msgid "Its articles will appear here."
 msgstr "Qui appariranno i suoi articoli."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Gestisci nel pannello"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "In questa sezione possono scrivere articoli solo i moderatori."
@@ -643,6 +758,13 @@ msgstr "Autore:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Letture"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Azioni"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -695,6 +817,24 @@ msgstr "Sposta i contenuti in un’altra sezione"
 msgid "Delete together with all the contents"
 msgstr "Elimina insieme a tutti i contenuti"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "%s articolo in attesa di moderazione verrà pubblicato subito."
+msgstr[1] "%s articoli in attesa di moderazione verranno pubblicati subito."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "La sezione non è stata salvata: controlla i campi evidenziati qui sotto."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Parte dell'indirizzo della sezione sul sito. Usa lettere dell'alfabeto latino, cifre e trattini. Finché il campo è collegato al titolo, il valore viene ricavato da quest'ultimo."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Parte dell’indirizzo della sezione sul sito. Usa lettere dell’alfabeto latino, cifre e trattini. Se la modifichi, cambieranno anche gli indirizzi delle sottosezioni e degli articoli e i vecchi link non funzioneranno più."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "Vuoi eliminare la sezione «%s»?"
@@ -728,6 +868,22 @@ msgstr[1] "%s sezioni"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "La biblioteca non contiene ancora sezioni"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Crea una sezione per raccogliere gli articoli della biblioteca."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Aperta agli utenti"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Commenti nella biblioteca"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Se disattivata, non è possibile aggiungere nuovi commenti agli articoli. Quelli già scritti restano visibili."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -765,6 +921,10 @@ msgstr "Approva tutti"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "In attesa di moderazione"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Stato"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -814,6 +974,14 @@ msgstr "Descrizione della sezione"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Mostrata sotto il nome negli elenchi e sotto il titolo della sezione."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Posizione nell’albero"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Sezione superiore"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Sposta nella sezione"
@@ -845,6 +1013,14 @@ msgstr "Gli utenti possono scrivere articoli qui"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Per una sezione di articoli: un moderatore approva e pubblica i contributi degli utenti."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "Informazioni sulla sezione"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Sottosezioni"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

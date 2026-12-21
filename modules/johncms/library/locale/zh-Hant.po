@@ -173,6 +173,18 @@ msgstr "分類「%s」已刪除，其內容已移至「%s」。"
 msgid "Choose where the contents of the section go."
 msgstr "請選擇要將分類內容移至何處。"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "刪除分類"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "錯誤：無法寫入檔案 `system.local.php`"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "設定已成功儲存"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "作者名字"
@@ -220,9 +232,21 @@ msgstr "編輯分類"
 msgid "Choose a section of sections"
 msgstr "請選擇包含子分類的分類"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "此網址已被圖書館的頁面使用：請選擇其他網址。"
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "同一層級已有其他分類使用這個網址。"
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "圖書館頂層"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "只有類型為「分類」的分類才能包含其他分類。"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "待審核文章"
 msgid "The article \"%s\" is published."
 msgstr "文章「%s」已發表。"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "文章「%s」已對讀者隱藏，並重新等待審核。"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "全部發布"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "所有待審核的文章皆已發布。"
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "所有待審核的文章都已發表"
@@ -259,6 +298,11 @@ msgstr "所有待審核的文章都已發表"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "搜尋"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "不限"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "待審核的文章"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "圖書館已關閉"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "新增子分類"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>謝謝，我已經把這篇文章加入書籤了。</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>可以發表自己的作品真是太棒了。</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "文章未儲存：請檢查下方標示的欄位。"
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "所屬分類"
@@ -454,6 +506,15 @@ msgstr "文章"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "標題"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "網址"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "此為網址中位於文章編號之前的一部分：拉丁字母、數字和連字號。變更後，舊連結仍可使用。"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr ".txt 檔案會取代上方的內容。"
 msgid "Separated by commas."
 msgstr "以逗號分隔。"
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "關閉後，文章會等待審核，只有版主看得到。"
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "封面"
@@ -508,6 +573,11 @@ msgstr "設定"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "分類"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "已發布"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "儲存"
 msgid "Delete the cover image?"
 msgstr "確定要刪除封面圖片嗎？"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "文章將沒有封面。此操作無法復原。"
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "來自分類「%s」"
@@ -572,6 +646,10 @@ msgstr "下載檔案"
 msgid "Edit"
 msgstr "編輯"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "取消發布"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -585,6 +663,11 @@ msgstr "其評論、標籤與評分也將一併刪除。此操作無法復原。
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "關於文章"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "作者"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -609,6 +692,31 @@ msgstr "閱讀次數"
 msgid "Comments"
 msgstr "評論"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "搜尋文章"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "標題或 ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "有 %s 篇文章正在等待審核。"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "顯示"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "找不到文章"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "請變更搜尋條件或重設篩選條件。"
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -629,6 +737,12 @@ msgstr "分類是空的"
 msgid "Its articles will appear here."
 msgstr "其文章將顯示於此。"
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "在管理面板中管理"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "此分類只有版主可以撰寫文章。"
@@ -640,6 +754,13 @@ msgstr "作者："
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "閱讀次數"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "操作"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -691,6 +812,23 @@ msgstr "將內容移至其他分類"
 msgid "Delete together with all the contents"
 msgstr "連同所有內容一併刪除"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "等待版主審核的 %s 篇文章將立即發布。"
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "分類未儲存：請檢查下方標示的欄位。"
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "此為網站網址的一部分：拉丁字母、數字和連字號。與標題連結時會依標題產生。"
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "此為網站網址的一部分：拉丁字母、數字和連字號。變更後，子分類和文章的網址也會隨之改變，舊連結將失效。"
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "確定要刪除分類「%s」嗎？"
@@ -723,6 +861,22 @@ msgstr[0] "%s 個分類"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "圖書館尚無分類"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "建立分類：圖書館的文章會放入其中。"
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "會員投稿"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "圖書館中的評論"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "關閉後，文章不再接受新評論。已發表的評論仍會保留在文章下方。"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -760,6 +914,10 @@ msgstr "全部核准"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "等待審核"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "狀態"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -809,6 +967,14 @@ msgstr "分類描述"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "顯示於列表中的名稱下方，以及分類標題下方。"
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "在目錄樹中的位置"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "上層分類"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "移至分類"
@@ -840,6 +1006,14 @@ msgstr "允許會員在此投稿"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "適用於文章分類；由版主發表會員撰寫的內容。"
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "分類資訊"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "子分類"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

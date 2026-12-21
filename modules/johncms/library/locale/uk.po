@@ -173,6 +173,18 @@ msgstr "Розділ «%s» видалено, вміст перенесено д
 msgid "Choose where the contents of the section go."
 msgstr "Виберіть, куди перенести вміст розділу."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Видалити розділ"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ПОМИЛКА: Не вдалося записати файл `system.local.php`"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Налаштування успішно збережено"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Ім'я автора"
@@ -220,9 +232,21 @@ msgstr "Редагувати розділ"
 msgid "Choose a section of sections"
 msgstr "Виберіть розділ із підрозділами"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Ця адреса зайнята сторінкою бібліотеки: виберіть іншу."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Така адреса вже є в іншого розділу на цьому ж рівні."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Корінь бібліотеки"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Інші розділи можна вкладати лише в розділ типу «Розділи»."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Модерація статей"
 msgid "The article \"%s\" is published."
 msgstr "Статтю «%s» опубліковано."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "Статтю «%s» приховано від читачів, вона знову очікує модерації."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Опублікувати всі"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Усі статті, що очікували модерації, опубліковано."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Всі статті додані в базу даних"
@@ -259,6 +298,11 @@ msgstr "Всі статті додані в базу даних"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Пошук"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "Будь-який"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Статті на модерації"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "Бібліотека закрита"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Додати підрозділ"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Дякую, додав статтю в закладки.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>Чудово, що можна публікувати власні матеріали.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "Статтю не збережено: перевірте позначені нижче поля."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "У розділі"
@@ -454,6 +506,15 @@ msgstr "Стаття"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Назва"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Адреса"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Її частина адреси на сайті перед номером статті: латинські літери, цифри й дефіси. Якщо її змінити, старі посилання й далі працюватимуть."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr "Файл .txt замінює текст вище."
 msgid "Separated by commas."
 msgstr "Через кому."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Якщо вимкнути, стаття очікує модерації і її бачать лише модератори."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Обкладинка"
@@ -508,6 +573,11 @@ msgstr "Налаштування"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Розділ"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Опубліковано"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Зберегти"
 msgid "Delete the cover image?"
 msgstr "Видалити обкладинку?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Стаття залишиться без обкладинки. Скасувати це не можна."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "З розділу «%s»"
@@ -575,6 +649,10 @@ msgstr "Завантаження файлу"
 msgid "Edit"
 msgstr "Редагувати"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Зняти з публікації"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -588,6 +666,11 @@ msgstr "Разом із нею видаляться коментарі, теги
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "Про статтю"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Автор"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -615,6 +698,34 @@ msgstr "Прочитано"
 msgid "Comments"
 msgstr "Коментарі"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Пошук статей"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Назва або ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s стаття очікує модерації."
+msgstr[1] "%s статті очікують модерації."
+msgstr[2] "%s статей очікують модерації."
+msgstr[3] "%s статті очікують модерації."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Показати"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Статей не знайдено"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Змініть запит або скиньте фільтри."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -638,6 +749,12 @@ msgstr "Розділ порожній"
 msgid "Its articles will appear here."
 msgstr "Тут з'являться його статті."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Керувати в панелі"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "У цьому розділі писати статті можуть лише модератори."
@@ -649,6 +766,13 @@ msgstr "Автор:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Прочитання"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Дії"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -703,6 +827,26 @@ msgstr "Перенести вміст до іншого розділу"
 msgid "Delete together with all the contents"
 msgstr "Видалити разом з усім вмістом"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "Одразу буде опубліковано %s статтю, що очікує модератора."
+msgstr[1] "Одразу буде опубліковано %s статті, що очікують модератора."
+msgstr[2] "Одразу буде опубліковано %s статей, що очікують модератора."
+msgstr[3] "Одразу буде опубліковано %s статті, що очікують модератора."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "Розділ не збережено: перевірте позначені нижче поля."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Його частина адреси на сайті: латинські літери, цифри й дефіси. Поки поле пов'язане із заголовком, адреса будується з нього."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Його частина адреси на сайті: латинські літери, цифри й дефіси. Разом із нею змінюються адреси підрозділів і статей, а старі посилання перестають працювати."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "Видалити розділ «%s»?"
@@ -738,6 +882,22 @@ msgstr[3] "%s розділу"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "У бібліотеці поки немає розділів"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Створіть розділ: у ньому зберігатимуться статті бібліотеки."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Пишуть учасники"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Коментарі в бібліотеці"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Якщо вимкнути, нові коментарі до статей не приймаються. Уже написані залишаться під статтями."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -775,6 +935,10 @@ msgstr "Затвердити всі"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Очікують модерації"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Статус"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -824,6 +988,14 @@ msgstr "Опис розділу"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Показується під назвою в списку та під заголовком розділу."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Місце в дереві"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Батьківський розділ"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Перемістити в розділ"
@@ -855,6 +1027,14 @@ msgstr "Учасники можуть писати сюди статті"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Для розділу зі статтями; написане публікує модератор."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "Про розділ"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Підрозділи"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

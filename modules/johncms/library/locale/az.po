@@ -173,6 +173,18 @@ msgstr "«%s» bölməsi silindi, məzmunu isə «%s» bölməsinə köçürüld
 msgid "Choose where the contents of the section go."
 msgstr "Bölmənin məzmununun hara köçürüləcəyini seçin."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Bölməni sil"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "XƏTA: `system.local.php` faylına yazmaq mümkün olmadı"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Parametrlər saxlanıldı"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Müəllifin adı"
@@ -220,9 +232,21 @@ msgstr "Bölməyə düzəliş et"
 msgid "Choose a section of sections"
 msgstr "Alt bölmələri olan bölmə seç"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Bu ünvan kitabxananın bir səhifəsinə aiddir. Başqa ünvan seçin."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Eyni yerdəki başqa bölmə artıq bu ünvandan istifadə edir."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Kitabxananın üst səviyyəsi"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Başqa bölmələri yalnız «Bölmələr» növündə olan bölməyə yerləşdirmək olar."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Məqalələrin yoxlanması"
 msgid "The article \"%s\" is published."
 msgstr "«%s» məqaləsi dərc edildi."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "«%s» məqaləsi oxuculardan gizlədildi və yenidən yoxlama gözləyir."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Hamısını dərc et"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Yoxlama gözləyən bütün məqalələr dərc edildi."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Verilənlər bazasına əlavə edilmiş bütün məqalələr"
@@ -259,6 +298,11 @@ msgstr "Verilənlər bazasına əlavə edilmiş bütün məqalələr"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Axtar"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "İstənilən"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Yoxlama gözləyən məqalələr"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "Kitabxana bağlıdır"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Alt bölmə əlavə et"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Təşəkkürlər, məqaləni əlfəcinlərə əlavə etdim.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>Burada öz materialınızı dərc edə bilməyiniz çox yaxşıdır.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "Məqalə saxlanılmadı. Aşağıda işarələnmiş sahələri yoxlayın."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "Bölmədə"
@@ -454,6 +506,15 @@ msgstr "Məqalə"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Başlıq"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Ünvan"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Saytdakı ünvanda məqalə nömrəsindən əvvəl gələn hissə. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Bu hissə dəyişdirilsə də, köhnə keçidlər işləməyə davam edəcək."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr ".txt faylı yuxarıdakı mətni əvəz edəcək."
 msgid "Separated by commas."
 msgstr "Vergüllə ayırın."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Söndürüldükdə məqalə yoxlama gözləyir və onu yalnız moderatorlar görür."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Üz qabığı"
@@ -508,6 +573,11 @@ msgstr "Parametrlər"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Bölmə"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Dərc edilib"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Saxla"
 msgid "Delete the cover image?"
 msgstr "Üz qabığı silinsin?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Məqalə üz qabığı olmadan qalacaq. Bu əməliyyatı geri qaytarmaq mümkün deyil."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "«%s» bölməsindən"
@@ -573,6 +647,10 @@ msgstr "Faylı yüklə"
 msgid "Edit"
 msgstr "Düzəliş et"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Dərcdən çıxar"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -586,6 +664,11 @@ msgstr "Şərhlər, teqlər və reytinq də məqalə ilə birlikdə silinəcək.
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "Məqalə haqqında"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Müəllif"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -611,6 +694,32 @@ msgstr "Oxu"
 msgid "Comments"
 msgstr "Şərhlər"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Məqalələri axtar"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Başlıq və ya ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s məqalə yoxlama gözləyir."
+msgstr[1] "%s məqalə yoxlama gözləyir."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Göstər"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Məqalə tapılmadı"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Sorğunu dəyişin və ya filtrləri sıfırlayın."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -632,6 +741,12 @@ msgstr "Bölmə boşdur"
 msgid "Its articles will appear here."
 msgstr "Bölmənin məqalələri burada görünəcək."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Paneldə idarə et"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "Bu bölməyə yalnız moderatorlar məqalə yaza bilər."
@@ -643,6 +758,13 @@ msgstr "Müəllif:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Oxunmalar"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Əməliyyatlar"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -695,6 +817,24 @@ msgstr "Məzmunu başqa bölməyə köçür"
 msgid "Delete together with all the contents"
 msgstr "Bütün məzmunla birlikdə sil"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "Yoxlama gözləyən %s məqalə dərhal dərc ediləcək."
+msgstr[1] "Yoxlama gözləyən %s məqalə dərhal dərc ediləcək."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "Bölmə saxlanılmadı. Aşağıda işarələnmiş sahələri yoxlayın."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Saytdakı ünvanın bu bölməyə aid hissəsi. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Başlıqla əlaqələndirildikdə bu hissə başlıqdan yaradılır."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Saytdakı ünvanın bu bölməyə aid hissəsi. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Dəyişdirildikdə alt bölmələrin və məqalələrin ünvanları da dəyişir və köhnə keçidlər işləmir."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "«%s» bölməsi silinsin?"
@@ -728,6 +868,22 @@ msgstr[1] "%s bölmə"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "Kitabxanada hələ bölmə yoxdur"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Kitabxananın məqalələrini yerləşdirmək üçün bölmə yaradın."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Üzvlər yaza bilər"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Kitabxanada şərhlər"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Söndürüldükdə məqalələrə yeni şərh yazmaq olmur. Əvvəl yazılmış şərhlər məqalələrin altında qalır."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -765,6 +921,10 @@ msgstr "Hamısını təsdiqlə"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Yoxlama gözləyir"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Status"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -814,6 +974,14 @@ msgstr "Bölmənin təsviri"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Siyahıda adın, bölmə səhifəsində isə başlığın altında göstərilir."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Bölmə ağacındakı yer"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Üst bölmə"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Bölməyə köçür"
@@ -845,6 +1013,14 @@ msgstr "Üzvlər burada məqalə yaza bilər"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Məqalə bölməsi üçün nəzərdə tutulub. Üzvlərin yazdıqlarını moderator dərc edir."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "Bölmə haqqında"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Alt bölmələr"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

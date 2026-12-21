@@ -173,6 +173,18 @@ msgstr "Sekcija „%s“ je obrisana, a njen sadržaj premešten u „%s“."
 msgid "Choose where the contents of the section go."
 msgstr "Izaberite gde želite da premestite sadržaj sekcije."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Obriši sekciju"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "GREŠKA: Upis u datoteku `system.local.php` nije moguć"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Podešavanja su uspešno sačuvana"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Ime autora"
@@ -220,9 +232,21 @@ msgstr "Uredi sekciju"
 msgid "Choose a section of sections"
 msgstr "Izaberi sekciju sa podsekcijama"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Ova adresa pripada stranici biblioteke. Izaberite drugu."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Druga sekcija na istom mestu već koristi tu adresu."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Najviši nivo biblioteke"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Samo sekcija tipa „Sekcije“ može da sadrži druge sekcije."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Moderacija članaka"
 msgid "The article \"%s\" is published."
 msgstr "Članak „%s“ je objavljen."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "Članak „%s“ je sakriven od čitalaca i ponovo čeka moderaciju."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Objavi sve"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Svi članci koji su čekali moderaciju su objavljeni."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Svi članci u bazi podataka"
@@ -259,6 +298,11 @@ msgstr "Svi članci u bazi podataka"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Pretraga"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "Bilo koji"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Članci koji čekaju moderaciju"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "Biblioteka je zatvorena"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Dodaj podsekciju"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Hvala, sačuvao sam članak u obeleživačima.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>Odlično je što možemo da objavljujemo sopstvene materijale.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "Članak nije sačuvan. Proverite označena polja ispod."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "U sekciji"
@@ -454,6 +506,15 @@ msgstr "Članak"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Naslov"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Adresa"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Deo adrese na sajtu ispred broja članka. Sadrži latinična slova, cifre i crtice. Ako se promeni, stare veze i dalje rade."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr "Datoteka .txt zamenjuje tekst iznad."
 msgid "Separated by commas."
 msgstr "Odvojite zarezima."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Kada je isključeno, članak čeka moderaciju i vide ga samo moderatori."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Naslovna slika"
@@ -508,6 +573,11 @@ msgstr "Podešavanja"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Sekcija"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Objavljeno"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Sačuvaj"
 msgid "Delete the cover image?"
 msgstr "Obrisati naslovnu sliku?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Članak će ostati bez naslovne slike. Ova radnja je trajna."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "Iz sekcije „%s“"
@@ -574,6 +648,10 @@ msgstr "Preuzmi datoteku"
 msgid "Edit"
 msgstr "Uredi"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Povuci iz objave"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -587,6 +665,11 @@ msgstr "Zajedno sa člankom brišu se njegovi komentari, oznake i ocena. Brisanj
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "O članku"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Autor"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -613,6 +696,33 @@ msgstr "Čitaj"
 msgid "Comments"
 msgstr "Komentari"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Pretraži članke"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Naslov ili ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s članak čeka moderaciju."
+msgstr[1] "%s članka čekaju moderaciju."
+msgstr[2] "%s članaka čeka moderaciju."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Prikaži ih"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Nema pronađenih članaka"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Promenite upit ili poništite filtere."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -635,6 +745,12 @@ msgstr "Sekcija je prazna"
 msgid "Its articles will appear here."
 msgstr "Ovde će se prikazati članci iz ove sekcije."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Upravljaj u panelu"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "U ovoj sekciji članke pišu samo moderatori."
@@ -646,6 +762,13 @@ msgstr "Autor:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Čitanja"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Radnje"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -699,6 +822,25 @@ msgstr "Premesti sadržaj u drugu sekciju"
 msgid "Delete together with all the contents"
 msgstr "Obriši zajedno sa sadržajem"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "Odmah se objavljuje %s članak koji čeka moderatora."
+msgstr[1] "Odmah se objavljuju %s članka koja čekaju moderatora."
+msgstr[2] "Odmah se objavljuje %s članaka koji čekaju moderatora."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "Sekcija nije sačuvana. Proverite označena polja ispod."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Deo adrese na sajtu koji sadrži latinična slova, cifre i crtice. Generiše se iz naslova dok je povezan sa njim."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Deo adrese na sajtu koji sadrži latinična slova, cifre i crtice. Sa njim se menjaju i adrese podsekcija i članaka, a stare veze prestaju da rade."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "Obrisati sekciju „%s“?"
@@ -733,6 +875,22 @@ msgstr[2] "%s sekcija"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "Biblioteka još nema sekcija"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Napravite sekciju za članke biblioteke."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Korisnici pišu"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Komentari u biblioteci"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Kada je isključeno, članci ne primaju nove komentare. Već napisani komentari ostaju ispod članaka."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -770,6 +928,10 @@ msgstr "Odobri sve"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Čeka moderaciju"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Status"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -819,6 +981,14 @@ msgstr "Opis sekcije"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Prikazuje se ispod naziva na listi i ispod naslova sekcije."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Položaj u stablu"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Nadređena sekcija"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Premesti u sekciju"
@@ -850,6 +1020,14 @@ msgstr "Korisnici ovde pišu članke"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Važi za sekciju sa člancima. Moderator objavljuje članke korisnika."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "O sekciji"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Podsekcije"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

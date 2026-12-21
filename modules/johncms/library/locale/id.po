@@ -173,6 +173,18 @@ msgstr "Bagian \"%s\" telah dihapus dan isinya dipindahkan ke \"%s\"."
 msgid "Choose where the contents of the section go."
 msgstr "Pilih tujuan pemindahan isi bagian ini."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Hapus bagian"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "GALAT: Tidak dapat menulis berkas `system.local.php`"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Pengaturan berhasil disimpan"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Nama penulis"
@@ -220,9 +232,21 @@ msgstr "Sunting Bagian"
 msgid "Choose a section of sections"
 msgstr "Pilih bagian yang berisi subbagian"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Alamat ini sudah digunakan oleh salah satu halaman perpustakaan. Pilih alamat lain."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Bagian lain pada tingkat yang sama sudah menggunakan alamat ini."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Tingkat teratas perpustakaan"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Hanya bagian berjenis \"Bagian\" yang dapat memuat bagian lain."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Moderasi Artikel"
 msgid "The article \"%s\" is published."
 msgstr "Artikel \"%s\" telah diterbitkan."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "Artikel \"%s\" disembunyikan dari pembaca dan kembali menunggu moderasi."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Terbitkan semua"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Semua artikel yang menunggu moderasi telah diterbitkan."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Semua artikel ditambahkan ke basis data"
@@ -259,6 +298,11 @@ msgstr "Semua artikel ditambahkan ke basis data"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Cari"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "Semua"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Artikel tentang moderasi"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "Perpustakaan ditutup"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Tambah subbagian"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Terima kasih, artikelnya sudah saya tandai.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>Senang sekali bisa menerbitkan tulisan sendiri.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "Artikel tidak disimpan. Periksa kolom yang ditandai di bawah ini."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "Di bagian"
@@ -454,6 +506,15 @@ msgstr "Artikel"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Judul"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Alamat"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Bagian dari alamat di situs yang terletak sebelum nomor artikel. Gunakan huruf Latin, angka, dan tanda hubung. Jika nilainya diubah, tautan lama tetap berfungsi."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr "Berkas .txt menggantikan teks di atas."
 msgid "Separated by commas."
 msgstr "Pisahkan dengan koma."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Jika dinonaktifkan, artikel menunggu moderasi dan hanya dapat dilihat moderator."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Sampul"
@@ -508,6 +573,11 @@ msgstr "Pengaturan"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Bagian"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Diterbitkan"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Simpan"
 msgid "Delete the cover image?"
 msgstr "Hapus gambar sampul?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Artikel tidak akan memiliki sampul. Tindakan ini tidak dapat dibatalkan."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "Dari bagian “%s”"
@@ -572,6 +646,10 @@ msgstr "Unduh berkas"
 msgid "Edit"
 msgstr "Sunting"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Batalkan penerbitan"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -585,6 +663,11 @@ msgstr "Komentar, tag, dan penilaiannya juga akan dihapus. Tindakan ini tidak da
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "Tentang artikel"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Penulis"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -609,6 +692,31 @@ msgstr "Jumlah dibaca"
 msgid "Comments"
 msgstr "Komentar"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Cari artikel"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Judul atau ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s artikel menunggu moderasi."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Tampilkan artikel"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Tidak ada artikel yang ditemukan"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Ubah kata pencarian atau setel ulang filter."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -629,6 +737,12 @@ msgstr "Bagian ini kosong"
 msgid "Its articles will appear here."
 msgstr "Artikel dari bagian ini akan tampil di sini."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Kelola di panel admin"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "Hanya moderator yang dapat menulis artikel di bagian ini."
@@ -640,6 +754,13 @@ msgstr "Penulis:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Jumlah dibaca"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Tindakan"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -691,6 +812,23 @@ msgstr "Pindahkan isi ke bagian lain"
 msgid "Delete together with all the contents"
 msgstr "Hapus beserta seluruh isinya"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "%s artikel yang menunggu moderasi langsung diterbitkan sekaligus."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "Bagian belum disimpan. Periksa kolom yang ditandai di bawah ini."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Bagian dari alamat di situs. Gunakan huruf Latin, angka, dan tanda hubung. Selama kolom ini ditautkan ke judul, nilainya dibuat dari judul tersebut."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Bagian dari alamat di situs. Gunakan huruf Latin, angka, dan tanda hubung. Jika nilainya berubah, alamat subbagian dan artikel ikut berubah sehingga tautan lama tidak lagi berfungsi."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "Hapus bagian “%s”?"
@@ -723,6 +861,22 @@ msgstr[0] "%s bagian"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "Perpustakaan belum memiliki bagian"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Buat bagian untuk menempatkan artikel perpustakaan."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Anggota dapat menulis"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Komentar di perpustakaan"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Jika dinonaktifkan, artikel tidak menerima komentar baru. Komentar yang sudah ditulis tetap ditampilkan di bawah artikel."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -760,6 +914,10 @@ msgstr "Terima semua"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Menunggu moderasi"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Status"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -809,6 +967,14 @@ msgstr "Deskripsi Bagian"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Ditampilkan di bawah nama dalam daftar dan di bawah judul bagian."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Posisi dalam struktur bagian"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Bagian induk"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Pindah ke Bagian"
@@ -840,6 +1006,14 @@ msgstr "Anggota dapat menulis artikel di sini"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Untuk bagian yang berisi artikel. Tulisan anggota diterbitkan oleh moderator."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "Tentang bagian"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Subbagian"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

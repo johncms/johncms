@@ -173,6 +173,18 @@ msgstr "“%s” বিভাগটি মুছে ফেলা হয়েছ
 msgid "Choose where the contents of the section go."
 msgstr "বিভাগের বিষয়বস্তু কোথায় সরাবেন তা বেছে নিন।"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "বিভাগ মুছুন"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ত্রুটি: `system.local.php` ফাইলে লেখা যাচ্ছে না"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "লেখকের নামের প্রথম অংশ"
@@ -220,9 +232,21 @@ msgstr "বিভাগ সম্পাদনা করুন"
 msgid "Choose a section of sections"
 msgstr "উপবিভাগ রয়েছে এমন একটি বিভাগ বেছে নিন"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "এই ঠিকানাটি লাইব্রেরির একটি পৃষ্ঠা ব্যবহার করছে। অন্য একটি ঠিকানা বেছে নিন।"
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "একই স্তরের অন্য একটি বিভাগ ইতিমধ্যে এই ঠিকানাটি ব্যবহার করছে।"
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "লাইব্রেরির মূল স্তর"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "শুধু “বিভাগ” ধরনের বিভাগেই অন্য বিভাগ রাখা যায়।"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "নিবন্ধ পর্যালোচনা"
 msgid "The article \"%s\" is published."
 msgstr "“%s” নিবন্ধটি প্রকাশ করা হয়েছে।"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "“%s” নিবন্ধটি পাঠকদের কাছ থেকে লুকানো হয়েছে এবং আবার পর্যালোচনার অপেক্ষায় আছে।"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "সব প্রকাশ করুন"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "পর্যালোচনার অপেক্ষায় থাকা সব নিবন্ধ প্রকাশিত হয়েছে।"
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "সব নিবন্ধ প্রকাশ করা হয়েছে"
@@ -259,6 +298,11 @@ msgstr "সব নিবন্ধ প্রকাশ করা হয়েছ�
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "অনুসন্ধান"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "যেকোনোটি"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "পর্যালোচনার অপেক্ষায় থাক�
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "লাইব্রেরি বন্ধ"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "উপবিভাগ যোগ করুন"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>ধন্যবাদ, নিবন্ধটি বুকমার্
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>নিজের লেখা প্রকাশ করা যায়, দারুণ ব্যাপার!</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "নিবন্ধটি সংরক্ষণ করা হয়নি। নিচে চিহ্নিত ক্ষেত্রগুলো পরীক্ষা করুন।"
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "বিভাগ:"
@@ -454,6 +506,15 @@ msgstr "নিবন্ধ"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "শিরোনাম"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "ঠিকানা"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "সাইটের ঠিকানায় নিবন্ধ নম্বরের আগের অংশ। লাতিন বর্ণ, অঙ্ক ও হাইফেন ব্যবহার করুন। এটি বদলালেও পুরোনো লিংকগুলো কাজ করবে।"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr ".txt ফাইলের লেখা ওপরের লেখার জ
 msgid "Separated by commas."
 msgstr "কমা দিয়ে আলাদা করুন।"
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "বন্ধ করলে নিবন্ধটি পর্যালোচনার অপেক্ষায় থাকবে এবং শুধু মডারেটররা এটি দেখতে পাবেন।"
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "প্রচ্ছদ"
@@ -508,6 +573,11 @@ msgstr "সেটিংস"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "বিভাগ"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "প্রকাশিত"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "সংরক্ষণ করুন"
 msgid "Delete the cover image?"
 msgstr "প্রচ্ছদের ছবিটি মুছে ফেলবেন?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "নিবন্ধটিতে কোনো প্রচ্ছদ থাকবে না। এটি পূর্বাবস্থায় ফেরানো যাবে না।"
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "“%s” বিভাগ থেকে"
@@ -573,6 +647,10 @@ msgstr "ফাইল ডাউনলোড করুন"
 msgid "Edit"
 msgstr "সম্পাদনা করুন"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "অপ্রকাশিত করুন"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -586,6 +664,11 @@ msgstr "নিবন্ধটির সঙ্গে এর মন্তব্য
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "নিবন্ধ সম্পর্কে"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "লেখক"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -611,6 +694,32 @@ msgstr "পঠনের সংখ্যা"
 msgid "Comments"
 msgstr "মন্তব্য"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "নিবন্ধ অনুসন্ধান"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "শিরোনাম বা আইডি"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%sটি নিবন্ধ পর্যালোচনার অপেক্ষায় আছে।"
+msgstr[1] "%sটি নিবন্ধ পর্যালোচনার অপেক্ষায় আছে।"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "নিবন্ধগুলো দেখুন"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "কোনো নিবন্ধ পাওয়া যায়নি"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "অনুসন্ধানের লেখা বদলান অথবা ফিল্টারগুলো রিসেট করুন।"
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -632,6 +741,12 @@ msgstr "বিভাগটি খালি"
 msgid "Its articles will appear here."
 msgstr "এই বিভাগের নিবন্ধগুলো এখানে দেখা যাবে।"
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "প্যানেলে পরিচালনা করুন"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "এই বিভাগে শুধু মডারেটররা নিবন্ধ লিখতে পারেন।"
@@ -643,6 +758,13 @@ msgstr "লেখক:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "পঠনের সংখ্যা"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "করণীয়"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -695,6 +817,24 @@ msgstr "বিষয়বস্তু অন্য বিভাগে সরা
 msgid "Delete together with all the contents"
 msgstr "সব বিষয়বস্তুসহ মুছে ফেলুন"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "পর্যালোচনার অপেক্ষায় থাকা %sটি নিবন্ধ সঙ্গে সঙ্গেই প্রকাশিত হবে।"
+msgstr[1] "পর্যালোচনার অপেক্ষায় থাকা %sটি নিবন্ধ সঙ্গে সঙ্গেই প্রকাশিত হবে।"
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "বিভাগটি সংরক্ষণ করা যায়নি। নিচে চিহ্নিত ক্ষেত্রগুলো পরীক্ষা করুন।"
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "সাইটে বিভাগটির ঠিকানার অংশ। লাতিন বর্ণ, অঙ্ক ও হাইফেন ব্যবহার করুন। শিরোনামের সঙ্গে যুক্ত থাকলে শিরোনাম থেকেই এটি তৈরি হয়।"
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "সাইটে বিভাগটির ঠিকানার অংশ। লাতিন বর্ণ, অঙ্ক ও হাইফেন ব্যবহার করুন। এটি বদলালে উপবিভাগ ও নিবন্ধের ঠিকানাও বদলাবে, আর পুরোনো লিংকগুলো কাজ করবে না।"
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "“%s” বিভাগটি মুছে ফেলবেন?"
@@ -728,6 +868,22 @@ msgstr[1] "%sটি বিভাগ"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "লাইব্রেরিতে এখনো কোনো বিভাগ নেই"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "লাইব্রেরির নিবন্ধ রাখার জন্য একটি বিভাগ তৈরি করুন।"
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "সদস্যরা লিখতে পারেন"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "লাইব্রেরিতে মন্তব্য"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "বন্ধ করলে নিবন্ধে নতুন মন্তব্য করা যাবে না। আগে লেখা মন্তব্যগুলো নিবন্ধের নিচে থেকে যাবে।"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -765,6 +921,10 @@ msgstr "সব অনুমোদন করুন"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "পর্যালোচনার অপেক্ষায়"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "অবস্থা"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -814,6 +974,14 @@ msgstr "বিভাগের বিবরণ"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "তালিকায় বিভাগের নামের নিচে এবং বিভাগ পৃষ্ঠায় শিরোনামের নিচে দেখানো হয়।"
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "বিভাগের কাঠামোতে অবস্থান"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "ঊর্ধ্বতন বিভাগ"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "যে বিভাগে সরাবেন"
@@ -845,6 +1013,14 @@ msgstr "সদস্যরা এখানে নিবন্ধ লিখতে
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "এটি নিবন্ধের বিভাগের জন্য। সদস্যদের লেখা একজন মডারেটর প্রকাশ করেন।"
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "বিভাগ সম্পর্কে"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "উপবিভাগ"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

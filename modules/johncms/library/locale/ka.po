@@ -173,6 +173,18 @@ msgstr "განყოფილება „%s“ წაიშალა, ში
 msgid "Choose where the contents of the section go."
 msgstr "აირჩიეთ, სად გადავიდეს განყოფილების შიგთავსი."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "განყოფილების წაშლა"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "შეცდომა: `system.local.php` ფაილში ჩაწერა ვერ მოხერხდა"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "პარამეტრები შენახულია"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "ავტორის სახელი"
@@ -220,9 +232,21 @@ msgstr "განყოფილების შეცვლა"
 msgid "Choose a section of sections"
 msgstr "აირჩიეთ ქვეგანყოფილებების შემცველი განყოფილება"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "ეს მისამართი ბიბლიოთეკის გვერდს ეკუთვნის. აირჩიეთ სხვა."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "ამავე ადგილას სხვა განყოფილება უკვე იყენებს ამ მისამართს."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "ბიბლიოთეკის უმაღლესი დონე"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "სხვა განყოფილებების განთავსება მხოლოდ „განყოფილებები“ ტიპის განყოფილებაშია შესაძლებელი."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "სტატიების შემოწმება"
 msgid "The article \"%s\" is published."
 msgstr "სტატია „%s“ გამოქვეყნდა."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "სტატია „%s“ მკითხველებისთვის დამალულია და კვლავ შემოწმებას ელოდება."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "ყველას გამოქვეყნება"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "შემოწმების მომლოდინე ყველა სტატია გამოქვეყნდა."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "მონაცემთა ბაზაში დამატებული ყველა სტატია"
@@ -259,6 +298,11 @@ msgstr "მონაცემთა ბაზაში დამატებუ�
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "ძიება"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "ნებისმიერი"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "შესამოწმებელი სტატიები"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "ბიბლიოთეკა დახურულია"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "ქვეგანყოფილების დამატება"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>გმადლობთ, სტატია სანიშნებ
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>კარგია, რომ აქ საკუთარი მასალის გამოქვეყნებაა შესაძლებელი.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "სტატია არ შენახულა. შეამოწმეთ ქვემოთ მონიშნული ველები."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "განყოფილებაში"
@@ -454,6 +506,15 @@ msgstr "სტატია"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "სათაური"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "მისამართი"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "მისამართის ნაწილი საიტზე სტატიის ნომრის წინ: ლათინური ასოები, ციფრები და დეფისები. მისი შეცვლის შემდეგაც ძველი ბმულები კვლავ იმუშავებს."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr ".txt ფაილი ზემოთ მოყვანილ ტექ�
 msgid "Separated by commas."
 msgstr "გამოყავით მძიმეებით."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "გათიშვისას სტატია შემოწმებას ელოდება და მას მხოლოდ მოდერატორები ხედავენ."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "ყდა"
@@ -508,6 +573,11 @@ msgstr "პარამეტრები"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "განყოფილება"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "გამოქვეყნებული"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "შენახვა"
 msgid "Delete the cover image?"
 msgstr "წაიშალოს ყდის სურათი?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "სტატია ყდის გარეშე დარჩება. ამ მოქმედების გაუქმება შეუძლებელია."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "განყოფილებიდან „%s“"
@@ -573,6 +647,10 @@ msgstr "ფაილის ჩამოტვირთვა"
 msgid "Edit"
 msgstr "შეცვლა"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "გამოქვეყნების გაუქმება"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -586,6 +664,11 @@ msgstr "მასთან ერთად წაიშლება კომე
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "სტატიის შესახებ"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "ავტორი"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -611,6 +694,32 @@ msgstr "წაკითხვა"
 msgid "Comments"
 msgstr "კომენტარები"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "სტატიების ძიება"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "სათაური ან ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "შემოწმებას ელოდება %s სტატია."
+msgstr[1] "შემოწმებას ელოდება %s სტატია."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "ჩვენება"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "სტატიები ვერ მოიძებნა"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "შეცვალეთ საძიებო ფრაზა ან გაასუფთავეთ ფილტრები."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -632,6 +741,12 @@ msgstr "განყოფილება ცარიელია"
 msgid "Its articles will appear here."
 msgstr "მისი სტატიები აქ გამოჩნდება."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "პანელში მართვა"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "ამ განყოფილებაში სტატიებს მხოლოდ მოდერატორები წერენ."
@@ -643,6 +758,13 @@ msgstr "ავტორი:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "წაკითხვები"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "მოქმედებები"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -695,6 +817,24 @@ msgstr "შიგთავსის სხვა განყოფილებ�
 msgid "Delete together with all the contents"
 msgstr "მთელ შიგთავსთან ერთად წაშლა"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "შემოწმების მომლოდინე %s სტატია დაუყოვნებლივ გამოქვეყნდება."
+msgstr[1] "შემოწმების მომლოდინე %s სტატია დაუყოვნებლივ გამოქვეყნდება."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "განყოფილება ვერ შეინახა. შეამოწმეთ ქვემოთ მონიშნული ველები."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "განყოფილების მისამართის ნაწილი საიტზე: ლათინური ასოები, ციფრები და დეფისები. სათაურთან დაკავშირებისას სათაურიდან იქმნება."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "განყოფილების მისამართის ნაწილი საიტზე: ლათინური ასოები, ციფრები და დეფისები. მისი შეცვლისას ქვეგანყოფილებებისა და სტატიების მისამართებიც იცვლება და ძველი ბმულები აღარ იმუშავებს."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "წაიშალოს განყოფილება „%s“?"
@@ -728,6 +868,22 @@ msgstr[1] "%s განყოფილება"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "ბიბლიოთეკას განყოფილებები ჯერ არ აქვს"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "შექმენით განყოფილება ბიბლიოთეკის სტატიების განსათავსებლად."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "წევრებს შეუძლიათ წერა"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "კომენტარები ბიბლიოთეკაში"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "გათიშვისას სტატიებზე ახალი კომენტარების დამატება შეუძლებელია. უკვე დაწერილი კომენტარები სტატიების ქვეშ რჩება."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -765,6 +921,10 @@ msgstr "ყველას დამტკიცება"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "ელოდება შემოწმებას"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "სტატუსი"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -814,6 +974,14 @@ msgstr "განყოფილების აღწერა"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "გამოჩნდება სახელის ქვემოთ სიაში და განყოფილების სათაურის ქვემოთ."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "ადგილი განყოფილებების სტრუქტურაში"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "მშობელი განყოფილება"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "განყოფილებაში გადატანა"
@@ -845,6 +1013,14 @@ msgstr "წევრები აქ სტატიებს წერენ"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "სტატიების განყოფილებისთვის. წევრების დაწერილ სტატიებს მოდერატორი აქვეყნებს."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "განყოფილების შესახებ"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "ქვეგანყოფილებები"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"

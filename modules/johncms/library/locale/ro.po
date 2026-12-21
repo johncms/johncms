@@ -173,6 +173,18 @@ msgstr "Secțiunea „%s” a fost ștearsă, iar conținutul ei a fost mutat î
 msgid "Choose where the contents of the section go."
 msgstr "Alegeți unde să mutați conținutul secțiunii."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr "Șterge secțiunea"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "EROARE: Nu se poate scrie în fișierul `system.local.php`"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Setările au fost salvate cu succes"
+
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
 msgstr "Prenumele autorului"
@@ -220,9 +232,21 @@ msgstr "Editează secțiunea"
 msgid "Choose a section of sections"
 msgstr "Alege o secțiune cu subsecțiuni"
 
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Această adresă este folosită de o pagină din bibliotecă. Alegeți alta."
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
+msgstr "Altă secțiune de la același nivel are deja această adresă."
+
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "Top level of the library"
 msgstr "Nivelul principal al bibliotecii"
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr "Doar o secțiune de tipul „Secțiuni” poate conține alte secțiuni."
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -249,6 +273,21 @@ msgstr "Moderarea articolelor"
 msgid "The article \"%s\" is published."
 msgstr "Articolul „%s” a fost publicat."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "Articolul „%s” este ascuns cititorilor și așteaptă din nou moderarea."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
+#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
+msgid "Publish all"
+msgstr "Publică toate"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:68
+msgid "All the articles waiting for moderation are published."
+msgstr "Toate articolele în așteptarea moderării au fost publicate."
+
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
 msgstr "Toate articolele din baza de date"
@@ -259,6 +298,11 @@ msgstr "Toate articolele din baza de date"
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "Căutare"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+msgid "Any"
+msgstr "Oricare"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
@@ -329,6 +373,10 @@ msgstr "Articole în așteptarea moderării"
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
 msgstr "Biblioteca este închisă"
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
+msgid "Add subsection"
+msgstr "Adaugă o subsecțiune"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -442,6 +490,10 @@ msgstr "<p>Mulțumesc, am adăugat articolul la favorite.</p>"
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr "<p>Mă bucur că vă puteți publica propriile materiale.</p>"
 
+#: modules/johncms/library/templates/admin/article-form.twig:47
+msgid "The article is not saved: check the fields marked below."
+msgstr "Articolul nu a fost salvat. Verificați câmpurile marcate mai jos."
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr "În secțiune"
@@ -454,6 +506,15 @@ msgstr "Articol"
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
 msgstr "Titlu"
+
+#: modules/johncms/library/templates/admin/article-form.twig:64
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr "Adresă"
+
+#: modules/johncms/library/templates/admin/article-form.twig:73
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Partea din adresa de pe site dinaintea numărului articolului, formată din litere latine, cifre și cratime. Dacă se schimbă, linkurile vechi funcționează în continuare."
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
@@ -483,6 +544,10 @@ msgstr "Fișierul .txt înlocuiește textul de mai sus."
 msgid "Separated by commas."
 msgstr "Separați valorile prin virgule."
 
+#: modules/johncms/library/templates/admin/article-form.twig:130
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Dacă opțiunea este dezactivată, articolul așteaptă moderarea și este vizibil doar moderatorilor."
+
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
 msgstr "Copertă"
@@ -508,6 +573,11 @@ msgstr "Setări"
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
 msgstr "Secțiune"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/templates/admin/article-form.twig:129
+msgid "Published"
+msgstr "Publicat"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -543,6 +613,10 @@ msgstr "Salvează"
 msgid "Delete the cover image?"
 msgstr "Ștergeți imaginea de copertă?"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:99
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Articolul va rămâne fără copertă. Ștergerea este definitivă."
+
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "Din secțiunea „%s”"
@@ -574,6 +648,10 @@ msgstr "Descarcă fișierul"
 msgid "Edit"
 msgstr "Editează"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
+msgid "Unpublish"
+msgstr "Retrage din publicare"
+
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
@@ -587,6 +665,11 @@ msgstr "Odată cu articolul vor fi șterse comentariile, etichetele și evaluare
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "Despre articol"
+
+#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/articles/results.twig:62
+msgid "Author"
+msgstr "Autor"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
@@ -613,6 +696,33 @@ msgstr "Citește"
 msgid "Comments"
 msgstr "Comentarii"
 
+#: modules/johncms/library/templates/admin/articles.twig:42
+msgid "Search articles"
+msgstr "Caută articole"
+
+#: modules/johncms/library/templates/admin/articles.twig:43
+msgid "Title or ID"
+msgstr "Titlu sau ID"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:15
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s articol așteaptă moderarea."
+msgstr[1] "%s articole așteaptă moderarea."
+msgstr[2] "%s de articole așteaptă moderarea."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:22
+msgid "Show them"
+msgstr "Afișează articolele"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:52
+msgid "No articles found"
+msgstr "Nu s-a găsit niciun articol"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:53
+msgid "Change the search or reset the filters."
+msgstr "Modificați căutarea sau resetați filtrele."
+
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
@@ -635,6 +745,12 @@ msgstr "Secțiunea este goală"
 msgid "Its articles will appear here."
 msgstr "Articolele secțiunii vor apărea aici."
 
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr "Gestionează în panou"
+
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
 msgstr "Doar moderatorii pot scrie articole în această secțiune."
@@ -646,6 +762,13 @@ msgstr "Autor:"
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
 msgstr "Lecturi"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:65
+#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/sections.twig:44
+#: modules/johncms/library/templates/admin/sections.twig:67
+msgid "Actions"
+msgstr "Acțiuni"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -699,6 +822,25 @@ msgstr "Mută conținutul în altă secțiune"
 msgid "Delete together with all the contents"
 msgstr "Șterge împreună cu tot conținutul"
 
+#: modules/johncms/library/templates/admin/publish-all-dialog.twig:12
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "%s articol în așteptarea moderării este publicat imediat."
+msgstr[1] "%s articole în așteptarea moderării sunt publicate imediat."
+msgstr[2] "%s de articole în așteptarea moderării sunt publicate imediat."
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr "Secțiunea nu a fost salvată. Verificați câmpurile marcate mai jos."
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Partea din adresa de pe site formată din litere latine, cifre și cratime. Se generează din titlu cât timp este asociată acestuia."
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Partea din adresa de pe site formată din litere latine, cifre și cratime. Când o schimbați, se schimbă și adresele subsecțiunilor și articolelor, iar linkurile vechi nu mai funcționează."
+
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
 msgstr "Ștergeți secțiunea „%s”?"
@@ -733,6 +875,22 @@ msgstr[2] "%s de secțiuni"
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr "Biblioteca nu are încă secțiuni"
+
+#: modules/johncms/library/templates/admin/sections.twig:35
+msgid "Create a section: the articles of the library go into it."
+msgstr "Creați o secțiune pentru articolele din bibliotecă."
+
+#: modules/johncms/library/templates/admin/sections.twig:56
+msgid "Members write"
+msgstr "Utilizatorii pot scrie"
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr "Comentarii în bibliotecă"
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Dacă opțiunea este dezactivată, articolele nu mai primesc comentarii noi. Cele deja scrise rămân sub articole."
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
@@ -770,6 +928,10 @@ msgstr "Aprobă toate articolele"
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "În așteptarea moderării"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+msgid "Status"
+msgstr "Stare"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -819,6 +981,14 @@ msgstr "Descrierea secțiunii"
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Apare sub numele din listă și sub titlul secțiunii."
 
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr "Poziție în arbore"
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr "Secțiune părinte"
+
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
 msgstr "Mută în secțiune"
@@ -850,6 +1020,14 @@ msgstr "Utilizatorii pot scrie articole aici"
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Pentru secțiunile cu articole. Un moderator publică articolele utilizatorilor."
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr "Despre secțiune"
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr "Subsecțiuni"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
