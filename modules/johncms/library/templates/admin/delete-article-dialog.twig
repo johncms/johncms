@@ -1,0 +1,24 @@
+{#
+    Deleting an article of the library, or its cover alone. Answered to the modal of the panel as it
+    is, and put into a page (dialog-page.twig) for a plain visit.
+
+    @var string title     What is asked.
+    @var string name      The title of the article.
+    @var string warning   What goes with it.
+    @var string action
+    @var string close_url Where the dialog was opened from; the action leads back there.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name, warning: warning} only %}
+    {% block body %}
+        <input type="hidden" name="back" value="{{ close_url }}">
+        <p class="fw-semibold">{{ name }}</p>
+        <div class="alert alert-danger mb-0">{{ warning }}</div>
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger">
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </button>
+    {% endblock %}
+{% endembed %}

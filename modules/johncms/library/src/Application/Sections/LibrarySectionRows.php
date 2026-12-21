@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Sections;
 
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
+
 /**
  * The tree of the sections of the library for the panel: each section under its parent, with how
  * deep it stands, what it holds and what can be done to it.
@@ -70,7 +72,8 @@ final readonly class LibrarySectionRows
             'open_to_write'  => ! $section['dir'] && $section['user_add'],
             // With the articles waiting for a moderator: the staff see everything there is.
             'articles'       => $tree->articlesWithin($id, true),
-            'url'            => $baseUrl . '/edit',
+            // The name of a section opens its articles: that is what is looked for in it most.
+            'url'            => ArticleListControls::PATH . '?section=' . $id,
             'actions'        => $actions,
         ];
     }

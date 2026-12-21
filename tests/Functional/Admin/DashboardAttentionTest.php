@@ -46,7 +46,7 @@ final class DashboardAttentionTest extends FunctionalTestCase
         ]));
 
         self::assertEqualsCanonicalizing(
-            ['/admin/users?status=pending' => '2', '/library/premod' => '1', '/admin/downloads?status=awaiting' => '1'],
+            ['/admin/users?status=pending' => '2', '/admin/library/articles?status=awaiting' => '1', '/admin/downloads?status=awaiting' => '1'],
             $this->listed($page)
         );
         self::assertNull($page->querySelector('.admin-attention__clear'));
@@ -62,7 +62,7 @@ final class DashboardAttentionTest extends FunctionalTestCase
             LibraryPermissions::MODERATE,
         ]));
 
-        self::assertSame(['/library/premod' => '1'], $this->listed($page));
+        self::assertSame(['/admin/library/articles?status=awaiting' => '1'], $this->listed($page));
     }
 
     private function dashboardOf(User $user): HTMLDocument

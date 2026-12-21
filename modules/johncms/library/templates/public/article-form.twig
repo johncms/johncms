@@ -9,7 +9,7 @@
     @var values        array        name, announce, text, tags, comments, section_id, published, views.
     @var errors        array        Validation messages by field: name, text, textfile, section_id; _form for the form as a whole.
     @var text_editable bool         Very long texts are not offered to the editor.
-    @var cover         array|null   id, can_delete — the cover the article has.
+    @var cover         array|null   id, delete_url — the cover the article has and the question before deleting it in the panel, empty for those not let in there.
     @var moderator     bool         The section, the publication, the comments and the readings are set by a moderator.
     @var sections      array[]      id, name — the sections of articles, for a moderator.
     @var message       array|null   text, type: result of the last action, shown as a toast.
@@ -74,10 +74,10 @@
             {% if cover %}
                 <div class="site-lib-form__cover">
                     <img src="/upload/library/images/big/{{ cover.id }}.png" alt="" class="img-thumbnail">
-                    {% if cover.can_delete %}
-                        <button type="submit" form="library-cover-delete" class="btn btn-outline-danger btn-sm">
+                    {% if cover.delete_url %}
+                        <a class="btn btn-outline-danger btn-sm" href="{{ cover.delete_url }}">
                             {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %} {{ __('Delete Cover Image') }}
-                        </button>
+                        </a>
                     {% endif %}
                 </div>
             {% endif %}
@@ -130,11 +130,4 @@
             </button>
         </div>
     </form>
-
-    {% if cover and cover.can_delete %}
-        <form id="library-cover-delete" method="post" action="/library/article/{{ cover.id }}/image/delete"
-            data-confirm="{{ __('Delete the cover image?') }}" data-confirm-button="{{ __('Delete') }}">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        </form>
-    {% endif %}
 {% endblock %}

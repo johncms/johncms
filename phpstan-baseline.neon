@@ -541,24 +541,6 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$id\.$#'
 			identifier: property.notFound
 			count: 1
@@ -647,18 +629,6 @@ parameters:
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/PremodController.php
-
-		-
-			message: '#^Parameter \#1 \$articles of method Johncms\\Modules\\Library\\Application\\View\\LibraryArticleCards\:\:present\(\) expects iterable\<Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\>, Illuminate\\Support\\Collection\<int, stdClass\> given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/PremodController.php
 
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$description\.$#'
@@ -765,14 +735,8 @@ parameters:
 		-
 			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Services\\Utils should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 2
-			path: modules/johncms/library/src/Application/Services/Utils.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\UseCases\\DeleteSectionUseCase should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 1
-			path: modules/johncms/library/src/Application/UseCases/DeleteSectionUseCase.php
+			path: modules/johncms/library/src/Application/Services/Utils.php
 
 		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:unread\(\)\.$#'

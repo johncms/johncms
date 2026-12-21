@@ -46,9 +46,4 @@ class Utils
 
         return mb_strlen($search) < 3 ? $text : preg_replace('|(' . preg_quote($search, '|') . ')|siu', '<mark>$1</mark>', $text);
     }
-
-    public static function unlinkImages(int $id): void
-    {
-        di(LibraryCoverStorage::class)->delete($id);
-    }
 }

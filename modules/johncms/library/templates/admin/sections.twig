@@ -1,13 +1,15 @@
 {#
     The tree of the sections of the library, each under its parent and indented by how deep it
-    stands. A section the members write into says so beside its name.
+    stands. A click anywhere on a row opens the articles of its section: the link of the name covers
+    the row, and the menu stays above it. A section the members write into says so beside its name.
 
+    @var array  tabs            Built by LibraryAdminTabs.
     @var array  rows            Built by LibrarySectionRows.
     @var string library_url
     @var string add_url
     @var string success_message Empty unless an action has just been performed.
 #}
-{% extends '@admin/layouts/default.twig' %}
+{% extends '@library/admin/layout.twig' %}
 
 {% block page_actions %}
     <a class="btn btn-secondary" href="{{ library_url }}">

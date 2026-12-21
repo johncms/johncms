@@ -10,55 +10,88 @@ use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * An article waiting for a moderator is published by a form; opening an address publishes nothing.
+ * An article waiting for a moderator is published from the list of the panel by a form, one or all
+ * at once, and a published one is taken back; opening an address publishes nothing.
  */
 final class LibraryModerationTest extends FunctionalTestCase
 {
+    private const string QUEUE = '/admin/library/articles?status=awaiting';
+
     public function testAnArticleIsPublishedByAForm(): void
     {
         $moderator = FunctionalUserFactory::createSupervisor();
-        $article = $this->waiting();
+        $article = $this->article('Draft', published: false);
 
-        $this->handleRequest('/library/premod?approve=' . $article, cookies: $this->actingAs($moderator));
-        self::assertSame(0, (int) Capsule::table('library_texts')->where('id', $article)->value('premod'), 'Opening the address publishes nothing.');
+        $queue = (string) $this->handleRequest(self::QUEUE, cookies: $this->actingAs($moderator))->getContent();
+        self::assertStringContainsString('action="/admin/library/articles/' . $article . '/publish"', $queue);
 
-        $approved = $this->postForm('/library/premod/' . $article . '/approve', [], $moderator);
+        $published = $this->postForm('/admin/library/articles/' . $article . '/publish', ['back' => self::QUEUE . '&q=dra'], $moderator);
 
-        self::assertSame('/library/premod', $approved->headers->get('Location'));
-        self::assertSame(1, (int) Capsule::table('library_texts')->where('id', $article)->value('premod'));
-        self::assertStringContainsString('data-toast="success"', (string) $this->handleRequest('/library/premod', cookies: $this->actingAs($moderator))->getContent());
+        self::assertSame(self::QUEUE . '&q=dra', $published->headers->get('Location'), 'The list is opened as it was.');
+        self::assertTrue($this->isPublished($article));
+        self::assertStringContainsString(
+            'data-admin-toast="success"',
+            (string) $this->handleRequest(self::QUEUE, cookies: $this->actingAs($moderator))->getContent()
+        );
     }
 
-    public function testAllTheArticlesArePublishedOnlyByAConfirmedForm(): void
+    public function testAnActionNeverLeadsOffTheList(): void
+    {
+        $article = $this->article('Draft', published: false);
+
+        $published = $this->postForm(
+            '/admin/library/articles/' . $article . '/publish',
+            ['back' => 'https://example.com/admin/library/articles'],
+            FunctionalUserFactory::createSupervisor()
+        );
+
+        self::assertSame(self::QUEUE, $published->headers->get('Location'));
+    }
+
+    public function testAPublishedArticleIsTakenBack(): void
+    {
+        $article = $this->article('Read', published: true);
+
+        $this->postForm('/admin/library/articles/' . $article . '/unpublish', [], FunctionalUserFactory::createSupervisor());
+
+        self::assertFalse($this->isPublished($article));
+    }
+
+    public function testAllTheArticlesArePublishedAfterADialog(): void
     {
         $moderator = FunctionalUserFactory::createSupervisor();
-        $first = $this->waiting();
-        $second = $this->waiting();
+        $first = $this->article('First', published: false);
+        $second = $this->article('Second', published: false);
 
-        $this->handleRequest('/library/premod?approve-all', cookies: $this->actingAs($moderator));
-        self::assertSame(409, $this->postForm('/library/premod/approve-all', [], $moderator)->getStatusCode());
-        self::assertSame(0, Capsule::table('library_texts')->whereIn('id', [$first, $second])->where('premod', 1)->count());
+        $this->handleRequest('/admin/library/articles/publish-all', cookies: $this->actingAs($moderator));
+        self::assertFalse($this->isPublished($first), 'The dialog publishes nothing.');
 
-        $this->postForm('/library/premod/approve-all', ['confirmed' => '1'], $moderator);
+        $this->postForm('/admin/library/articles/publish-all', [], $moderator);
 
-        self::assertSame(2, Capsule::table('library_texts')->whereIn('id', [$first, $second])->where('premod', 1)->count());
+        self::assertTrue($this->isPublished($first));
+        self::assertTrue($this->isPublished($second));
     }
 
     public function testOnlyAModeratorPublishes(): void
     {
-        $article = $this->waiting();
+        $article = $this->article('Draft', published: false);
 
-        self::assertSame(403, $this->postForm('/library/premod/' . $article . '/approve', [], FunctionalUserFactory::create())->getStatusCode());
-        self::assertSame(0, (int) Capsule::table('library_texts')->where('id', $article)->value('premod'));
+        self::assertSame(403, $this->postForm('/admin/library/articles/' . $article . '/publish', [], FunctionalUserFactory::create())->getStatusCode());
+        self::assertFalse($this->isPublished($article));
     }
 
-    private function waiting(): int
+    private function isPublished(int $article): bool
+    {
+        return (int) Capsule::table('library_texts')->where('id', $article)->value('premod') === 1;
+    }
+
+    private function article(string $name, bool $published): int
     {
         return Fixture::insert('library_texts', [
             'cat_id' => Fixture::insert('library_cats', ['name' => 'A shelf']),
-            'name'   => 'An article',
+            'name'   => $name,
             'text'   => 'Body',
-            'premod' => 0,
+            'premod' => $published ? 1 : 0,
         ]);
     }
 }

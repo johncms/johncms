@@ -1,0 +1,11 @@
+{#
+    A screen of the library in the panel: the name of the module over it and a tab for each of its
+    screens, so that any of them is one click away from any other.
+
+    @var array tabs Built by LibraryAdminTabs.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_tabs %}
+    {% include '@admin/components/page-tabs.twig' with {tabs: tabs} only %}
+{% endblock %}

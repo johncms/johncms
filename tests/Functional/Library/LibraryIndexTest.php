@@ -40,7 +40,7 @@ final class LibraryIndexTest extends FunctionalTestCase
         self::assertSame(1, substr_count($member, 'site-lib-section__pill'));
         self::assertStringContainsString('href="/library/article/create?id=' . $open . '"', $member);
         self::assertStringNotContainsString('site-lib-section__pill', $guest);
-        self::assertStringNotContainsString('/library/premod', $member);
+        self::assertStringNotContainsString('/admin/library', $member);
     }
 
     public function testAModeratorIsLedToThePanel(): void
@@ -52,7 +52,6 @@ final class LibraryIndexTest extends FunctionalTestCase
         $page = (string) $this->handleRequest('/library/', cookies: $this->actingAs($supervisor))->getContent();
         self::assertStringContainsString('href="/admin/library"', $page);
         self::assertStringNotContainsString('/library/section/', $page);
-        self::assertMatchesRegularExpression('#href="/library/premod">.*?<span class="site-chip__count">1</span>#s', $page);
 
         $shelf = (string) $this->handleRequest('/library/first/', cookies: $this->actingAs($supervisor))->getContent();
         self::assertStringContainsString('href="/admin/library/sections/' . $section . '/edit"', $shelf);

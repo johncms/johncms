@@ -8,6 +8,7 @@ use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
+use Johncms\Modules\Library\Application\View\LibraryAdminTabs;
 use Johncms\NavChain;
 
 /**
@@ -22,6 +23,7 @@ final readonly class SectionListController
         private NavChain $navChain,
         private LibrarySectionTreeReader $sections,
         private LibrarySectionRows $rows,
+        private LibraryAdminTabs $tabs,
         private Session $session,
     ) {
     }
@@ -35,6 +37,7 @@ final readonly class SectionListController
             'title'           => $title,
             'page_title'      => $title,
             'module_menu'     => [self::URL => true],
+            'tabs'            => $this->tabs->build(LibraryAdminTabs::SECTIONS),
             'rows'            => $this->rows->map($this->sections->read()),
             'library_url'     => '/library/',
             'add_url'         => LibrarySectionRows::BASE_URL . '/new',

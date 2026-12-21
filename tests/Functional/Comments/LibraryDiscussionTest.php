@@ -92,7 +92,7 @@ final class LibraryDiscussionTest extends FunctionalTestCase
     {
         $id = $this->comment(FunctionalUserFactory::create()->id);
 
-        $this->postForm('/library/article/' . $this->articleId . '/delete', ['confirmed' => '1'], FunctionalUserFactory::createSupervisor());
+        $this->postForm('/admin/library/articles/' . $this->articleId . '/delete', [], FunctionalUserFactory::createSupervisor());
 
         self::assertFalse(Capsule::table('library_texts')->where('id', $this->articleId)->exists());
         self::assertFalse(Capsule::table('comments')->where('id', $id)->exists());

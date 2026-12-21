@@ -934,3 +934,57 @@ msgstr "Действия"
 
 msgid "Manage in the panel"
 msgstr "Управлять в панели"
+
+msgid "Any"
+msgstr "Любой"
+
+msgid "Published"
+msgstr "Опубликована"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Unpublish"
+msgstr "Снять с публикации"
+
+msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
+msgstr "Статья «%s» скрыта от читателей и снова ждёт модерации."
+
+msgid "Publish all"
+msgstr "Опубликовать все"
+
+msgid "All the articles waiting for moderation are published."
+msgstr "Все статьи, ожидавшие модерации, опубликованы."
+
+msgid "The article stays without a cover. This cannot be undone."
+msgstr "Статья останется без обложки. Это действие нельзя отменить."
+
+msgid "Search articles"
+msgstr "Поиск статей"
+
+msgid "Title or ID"
+msgstr "Название или ID"
+
+msgid "%s article is waiting for moderation."
+msgid_plural "%s articles are waiting for moderation."
+msgstr[0] "%s статья ждёт модерации."
+msgstr[1] "%s статьи ждут модерации."
+msgstr[2] "%s статей ждут модерации."
+
+msgid "Show them"
+msgstr "Показать"
+
+msgid "No articles found"
+msgstr "Статьи не найдены"
+
+msgid "Change the search or reset the filters."
+msgstr "Измените запрос или сбросьте фильтры."
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "%s article waiting for a moderator is published at once."
+msgid_plural "%s articles waiting for a moderator are published at once."
+msgstr[0] "Сразу будет опубликована %s статья, ожидающая модерации."
+msgstr[1] "Сразу будут опубликованы %s статьи, ожидающие модерации."
+msgstr[2] "Сразу будут опубликованы %s статей, ожидающих модерации."

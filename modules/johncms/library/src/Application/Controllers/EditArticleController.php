@@ -10,6 +10,8 @@ use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTree;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
@@ -46,6 +48,7 @@ final readonly class EditArticleController
         private LibraryMessages $messages,
         private LibrarySectionTreeReader $sectionTree,
         private ValidatorInterface $validator,
+        private LibraryPanelAccess $panelAccess,
     ) {
     }
 
@@ -133,11 +136,19 @@ final readonly class EditArticleController
             'values'        => $values,
             'errors'        => $errors,
             'text_editable' => $textEditable,
-            'cover'         => $this->covers->exists($id, LibraryCoverSize::Big) ? ['id' => $id, 'can_delete' => $isModerator] : null,
+            'cover'         => $this->covers->exists($id, LibraryCoverSize::Big) ? ['id' => $id, 'delete_url' => $this->coverDeletionUrl($id)] : null,
             'moderator'     => $isModerator,
             'sections'      => $isModerator ? $this->sectionsOfArticles($sections) : [],
             'message'       => $this->messages->pull(),
         ]);
+    }
+
+    /** The dialog of the panel that deletes the cover and leads back to this form. */
+    private function coverDeletionUrl(int $id): string
+    {
+        return $this->panelAccess->allows()
+            ? ArticleListControls::PATH . '/' . $id . '/cover/delete?' . http_build_query(['back' => '/library/article/' . $id . '/edit'])
+            : '';
     }
 
     /** @return array{name: string, announce: string, text: string, tags: string, comments: bool, section_id: int, published: bool, views: int} */

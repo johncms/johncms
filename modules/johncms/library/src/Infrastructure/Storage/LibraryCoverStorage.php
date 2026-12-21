@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Infrastructure\Storage;
 
+use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
 
@@ -14,7 +15,7 @@ use Johncms\Storage\StorageInterface;
  * these paths each spelled the directory names out again — and one of them checked `small` to
  * decide whether to delete `big` and `orig`.
  */
-final readonly class LibraryCoverStorage
+final readonly class LibraryCoverStorage implements ArticleCoversInterface
 {
     public function __construct(
         private StorageInterface $storage,

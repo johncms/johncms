@@ -6,7 +6,6 @@ namespace Tests\Functional\Library;
 
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
-use Tests\Support\FunctionalUserFactory;
 
 /**
  * The listings of the library show the articles as cards naming their sections, under the chips
@@ -37,17 +36,6 @@ final class LibraryListingsTest extends FunctionalTestCase
         self::assertStringContainsString('Tagged', $page);
         self::assertSame(200, $none->getStatusCode());
         self::assertStringContainsString('site-empty-state', (string) $none->getContent());
-    }
-
-    public function testAModeratorActsOnTheArticlesWaitingForModeration(): void
-    {
-        $article = Fixture::insert('library_texts', ['cat_id' => Fixture::insert('library_cats', ['name' => 'Prose']), 'name' => 'Waiting', 'text' => 'Body', 'premod' => 0]);
-
-        $page = (string) $this->handleRequest('/library/premod', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
-
-        self::assertStringContainsString('Waiting', $page);
-        self::assertStringContainsString('action="/library/premod/' . $article . '/approve"', $page);
-        self::assertStringContainsString('action="/library/article/' . $article . '/delete"', $page);
     }
 
     public function testASearchTooShortIsRefusedBeforeTheDatabase(): void

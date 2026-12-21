@@ -16,6 +16,8 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\ArticleMetaDescription;
@@ -58,6 +60,7 @@ final readonly class ArticleController
         private CanonicalUrlBuilder $canonicalUrls,
         private ArticleMetaDescription $metaDescription,
         private ArticleStructuredData $structuredData,
+        private LibraryPanelAccess $panelAccess,
     ) {
     }
 
@@ -177,7 +180,7 @@ final readonly class ArticleController
             // -1 for a member who has not voted yet, null for a visitor who may not vote.
             'user_vote'   => $this->libraryAccess->mayWrite() ? $rate->getUserVote() : null,
             'can_edit'    => $isModerator || $isOwner,
-            'can_delete'  => $isModerator,
+            'manage_url'  => $this->panelAccess->allows() ? ArticleListControls::PATH . '?q=' . $id : '',
             'discussion'  => $discussion,
             'comments'    => [
                 'count' => $comments->getTotal(),

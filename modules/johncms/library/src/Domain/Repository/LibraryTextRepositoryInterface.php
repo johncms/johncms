@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Domain\Repository;
 
 use Illuminate\Database\Eloquent\Collection;
+use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 
 interface LibraryTextRepositoryInterface
@@ -44,6 +45,32 @@ interface LibraryTextRepositoryInterface
     public function countAddedByDay(int $start, int $days): array;
 
     public function findById(int $id): ?LibraryText;
+
+    /**
+     * The articles the list of the panel shows, by their title or number.
+     *
+     * @param list<int>|null $sectionIds The sections the list is narrowed to; null for all of them.
+     */
+    public function countForPanel(string $search, ?array $sectionIds, ArticleListStatus $status): int;
+
+    /**
+     * The same articles without their texts, the newest first.
+     *
+     * @param list<int>|null $sectionIds
+     * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
+     */
+    public function getForPanel(string $search, ?array $sectionIds, ArticleListStatus $status, int $limit, int $offset): Collection;
+
+    public function setPublished(int $id, bool $published): void;
+
+    public function publishAllAwaiting(): void;
+
+    /**
+     * Deletes the articles with their tags and votes.
+     *
+     * @param list<int> $ids
+     */
+    public function deleteMany(array $ids): void;
 
     /** Change the number of comments of the article by the delta, never below zero, in one statement. */
     public function changeCommentCount(int $id, int $delta): void;

@@ -5,8 +5,10 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Infrastructure\Persistence\Repository;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Johncms\Database\Query\DailyCounts;
+use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 
@@ -92,6 +94,39 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
         return LibraryText::query()->find($id);
     }
 
+    public function countForPanel(string $search, ?array $sectionIds, ArticleListStatus $status): int
+    {
+        return $this->panelQuery($search, $sectionIds, $status)->count();
+    }
+
+    public function getForPanel(string $search, ?array $sectionIds, ArticleListStatus $status, int $limit, int $offset): Collection
+    {
+        return $this->panelQuery($search, $sectionIds, $status)
+            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'premod'])
+            ->orderByDesc('time')
+            ->orderByDesc('id')
+            ->offset($offset)
+            ->limit($limit)
+            ->get();
+    }
+
+    public function setPublished(int $id, bool $published): void
+    {
+        LibraryText::query()->whereKey($id)->update(['premod' => $published ? 1 : 0]);
+    }
+
+    public function publishAllAwaiting(): void
+    {
+        LibraryText::query()->where('premod', 0)->update(['premod' => 1]);
+    }
+
+    public function deleteMany(array $ids): void
+    {
+        Capsule::table('library_tags')->whereIn('lib_text_id', $ids)->delete();
+        Capsule::table('cms_library_rating')->whereIn('st_id', $ids)->delete();
+        LibraryText::query()->whereIn('id', $ids)->delete();
+    }
+
     public function changeCommentCount(int $id, int $delta): void
     {
         $texts = LibraryText::query()->where('id', $id);
@@ -129,5 +164,34 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
         }
 
         return $ratings;
+    }
+
+    /**
+     * @param list<int>|null $sectionIds
+     * @return Builder<LibraryText>
+     */
+    private function panelQuery(string $search, ?array $sectionIds, ArticleListStatus $status): Builder
+    {
+        $query = LibraryText::query();
+
+        if ($status !== ArticleListStatus::ANY) {
+            $query->where('premod', $status === ArticleListStatus::PUBLISHED ? 1 : 0);
+        }
+
+        if ($sectionIds !== null) {
+            $query->whereIn('cat_id', $sectionIds);
+        }
+
+        if ($search !== '') {
+            $like = '%' . strtr($search, ['\\' => '\\\\', '_' => '\\_', '%' => '\\%']) . '%';
+            $query->where(static function (Builder $found) use ($search, $like): void {
+                $found->where('name', 'like', $like);
+                if (ctype_digit($search)) {
+                    $found->orWhere('id', (int) $search);
+                }
+            });
+        }
+
+        return $query;
     }
 }

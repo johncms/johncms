@@ -13,6 +13,7 @@ use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Johncms\Modules\Library\Domain\Repository\LibrarySectionRepositoryInterface;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
+use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
 use Johncms\Modules\Library\Infrastructure\Persistence\Repository\LibrarySectionRepository;
 use Johncms\Modules\Library\Infrastructure\Persistence\Repository\LibraryTextRepository;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
@@ -60,6 +61,7 @@ return static function (ContainerConfigurator $container): void {
     // consumers when the container is compiled and then no longer answers to a name, so
     // asking for it takes the page down; public keeps it in the container.
     $services->set(LibraryCoverStorage::class)->autowire()->public();
+    $services->alias(ArticleCoversInterface::class, LibraryCoverStorage::class);
 
     $services->set(LibrarySectionRepositoryInterface::class, LibrarySectionRepository::class)->public();
     $services->set(LibraryTextRepositoryInterface::class, LibraryTextRepository::class)->public();

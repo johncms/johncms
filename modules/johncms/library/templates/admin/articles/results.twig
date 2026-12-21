@@ -1,0 +1,135 @@
+{#
+    The articles the filter lets through: those waiting for a moderator over them, the chips of what
+    is applied, the section the list is narrowed to, the table and the pages.
+
+    @var array        controls   Built by ArticleListControls.
+    @var array        rows       Built by ArticleListRows.
+    @var int          total
+    @var \Twig\Markup pagination
+    @var array        queue      count, shown, url, publish_all_url — the articles waiting for a moderator.
+#}
+<div class="admin-list-results" data-live-list-region="results">
+    {% if queue.count %}
+        <div class="alert alert-warning admin-library-queue">
+            {% include '@admin/components/ui/icon.twig' with {name: 'clock', size: 16} only %}
+            <span class="admin-library-queue__text">{{ n__('%s article is waiting for moderation.', '%s articles are waiting for moderation.', queue.count)|format(queue.count|format_number) }}</span>
+            {% if queue.shown %}
+                <a class="btn btn-sm btn-primary" href="{{ queue.publish_all_url }}" data-admin-modal>
+                    {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
+                    {{ __('Publish all') }}
+                </a>
+            {% else %}
+                <a class="btn btn-sm btn-outline-secondary" href="{{ queue.url }}">{{ __('Show them') }}</a>
+            {% endif %}
+        </div>
+    {% endif %}
+
+    {% include '@admin/components/ui/filter-chips.twig' with {chips: controls.chips, clear_url: controls.clear_url} only %}
+
+    {% if controls.section %}
+        <div class="admin-library-section">
+            {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 16, class: 'admin-library-section__icon'} only %}
+            <span class="admin-library-section__title">{{ controls.section.title }}</span>
+            <div class="admin-library-section__actions">
+                {% if controls.section.write_url %}
+                    <a class="btn btn-sm btn-outline-primary" href="{{ controls.section.write_url }}">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'file-plus', size: 14} only %}
+                        {{ __('Write Article') }}
+                    </a>
+                {% endif %}
+                <a class="btn btn-sm btn-outline-secondary" href="{{ controls.section.edit_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'pencil', size: 14} only %}
+                    {{ __('Edit') }}
+                </a>
+            </div>
+        </div>
+    {% endif %}
+
+    <div class="card">
+        {% if rows is empty %}
+            {% include '@admin/components/ui/empty-state.twig' with {
+                icon: 'book-open',
+                title: __('No articles found'),
+                description: controls.chips is empty ? '' : __('Change the search or reset the filters.'),
+            } only %}
+        {% else %}
+            <div class="table-responsive">
+                <table class="table table-hover admin-library-articles">
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ __('Article') }}</th>
+                            <th scope="col" class="d-none d-md-table-cell">{{ __('Section') }}</th>
+                            <th scope="col" class="d-none d-lg-table-cell">{{ __('Author') }}</th>
+                            <th scope="col" class="d-none d-md-table-cell text-end">{{ __('Readings') }}</th>
+                            <th scope="col" class="d-none d-md-table-cell">{{ __('Date') }}</th>
+                            <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in rows %}
+                            {% set profile = row.author_id ? profile_url(row.author_id) : null %}
+                            <tr>
+                                <td class="admin-library-articles__main">
+                                    <div class="admin-library-articles__article">
+                                        <span class="admin-library-articles__cover" aria-hidden="true">
+                                            {% if row.cover %}
+                                                <img src="{{ row.cover }}" width="40" height="40" alt="" loading="lazy">
+                                            {% else %}
+                                                {% include '@admin/components/ui/icon.twig' with {name: 'book-open', size: 18} only %}
+                                            {% endif %}
+                                        </span>
+                                        <div class="admin-library-articles__text">
+                                            <a class="admin-library-articles__title" href="{{ row.edit_url }}">{{ row.title }}</a>
+                                            {% if row.awaiting %}
+                                                <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
+                                            {% endif %}
+                                            {# On a narrow screen the columns are gone: what they say goes under the title. #}
+                                            <div class="admin-library-articles__meta d-md-none">
+                                                {% if row.section %}<span>{{ row.section }}</span>{% endif %}
+                                                <span>{{ n__('%s reading', '%s readings', row.views)|format(row.views|format_number) }}</span>
+                                                <span>{{ row.date }}</span>
+                                            </div>
+                                            <div class="admin-library-articles__meta d-lg-none"><span>{{ row.author }}</span></div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="d-none d-md-table-cell">
+                                    {% if row.section %}
+                                        <a class="admin-library-articles__link" href="{{ row.section_url }}">{{ row.section }}</a>
+                                    {% else %}
+                                        <span class="text-body-tertiary">—</span>
+                                    {% endif %}
+                                </td>
+                                <td class="d-none d-lg-table-cell">
+                                    {% if profile %}<a class="admin-library-articles__link" href="{{ profile }}">{{ row.author }}</a>{% else %}{{ row.author }}{% endif %}
+                                </td>
+                                <td class="d-none d-md-table-cell text-end admin-library-articles__number">{{ row.views|format_number }}</td>
+                                <td class="d-none d-md-table-cell admin-library-articles__date">{{ row.date }}</td>
+                                <td>
+                                    <div class="admin-library-articles__actions">
+                                        {% if row.publish %}
+                                            <form method="post" action="{{ row.publish.url }}">
+                                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                                {% for field, value in row.publish.fields %}
+                                                    <input type="hidden" name="{{ field }}" value="{{ value }}">
+                                                {% endfor %}
+                                                <button type="submit" class="btn btn-outline-primary btn-icon btn-sm" aria-label="{{ row.publish.title }}" title="{{ row.publish.title }}">
+                                                    {% include '@admin/components/ui/icon.twig' with {name: row.publish.icon, size: 14} only %}
+                                                </button>
+                                            </form>
+                                        {% endif %}
+                                        {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            <div class="card-footer admin-list-footer">
+                <span class="admin-list-footer__total">{{ d__('admin', 'Found: %s')|format(total|format_number) }}</span>
+                <div class="pagination-no-padding">{{ pagination }}</div>
+            </div>
+        {% endif %}
+    </div>
+</div>

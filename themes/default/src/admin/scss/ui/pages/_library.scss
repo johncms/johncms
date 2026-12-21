@@ -13,7 +13,7 @@
     white-space: normal;
   }
 
-  // The link of the name covers the row, so a click anywhere on it opens the section.
+  // The link of the name covers the row, so a click anywhere on it opens the articles of the section.
   tbody tr {
     position: relative;
     cursor: pointer;
@@ -92,4 +92,113 @@
   &:has(.show) {
     z-index: 3;
   }
+}
+
+// The list of the articles (library::admin/articles/results). On a narrow screen the section, the
+// readings and the date leave their columns for a line under the title.
+.admin-library-articles {
+  td {
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  td.admin-library-articles__main {
+    width: 100%;
+    min-width: 12rem;
+    white-space: normal;
+  }
+}
+.admin-library-articles__article {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+// The cover of an article, or an icon when it has none: the same square either way, so the titles
+// stay in one column.
+.admin-library-articles__cover {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  overflow: hidden;
+  border-radius: var(--bs-border-radius);
+  background: var(--bg-elev-2);
+  color: var(--fg-dim);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+.admin-library-articles__text {
+  min-width: 0;
+}
+.admin-library-articles__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--fg-muted);
+}
+.admin-library-articles__link {
+  color: var(--fg);
+
+  &:hover {
+    color: var(--accent);
+  }
+}
+.admin-library-articles__number {
+  font-variant-numeric: tabular-nums;
+}
+.admin-library-articles__date {
+  color: var(--fg-muted);
+}
+.admin-library-articles__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.25rem;
+
+  form {
+    margin: 0;
+  }
+}
+
+// The articles waiting for a moderator, over the list: how many, and the way to them, or, when
+// they are shown, to publish them all.
+.admin-library-queue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.admin-library-queue__text {
+  margin-inline-end: auto;
+}
+
+// The section the list of the articles is narrowed to: its path, and what can be done to it
+// without going back to the tree.
+.admin-library-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.625rem;
+  margin-bottom: 0.75rem;
+}
+.admin-library-section__icon {
+  flex: none;
+  color: var(--fg-dim);
+}
+.admin-library-section__title {
+  font-weight: 600;
+}
+.admin-library-section__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-inline-start: auto;
 }

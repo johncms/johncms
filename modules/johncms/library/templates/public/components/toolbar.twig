@@ -1,7 +1,7 @@
 {#
     The chips above the listings of the library, see LibraryToolbar.
 
-    @var toolbar array current, new, premod.
+    @var toolbar array current, new.
 #}
 {% macro chip(key, current, url, icon, label, count) %}
     <a class="site-chip" href="{{ url }}"{% if key == current %} aria-current="page"{% endif %}>
@@ -15,7 +15,4 @@
     {{ nav.chip('search', toolbar.current, '/library/search/', 'search', __('Search'), 0) }}
     {{ nav.chip('top', toolbar.current, '/library/top/', 'star', __('Rating articles'), 0) }}
     {{ nav.chip('comments', toolbar.current, '/library/latest-comments/', 'message-square', __('Latest comments'), 0) }}
-    {% if toolbar.premod is not null %}
-        {{ nav.chip('premod', toolbar.current, '/library/premod', 'shield', __('Moderation Articles'), toolbar.premod) }}
-    {% endif %}
 </nav>

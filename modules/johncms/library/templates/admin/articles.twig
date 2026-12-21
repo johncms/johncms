@@ -1,0 +1,52 @@
+{#
+    Every article of the library: searched, narrowed to a section or a status, newest first.
+
+    The page is a live list (src/admin/js/live-list.ts): the regions below are drawn by templates
+    of their own, and as a search is typed or a filter is picked the same address is asked again
+    and library::admin/articles/live puts them back in place.
+
+    @var array        controls        Built by ArticleListControls.
+    @var string       search
+    @var array        rows            Built by ArticleListRows.
+    @var int          total
+    @var \Twig\Markup pagination
+    @var array        queue           count, shown, url, publish_all_url — see articles/results.twig.
+    @var array        tabs            Built by LibraryAdminTabs.
+    @var string       library_url
+    @var string       success_message Empty unless an action has just been performed.
+#}
+{% extends '@library/admin/layout.twig' %}
+
+{% block page_actions %}
+    <a class="btn btn-secondary" href="{{ library_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+        {{ d__('admin', 'Open on the site') }}
+    </a>
+{% endblock %}
+
+{% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+
+    <div data-live-list>
+        <form class="admin-toolbar" method="get" action="{{ controls.action }}" role="search" data-live-list-form>
+            {% include '@admin/components/ui/search-field.twig' with {
+                name: 'q',
+                value: search,
+                label: __('Search articles'),
+                placeholder: __('Title or ID'),
+            } only %}
+            {% include '@admin/components/list-state.twig' with {controls: controls} only %}
+            {% include '@admin/components/list-filters.twig' with {controls: controls} only %}
+        </form>
+
+        {% include '@library/admin/articles/results.twig' with {
+            controls: controls,
+            rows: rows,
+            total: total,
+            pagination: pagination,
+            queue: queue,
+        } only %}
+    </div>
+{% endblock %}

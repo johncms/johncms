@@ -7,7 +7,7 @@
     @var parts      \Twig\Markup|null Pages of a long text.
     @var user_vote  int|null   The score the member gave, -1 before voting; null when the visitor may not vote.
     @var can_edit   bool
-    @var can_delete bool
+    @var manage_url string     The article in the list of the panel; empty unless the visitor may manage it there.
     @var discussion array|null The variables of the discussion (CommentDiscussionView), under the last page of the text only.
     @var comments   array      count, url — the number of comments and where the discussion is.
     @var message    array|null text, type: result of the last action, shown as a toast.
@@ -57,23 +57,17 @@
                             {% endfor %}
                         </div>
                     </div>
-                    {% if can_edit or can_delete %}
+                    {% if can_edit or manage_url %}
                         <div class="site-lib-card__actions">
                             {% if can_edit %}
                                 <a class="btn btn-outline-secondary btn-sm" href="/library/article/{{ article.id }}/edit">
                                     {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Edit') }}
                                 </a>
                             {% endif %}
-                            {% if can_delete %}
-                                {% include '@library/public/components/confirm-form.twig' with {
-                                    action: '/library/article/' ~ article.id ~ '/delete',
-                                    question: __('Delete the article?'),
-                                    text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
-                                    confirm: __('Delete'),
-                                    label: __('Delete'),
-                                    class: 'btn btn-outline-danger btn-sm',
-                                    icon: 'trash-2',
-                                } only %}
+                            {% if manage_url %}
+                                <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
+                                    {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
+                                </a>
                             {% endif %}
                         </div>
                     {% endif %}

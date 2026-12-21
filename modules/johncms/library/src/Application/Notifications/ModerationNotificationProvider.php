@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Notifications;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\Notifications\SystemNotification;
@@ -30,7 +31,7 @@ final readonly class ModerationNotificationProvider implements SystemNotificatio
         $count = $this->texts->countAwaitingModeration();
 
         if ($count > 0) {
-            yield new SystemNotification('library_mod', d__('library', 'Articles on moderation'), '/library/premod', $count, icon: 'library');
+            yield new SystemNotification('library_mod', d__('library', 'Articles on moderation'), ArticleListControls::AWAITING_URL, $count, icon: 'library');
         }
     }
 }

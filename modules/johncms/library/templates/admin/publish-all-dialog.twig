@@ -1,0 +1,21 @@
+{#
+    Publishing every article of the queue at once. Answered to the modal of the panel as it is, and
+    put into a page (dialog-page.twig) for a plain visit.
+
+    @var string title
+    @var int    total     Articles waiting now.
+    @var string action
+    @var string close_url The queue.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, total: total} only %}
+    {% block body %}
+        <p class="mb-0">{{ n__('%s article waiting for a moderator is published at once.', '%s articles waiting for a moderator are published at once.', total)|format(total|format_number) }}</p>
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-primary">
+            {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
+            {{ __('Publish all') }}
+        </button>
+    {% endblock %}
+{% endembed %}

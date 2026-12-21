@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Dashboard;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\View\Dashboard\AttentionItem;
@@ -31,7 +32,7 @@ final readonly class ModerationAttentionProvider implements DashboardAttentionPr
         $count = $this->texts->countAwaitingModeration();
 
         if ($count > 0) {
-            yield new AttentionItem(d__('library', 'Articles on moderation'), '/library/premod', AttentionLevel::Pending, $count, 'library');
+            yield new AttentionItem(d__('library', 'Articles on moderation'), ArticleListControls::AWAITING_URL, AttentionLevel::Pending, $count, 'library');
         }
     }
 }

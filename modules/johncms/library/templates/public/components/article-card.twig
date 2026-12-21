@@ -5,8 +5,6 @@
     @var article array See LibraryArticleCards::present(); name and announce may be markup, the
                        highlighted words of a search.
     @var stats   bool  Show the readings and the comments, for the listings ordered by them.
-
-    Block actions: buttons under the card, lifted above its link; embed the card to fill it.
 #}
 <article class="card site-lib-article">
     <div class="card-body">
@@ -34,7 +32,5 @@
                 <span class="site-lib-article__votes">{{ n__('%s vote', '%s votes', article.votes)|format(article.votes|format_number) }}</span>
             </span>
         </div>
-        {% set actions %}{% block actions %}{% endblock %}{% endset %}
-        {% if actions|trim %}<div class="site-lib-article__actions">{{ actions }}</div>{% endif %}
     </div>
 </article>
