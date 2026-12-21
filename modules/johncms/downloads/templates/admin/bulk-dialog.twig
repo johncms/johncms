@@ -5,9 +5,9 @@
 
     @var string     title
     @var string     action      Empty for a refusal.
-    @var string     bulk_action accept | move | delete; empty for a refusal.
+    @var string     bulk_action publish | unpublish | move | delete; empty for a refusal.
     @var array|null target      id, title — the section the files are moved to.
-    @var list       files       id, title, awaiting.
+    @var list       files       id, title, awaiting, hidden.
     @var string     error       Empty unless the choice cannot be carried out.
     @var string     close_url
     @var string     back        The list as it was, where the action leads back.
@@ -32,8 +32,10 @@
             <input type="hidden" name="confirmed" value="1">
             {% for file in files %}<input type="hidden" name="ids[]" value="{{ file.id }}">{% endfor %}
 
-            {% if bulk_action == 'accept' %}
+            {% if bulk_action == 'publish' %}
                 <p>{{ __('The files will be published. Those already published are left as they are.') }}</p>
+            {% elseif bulk_action == 'unpublish' %}
+                <p>{{ __('The files will be hidden from the visitors. They will not go back to the moderation queue.') }}</p>
             {% elseif bulk_action == 'move' %}
                 <p>{{ __('The files will be moved to the section "%s" together with their additional files.')|format(target.title) }}</p>
             {% else %}
@@ -47,6 +49,8 @@
                         {{ file.title }}
                         {% if file.awaiting %}
                             <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
+                        {% elseif file.hidden %}
+                            <span class="badge rounded-pill badge-dot bg-secondary-subtle text-secondary-emphasis">{{ __('Hidden') }}</span>
                         {% endif %}
                     </li>
                 {% endfor %}
@@ -61,8 +65,10 @@
                     {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
                     {{ __('Delete') }}
                 </button>
+            {% elseif bulk_action == 'move' %}
+                <button type="submit" class="btn btn-primary">{{ __('Move') }}</button>
             {% else %}
-                <button type="submit" class="btn btn-primary">{{ bulk_action == 'accept' ? __('Accept') : __('Move') }}</button>
+                <button type="submit" class="btn btn-primary">{{ bulk_action == 'publish' ? __('Publish') : __('Unpublish') }}</button>
             {% endif %}
         {% endif %}
     {% endblock %}

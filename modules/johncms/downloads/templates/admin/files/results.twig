@@ -69,7 +69,8 @@
                 <div>
                     <label class="form-label" for="downloads-bulk-action">{{ __('Bulk actions') }}</label>
                     <select class="form-select" name="bulk_action" id="downloads-bulk-action">
-                        <option value="accept">{{ __('Accept') }}</option>
+                        <option value="publish">{{ __('Publish') }}</option>
+                        <option value="unpublish">{{ __('Unpublish') }}</option>
                         {% if bulk.sections %}<option value="move">{{ __('Move') }}</option>{% endif %}
                         <option value="delete">{{ __('Delete') }}</option>
                     </select>
@@ -120,6 +121,8 @@
                                             <a class="admin-list-name" href="{{ row.edit_url }}">{{ row.title }}</a>
                                             {% if row.awaiting %}
                                                 <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
+                                            {% elseif row.hidden %}
+                                                <span class="badge rounded-pill badge-dot bg-secondary-subtle text-secondary-emphasis">{{ __('Hidden') }}</span>
                                             {% endif %}
                                             <div class="admin-downloads-files__name">{{ row.name }}</div>
                                             {# On a narrow screen the columns are gone: what they say goes under the name. #}

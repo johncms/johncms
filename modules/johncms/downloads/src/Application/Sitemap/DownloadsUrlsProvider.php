@@ -47,7 +47,7 @@ final class DownloadsUrlsProvider implements SitemapUrlProviderInterface
         }
 
         $files = DownloadFile::query()
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->select(['id', 'refid', 'slug', 'time'])
             ->orderBy('id')
             ->cursor();

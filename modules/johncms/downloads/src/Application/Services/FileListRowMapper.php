@@ -29,8 +29,8 @@ final readonly class FileListRowMapper
     /**
      * @param Collection<int, DownloadFile> $files
      * @param array<int, string>            $sectionPaths Every section by its id, named by its path.
-     * @param string                        $backUrl      The list as it is, where accepting a file
-     *                                                    leads back.
+     * @param string                        $backUrl      The list as it is, where publishing or
+     *                                                    hiding a file leads back.
      * @return list<array<string, mixed>>
      */
     public function map(Collection $files, array $sectionPaths, string $backUrl): array
@@ -44,12 +44,20 @@ final readonly class FileListRowMapper
         foreach ($files as $file) {
             $presented = $this->presenter->present($file);
             $baseUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
-            $awaiting = (int) $file->type === 3;
+            $awaiting = $file->isAwaiting();
+            $publish = $file->isPublished()
+                ? null
+                : $this->action('post', $baseUrl . '/accept', $awaiting ? __('Accept') : __('Publish'), 'check', fields: ['back' => $backUrl]);
+            $hide = $file->isHidden()
+                ? null
+                : $this->action('post', $baseUrl . '/hide', $awaiting ? __('Hide') : __('Unpublish'), 'eye-off', fields: ['back' => $backUrl]);
 
             $actions = [
                 $this->action('get', $baseUrl, __('Edit'), 'pencil'),
                 $this->action('get', $presented['detail_url'], d__('admin', 'Open on the site'), 'external-link'),
             ];
+            // A file of the queue has a button of its own to accept it; hiding declines it.
+            $actions[] = $hide ?? $publish;
             if ($canMove) {
                 $actions[] = $this->action('get', $baseUrl . '/move', __('Move File'), 'folder');
             }
@@ -70,9 +78,10 @@ final readonly class FileListRowMapper
                 'icon'        => $presented['type_icon'],
                 'author'      => $this->author($authors[(int) $file->user_id] ?? null),
                 'awaiting'    => $awaiting,
-                'accept'      => $awaiting
-                    ? $this->action('post', $baseUrl . '/accept', __('Accept'), 'check', fields: ['back' => $backUrl])
-                    : null,
+                'hidden'      => $file->isHidden(),
+                'accept'      => $awaiting ? $publish : null,
+                'publish'     => $publish,
+                'hide'        => $hide,
                 'edit_url'    => $baseUrl,
                 'actions'     => $actions,
             ];

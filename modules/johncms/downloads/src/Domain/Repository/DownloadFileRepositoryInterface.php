@@ -78,17 +78,20 @@ interface DownloadFileRepositoryInterface
     public function countAddedByDay(int $start, int $days): array;
 
     /**
-     * The files waiting for a moderator.
+     * The files the visitors do not see: those waiting for a moderator and the hidden ones.
      *
      * @return list<int>
      */
-    public function getIdsAwaitingModeration(): array;
+    public function getUnpublishedIds(): array;
 
     /** @return Collection<int, DownloadFile> */
     public function getAwaitingModeration(int $limit, int $offset): Collection;
 
-    /** Publishes a file still waiting for a moderator; its title, or null if it waits no more. */
-    public function approveAwaitingFile(int $id): ?string;
+    /** Publishes a file waiting for a moderator or hidden by one; false if there is nothing to change. */
+    public function publishFile(int $id): bool;
+
+    /** Takes a file away from the visitors and out of the queue; false if it is hidden already. */
+    public function hideFile(int $id): bool;
 
     public function approveAllAwaitingFiles(): void;
 

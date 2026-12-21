@@ -28,7 +28,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
 
     public function countAwaitingModeration(): int
     {
-        return DownloadFile::query()->where('type', 3)->count();
+        return $this->awaitingQuery()->count();
     }
 
     /**
@@ -51,7 +51,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     {
         $threshold = time() - self::NEW_FILES_THRESHOLD_SECONDS;
 
-        $query = DownloadFile::query()->where('type', 2)->where('time', '>', $threshold);
+        $query = DownloadFile::query()->where(DownloadFile::PUBLISHED)->where('time', '>', $threshold);
 
         if ($directoryPrefix !== null) {
             $query->where('dir', 'like', $directoryPrefix . '%');
@@ -64,7 +64,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     {
         return DownloadFile::query()
             ->with('category')
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->orderByDesc($sort->column())
             ->limit($limit)
             ->get();
@@ -97,14 +97,14 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         $column = $searchInDescription ? 'about' : 'rus_name';
 
         return DownloadFile::query()
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->where($column, 'like', $like);
     }
 
     public function countTopUsers(): int
     {
         return DownloadFile::query()
-            ->where('type', '<>', 3)
+            ->where(DownloadFile::PUBLISHED)
             ->where('user_id', '>', 0)
             ->distinct()
             ->count('user_id');
@@ -119,7 +119,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         $fileCountsByUserId = DownloadFile::query()
             ->select('user_id')
             ->selectRaw('COUNT(*) AS files_count')
-            ->where('type', '<>', 3)
+            ->where(DownloadFile::PUBLISHED)
             ->where('user_id', '>', 0)
             ->groupBy('user_id')
             ->orderByDesc('files_count')
@@ -145,7 +145,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     public function countUserFiles(int $userId): int
     {
         return DownloadFile::query()
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->where('user_id', $userId)
             ->count();
     }
@@ -157,7 +157,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     {
         return DownloadFile::query()
             ->with('category')
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->where('user_id', $userId)
             ->orderByDesc('time')
             ->offset($offset)
@@ -170,6 +170,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         return DownloadFile::query()
             ->join('download__bookmark', 'download__files.id', '=', 'download__bookmark.file_id')
             ->where('download__bookmark.user_id', $userId)
+            ->where(DownloadFile::PUBLISHED)
             ->count();
     }
 
@@ -182,6 +183,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
             ->with('category')
             ->join('download__bookmark', 'download__files.id', '=', 'download__bookmark.file_id')
             ->where('download__bookmark.user_id', $userId)
+            ->where(DownloadFile::PUBLISHED)
             ->select('download__files.*', 'download__bookmark.id as bid')
             ->orderByDesc('download__files.time')
             ->offset($offset)
@@ -241,32 +243,38 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
 
     public function countAddedByDay(int $start, int $days): array
     {
-        return DailyCounts::count(DownloadFile::query()->where('type', 2), 'time', $start, $days);
+        return DailyCounts::count(DownloadFile::query()->where(DownloadFile::PUBLISHED), 'time', $start, $days);
     }
 
-    public function getIdsAwaitingModeration(): array
+    public function getUnpublishedIds(): array
     {
-        return array_map('intval', DownloadFile::query()->where('type', 3)->pluck('id')->all());
+        return array_map('intval', DownloadFile::query()->where('type', 3)->orWhere('active', 0)->pluck('id')->all());
     }
 
     public function getAwaitingModeration(int $limit, int $offset): Collection
     {
-        return DownloadFile::query()->where('type', 3)->orderByDesc('time')->offset($offset)->limit($limit)->get();
+        return $this->awaitingQuery()->orderByDesc('time')->offset($offset)->limit($limit)->get();
     }
 
-    public function approveAwaitingFile(int $id): ?string
+    public function publishFile(int $id): bool
     {
-        // One conditional update, so a file two moderators approve at once is approved once.
-        if (DownloadFile::query()->where('id', $id)->where('type', 3)->update(['type' => 2]) === 0) {
-            return null;
-        }
+        // One conditional update, so a file two moderators publish at once is published once.
+        return DownloadFile::query()
+            ->where('id', $id)
+            ->where(static function (Builder $unpublished): void {
+                $unpublished->where('type', 3)->orWhere('active', 0);
+            })
+            ->update(['type' => 2, 'active' => 1]) > 0;
+    }
 
-        return (string) DownloadFile::query()->whereKey($id)->value('rus_name');
+    public function hideFile(int $id): bool
+    {
+        return DownloadFile::query()->where('id', $id)->where('active', 1)->update(['type' => 2, 'active' => 0]) > 0;
     }
 
     public function approveAllAwaitingFiles(): void
     {
-        DownloadFile::query()->where('type', 3)->update(['type' => 2]);
+        $this->awaitingQuery()->update(['type' => 2]);
     }
 
     public function findManyForPanel(array $ids): Collection
@@ -321,16 +329,27 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     }
 
     /**
+     * The queue of the moderators.
+     *
+     * @return Builder<DownloadFile>
+     */
+    private function awaitingQuery(): Builder
+    {
+        return DownloadFile::query()->where('type', 3)->where('active', 1);
+    }
+
+    /**
      * @return Builder<DownloadFile>
      */
     private function panelQuery(string $search, ?string $directory, DownloadFileListStatus $status, int $authorId): Builder
     {
         $query = DownloadFile::query();
-        $query->whereIn('type', match ($status) {
-            DownloadFileListStatus::ANY       => [2, 3],
-            DownloadFileListStatus::PUBLISHED => [2],
-            DownloadFileListStatus::AWAITING  => [3],
-        });
+        match ($status) {
+            DownloadFileListStatus::ANY       => $query->whereIn('type', [2, 3]),
+            DownloadFileListStatus::PUBLISHED => $query->where(DownloadFile::PUBLISHED),
+            DownloadFileListStatus::AWAITING  => $query->where('type', 3)->where('active', 1),
+            DownloadFileListStatus::HIDDEN    => $query->where('active', 0),
+        };
 
         if ($authorId > 0) {
             $query->where('user_id', $authorId);

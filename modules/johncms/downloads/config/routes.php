@@ -74,6 +74,7 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/maintenance/recount', [MaintenanceController::class, 'recount'])->name('downloads.admin.maintenance.recount');
         // The queue of the moderators is the list of the files narrowed to it (?status=awaiting).
         $r->post('/admin/downloads/files/{id:number}/accept', [ModerationController::class, 'accept'])->name('downloads.admin.files.accept');
+        $r->post('/admin/downloads/files/{id:number}/hide', [ModerationController::class, 'hide'])->name('downloads.admin.files.hide');
         $r->get('/admin/downloads/files/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.files.accept_all.dialog');
         $r->post('/admin/downloads/files/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.files.accept_all');
         // Moving files asks its own permission inside: the choice of the action is in the form.

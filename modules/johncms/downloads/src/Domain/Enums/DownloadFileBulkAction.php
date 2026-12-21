@@ -7,7 +7,8 @@ namespace Johncms\Modules\Downloads\Domain\Enums;
 /** What can be done at once to the files chosen in the list of the panel. */
 enum DownloadFileBulkAction: string
 {
-    case ACCEPT = 'accept';
+    case PUBLISH = 'publish';
+    case UNPUBLISH = 'unpublish';
     case MOVE = 'move';
     case DELETE = 'delete';
 }

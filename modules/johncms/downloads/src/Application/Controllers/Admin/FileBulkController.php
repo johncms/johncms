@@ -22,8 +22,8 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterf
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 
 /**
- * What is done at once to the files chosen in the list of the panel: accepting, moving to another
- * section, deleting. The choice is posted twice — first it is shown in a dialog to be confirmed,
+ * What is done at once to the files chosen in the list of the panel: publishing, hiding, moving
+ * to another section, deleting. The choice is posted twice — first it is shown in a dialog to be confirmed,
  * then, with "confirmed", it is carried out and the list is opened again as it was.
  */
 final readonly class FileBulkController
@@ -116,9 +116,10 @@ final readonly class FileBulkController
 
         return $this->respond($request, $back, [
             'title'       => match ($action) {
-                DownloadFileBulkAction::ACCEPT => __('Accept the files'),
-                DownloadFileBulkAction::MOVE   => __('Move the files'),
-                DownloadFileBulkAction::DELETE => __('Delete the files'),
+                DownloadFileBulkAction::PUBLISH   => __('Publish the files'),
+                DownloadFileBulkAction::UNPUBLISH => __('Unpublish the files'),
+                DownloadFileBulkAction::MOVE      => __('Move the files'),
+                DownloadFileBulkAction::DELETE    => __('Delete the files'),
             },
             'action'      => self::URL,
             'bulk_action' => $action->value,
@@ -126,7 +127,8 @@ final readonly class FileBulkController
             'files'       => $files->map(static fn (DownloadFile $file): array => [
                 'id'       => $file->id,
                 'title'    => (string) $file->rus_name,
-                'awaiting' => (int) $file->type === 3,
+                'awaiting' => $file->isAwaiting(),
+                'hidden'   => $file->isHidden(),
             ])->values()->all(),
             'error'       => '',
         ]);
@@ -160,9 +162,10 @@ final readonly class FileBulkController
     private function report(DownloadFileBulkAction $action, FileBulkResultDTO $result): string
     {
         $done = match ($action) {
-            DownloadFileBulkAction::ACCEPT => n__('%d file is accepted.', '%d files are accepted.', $result->done),
-            DownloadFileBulkAction::MOVE   => n__('%d file is moved.', '%d files are moved.', $result->done),
-            DownloadFileBulkAction::DELETE => n__('%d file is deleted.', '%d files are deleted.', $result->done),
+            DownloadFileBulkAction::PUBLISH   => n__('%d file is published.', '%d files are published.', $result->done),
+            DownloadFileBulkAction::UNPUBLISH => n__('%d file is hidden.', '%d files are hidden.', $result->done),
+            DownloadFileBulkAction::MOVE      => n__('%d file is moved.', '%d files are moved.', $result->done),
+            DownloadFileBulkAction::DELETE    => n__('%d file is deleted.', '%d files are deleted.', $result->done),
         };
         $report = sprintf($done, $result->done);
 

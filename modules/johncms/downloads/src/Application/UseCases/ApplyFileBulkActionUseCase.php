@@ -11,7 +11,7 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 
 /**
- * Accepts, moves or deletes the files chosen in the list of the panel, one by one, with what does
+ * Publishes, hides, moves or deletes the files chosen in the list of the panel, one by one, with what does
  * the same to one file. A file the action cannot touch is skipped, not a reason to stop: the rest
  * are done all the same. The counters of the sections are counted again once at the end.
  */
@@ -19,7 +19,6 @@ final readonly class ApplyFileBulkActionUseCase
 {
     public function __construct(
         private DownloadFileRepositoryInterface $files,
-        private ApproveDownloadFileUseCase $approveFile,
         private MoveFileUseCase $moveFile,
         private DeleteFileUseCase $deleteFile,
         private RecountCategoriesUseCase $recount,
@@ -51,9 +50,10 @@ final readonly class ApplyFileBulkActionUseCase
     private function applyTo(DownloadFileBulkAction $action, int $id, ?DownloadCategory $target): bool
     {
         return match ($action) {
-            DownloadFileBulkAction::ACCEPT => $this->approveFile->execute($id) !== null,
-            DownloadFileBulkAction::MOVE   => $target !== null && $this->move($id, $target),
-            DownloadFileBulkAction::DELETE => $this->delete($id),
+            DownloadFileBulkAction::PUBLISH   => $this->files->publishFile($id),
+            DownloadFileBulkAction::UNPUBLISH => $this->files->hideFile($id),
+            DownloadFileBulkAction::MOVE      => $target !== null && $this->move($id, $target),
+            DownloadFileBulkAction::DELETE    => $this->delete($id),
         };
     }
 

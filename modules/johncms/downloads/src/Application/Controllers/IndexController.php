@@ -66,9 +66,9 @@ final readonly class IndexController
             'summary'      => '',
             'stat'         => [
                 'sections' => count($categories),
-                'files'    => DownloadFile::query()->where('type', 2)->count(),
+                'files'    => DownloadFile::query()->where(DownloadFile::PUBLISHED)->count(),
             ],
-            'total_new'    => DownloadFile::query()->where('type', 2)->where('time', '>', time() - FilePresenter::NEW_FILE_PERIOD)->count(),
+            'total_new'    => DownloadFile::query()->where(DownloadFile::PUBLISHED)->where('time', '>', time() - FilePresenter::NEW_FILE_PERIOD)->count(),
             'new_url'      => '/downloads/new/',
             'categories'   => $categories,
             'files'        => $totalFiles > 0 ? $this->catalog->files(0, $sort, $pagination->getOffset(), $pagination->getPerPage()) : [],

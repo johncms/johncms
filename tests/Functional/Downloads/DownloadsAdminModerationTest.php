@@ -8,6 +8,7 @@ use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
@@ -96,6 +97,35 @@ final class DownloadsAdminModerationTest extends FunctionalTestCase
         self::assertSame(2, DownloadFile::query()->whereKey($second)->value('type'));
     }
 
+    public function testAHiddenFileIsNotInTheQueueAndIsPublishedAgain(): void
+    {
+        $published = Fixture::insert('download__files', ['type' => 2, 'name' => 'done.zip', 'dir' => $this->directory, 'rus_name' => 'Done']);
+        $declined = $this->pendingFile('waiting.zip', 'Waiting');
+        $page = '/admin/downloads/files/' . $published;
+
+        $form = $this->document($page)->querySelector('.admin-page__actions form');
+        self::assertSame($page . '/hide', $form?->getAttribute('action'));
+        self::assertSame($page, $this->postForm($page . '/hide', ['back' => $page], $this->moderator)->headers->get('Location'));
+        self::assertSame('/admin/downloads', $this->postForm('/admin/downloads/files/' . $declined . '/hide', [], $this->moderator)->headers->get('Location'));
+
+        $files = di(DownloadFileRepositoryInterface::class);
+        self::assertSame(0, $files->countAwaitingModeration());
+        self::assertCount(0, $files->getAwaitingModeration(10, 0));
+        $list = $this->document('/admin/downloads?status=hidden');
+        self::assertNull($list->querySelector('.admin-downloads-queue'));
+        self::assertCount(2, $list->querySelectorAll('.badge.bg-secondary-subtle'));
+        self::assertCount(0, $this->document('/admin/downloads?status=published')->querySelectorAll('.admin-list-name'));
+        self::assertCount(0, $this->document('/admin/downloads?status=awaiting')->querySelectorAll('.admin-list-name'));
+
+        $this->postForm('/admin/downloads/files/accept-all', [], $this->moderator);
+        self::assertSame(2, DownloadFile::query()->where('active', 0)->count(), 'Accepting the queue leaves the hidden files alone.');
+
+        $form = $this->document($page)->querySelector('form.admin-downloads-queue');
+        self::assertSame($page . '/accept', $form?->getAttribute('action'));
+        $this->postForm($page . '/accept', ['back' => $page], $this->moderator);
+        self::assertTrue(DownloadFile::query()->findOrFail($published)->isPublished());
+    }
+
     public function testAcceptingAsksThePermissionOfTheModule(): void
     {
         $id = $this->pendingFile('waiting.zip', 'Waiting');
@@ -103,7 +133,8 @@ final class DownloadsAdminModerationTest extends FunctionalTestCase
 
         self::assertSame(Response::HTTP_FORBIDDEN, $this->postForm('/admin/downloads/files/' . $id . '/accept', [], $staff)->getStatusCode());
         self::assertSame(Response::HTTP_FORBIDDEN, $this->postForm('/admin/downloads/files/accept-all', [], $staff)->getStatusCode());
-        self::assertSame(3, DownloadFile::query()->whereKey($id)->value('type'));
+        self::assertSame(Response::HTTP_FORBIDDEN, $this->postForm('/admin/downloads/files/' . $id . '/hide', [], $staff)->getStatusCode());
+        self::assertTrue(DownloadFile::query()->findOrFail($id)->isAwaiting());
     }
 
     private function document(string $uri): HTMLDocument

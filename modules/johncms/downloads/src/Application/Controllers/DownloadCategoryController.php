@@ -65,7 +65,7 @@ final readonly class DownloadCategoryController
         $config = config('johncms');
         $canonical = $this->canonicalUrls->buildPaginated($request, $categoryUrl, $pagination->getCurrentPage(), $this->catalog->sortQuery($sort));
         $totalNew = DownloadFile::query()
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->where('time', '>', time() - FilePresenter::NEW_FILE_PERIOD)
             ->where('dir', 'like', $category->dir . '%')
             ->count();

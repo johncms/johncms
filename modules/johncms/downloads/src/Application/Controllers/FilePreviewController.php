@@ -4,11 +4,14 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
+use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\FileInfo;
 use Johncms\Http\CachedImageResponse;
 use Johncms\Http\Request;
 use Johncms\Image\ImageProcessingException;
 use Johncms\Image\ThumbnailGenerator;
+use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -27,6 +30,7 @@ final readonly class FilePreviewController
     public function __construct(
         private DownloadFileRepositoryInterface $fileRepository,
         private ThumbnailGenerator $thumbnails,
+        private AccessCheckerInterface $accessChecker,
     ) {
     }
 
@@ -35,7 +39,7 @@ final readonly class FilePreviewController
      */
     public function file(Request $request, int $id): Response
     {
-        $file = $this->fileRepository->findFile($id);
+        $file = $this->visibleFile($id);
         if ($file === null) {
             return $this->notFound();
         }
@@ -54,9 +58,24 @@ final readonly class FilePreviewController
      */
     public function screen(Request $request, int $id, string $name): Response
     {
+        if ($this->visibleFile($id) === null) {
+            return $this->notFound();
+        }
+
         $directory = UPLOAD_PATH . 'downloads' . DS . 'screen' . DS . $id . DS;
 
         return $this->preview($request, $directory . basename($name), $directory);
+    }
+
+    /** The file, unless it is not published and the visitor is no moderator. */
+    private function visibleFile(int $id): ?DownloadFile
+    {
+        $file = $this->fileRepository->findFile($id);
+        if ($file === null) {
+            return null;
+        }
+
+        return $file->isPublished() || $this->accessChecker->allows(DownloadsPermissions::MODERATE) ? $file : null;
     }
 
     /**

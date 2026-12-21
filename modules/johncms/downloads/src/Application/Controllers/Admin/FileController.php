@@ -201,7 +201,9 @@ final readonly class FileController
                 'rating'      => ['plus' => $plus, 'minus' => $minus],
                 'comments'    => (int) $file->comm_count,
                 'awaiting'    => $row['awaiting'],
-                'accept'      => $row['accept'],
+                'hidden'      => $row['hidden'],
+                'publish'     => $row['publish'],
+                'hide'        => $row['hide'],
                 'missing'     => ! is_file($file->dir . '/' . $file->name),
             ],
             'fields'          => [

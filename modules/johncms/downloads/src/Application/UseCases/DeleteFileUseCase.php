@@ -25,6 +25,7 @@ final readonly class DeleteFileUseCase
      */
     public function execute(int $id): void
     {
+        /** @var DownloadFile|null $file */
         $file = DownloadFile::query()
             ->where('id', $id)
             ->whereIn('type', [2, 3])
@@ -51,7 +52,10 @@ final readonly class DeleteFileUseCase
 
         @unlink($file->dir . '/' . $file->name);
 
-        $this->decrementCategoryCounters((int) $file->refid);
+        // Only a published file is counted in its sections.
+        if ($file->isPublished()) {
+            $this->decrementCategoryCounters((int) $file->refid);
+        }
 
         DownloadFile::query()->where('id', $id)->delete();
     }

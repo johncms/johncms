@@ -228,6 +228,7 @@ final readonly class FileListControlsMapper
             DownloadFileListStatus::ANY->value       => __('Any'),
             DownloadFileListStatus::PUBLISHED->value => __('Published'),
             DownloadFileListStatus::AWAITING->value  => __('Waiting for moderation'),
+            DownloadFileListStatus::HIDDEN->value    => __('Hidden'),
         ];
 
         $options = [];

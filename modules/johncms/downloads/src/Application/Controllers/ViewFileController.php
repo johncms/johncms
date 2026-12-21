@@ -103,7 +103,11 @@ final readonly class ViewFileController
             return $this->fileNotFound();
         }
 
-        if ($file->type === 3 && ! $this->accessChecker->allows(DownloadsPermissions::MODERATE)) {
+        if (! $file->isPublished() && ! $this->accessChecker->allows(DownloadsPermissions::MODERATE)) {
+            if ($file->isHidden()) {
+                return $this->fileNotFound();
+            }
+
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -173,8 +177,8 @@ final readonly class ViewFileController
             fn (array $screenshot): string => $this->canonicalUrls->absolute($request, (string) ($screenshot['url'] ?? '')),
             $mediaInfo->screenshots
         )));
-        // A file waiting for moderation is seen by the moderators alone.
-        if ($file->type !== 3) {
+        // A file waiting for moderation or hidden is seen by the moderators alone.
+        if ($file->isPublished()) {
             $this->structuredData->describe(
                 file: new FileSchemaContextDTO(
                     id:          $id,
@@ -203,6 +207,8 @@ final readonly class ViewFileController
             'upload_user'      => $result->uploadUser
                 ? ['id' => $result->uploadUser->id, 'name' => $result->uploadUser->name]
                 : ['id' => 0, 'name' => ''],
+            'awaiting'         => $file->isAwaiting(),
+            'hidden'           => $file->isHidden(),
             'can_vote'         => ! $this->session->has($sessionIndex) && $this->currentUser->isValid(),
             'rate'             => [$vote->plus, $vote->minus],
             // The text of the link tells what is downloaded ("WinAMP v1.10.233"); Download when there is none.

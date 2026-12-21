@@ -43,7 +43,7 @@ final readonly class CatalogPresenter
 
         // One query for every card: the newest file of each folder, summed up by prefix below.
         $lastByDir = DownloadFile::query()
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->groupBy('dir')
             ->selectRaw('dir, MAX(time) AS last_time')
             ->pluck('last_time', 'dir')
@@ -82,7 +82,7 @@ final readonly class CatalogPresenter
 
     public function countFiles(int $categoryId): int
     {
-        return DownloadFile::query()->where('refid', $categoryId)->where('type', 2)->count();
+        return DownloadFile::query()->where('refid', $categoryId)->where(DownloadFile::PUBLISHED)->count();
     }
 
     /**
@@ -96,7 +96,7 @@ final readonly class CatalogPresenter
         /** @var Collection<int, DownloadFile> $rows */
         $rows = DownloadFile::query()
             ->where('refid', $categoryId)
-            ->where('type', 2)
+            ->where(DownloadFile::PUBLISHED)
             ->orderBy($sort['field'] === 'name' ? 'rus_name' : 'time', $sort['order'])
             ->orderBy('id', $sort['order'])
             ->offset($offset)

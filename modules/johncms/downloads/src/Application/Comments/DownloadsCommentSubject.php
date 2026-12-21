@@ -19,7 +19,7 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
  * A file of the downloads, discussed through the comments of the core.
  *
  * The discussion is there while the comments of the downloads are switched on, or for those who
- * see them anyway; a file awaiting moderation is discussed by the moderators only. The file has no
+ * see them anyway; a file that is not published is discussed by the moderators only. The file has no
  * owner who manages its comments: only the moderator deletes and edits them.
  *
  * The discussion is shown on the page of the file, under it: the address of the discussion leads
@@ -52,7 +52,7 @@ final readonly class DownloadsCommentSubject implements CommentSubjectInterface,
         if ($file === null || ! is_file($file->dir . '/' . $file->name)) {
             return null;
         }
-        if ($file->type === 3 && ! $this->access->allows(DownloadsPermissions::MODERATE)) {
+        if (! $file->isPublished() && ! $this->access->allows(DownloadsPermissions::MODERATE)) {
             return null;
         }
 
@@ -92,7 +92,7 @@ final readonly class DownloadsCommentSubject implements CommentSubjectInterface,
         $file = $this->files->findFile($id);
 
         return $file !== null
-            && ($file->type !== 3 || $this->access->allowsFor($identity, DownloadsPermissions::MODERATE));
+            && ($file->isPublished() || $this->access->allowsFor($identity, DownloadsPermissions::MODERATE));
     }
 
     public function hiddenIds(): ?array
@@ -101,7 +101,7 @@ final readonly class DownloadsCommentSubject implements CommentSubjectInterface,
             return null;
         }
 
-        return $this->access->allows(DownloadsPermissions::MODERATE) ? [] : $this->files->getIdsAwaitingModeration();
+        return $this->access->allows(DownloadsPermissions::MODERATE) ? [] : $this->files->getUnpublishedIds();
     }
 
     public function commentsChanged(int $id, int $delta): void

@@ -72,7 +72,7 @@ final readonly class CleanMissingDownloadsUseCase
         });
 
         DownloadCategory::query()->each(function (DownloadCategory $category): void {
-            $count = DownloadFile::query()->where('type', 2)->where('dir', 'like', $category->dir . '%')->count();
+            $count = DownloadFile::query()->where(DownloadFile::PUBLISHED)->where('dir', 'like', $category->dir . '%')->count();
             $category->update(['total' => $count]);
         });
     }

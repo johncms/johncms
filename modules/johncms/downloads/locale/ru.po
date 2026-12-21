@@ -169,8 +169,12 @@ msgid "The chosen files are gone: somebody has deleted them."
 msgstr "Выбранных файлов уже нет: их кто-то удалил."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
-msgid "Accept the files"
-msgstr "Принять файлы"
+msgid "Publish the files"
+msgstr "Опубликовать файлы"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Unpublish the files"
+msgstr "Снять файлы с публикации"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
 msgid "Move the files"
@@ -185,14 +189,23 @@ msgstr "Удалить файлы"
 msgid "Bulk actions"
 msgstr "Массовые действия"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
-msgid "%d file is accepted."
-msgid_plural "%d files are accepted."
-msgstr[0] "%d файл принят."
-msgstr[1] "%d файла принято."
-msgstr[2] "%d файлов принято."
-msgstr[3] "%d файла принято."
+msgid "%d file is published."
+msgid_plural "%d files are published."
+msgstr[0] "%d файл опубликован."
+msgstr[1] "%d файла опубликовано."
+msgstr[2] "%d файлов опубликовано."
+msgstr[3] "%d файла опубликовано."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:166
+#, php-format
+msgid "%d file is hidden."
+msgid_plural "%d files are hidden."
+msgstr[0] "%d файл скрыт."
+msgstr[1] "%d файла скрыто."
+msgstr[2] "%d файлов скрыто."
+msgstr[3] "%d файла скрыто."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
@@ -277,10 +290,20 @@ msgstr "База данных успешно обновлена"
 msgid "Counters updated"
 msgstr "Счётчики обновлены"
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:44
+#, php-format
+msgid "The file \"%s\" is published."
+msgstr "Файл «%s» опубликован."
+
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "Файл «%s» одобрен."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:57
+#, php-format
+msgid "The file \"%s\" is hidden from the visitors."
+msgstr "Файл «%s» скрыт от посетителей."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
@@ -584,6 +607,14 @@ msgstr "Опубликован"
 msgid "Waiting for moderation"
 msgstr "Ждут модерации"
 
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:231
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/downloads/templates/admin/file.twig:212
+#: modules/johncms/downloads/templates/admin/files/results.twig:125
+#: modules/johncms/downloads/templates/public/view.twig:39
+msgid "Hidden"
+msgstr "Скрыт"
+
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
@@ -596,6 +627,24 @@ msgstr "Статус"
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
 msgstr "Принять"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Publish"
+msgstr "Опубликовать"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+msgid "Hide"
+msgstr "Скрыть"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Unpublish"
+msgstr "Снять с публикации"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -875,6 +924,10 @@ msgid "The files will be published. Those already published are left as they are
 msgstr "Файлы будут опубликованы. Уже опубликованные останутся как есть."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be hidden from the visitors. They will not go back to the moderation queue."
+msgstr "Файлы будут скрыты от посетителей. В очередь модерации они не вернутся."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
 msgstr "Файлы будут перенесены в раздел «%s» вместе с дополнительными файлами."
 
@@ -1115,6 +1168,10 @@ msgstr "Файла нет на диске: посетители не могут 
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "Файл ждёт модерации: посетители его пока не видят."
+
+#: modules/johncms/downloads/templates/admin/file.twig:101
+msgid "The file is hidden: only the moderators see it."
+msgstr "Файл скрыт: его видят только модераторы."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
@@ -1671,4 +1728,3 @@ msgstr "Удалить из избранного"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "В избранное"
-

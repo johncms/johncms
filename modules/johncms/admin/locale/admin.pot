@@ -1586,9 +1586,9 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:57
 #: modules/johncms/downloads/templates/admin/category-form.twig:25
-#: modules/johncms/downloads/templates/admin/file.twig:47
+#: modules/johncms/downloads/templates/admin/file.twig:48
 #: modules/johncms/downloads/templates/admin/files.twig:27
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:54
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:63
@@ -2066,7 +2066,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
-#: modules/johncms/downloads/templates/admin/files/results.twig:182
+#: modules/johncms/downloads/templates/admin/files/results.twig:185
 #: modules/johncms/library/templates/admin/articles/results.twig:174
 msgid "Found: %s"
 msgstr ""

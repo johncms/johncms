@@ -2,12 +2,13 @@
     A file of the downloads in the panel. The main form keeps its title, link and description and
     brings new screenshots; beside it is what is known of the file and its additional files. A
     screenshot is deleted and an additional file added, renamed or deleted by a form of its own,
-    each returning here. A file waiting for a moderator says so at the top, with the button to accept it.
+    each returning here. A file waiting for a moderator or hidden by one says so at the top,
+    with the button to publish it.
 
     @var array        file            name, section, section_url, author (id, name, url, or null),
                                       thumb, icon, size, date, downloads, rating (plus, minus),
-                                      comments, awaiting, accept (the action of the button, or null),
-                                      missing.
+                                      comments, awaiting, hidden, publish and hide (the actions of
+                                      the buttons, or null), missing.
     @var array        fields          title, slug, slug_linked, link_text, description.
     @var list         errors          Why the last save was refused, in full or in part.
     @var list         done            What that save did all the same.
@@ -46,6 +47,18 @@
         {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
         {{ d__('admin', 'Open on the site') }}
     </a>
+    {% if file.hide %}
+        <form method="post" action="{{ file.hide.url }}">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            {% for name, value in file.hide.fields %}
+                <input type="hidden" name="{{ name }}" value="{{ value }}">
+            {% endfor %}
+            <button type="submit" class="btn btn-secondary">
+                {% include '@admin/components/ui/icon.twig' with {name: file.hide.icon, size: 14} only %}
+                {{ file.hide.title }}
+            </button>
+        </form>
+    {% endif %}
     {% if move_url %}
         <a class="btn btn-secondary" href="{{ move_url }}">
             {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 14} only %}
@@ -78,17 +91,17 @@
     {% if file.missing %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-warning', alert: __('The file is missing on the disk: the visitors cannot download it.')} only %}
     {% endif %}
-    {% if file.accept %}
-        <form method="post" action="{{ file.accept.url }}" class="alert alert-warning admin-downloads-queue">
+    {% if file.publish %}
+        <form method="post" action="{{ file.publish.url }}" class="alert {{ file.awaiting ? 'alert-warning' : 'alert-secondary' }} admin-downloads-queue">
             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-            {% for name, value in file.accept.fields %}
+            {% for name, value in file.publish.fields %}
                 <input type="hidden" name="{{ name }}" value="{{ value }}">
             {% endfor %}
-            {% include '@admin/components/ui/icon.twig' with {name: 'clock', size: 16} only %}
-            <span class="admin-downloads-queue__text">{{ __('The file is waiting for moderation: the visitors do not see it yet.') }}</span>
+            {% include '@admin/components/ui/icon.twig' with {name: file.awaiting ? 'clock' : 'eye-off', size: 16} only %}
+            <span class="admin-downloads-queue__text">{{ file.awaiting ? __('The file is waiting for moderation: the visitors do not see it yet.') : __('The file is hidden: only the moderators see it.') }}</span>
             <button type="submit" class="btn btn-sm btn-primary">
                 {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
-                {{ __('Accept') }}
+                {{ file.publish.title }}
             </button>
         </form>
     {% endif %}
@@ -196,7 +209,7 @@
                         {{ page.fact(__('Section'), file.section, file.section_url) }}
                         {{ page.fact(__('Author'), file.author.name ?? '—', file.author.url ?? '') }}
                         {{ page.fact(__('Size'), file.size) }}
-                        {{ page.fact(__('Status'), file.awaiting ? __('Waiting for moderation') : __('Published')) }}
+                        {{ page.fact(__('Status'), file.awaiting ? __('Waiting for moderation') : (file.hidden ? __('Hidden') : __('Published'))) }}
                         {{ page.fact(__('Added'), file.date) }}
                         {{ page.fact(p__('column', 'Downloads'), file.downloads|format_number) }}
                         {{ page.fact(__('Rating'), '+' ~ file.rating.plus|format_number ~ ' / −' ~ file.rating.minus|format_number) }}

@@ -10,4 +10,5 @@ enum DownloadFileListStatus: string
     case ANY = '';
     case PUBLISHED = 'published';
     case AWAITING = 'awaiting';
+    case HIDDEN = 'hidden';
 }

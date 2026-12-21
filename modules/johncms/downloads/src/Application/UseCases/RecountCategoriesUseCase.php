@@ -16,7 +16,7 @@ final readonly class RecountCategoriesUseCase
     {
         DownloadCategory::query()->each(function (DownloadCategory $category): void {
             $count = DownloadFile::query()
-                ->where('type', 2)
+                ->where(DownloadFile::PUBLISHED)
                 ->where('dir', 'like', $category->dir . '%')
                 ->count();
             $category->update(['total' => $count]);

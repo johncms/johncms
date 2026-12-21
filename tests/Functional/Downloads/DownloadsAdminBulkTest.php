@@ -57,7 +57,7 @@ final class DownloadsAdminBulkTest extends FunctionalTestCase
         self::assertNotNull($supervisor->querySelector('[data-bulk-bar] [data-bulk-action="move"][data-bulk-target="' . $this->section . '"]'));
 
         $moderator = $this->page('/admin/downloads', $this->moderator());
-        self::assertNotNull($moderator->querySelector('[data-bulk-bar] [data-bulk-action="accept"]'));
+        self::assertNotNull($moderator->querySelector('[data-bulk-bar] [data-bulk-action="publish"]'));
         self::assertNull($moderator->querySelector('[data-bulk-action="move"]'));
         self::assertNull($moderator->querySelector('#downloads-bulk-form option[value="move"]'));
     }
@@ -70,7 +70,7 @@ final class DownloadsAdminBulkTest extends FunctionalTestCase
         $response = $this->handleRequest(
             '/admin/downloads/bulk',
             'POST',
-            $this->withCsrfToken(['bulk_action' => 'accept', 'ids' => [(string) $second, (string) $first, 'x', '999999'], 'back' => self::LIST]),
+            $this->withCsrfToken(['bulk_action' => 'publish', 'ids' => [(string) $second, (string) $first, 'x', '999999'], 'back' => self::LIST]),
             server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'],
             cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
         );
@@ -84,13 +84,31 @@ final class DownloadsAdminBulkTest extends FunctionalTestCase
         self::assertSame(3, DownloadFile::query()->whereKey($first)->value('type'), 'Nothing is accepted yet.');
     }
 
+    public function testHiddenFilesLeaveTheSiteAndTheQueueAndComeBack(): void
+    {
+        $waiting = $this->file('Waiting', 3);
+        $published = $this->file('Published', 2);
+        $fields = ['ids' => [(string) $waiting, (string) $published], 'confirmed' => '1'];
+        $supervisor = FunctionalUserFactory::createSupervisor();
+        $visible = static fn (): int => DownloadFile::query()->where(DownloadFile::PUBLISHED)->count();
+        $counted = fn (): mixed => DownloadCategory::query()->whereKey($this->section)->value('total');
+
+        $this->postForm('/admin/downloads/bulk', ['bulk_action' => 'unpublish'] + $fields, $supervisor);
+        self::assertSame(2, DownloadFile::query()->where('type', 2)->where('active', 0)->count());
+        self::assertSame(0, $counted());
+
+        $this->postForm('/admin/downloads/bulk', ['bulk_action' => 'publish'] + $fields, $supervisor);
+        self::assertSame(2, $visible());
+        self::assertSame(2, $counted());
+    }
+
     public function testAcceptedFilesArePublishedAndTheListOpensAsItWas(): void
     {
         $waiting = $this->file('Waiting', 3);
         $published = $this->file('Published', 2);
 
         $response = $this->postForm('/admin/downloads/bulk', [
-            'bulk_action' => 'accept',
+            'bulk_action' => 'publish',
             'ids'         => [(string) $waiting, (string) $published],
             'back'        => self::LIST,
             'confirmed'   => '1',

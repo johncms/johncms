@@ -65,9 +65,13 @@
              data-limit-label="{{ __('Select at most %d files.') }}" hidden>
             <span class="admin-bulk-bar__count" data-bulk-count></span>
             <div class="admin-bulk-bar__actions">
-                <button type="button" class="btn btn-outline-secondary btn-sm" data-bulk-action="accept">
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-bulk-action="publish">
                     {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
-                    {{ __('Accept') }}
+                    {{ __('Publish') }}
+                </button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-bulk-action="unpublish">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'eye-off', size: 14} only %}
+                    {{ __('Unpublish') }}
                 </button>
                 {% if bulk.sections %}
                     <div class="dropup">

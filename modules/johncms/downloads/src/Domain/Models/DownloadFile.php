@@ -10,6 +10,9 @@ use Johncms\Content\ContentRendererInterface;
 use Twig\Markup;
 
 /**
+ * A file of the downloads. It is in one of three states: it waits for a moderator (type 3), it is
+ * published, or a moderator has hidden it (active is not set).
+ *
  * @property int         $id
  * @property int         $refid      The category, 0 for the main page of the downloads.
  * @property string      $dir        Folder on disk.
@@ -18,7 +21,8 @@ use Twig\Markup;
  * @property string|null $slug
  * @property string      $text       Text of the download link.
  * @property string      $rus_name   Title shown on the site.
- * @property int         $type       2 a published file, 3 one waiting for a moderator.
+ * @property int         $type       2 a file a moderator has decided on, 3 one waiting for them.
+ * @property bool        $active     Not set for a file a moderator has hidden.
  * @property int         $user_id
  * @property int         $field      How many times it was downloaded.
  * @property string      $rate       Votes, "plus|minus".
@@ -29,6 +33,9 @@ use Twig\Markup;
  */
 final class DownloadFile extends Model
 {
+    /** The files everybody sees: every listing of the site asks for them with this condition. */
+    public const array PUBLISHED = ['download__files.type' => 2, 'download__files.active' => 1];
+
     protected $table = 'download__files';
     public $timestamps = false;
 
@@ -41,10 +48,30 @@ final class DownloadFile extends Model
         'text',
         'rus_name',
         'type',
+        'active',
         'user_id',
         'about',
         'desc',
     ];
+
+    protected $casts = ['active' => 'boolean'];
+
+    public function isPublished(): bool
+    {
+        return $this->type === 2 && $this->active;
+    }
+
+    /** Whether a moderator has taken the file away from the visitors; it is not in their queue. */
+    public function isHidden(): bool
+    {
+        return ! $this->active;
+    }
+
+    /** Whether no moderator has decided on the file yet. */
+    public function isAwaiting(): bool
+    {
+        return $this->type === 3 && $this->active;
+    }
 
     public function category(): BelongsTo
     {

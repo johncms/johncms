@@ -33,8 +33,10 @@
             <span class="site-page-stat__dot" aria-hidden="true"></span>
             {{ facts|join(' · ') }}
         </span>
-        {% if file.type == 3 %}
+        {% if file.awaiting %}
             <span class="badge text-bg-warning">{{ __('Awaiting moderation') }}</span>
+        {% elseif file.hidden %}
+            <span class="badge text-bg-secondary">{{ __('Hidden') }}</span>
         {% endif %}
     </p>
 {% endblock %}

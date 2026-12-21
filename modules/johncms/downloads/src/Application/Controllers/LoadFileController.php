@@ -24,6 +24,7 @@ final readonly class LoadFileController
 
     public function __invoke(Request $request, int $id): RedirectResponse|ViewResponse
     {
+        /** @var DownloadFile|null $file */
         $file = DownloadFile::query()
             ->where('id', $id)
             ->whereIn('type', [2, 3])
@@ -33,7 +34,7 @@ final readonly class LoadFileController
             return $this->notFound();
         }
 
-        if ($file->type === 3 && ! $this->accessChecker->allows(DownloadsPermissions::MODERATE)) {
+        if (! $file->isPublished() && ! $this->accessChecker->allows(DownloadsPermissions::MODERATE)) {
             return $this->notFound();
         }
 
