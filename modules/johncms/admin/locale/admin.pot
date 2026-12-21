@@ -425,8 +425,9 @@ msgstr ""
 msgid "Loading"
 msgstr ""
 
-#: themes/default/templates/admin/pages/errors/404.twig:29
+#: themes/default/templates/admin/pages/errors/404.twig:13
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
+#: modules/johncms/admin/templates/style-guide/examples/error-page.twig:9
 msgid "Dashboard"
 msgstr ""
 

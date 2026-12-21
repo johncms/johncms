@@ -1,6 +1,5 @@
 {#
-    A page of the site that does not exist. The zero of the number is an empty frame: the place where
-    the page should have been.
+    A page of the site that does not exist.
 
     @var string title      Title of the document.
     @var string heading    What is missing.
@@ -11,23 +10,17 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    <div class="site-not-found">
-        <div class="site-not-found__code" aria-hidden="true">
-            <span>4</span><span class="site-not-found__gap">{% include '@theme/components/icon.twig' with {name: 'search', size: 32} only %}</span><span>4</span>
-        </div>
-        <h1 class="site-not-found__title">{{ heading }}</h1>
-        <p class="site-not-found__text">{{ message }}</p>
-        <div class="site-not-found__actions">
-            {% if back_url %}
-                <a class="btn btn-primary" href="{{ back_url }}">
-                    {% include '@theme/components/icon.twig' with {name: 'arrow-left', size: 14} only %}
-                    {{ back_label }}
-                </a>
-            {% endif %}
-            <a class="btn {{ back_url ? 'btn-outline-secondary' : 'btn-primary' }}" href="/">
-                {% include '@theme/components/icon.twig' with {name: 'house', size: 14} only %}
-                {{ d__('system', 'Home') }}
-            </a>
-        </div>
-    </div>
+    {% set actions = [{url: '/', label: d__('system', 'Home'), icon: 'house'}] %}
+    {% if back_url %}
+        {% set actions = [{url: back_url, label: back_label, icon: 'arrow-left'}]|merge(actions) %}
+    {% endif %}
+    {% include '@theme/components/error-page.twig' with {
+        first: '4',
+        last: '4',
+        icon: 'search',
+        tone: '',
+        heading: heading,
+        message: message,
+        actions: actions,
+    } only %}
 {% endblock %}

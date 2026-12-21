@@ -104,9 +104,9 @@ final class DownloadsFileActionsTest extends FunctionalTestCase
             $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
 
             self::assertSame(404, $response->getStatusCode(), $url);
-            self::assertNotNull($page->querySelector('.site-not-found h1'), $url);
-            self::assertNotNull($page->querySelector('.site-not-found a[href="/downloads/"]'), $url);
-            self::assertNotNull($page->querySelector('.site-not-found a[href="/"]'), $url);
+            self::assertNotNull($page->querySelector('.site-error-page h1'), $url);
+            self::assertNotNull($page->querySelector('.site-error-page a[href="/downloads/"]'), $url);
+            self::assertNotNull($page->querySelector('.site-error-page a[href="/"]'), $url);
         }
     }
 

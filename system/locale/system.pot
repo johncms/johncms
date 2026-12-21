@@ -479,6 +479,7 @@ msgstr ""
 #: system/src/Http/ExceptionResponseFactory.php:138
 #: themes/default/templates/components/style-guide/examples/messages.twig:11
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/error-page.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
 msgid "Access denied"
 msgstr ""
@@ -1091,7 +1092,7 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:220
 #: system/src/Http/Controller/ExternalAuthController.php:340
 #: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
+#: themes/default/templates/pages/errors/403.twig:12
 msgid "Login"
 msgstr ""
 
@@ -1163,15 +1164,18 @@ msgid "Reload the page and submit the form again."
 msgstr ""
 
 #: system/src/Http/ExceptionResponseFactory.php:139
+#: modules/johncms/admin/templates/style-guide/examples/error-page.twig:8
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr ""
 
 #: system/src/Http/ExceptionResponseFactory.php:165
+#: themes/default/templates/components/style-guide/examples/error-page.twig:6
 msgid "The action was not confirmed"
 msgstr ""
 
 #: system/src/Http/ExceptionResponseFactory.php:166
+#: themes/default/templates/components/style-guide/examples/error-page.twig:8
 msgid "Nothing was changed. Reload the page and try again."
 msgstr ""
 
@@ -1206,11 +1210,12 @@ msgid_plural "You can mention at most %d users in one message."
 msgstr[0] ""
 
 #: system/src/NavChain.php:76
-#: themes/default/templates/admin/pages/errors/403.twig:19
+#: themes/default/templates/admin/pages/errors/403.twig:18
 #: themes/default/templates/components/sidebar-main-menu.twig:13
-#: themes/default/templates/pages/errors/403.twig:19
-#: themes/default/templates/pages/errors/404.twig:29
-#: themes/default/templates/pages/errors/409.twig:14
+#: themes/default/templates/components/style-guide/examples/error-page.twig:9
+#: themes/default/templates/pages/errors/403.twig:10
+#: themes/default/templates/pages/errors/404.twig:13
+#: themes/default/templates/pages/errors/409.twig:17
 msgid "Home"
 msgstr ""
 
@@ -2263,16 +2268,16 @@ msgid "Badges"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:18
-#: themes/default/templates/pages/style-guide.twig:63
+#: themes/default/templates/pages/style-guide.twig:64
 msgid "Tables"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:19
-#: themes/default/templates/pages/style-guide.twig:67
+#: themes/default/templates/pages/style-guide.twig:68
 msgid "Pagination"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:20
-#: themes/default/templates/pages/style-guide.twig:71
+#: themes/default/templates/pages/style-guide.twig:72
 msgid "Dropdown menus"
 msgstr ""

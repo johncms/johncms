@@ -1,0 +1,10 @@
+{% include '@theme/components/error-page.twig' with {
+    first: '4',
+    last: '9',
+    icon: 'triangle-alert',
+    tone: 'warning',
+    heading: d__('system', 'The action was not confirmed'),
+    heading_tag: 'h3',
+    message: d__('system', 'Nothing was changed. Reload the page and try again.'),
+    actions: [{url: '/', label: d__('system', 'Home'), icon: 'house'}],
+} only %}

@@ -122,33 +122,6 @@
   }
 }
 
-.admin-auth__notice {
-  text-align: center;
-
-  .admin-auth__title {
-    margin-bottom: 0.5rem;
-  }
-
-  .admin-auth__text {
-    margin-bottom: 0;
-  }
-
-  .btn {
-    margin-top: 1.5rem;
-  }
-}
-
-.admin-auth__notice-icon {
-  display: inline-grid;
-  place-items: center;
-  width: 3rem;
-  height: 3rem;
-  margin-bottom: 1rem;
-  border-radius: 50%;
-  background: color-mix(in oklab, var(--danger) 14%, var(--bg-elev));
-  color: var(--danger);
-}
-
 .admin-auth__back {
   display: inline-flex;
   align-items: center;

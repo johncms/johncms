@@ -1,0 +1,30 @@
+{#
+    The body of a page of an error of the site. The middle zero of its number is an empty frame with an icon.
+
+    @param string first    First digit of the number.
+    @param string last     Its last digit.
+    @param string icon     What stands in the frame.
+    @param string tone     danger, warning or empty for the accent.
+    @param string heading
+    @param string heading_tag h1 unless the page has a heading already.
+    @param string message  Empty when there is nothing to explain.
+    @param list   actions  url, label, icon — where to go from here, the main way first.
+#}
+<div class="site-error-page{{ tone ? ' site-error-page--' ~ tone }}">
+    <div class="site-error-page__code" aria-hidden="true">
+        <span>{{ first }}</span><span class="site-error-page__gap">{% include '@theme/components/icon.twig' with {name: icon, size: 32} only %}</span><span>{{ last }}</span>
+    </div>
+    {% set heading_tag = heading_tag|default('h1') %}
+    <{{ heading_tag }} class="site-error-page__title">{{ heading }}</{{ heading_tag }}>
+    {% if message %}
+        <p class="site-error-page__text">{{ message }}</p>
+    {% endif %}
+    <div class="site-error-page__actions">
+        {% for action in actions %}
+            <a class="btn {{ loop.first ? 'btn-primary' : 'btn-outline-secondary' }}" href="{{ action.url }}">
+                {% include '@theme/components/icon.twig' with {name: action.icon, size: 14} only %}
+                {{ action.label }}
+            </a>
+        {% endfor %}
+    </div>
+</div>

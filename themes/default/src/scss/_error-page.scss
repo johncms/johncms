@@ -1,5 +1,7 @@
-// The page that does not exist (pages/errors/404).
-.site-not-found {
+// The pages of the errors: 404, 403, 409 (components/error-page).
+.site-error-page {
+  --error-tone: var(--accent);
+
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -29,10 +31,10 @@
     justify-content: center;
     inline-size: .62em;
     block-size: .74em;
-    border: .025em dashed var(--accent);
+    border: .025em dashed var(--error-tone);
     border-radius: .16em;
-    background: color-mix(in oklab, var(--accent) 8%, transparent);
-    color: var(--accent);
+    background: color-mix(in oklab, var(--error-tone) 8%, transparent);
+    color: var(--error-tone);
     transform: rotate(-6deg);
   }
   &__title {
@@ -50,4 +52,8 @@
     text-wrap: balance;
   }
   &__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+
+  // A refusal is red, a warning yellow; a page that is simply not there keeps the accent.
+  &--danger { --error-tone: var(--danger); }
+  &--warning { --error-tone: var(--warn); }
 }

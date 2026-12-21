@@ -7,11 +7,13 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    <div class="row">
-        <div class="col-md-6 m-auto text-center">
-            <div class="fw-bold h1">{{ title }}</div>
-            <p class="h2">{{ message }}</p>
-            <a href="/" class="btn btn-primary mt-3">{{ d__('system', 'Home') }}</a>
-        </div>
-    </div>
+    {% include '@theme/components/error-page.twig' with {
+        first: '4',
+        last: '9',
+        icon: 'triangle-alert',
+        tone: 'warning',
+        heading: title,
+        message: message,
+        actions: [{url: '/', label: d__('system', 'Home'), icon: 'house'}],
+    } only %}
 {% endblock %}

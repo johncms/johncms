@@ -1,0 +1,10 @@
+{% include '@admin/components/ui/error-page.twig' with {
+    first: '4',
+    last: '3',
+    icon: 'lock',
+    tone: 'danger',
+    heading: d__('system', 'Access denied'),
+    heading_tag: 'h3',
+    message: d__('system', 'You are not allowed to open this page.'),
+    actions: [{url: '/admin', label: __('Dashboard'), icon: 'layout-dashboard'}],
+} only %}

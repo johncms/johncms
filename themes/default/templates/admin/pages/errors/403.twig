@@ -8,16 +8,15 @@
 {% extends '@admin/layouts/guest.twig' %}
 
 {% block content %}
-    <div class="admin-auth__notice">
-        <span class="admin-auth__notice-icon">
-            {% include '@admin/components/ui/icon.twig' with {name: 'lock', size: 22} only %}
-        </span>
-        <h1 class="admin-auth__title">{{ title }}</h1>
-        {% if message|default('') %}
-            <p class="admin-auth__text">{{ message }}</p>
-        {% endif %}
-        <a href="/" class="btn btn-primary btn-lg w-100">{{ d__('system', 'Home') }}</a>
-    </div>
+    {% include '@admin/components/ui/error-page.twig' with {
+        first: '4',
+        last: '3',
+        icon: 'lock',
+        tone: 'danger',
+        heading: title,
+        message: message|default(''),
+        actions: [{url: '/', label: d__('system', 'Home'), icon: 'house'}],
+    } only %}
 {% endblock %}
 
 {# The button of the card already leads to the site. #}

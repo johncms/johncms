@@ -1,0 +1,30 @@
+{#
+    The body of a page of an error of the panel. The middle zero of its number is an empty frame with an icon.
+
+    @param string first    First digit of the number.
+    @param string last     Its last digit.
+    @param string icon     What stands in the frame.
+    @param string tone     danger or empty for the accent.
+    @param string heading
+    @param string heading_tag h1 unless the page has a heading already.
+    @param string message  Empty when there is nothing to explain.
+    @param list   actions  url, label, icon — where to go from here, the main way first.
+#}
+<div class="admin-error-page{{ tone ? ' admin-error-page--' ~ tone }}">
+    <div class="admin-error-page__code" aria-hidden="true">
+        <span>{{ first }}</span><span class="admin-error-page__gap">{% include '@admin/components/ui/icon.twig' with {name: icon, size: 32} only %}</span><span>{{ last }}</span>
+    </div>
+    {% set heading_tag = heading_tag|default('h1') %}
+    <{{ heading_tag }} class="admin-error-page__title">{{ heading }}</{{ heading_tag }}>
+    {% if message %}
+        <p class="admin-error-page__text">{{ message }}</p>
+    {% endif %}
+    <div class="admin-error-page__actions">
+        {% for action in actions %}
+            <a class="btn {{ loop.first ? 'btn-primary' : 'btn-outline-secondary' }}" href="{{ action.url }}">
+                {% include '@admin/components/ui/icon.twig' with {name: action.icon, size: 14} only %}
+                {{ action.label }}
+            </a>
+        {% endfor %}
+    </div>
+</div>
