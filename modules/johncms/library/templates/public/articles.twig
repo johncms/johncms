@@ -5,7 +5,7 @@
     @var summary    string       Description of the section.
     @var total      int          Published articles of the section.
     @var articles   array[]      Cards of this page, see LibraryArticleCards::present().
-    @var can_write  bool         The visitor may write an article here.
+    @var write_url  string       The form of a new article; empty unless the visitor may write one here.
     @var closed     bool         A member who may not write here, to be told so.
     @var manage_url string       The library in the panel; empty unless the visitor may manage it there.
     @var pagination \Twig\Markup|null
@@ -49,11 +49,11 @@
             } only %}
         {% endif %}
 
-        {% if can_write or manage_url %}
+        {% if write_url or manage_url %}
             <div class="site-library__manage">
                 <div class="site-library__manage-group">
-                    {% if can_write %}
-                        <a class="btn btn-primary btn-sm" href="/library/article/create?id={{ id }}">
+                    {% if write_url %}
+                        <a class="btn btn-primary btn-sm" href="{{ write_url }}">
                             {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Write Article') }}
                         </a>
                     {% endif %}

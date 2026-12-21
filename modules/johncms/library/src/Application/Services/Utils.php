@@ -12,34 +12,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Services;
 
-use Johncms\Image\ImageProcessorInterface;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
-
 class Utils
 {
-    public static function imageUpload(int $id, mixed $image): void
-    {
-        $smallSize = 32;
-        $bigSize   = 240;
-
-        $source = $image->getPathname();
-        $processor = di(ImageProcessorInterface::class);
-        $covers = di(LibraryCoverStorage::class);
-
-        // The original keeps its size and is only re-encoded to PNG; the two smaller copies are
-        // scaled by width, with the height following from the proportions of the picture.
-        $covers->store($id, LibraryCoverSize::Original, static function (string $target) use ($processor, $source): void {
-            $processor->saveConverted($source, $target);
-        });
-        $covers->store($id, LibraryCoverSize::Big, static function (string $target) use ($processor, $source, $bigSize): void {
-            $processor->saveScaledDown($source, $target, $bigSize);
-        });
-        $covers->store($id, LibraryCoverSize::Small, static function (string $target) use ($processor, $source, $smallSize): void {
-            $processor->saveScaledDown($source, $target, $smallSize);
-        });
-    }
-
     public static function replaceKeywords(string $search, string $text): string
     {
         $search = str_replace('*', '', $search);

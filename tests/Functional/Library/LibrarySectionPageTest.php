@@ -47,4 +47,14 @@ final class LibrarySectionPageTest extends FunctionalTestCase
         self::assertStringNotContainsString('site-library__note', $guestPage);
         self::assertStringNotContainsString('/delete"', $openPage);
     }
+
+    public function testAModeratorWritesInThePanelEvenIntoAClosedSection(): void
+    {
+        $closed = Fixture::insert('library_cats', ['name' => 'Closed', 'slug' => 'closed']);
+
+        $page = (string) $this->handleRequest('/library/closed/', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
+
+        self::assertStringContainsString('href="/admin/library/articles/new?section=' . $closed . '"', $page);
+        self::assertStringNotContainsString('/library/article/create', $page);
+    }
 }

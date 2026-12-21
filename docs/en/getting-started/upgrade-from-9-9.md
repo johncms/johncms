@@ -1,5 +1,5 @@
 ---
-source: 314836ed86
+source: 5d9cc78051
 ---
 
 # Upgrading from version 9.9
@@ -374,13 +374,15 @@ The downloads comments switch has moved from the system settings to `/admin/down
 
 ## The library is managed in the admin panel
 
-Management of the library has moved to the `/admin/library` section of the admin panel: the section tree with creating, editing, ordering and deleting, and the article list with search and filters, where articles are published, unpublished and deleted. The public part keeps reading, writing and editing articles; a moderator sees a “Manage in the panel” link there. The moderation queue is the same article list with a filter: `/admin/library/articles?status=awaiting`.
+Management of the library has moved to the `/admin/library` section of the admin panel: the section tree with creating, editing, ordering and deleting, and the article list with search and filters, the article form, and publishing, unpublishing and deleting articles. The moderation queue is the same article list with a filter: `/admin/library/articles?status=awaiting`.
+
+Moderators write and edit articles in the admin panel, where the section, address, publication, comments and number of readings are set. The public part keeps reading and a simple form for authors: members write into the sections open to them and edit their own articles. The buttons on the site that write or edit an article lead a moderator to the panel.
 
 A section now has an “Address” field, its part of the address on the site. Renaming a section no longer changes its address: if you change the address by hand, the addresses of its subsections and articles change with it, and the old links stop working.
 
 The old public URLs have been removed without redirects: `/library/premod`, the forms that created, edited, moved and deleted sections, and the deletion of an article and of its cover.
 
-The admin section opens to users who have both `admin.access` and `library.moderate`; the “Library moderator” role gets `admin.access` by default.
+The admin section opens to users who have both `admin.access` and `library.moderate`; the “Library moderator” role gets `admin.access` by default. `library.moderate` alone is no longer enough to edit the articles of others either.
 
 The library comments switch has moved from the system settings to `/admin/library/settings`; the value is stored under the same `mod_lib_comm` key. Before, it was saved but had no effect. Now, when it is off, articles take no new comments, and those already written stay. Check its value after the upgrade.
 

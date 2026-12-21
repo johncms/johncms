@@ -8,7 +8,6 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Articles\ArticleListControls;
-use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\UseCases\DeleteArticlesUseCase;
 use Johncms\Modules\Library\Application\View\LibraryDialogResponder;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
@@ -31,7 +30,6 @@ final readonly class ArticleActionsController
         private ArticleListControls $listControls,
         private LibraryDialogResponder $dialogs,
         private Session $session,
-        private LibraryMessages $messages,
     ) {
     }
 
@@ -109,26 +107,16 @@ final readonly class ArticleActionsController
         $article = $this->article($id);
         $this->covers->delete($id);
 
-        $message = __('Cover image for article "%s" has been deleted.', $this->name($article));
-        $back = $this->coverReturnUrl($request->body('back'), $id);
-        if ($back === $this->editUrl($id)) {
-            // The form of the article is a page of the site, with messages of its own.
-            $this->messages->add($message);
-        } else {
-            $this->report($message);
-        }
-        redirect($back);
+        $this->report(__('Cover image for article "%s" has been deleted.', $this->name($article)));
+        redirect($this->coverReturnUrl($request->body('back'), $id));
     }
 
     /** The cover is deleted from the list or from the form of its article, and leads back there. */
     private function coverReturnUrl(string $back, int $id): string
     {
-        return $back === $this->editUrl($id) ? $back : $this->listControls->returnUrl($back);
-    }
+        $form = ArticleListControls::editUrl($id);
 
-    private function editUrl(int $id): string
-    {
-        return '/library/article/' . $id . '/edit';
+        return $back === $form || str_starts_with($back, $form . '?') ? $back : $this->listControls->returnUrl($back);
     }
 
     private function article(int $id): LibraryText

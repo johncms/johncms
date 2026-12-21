@@ -92,6 +92,7 @@ final readonly class ArticleListController
             'module_menu'     => [SectionListController::URL => true],
             'tabs'            => $this->tabs->build(LibraryAdminTabs::ARTICLES),
             'library_url'     => '/library/',
+            'write_url'       => ArticleListControls::newUrl(),
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);
     }

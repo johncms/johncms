@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleActionsController;
+use Johncms\Modules\Library\Application\Controllers\Admin\ArticleFormController;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleListController;
 use Johncms\Modules\Library\Application\Controllers\Admin\DeleteSectionController;
 use Johncms\Modules\Library\Application\Controllers\Admin\LibrarySettingsController;
@@ -64,6 +65,10 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/library/sections/{id:number}/delete', [DeleteSectionController::class, 'delete'])->name('library.admin.sections.delete.run');
         // The queue of the moderators is the list of the articles narrowed to it (?status=awaiting).
         $r->get('/admin/library/articles', ArticleListController::class)->name('library.admin.articles');
+        $r->get('/admin/library/articles/new', [ArticleFormController::class, 'create'])->name('library.admin.articles.new');
+        $r->post('/admin/library/articles/new', [ArticleFormController::class, 'store'])->name('library.admin.articles.store');
+        $r->get('/admin/library/articles/{id:number}/edit', [ArticleFormController::class, 'edit'])->name('library.admin.articles.edit');
+        $r->post('/admin/library/articles/{id:number}/edit', [ArticleFormController::class, 'update'])->name('library.admin.articles.update');
         $r->get('/admin/library/articles/publish-all', [ArticleActionsController::class, 'publishAllDialog'])->name('library.admin.articles.publish_all');
         $r->post('/admin/library/articles/publish-all', [ArticleActionsController::class, 'publishAll'])->name('library.admin.articles.publish_all.run');
         $r->post('/admin/library/articles/{id:number}/publish', [ArticleActionsController::class, 'publish'])->name('library.admin.articles.publish');
@@ -74,7 +79,7 @@ return static function (RouteCollection $router): void {
             ->name('library.admin.articles.cover.delete');
         $r->post('/admin/library/articles/{id:number}/cover/delete', [ArticleActionsController::class, 'deleteCover'])
             ->name('library.admin.articles.cover.delete.run');
-        // The address the form of a section makes of its title while it is typed.
+        // The address the form of a section or of an article makes of its title while it is typed.
         $r->post('/admin/library/slug', LibrarySlugController::class)->name('library.admin.slug');
     });
     $admin->permission(LibraryPermissions::MODERATE)->adminArea();

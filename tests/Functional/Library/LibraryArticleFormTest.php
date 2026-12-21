@@ -5,14 +5,13 @@ declare(strict_types=1);
 namespace Tests\Functional\Library;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
-use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * Writing an article and changing it: where a member may write, what a form sent back keeps, and
- * where the visitor lands after saving.
+ * A member writes an article and changes their own: where they may write, what a form sent back
+ * keeps, and where they land after saving. The moderators have a form in the panel.
  */
 final class LibraryArticleFormTest extends FunctionalTestCase
 {
@@ -43,55 +42,33 @@ final class LibraryArticleFormTest extends FunctionalTestCase
 
     public function testAFormSentBackKeepsItsFieldsAndSaysWhatIsWrong(): void
     {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $section = Fixture::insert('library_cats', ['name' => 'Shelf']);
+        $member = FunctionalUserFactory::create();
+        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'user_add' => 1]);
 
-        $page = (string) $this->postForm('/library/article/create?id=' . $section, ['name' => '', 'announce' => 'Kept announcement', 'text' => ''], $moderator)->getContent();
+        $page = (string) $this->postForm('/library/article/create?id=' . $section, ['name' => '', 'announce' => 'Kept announcement', 'text' => ''], $member)->getContent();
 
         self::assertStringContainsString('id="article-name-errors"', $page);
         self::assertStringContainsString('Kept announcement', $page);
         self::assertSame(0, Capsule::table('library_texts')->count());
     }
 
-    public function testAModeratorPublishesAtOnce(): void
-    {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
-
-        $sent = $this->postForm('/library/article/create?id=' . $section, ['name' => 'Published', 'text' => '<p>Body</p>'], $moderator);
-
-        $article = Capsule::table('library_texts')->where('name', 'Published')->first();
-        self::assertSame(1, (int) $article->premod);
-        self::assertStringStartsWith('/library/shelf/', (string) $sent->headers->get('Location'));
-    }
-
-    public function testTheAuthorChangesTheTextButNotTheSection(): void
+    public function testTheAuthorChangesTheTextButNotWhatTheModeratorsSet(): void
     {
         $author = FunctionalUserFactory::create();
         $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
         $other = Fixture::insert('library_cats', ['name' => 'Other', 'slug' => 'other']);
-        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'text' => '<p>Old</p>', 'premod' => 1, 'uploader_id' => $author->id]);
+        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'slug' => 'chosen', 'text' => '<p>Old</p>', 'premod' => 1, 'count_views' => 7, 'uploader_id' => $author->id]);
 
-        $sent = $this->postForm('/library/article/' . $article . '/edit', ['name' => 'New', 'text' => '<p>New</p>', 'section_id' => $other, 'published' => '0'], $author);
+        $sent = $this->postForm('/library/article/' . $article . '/edit', ['name' => 'New', 'text' => '<p>New</p>', 'section' => $other, 'slug' => 'mine', 'views' => '900'], $author);
 
         $row = Capsule::table('library_texts')->where('id', $article)->first();
         self::assertSame('New', $row->name);
         self::assertSame('<p>New</p>', $row->text);
         self::assertSame($section, (int) $row->cat_id);
         self::assertSame(1, (int) $row->premod);
+        self::assertSame('chosen', $row->slug, 'The address stays with the article.');
+        self::assertSame(7, (int) $row->count_views);
         self::assertStringStartsWith('/library/shelf/', (string) $sent->headers->get('Location'));
-    }
-
-    public function testAModeratorMovesAnArticleOnlyIntoASectionOfArticles(): void
-    {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $section = Fixture::insert('library_cats', ['name' => 'Shelf']);
-        $folder = Fixture::insert('library_cats', ['name' => 'Folder', 'dir' => 1]);
-        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'text' => '<p>Old</p>', 'premod' => 1]);
-
-        $this->postForm('/library/article/' . $article . '/edit', ['name' => 'Old', 'text' => '<p>Old</p>', 'section_id' => $folder, 'published' => '1'], $moderator);
-
-        self::assertSame($section, (int) Capsule::table('library_texts')->where('id', $article)->value('cat_id'));
     }
 
     public function testTheAuthorOfAnArticleWaitingForModerationGoesBackToItsSection(): void
@@ -106,28 +83,12 @@ final class LibraryArticleFormTest extends FunctionalTestCase
         self::assertStringContainsString('data-toast="success"', (string) $this->handleRequest('/library/shelf/', cookies: $this->actingAs($author))->getContent());
     }
 
-    public function testACoverThatFailsToUploadIsReportedAfterSaving(): void
+    public function testAnArticleOfAnotherIsNotChangedOnTheSite(): void
     {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
-        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'slug' => 'old', 'text' => '<p>Old</p>', 'premod' => 1]);
-        $broken = tempnam(sys_get_temp_dir(), 'cover');
-        file_put_contents($broken, 'not a picture');
+        $article = Fixture::insert('library_texts', ['cat_id' => Fixture::insert('library_cats', ['name' => 'Shelf']), 'name' => 'Old', 'text' => '<p>Old</p>', 'premod' => 1, 'uploader_id' => FunctionalUserFactory::create()->id]);
 
-        try {
-            $sent = $this->handleRequest(
-                '/library/article/' . $article . '/edit',
-                'POST',
-                $this->withCsrfToken(['name' => 'Old', 'text' => '<p>Old</p>', 'section_id' => $section, 'published' => '1']),
-                cookies: $this->actingAs($moderator),
-                files: ['image' => new UploadedFile($broken, 'cover.png', 'image/png', null, true)],
-            );
-        } finally {
-            @unlink($broken);
+        foreach ([FunctionalUserFactory::create(), FunctionalUserFactory::createSupervisor()] as $user) {
+            self::assertSame(403, $this->handleRequest('/library/article/' . $article . '/edit', cookies: $this->actingAs($user))->getStatusCode());
         }
-
-        $page = (string) $this->handleRequest((string) $sent->headers->get('Location'), cookies: $this->actingAs($moderator))->getContent();
-        self::assertStringContainsString('data-toast="warning"', $page);
-        self::assertStringNotContainsString('data-toast="success"', $page);
     }
 }

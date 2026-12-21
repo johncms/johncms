@@ -53,7 +53,7 @@ final readonly class LibrarySectionRows
         $actions = [$this->action('get', $baseUrl . '/edit', __('Edit'), 'pencil')];
         $actions[] = $section['dir']
             ? $this->action('get', self::BASE_URL . '/new?parent=' . $id, __('Add subsection'), 'folder-plus')
-            : $this->action('get', '/library/article/create?id=' . $id, __('Write Article'), 'file-plus');
+            : $this->action('get', ArticleListControls::newUrl($id), __('Write Article'), 'file-plus');
         if (! $first) {
             $actions[] = $this->action('post', $baseUrl . '/order', __('Up'), 'chevron-up', fields: ['direction' => 'up']);
         }

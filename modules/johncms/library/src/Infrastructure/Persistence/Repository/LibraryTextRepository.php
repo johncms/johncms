@@ -110,6 +110,16 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
             ->get();
     }
 
+    public function create(array $fields): LibraryText
+    {
+        return LibraryText::query()->create($fields);
+    }
+
+    public function update(LibraryText $article, array $fields): void
+    {
+        $article->update($fields);
+    }
+
     public function setPublished(int $id, bool $published): void
     {
         LibraryText::query()->whereKey($id)->update(['premod' => $published ? 1 : 0]);

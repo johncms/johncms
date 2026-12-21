@@ -102,7 +102,6 @@
       'Settings' => 'Настройки',
       'Section' => 'Раздел',
       'Commenting on the Article' => 'Комментируем статью',
-      'Verified' => 'Проверена',
       'Number of readings' => 'Число прочтений',
       'The section, the publication and the comments of the article are set by the moderators.' => 'Раздел, публикацию и комментарии статьи настраивают модераторы.',
       'Cancel' => 'Отмена',
@@ -262,6 +261,9 @@
       'Settings are saved successfully' => 'Настройки сохранены',
       'Comments in the library' => 'Комментарии в библиотеке',
       'Turned off, the articles take no new comments. Those already written stay under them.' => 'Если выключить, новые комментарии к статьям не принимаются. Уже написанные останутся под статьями.',
+      'The article is not saved: check the fields marked below.' => 'Статья не сохранена: проверьте отмеченные ниже поля.',
+      'Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes.' => 'Его часть адреса на сайте перед номером статьи: латинские буквы, цифры и дефисы. Если его изменить, старые ссылки продолжат работать.',
+      'Turned off, the article waits for moderation and only the moderators see it.' => 'Если выключить, статья ждёт модерации и её видят только модераторы.',
     ),
   ),
 );

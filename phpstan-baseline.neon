@@ -517,30 +517,6 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$dir\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$id\.$#'
-			identifier: property.notFound
-			count: 5
-			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$user_add\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$id\.$#'
 			identifier: property.notFound
 			count: 1
@@ -569,66 +545,6 @@ parameters:
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$announce\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
-			identifier: property.notFound
-			count: 6
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$comments\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$count_views\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 3
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$premod\.$#'
-			identifier: property.notFound
-			count: 3
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$text\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$uploader_id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Controllers\\EditArticleController should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverSize$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Controllers\\EditArticleController should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$description\.$#'
@@ -725,18 +641,6 @@ parameters:
 			identifier: property.notFound
 			count: 2
 			path: modules/johncms/library/src/Application/Services/LibraryCategoryPathService.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Services\\Utils should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverSize$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 3
-			path: modules/johncms/library/src/Application/Services/Utils.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Services\\Utils should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/library/src/Application/Services/Utils.php
 
 		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:unread\(\)\.$#'

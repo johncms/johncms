@@ -59,14 +59,14 @@ final class LibraryArticleDeletionTest extends FunctionalTestCase
         $moderator = FunctionalUserFactory::createSupervisor();
         $article = Fixture::insert('library_texts', ['cat_id' => Fixture::insert('library_cats', ['name' => 'A shelf']), 'name' => 'An article', 'text' => 'Body', 'premod' => 1]);
         $url = '/admin/library/articles/' . $article . '/cover/delete';
-        $form = '/library/article/' . $article . '/edit';
+        $form = '/admin/library/articles/' . $article . '/edit?back=%2Fadmin%2Flibrary%2Farticles%3Fq%3Dan';
 
         self::assertSame(200, $this->handleRequest($url, cookies: $this->actingAs($moderator))->getStatusCode());
 
         $deleted = $this->postForm($url, ['back' => $form], $moderator);
 
         self::assertSame($form, $deleted->headers->get('Location'));
-        self::assertStringContainsString('data-toast="success"', (string) $this->handleRequest($form, cookies: $this->actingAs($moderator))->getContent());
+        self::assertStringContainsString('data-admin-toast="success"', (string) $this->handleRequest($form, cookies: $this->actingAs($moderator))->getContent());
 
         $fromList = $this->postForm($url, ['back' => 'https://example.com/'], $moderator);
         self::assertSame('/admin/library/articles', $fromList->headers->get('Location'));

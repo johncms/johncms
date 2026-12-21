@@ -1592,7 +1592,8 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files.twig:27
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:53
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:63
-#: modules/johncms/library/templates/admin/articles.twig:23
+#: modules/johncms/library/templates/admin/article-form.twig:30
+#: modules/johncms/library/templates/admin/articles.twig:24
 #: modules/johncms/library/templates/admin/section-form.twig:25
 #: modules/johncms/library/templates/admin/sections.twig:17
 msgid "Open on the site"

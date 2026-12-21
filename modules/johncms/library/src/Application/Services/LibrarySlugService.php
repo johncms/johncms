@@ -61,7 +61,7 @@ final readonly class LibrarySlugService
 
     public function generateArticleSlug(string $name, int $catId, ?int $excludeId = null): string
     {
-        $baseSlug = Str::slug($name);
+        $baseSlug = $this->normalize($name);
         if ($baseSlug === '') {
             $baseSlug = 'article';
         }

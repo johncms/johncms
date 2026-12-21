@@ -26,6 +26,23 @@ final readonly class ArticleListControls
     ) {
     }
 
+    /**
+     * The form of a new article.
+     *
+     * @param int    $sectionId The section chosen in it beforehand, 0 for none.
+     * @param string $back      The list as it is, where saving leads back; empty for the list of the section.
+     */
+    public static function newUrl(int $sectionId = 0, string $back = ''): string
+    {
+        return self::withQuery(self::PATH . '/new', ['section' => $sectionId > 0 ? (string) $sectionId : '', 'back' => $back]);
+    }
+
+    /** The form of an article; saving leads back to the list as it is, the whole one by default. */
+    public static function editUrl(int $id, string $back = ''): string
+    {
+        return self::withQuery(self::PATH . '/' . $id . '/edit', ['back' => $back === self::PATH ? '' : $back]);
+    }
+
     /** @param array<string, mixed> $query */
     public function fromQuery(array $query): ArticleListFilter
     {
@@ -50,9 +67,15 @@ final readonly class ArticleListControls
 
     public function url(ArticleListFilter $filter): string
     {
-        $query = http_build_query($this->toQuery($filter));
+        return self::withQuery(self::PATH, $this->toQuery($filter));
+    }
 
-        return self::PATH . ($query === '' ? '' : '?' . $query);
+    /** @param array<string, string> $query The empty ones are left out. */
+    private static function withQuery(string $path, array $query): string
+    {
+        $query = http_build_query(array_filter($query, static fn (string $value): bool => $value !== ''));
+
+        return $query === '' ? $path : $path . '?' . $query;
     }
 
     /**
@@ -87,7 +110,7 @@ final readonly class ArticleListControls
             // The search field submits these along with what is typed, so the rest of the filter
             // stays as it is; the field itself carries the search.
             'state'     => $this->toQuery($filter->withSearch('')),
-            'section'   => $this->section($filter->sectionId, $tree),
+            'section'   => $this->section($filter, $tree),
         ];
     }
 
@@ -96,8 +119,9 @@ final readonly class ArticleListControls
      *
      * @return array{title: string, edit_url: string, write_url: string}|null
      */
-    private function section(int $id, LibrarySectionTree $tree): ?array
+    private function section(ArticleListFilter $filter, LibrarySectionTree $tree): ?array
     {
+        $id = $filter->sectionId;
         $section = $tree->get($id);
         if ($section === null) {
             return null;
@@ -107,7 +131,7 @@ final readonly class ArticleListControls
             'title'     => $tree->pathName($id),
             'edit_url'  => LibrarySectionRows::BASE_URL . '/' . $id . '/edit',
             // Articles are written only into a section that holds them.
-            'write_url' => $section['dir'] ? '' : '/library/article/create?id=' . $id,
+            'write_url' => $section['dir'] ? '' : self::newUrl($id, $this->url($filter)),
         ];
     }
 

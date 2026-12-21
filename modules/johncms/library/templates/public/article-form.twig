@@ -1,17 +1,15 @@
 {#
-    Writing an article and changing it. A form sent back keeps its fields and says what was wrong
+    A member writes an article or changes one of their own; the moderators have a form in the panel. A form sent back keeps its fields and says what was wrong
     beside them; only the files have to be chosen again, as no browser keeps them.
 
     @var creating      bool
     @var action_url    string
     @var cancel_url    string
     @var section       array|null   name, url — the section a new article goes into.
-    @var values        array        name, announce, text, tags, comments, section_id, published, views.
-    @var errors        array        Validation messages by field: name, text, textfile, section_id; _form for the form as a whole.
+    @var values        ArticleFormDTO name, announce, text, tags, comments.
+    @var errors        array        Validation messages by field: name, text, textfile; _form for the form as a whole.
     @var text_editable bool         Very long texts are not offered to the editor.
-    @var cover         array|null   id, delete_url — the cover the article has and the question before deleting it in the panel, empty for those not let in there.
-    @var moderator     bool         The section, the publication, the comments and the readings are set by a moderator.
-    @var sections      array[]      id, name — the sections of articles, for a moderator.
+    @var cover         string       The address of the cover the article has; empty for none.
     @var message       array|null   text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
@@ -72,14 +70,7 @@
         <section class="site-lib-form__section">
             <h2 class="site-lib-form__title">{{ __('Cover') }}</h2>
             {% if cover %}
-                <div class="site-lib-form__cover">
-                    <img src="/upload/library/images/big/{{ cover.id }}.png" alt="" class="img-thumbnail">
-                    {% if cover.delete_url %}
-                        <a class="btn btn-outline-danger btn-sm" href="{{ cover.delete_url }}">
-                            {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %} {{ __('Delete Cover Image') }}
-                        </a>
-                    {% endif %}
-                </div>
+                <div class="site-lib-form__cover"><img src="{{ cover }}" alt="" class="img-thumbnail"></div>
             {% endif %}
             <div class="site-lib-form__field">
                 <label class="form-label" for="article-image">{{ cover ? __('Replace the cover') : __('To upload a photo') }}</label>
@@ -89,34 +80,12 @@
 
         <section class="site-lib-form__section">
             <h2 class="site-lib-form__title">{{ __('Settings') }}</h2>
-            {% if moderator %}
-                {% set section_errors = errors.section_id|default([]) %}
-                <div class="site-lib-form__field">
-                    <label class="form-label" for="article-section">{{ __('Section') }}</label>
-                    <select class="form-select{{ section_errors ? ' is-invalid' }}" id="article-section" name="section_id">
-                        {% for choice in sections %}
-                            <option value="{{ choice.id }}"{% if choice.id == values.section_id %} selected{% endif %}>{{ choice.name }}</option>
-                        {% endfor %}
-                    </select>
-                    {% if section_errors %}<div class="invalid-feedback d-block">{{ section_errors|join(' ') }}</div>{% endif %}
-                </div>
-            {% endif %}
-            {% if creating or moderator %}
+            {% if creating %}
                 <div class="site-lib-form__field form-check">
                     <input type="checkbox" class="form-check-input" name="comments" value="1" id="article-comments"{% if values.comments %} checked{% endif %}>
                     <label class="form-check-label" for="article-comments">{{ __('Commenting on the Article') }}</label>
                 </div>
-            {% endif %}
-            {% if moderator %}
-                <div class="site-lib-form__field form-check">
-                    <input type="checkbox" class="form-check-input" name="published" value="1" id="article-published"{% if values.published %} checked{% endif %}>
-                    <label class="form-check-label" for="article-published">{{ __('Verified') }}</label>
-                </div>
-                {% include '@library/public/components/field.twig' with {
-                    name: 'views', id: 'article-views', label: __('Number of readings'), value: values.views,
-                } only %}
-            {% endif %}
-            {% if not creating and not moderator %}
+            {% else %}
                 <p class="site-lib-form__note">{{ __('The section, the publication and the comments of the article are set by the moderators.') }}</p>
             {% endif %}
         </section>

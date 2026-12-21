@@ -6,8 +6,7 @@
     @var text       \Twig\Markup The page of the text, sanitized.
     @var parts      \Twig\Markup|null Pages of a long text.
     @var user_vote  int|null   The score the member gave, -1 before voting; null when the visitor may not vote.
-    @var can_edit   bool
-    @var manage_url string     The article in the list of the panel; empty unless the visitor may manage it there.
+    @var edit_url   string     The form of the article, in the panel for a moderator; empty unless the visitor may change it.
     @var discussion array|null The variables of the discussion (CommentDiscussionView), under the last page of the text only.
     @var comments   array      count, url — the number of comments and where the discussion is.
     @var message    array|null text, type: result of the last action, shown as a toast.
@@ -57,18 +56,11 @@
                             {% endfor %}
                         </div>
                     </div>
-                    {% if can_edit or manage_url %}
+                    {% if edit_url %}
                         <div class="site-lib-card__actions">
-                            {% if can_edit %}
-                                <a class="btn btn-outline-secondary btn-sm" href="/library/article/{{ article.id }}/edit">
-                                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Edit') }}
-                                </a>
-                            {% endif %}
-                            {% if manage_url %}
-                                <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
-                                    {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
-                                </a>
-                            {% endif %}
+                            <a class="btn btn-outline-secondary btn-sm" href="{{ edit_url }}">
+                                {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Edit') }}
+                            </a>
                         </div>
                     {% endif %}
                 </div>

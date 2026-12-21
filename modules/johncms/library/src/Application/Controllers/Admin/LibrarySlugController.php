@@ -8,7 +8,7 @@ use Johncms\Http\Request;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Symfony\Component\HttpFoundation\JsonResponse;
 
-/** The address the form of a section makes of its title while it is typed. */
+/** The address the form of a section or of an article makes of its title while it is typed. */
 final readonly class LibrarySlugController
 {
     public const string URL = '/admin/library/slug';

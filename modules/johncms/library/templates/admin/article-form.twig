@@ -1,0 +1,190 @@
+{#
+    An article of the library, new or saved: what it says on the left; where it is, whether it is
+    published, its cover and the facts on the right.
+
+    @var string  form_action
+    @var bool    is_new
+    @var array   fields           ArticleFormDTO: name, slug, slugLinked, announce, text, tags,
+                                  sectionId, published, comments, views.
+    @var bool    text_editable    Very long texts are not offered to the editor.
+    @var array   limits           name, announce, slug — the longest of each.
+    @var array   errors           Field => messages, from the last attempt.
+    @var array[] sections         id, name — the sections of articles.
+    @var string  cover            The address of the cover; empty for none.
+    @var string  cover_delete_url The dialog that deletes it.
+    @var array   facts            id, author, author_id, date, comments; null for a new one.
+    @var string  back             The list the form was opened from; may be empty.
+    @var string  list_url         Where the form leads back.
+    @var string  site_url         The article on the site; empty for a new one.
+    @var string  delete_url       The dialog that deletes the article; empty for a new one.
+    @var string  slug_url         Makes the address of a title while it is typed.
+    @var string  success_message
+    @var string  error_message
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    {% if not is_new %}
+        <a class="btn btn-secondary" href="{{ site_url }}" target="_blank" rel="noopener">
+            {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+            {{ d__('admin', 'Open on the site') }}
+        </a>
+        <a class="btn btn-outline-danger" href="{{ delete_url }}" data-admin-modal>
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </a>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+    {% if error_message %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
+    {% endif %}
+    {% if errors is not empty %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: __('The article is not saved: check the fields marked below.')} only %}
+    {% endif %}
+
+    <form method="post" action="{{ form_action }}" id="article-form" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <input type="hidden" name="back" value="{{ back }}">
+
+        <div class="row g-3">
+            <div class="col-xl-8 d-flex flex-column gap-3">
+                <div class="card">
+                    <div class="card-body d-flex flex-column gap-3">
+                        <div>
+                            <label class="form-label" for="article-name">{{ __('Title') }}</label>
+                            <input type="text" class="form-control form-control-lg{{ errors.name is defined ? ' is-invalid' }}" id="article-name" name="name" value="{{ fields.name }}" maxlength="{{ limits.name }}" required>
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.name|default([])} only %}
+                        </div>
+                        {% include '@admin/components/ui/slug-field.twig' with {
+                            label: __('Address'),
+                            source: 'name',
+                            field_name: 'slug',
+                            id: 'article-slug',
+                            value: fields.slug,
+                            linked: fields.slugLinked,
+                            slug_url: slug_url,
+                            maxlength: limits.slug,
+                            pattern: '[A-Za-z0-9\\-]*',
+                            hint: __('Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes.'),
+                        } only %}
+                        <div>
+                            <label class="form-label" for="article-announce">{{ __('Announce') }}</label>
+                            <textarea class="form-control" id="article-announce" name="announce" rows="3" maxlength="{{ limits.announce }}" aria-describedby="article-announce-help">{{ fields.announce }}</textarea>
+                            <div class="form-text" id="article-announce-help">{{ __('Two lines under the title in the listings; up to 500 characters.') }}</div>
+                        </div>
+                        {% if text_editable %}
+                            {% include '@admin/components/ui/editor.twig' with {
+                                label: __('Text'),
+                                name: 'text',
+                                id: 'article-text',
+                                value: fields.text,
+                                errors: errors.text|default([])|join(' '),
+                            } only %}
+                        {% else %}
+                            <div class="alert alert-info mb-0">{{ __('The text of the Article can not be edited, a large amount of data !!!') }}</div>
+                        {% endif %}
+                        {% if is_new %}
+                            <div>
+                                <label class="form-label" for="article-textfile">{{ __('Select the text file') }}</label>
+                                <input type="file" class="form-control{{ errors.textfile is defined ? ' is-invalid' }}" id="article-textfile" name="textfile" accept=".txt,text/plain" aria-describedby="article-textfile-help">
+                                {% include '@theme/components/field-errors.twig' with {errors: errors.textfile|default([])} only %}
+                                <div class="form-text" id="article-textfile-help">{{ __('A .txt file takes the place of the text above.') }}</div>
+                            </div>
+                        {% endif %}
+                        <div>
+                            <label class="form-label" for="article-tags">{{ __('Tags') }}</label>
+                            <input type="text" class="form-control" id="article-tags" name="tags" value="{{ fields.tags }}" aria-describedby="article-tags-help">
+                            <div class="form-text" id="article-tags-help">{{ __('Separated by commas.') }}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 d-flex flex-column gap-3">
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'settings', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Settings') }}
+                    </div>
+                    <div class="card-body d-flex flex-column gap-3">
+                        <div>
+                            <label class="form-label" for="article-section">{{ __('Section') }}</label>
+                            <select class="form-select{{ errors.section is defined ? ' is-invalid' }}" id="article-section" name="section" required>
+                                {% if fields.sectionId not in sections|column('id') %}
+                                    <option value="" selected>{{ __('Choose a section of articles') }}</option>
+                                {% endif %}
+                                {% for section in sections %}
+                                    <option value="{{ section.id }}"{% if section.id == fields.sectionId %} selected{% endif %}>{{ section.name }}</option>
+                                {% endfor %}
+                            </select>
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.section|default([])} only %}
+                        </div>
+                        <div class="form-check form-switch">
+                            <input type="checkbox" class="form-check-input" role="switch" name="published" value="1" id="article-published"{% if fields.published %} checked{% endif %} aria-describedby="article-published-help">
+                            <label class="form-check-label" for="article-published">{{ __('Published') }}</label>
+                            <div class="form-text" id="article-published-help">{{ __('Turned off, the article waits for moderation and only the moderators see it.') }}</div>
+                        </div>
+                        <div class="form-check form-switch">
+                            <input type="checkbox" class="form-check-input" role="switch" name="comments" value="1" id="article-comments"{% if fields.comments %} checked{% endif %}>
+                            <label class="form-check-label" for="article-comments">{{ __('Commenting on the Article') }}</label>
+                        </div>
+                        <div>
+                            <label class="form-label" for="article-views">{{ __('Number of readings') }}</label>
+                            <input type="number" class="form-control" id="article-views" name="views" value="{{ fields.views }}" min="0">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'image', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Cover') }}
+                    </div>
+                    <div class="card-body d-flex flex-column align-items-start gap-3">
+                        {% if cover %}
+                            <img src="{{ cover }}" alt="" class="img-thumbnail">
+                            <a class="btn btn-sm btn-outline-danger" href="{{ cover_delete_url }}" data-admin-modal>
+                                {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                                {{ __('Delete Cover Image') }}
+                            </a>
+                        {% endif %}
+                        <div class="w-100">
+                            {% include '@admin/components/ui/file-drop.twig' with {
+                                id: 'article-image',
+                                name: 'image',
+                                label: cover ? __('Replace the cover') : __('To upload a photo'),
+                                accept: 'image/*',
+                            } only %}
+                        </div>
+                    </div>
+                </div>
+
+                {% if facts %}
+                    {% set profile = facts.author_id ? profile_url(facts.author_id) : null %}
+                    {% set author %}{% if profile %}<a href="{{ profile }}">{{ facts.author }}</a>{% else %}{{ facts.author }}{% endif %}{% endset %}
+                    <div class="card">
+                        <div class="card-header">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'info', size: 15, class: 'text-body-tertiary'} only %}
+                            {{ __('About the article') }}
+                        </div>
+                        <div class="card-body">
+                            {% include '@admin/components/ui/facts.twig' with {items: [
+                                {label: 'ID', value: '#' ~ facts.id},
+                                {label: __('Author'), value: author},
+                                {label: __('Date'), value: facts.date},
+                                {label: __('Comments'), value: facts.comments|format_number},
+                            ]} only %}
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+
+        {% include '@admin/components/ui/form-footer.twig' with {form: 'article-form', cancel_url: list_url, sticky: true} only %}
+    </form>
+{% endblock %}

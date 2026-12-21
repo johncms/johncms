@@ -501,10 +501,6 @@ msgstr "Раздел"
 msgid "Commenting on the Article"
 msgstr "Комментируем статью"
 
-#: modules/johncms/library/templates/public/article-form.twig:113
-msgid "Verified"
-msgstr "Проверена"
-
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
 msgstr "Число прочтений"
@@ -955,3 +951,12 @@ msgstr "Комментарии в библиотеке"
 
 msgid "Turned off, the articles take no new comments. Those already written stay under them."
 msgstr "Если выключить, новые комментарии к статьям не принимаются. Уже написанные останутся под статьями."
+
+msgid "The article is not saved: check the fields marked below."
+msgstr "Статья не сохранена: проверьте отмеченные ниже поля."
+
+msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
+msgstr "Его часть адреса на сайте перед номером статьи: латинские буквы, цифры и дефисы. Если его изменить, старые ссылки продолжат работать."
+
+msgid "Turned off, the article waits for moderation and only the moderators see it."
+msgstr "Если выключить, статья ждёт модерации и её видят только модераторы."

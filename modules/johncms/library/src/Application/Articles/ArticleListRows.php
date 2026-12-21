@@ -44,7 +44,7 @@ final readonly class ArticleListRows
         $awaiting = ! $article->getAttribute('premod');
         $baseUrl = ArticleListControls::PATH . '/' . $id;
         $dialogQuery = '?' . http_build_query(['back' => $backUrl]);
-        $editUrl = '/library/article/' . $id . '/edit';
+        $editUrl = ArticleListControls::editUrl($id, $backUrl);
         $cover = $this->covers->pageCoverUrl($id);
         $authorId = (int) $article->getAttribute('uploader_id');
 

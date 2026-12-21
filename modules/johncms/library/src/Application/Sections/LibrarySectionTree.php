@@ -187,6 +187,30 @@ final readonly class LibrarySectionTree
         return $parent === 0 || in_array($parent, array_column($this->parentsFor($id), 'id'), true);
     }
 
+    /** Whether the section is there and holds articles, not other sections. */
+    public function holdsArticles(int $id): bool
+    {
+        return ($this->sections[$id]['dir'] ?? true) === false;
+    }
+
+    /**
+     * The sections an article may be put into, each named by its whole path.
+     *
+     * @return list<array{id: int, name: string}>
+     */
+    public function articleSections(): array
+    {
+        $sections = [];
+        foreach ($this->sections as $section) {
+            if (! $section['dir']) {
+                $sections[] = ['id' => $section['id'], 'name' => $this->pathName($section['id'])];
+            }
+        }
+        usort($sections, static fn (array $a, array $b): int => strnatcasecmp($a['name'], $b['name']));
+
+        return $sections;
+    }
+
     /** The names of the section and of those above it, from the top: "Programming / PHP". */
     public function pathName(int $id): string
     {

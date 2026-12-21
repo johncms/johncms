@@ -55,7 +55,7 @@ final class LibraryAdminArticlesTest extends FunctionalTestCase
         $moderator = (string) $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
         $member = (string) $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::create()))->getContent();
 
-        self::assertStringContainsString('href="/admin/library/articles?q=' . $article . '"', $moderator);
+        self::assertStringContainsString('href="/admin/library/articles/' . $article . '/edit"', $moderator);
         self::assertStringNotContainsString('/admin/library', $member);
     }
 
@@ -63,7 +63,7 @@ final class LibraryAdminArticlesTest extends FunctionalTestCase
     private function listed(string $query): array
     {
         $page = (string) $this->handleRequest('/admin/library/articles' . $query, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
-        preg_match_all('#admin-library-articles__title" href="/library/article/(\d+)/edit"#', $page, $matches);
+        preg_match_all('#admin-library-articles__title" href="/admin/library/articles/(\d+)/edit[^"]*"#', $page, $matches);
 
         return array_map('intval', $matches[1]);
     }

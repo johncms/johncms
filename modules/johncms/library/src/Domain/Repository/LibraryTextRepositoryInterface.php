@@ -61,6 +61,12 @@ interface LibraryTextRepositoryInterface
      */
     public function getForPanel(string $search, ?array $sectionIds, ArticleListStatus $status, int $limit, int $offset): Collection;
 
+    /** @param array<string, mixed> $fields */
+    public function create(array $fields): LibraryText;
+
+    /** @param array<string, mixed> $fields */
+    public function update(LibraryText $article, array $fields): void;
+
     public function setPublished(int $id, bool $published): void;
 
     public function publishAllAwaiting(): void;

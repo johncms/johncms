@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
-use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
@@ -19,22 +18,22 @@ use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\View\LibraryArticleCards;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
-use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
+use Johncms\Modules\Library\Application\View\ArticleFormLinks;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class SectionController
 {
     public function __construct(
-        private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
         private LibraryCategoryPathService $categoryPathService,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private LibraryAccess $libraryAccess,
+        private ArticleFormLinks $formLinks,
         private LibraryMessages $messages,
         private LibrarySectionTreeReader $sectionTree,
         private LibrarySectionCards $sectionCards,
@@ -118,8 +117,8 @@ final readonly class SectionController
         }
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
-        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
         $openToMembers = (int) $category->user_add > 0;
+        $writeUrl = $this->formLinks->create($id, $openToMembers);
         $canonical = $this->canonicalUrls->buildPaginated($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
         $articles = LibraryText::query()
@@ -139,9 +138,9 @@ final readonly class SectionController
             'total'      => $total,
             'articles'   => $this->articleCards->present($articles),
             'id'         => $id,
-            'can_write'  => $isModerator || ($openToMembers && $this->libraryAccess->mayWrite()),
+            'write_url'  => $writeUrl,
             // A member is told why they may not write here; a guest is not, since signing in goes without saying.
-            'closed'     => ! $isModerator && ! $openToMembers && $this->libraryAccess->mayWrite(),
+            'closed'     => $writeUrl === '' && ! $openToMembers && $this->libraryAccess->mayWrite(),
             'manage_url' => $this->manageUrl($id),
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),

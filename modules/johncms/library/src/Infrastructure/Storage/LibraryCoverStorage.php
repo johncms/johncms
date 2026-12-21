@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Infrastructure\Storage;
 
+use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
@@ -17,8 +18,13 @@ use Johncms\Storage\StorageInterface;
  */
 final readonly class LibraryCoverStorage implements ArticleCoversInterface
 {
+    private const int BIG_WIDTH = 240;
+
+    private const int SMALL_WIDTH = 32;
+
     public function __construct(
         private StorageInterface $storage,
+        private ImageProcessorInterface $images,
     ) {
     }
 
@@ -57,6 +63,23 @@ final readonly class LibraryCoverStorage implements ArticleCoversInterface
     public function store(int $articleId, LibraryCoverSize $size, callable $generate): void
     {
         $this->storage->storeGenerated($this->path($articleId, $size), $generate);
+    }
+
+    /**
+     * The original keeps its size and is only re-encoded to PNG; the two smaller copies are scaled
+     * by width, with the height following from the proportions of the picture.
+     */
+    public function replace(int $articleId, string $path): void
+    {
+        $this->store($articleId, LibraryCoverSize::Original, function (string $target) use ($path): void {
+            $this->images->saveConverted($path, $target);
+        });
+        $this->store($articleId, LibraryCoverSize::Big, function (string $target) use ($path): void {
+            $this->images->saveScaledDown($path, $target, self::BIG_WIDTH);
+        });
+        $this->store($articleId, LibraryCoverSize::Small, function (string $target) use ($path): void {
+            $this->images->saveScaledDown($path, $target, self::SMALL_WIDTH);
+        });
     }
 
     /**

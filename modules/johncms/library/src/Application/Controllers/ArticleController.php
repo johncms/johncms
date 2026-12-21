@@ -6,7 +6,6 @@ namespace Johncms\Modules\Library\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
-use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentDiscussionView;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
@@ -16,8 +15,7 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
-use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
-use Johncms\Modules\Library\Application\Articles\ArticleListControls;
+use Johncms\Modules\Library\Application\View\ArticleFormLinks;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\ArticleMetaDescription;
@@ -26,7 +24,6 @@ use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
-use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Rating;
 use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
@@ -46,7 +43,6 @@ final readonly class ArticleController
         private Session $session,
         private NavChain $navChain,
         private DateFormatterInterface $dateFormatter,
-        private CurrentUser $currentUser,
         private LibraryArticlePathService $articlePathService,
         private LibraryCategoryPathService $categoryPathService,
         private PaginationFactory $paginationFactory,
@@ -60,7 +56,7 @@ final readonly class ArticleController
         private CanonicalUrlBuilder $canonicalUrls,
         private ArticleMetaDescription $metaDescription,
         private ArticleStructuredData $structuredData,
-        private LibraryPanelAccess $panelAccess,
+        private ArticleFormLinks $formLinks,
     ) {
     }
 
@@ -130,8 +126,6 @@ final readonly class ArticleController
             $article->increment('count_views');
         }
 
-        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
-        $isOwner = $this->libraryAccess->mayWrite() && (int) $article->uploader_id === $this->currentUser->id();
         $sectionId = (int) $article->cat_id;
         $section = LibraryCategory::query()->find($sectionId);
 
@@ -179,8 +173,7 @@ final readonly class ArticleController
             'parts'       => $parts->hasPages() ? $parts->render() : null,
             // -1 for a member who has not voted yet, null for a visitor who may not vote.
             'user_vote'   => $this->libraryAccess->mayWrite() ? $rate->getUserVote() : null,
-            'can_edit'    => $isModerator || $isOwner,
-            'manage_url'  => $this->panelAccess->allows() ? ArticleListControls::PATH . '?q=' . $id : '',
+            'edit_url'    => $this->formLinks->edit($id, (int) $article->uploader_id),
             'discussion'  => $discussion,
             'comments'    => [
                 'count' => $comments->getTotal(),

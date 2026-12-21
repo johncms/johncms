@@ -13,6 +13,7 @@
     @var array        queue           count, shown, url, publish_all_url — see articles/results.twig.
     @var array        tabs            Built by LibraryAdminTabs.
     @var string       library_url
+    @var string       write_url       The form of a new article.
     @var string       success_message Empty unless an action has just been performed.
 #}
 {% extends '@library/admin/layout.twig' %}
@@ -21,6 +22,10 @@
     <a class="btn btn-secondary" href="{{ library_url }}">
         {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
         {{ d__('admin', 'Open on the site') }}
+    </a>
+    <a class="btn btn-primary" href="{{ write_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'file-plus', size: 14} only %}
+        {{ __('Write Article') }}
     </a>
 {% endblock %}
 
