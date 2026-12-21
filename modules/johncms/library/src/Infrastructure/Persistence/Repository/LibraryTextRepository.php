@@ -126,6 +126,16 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
             ->get();
     }
 
+    public function findManyForPanel(array $ids): Collection
+    {
+        return LibraryText::query()
+            ->select(['id', 'cat_id', 'name', 'premod'])
+            ->whereIn('id', $ids)
+            ->orderBy('name')
+            ->orderBy('id')
+            ->get();
+    }
+
     public function create(array $fields): LibraryText
     {
         return LibraryText::query()->create($fields);
@@ -139,6 +149,16 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     public function setPublished(int $id, bool $published): void
     {
         LibraryText::query()->whereKey($id)->update(['premod' => $published ? 1 : 0]);
+    }
+
+    public function setPublishedMany(array $ids, bool $published): void
+    {
+        LibraryText::query()->whereIn('id', $ids)->update(['premod' => $published ? 1 : 0]);
+    }
+
+    public function moveMany(array $ids, int $sectionId): void
+    {
+        LibraryText::query()->whereIn('id', $ids)->update(['cat_id' => $sectionId]);
     }
 
     public function publishAllAwaiting(): void

@@ -81,6 +81,13 @@ final readonly class ArticleListController
                 'url'             => ArticleListControls::AWAITING_URL,
                 'publish_all_url' => ArticleActionsController::PUBLISH_ALL_URL,
             ],
+            'bulk'       => [
+                'action'   => ArticleBulkController::URL,
+                'back'     => $back,
+                'limit'    => ArticleBulkController::LIMIT,
+                // Articles are moved only into the sections that hold them.
+                'sections' => $tree->articleSections(),
+            ],
         ];
 
         if ($request->isXmlHttpRequest()) {

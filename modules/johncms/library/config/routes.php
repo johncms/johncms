@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleActionsController;
+use Johncms\Modules\Library\Application\Controllers\Admin\ArticleBulkController;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleFormController;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleListController;
 use Johncms\Modules\Library\Application\Controllers\Admin\DeleteSectionController;
@@ -71,6 +72,7 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/library/articles/{id:number}/edit', [ArticleFormController::class, 'update'])->name('library.admin.articles.update');
         $r->get('/admin/library/articles/publish-all', [ArticleActionsController::class, 'publishAllDialog'])->name('library.admin.articles.publish_all');
         $r->post('/admin/library/articles/publish-all', [ArticleActionsController::class, 'publishAll'])->name('library.admin.articles.publish_all.run');
+        $r->post('/admin/library/articles/bulk', ArticleBulkController::class)->name('library.admin.articles.bulk');
         $r->post('/admin/library/articles/{id:number}/publish', [ArticleActionsController::class, 'publish'])->name('library.admin.articles.publish');
         $r->post('/admin/library/articles/{id:number}/unpublish', [ArticleActionsController::class, 'unpublish'])->name('library.admin.articles.unpublish');
         $r->get('/admin/library/articles/{id:number}/delete', [ArticleActionsController::class, 'deleteDialog'])->name('library.admin.articles.delete');

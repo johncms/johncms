@@ -172,3 +172,20 @@ a.admin-list-name:hover {
   max-block-size: 20rem;
   overflow-y: auto;
 }
+
+// The records a bulk action is confirmed for, in its dialog.
+.admin-bulk-names {
+  max-block-size: 12rem;
+  overflow-y: auto;
+  padding-inline-start: 1.25rem;
+}
+
+// The column of the boxes that choose the rows for a bulk action.
+.table td.admin-list-select,
+.table th.admin-list-select {
+  width: 1%;
+  padding-inline-end: 0;
+
+  // A box is sized by the font, and the head of a table has a smaller one than its rows.
+  .form-check-input { font-size: 0.8125rem; }
+}

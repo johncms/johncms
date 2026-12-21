@@ -962,3 +962,107 @@ msgstr "Его часть адреса на сайте перед номером
 
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Если выключить, статья ждёт модерации и её видят только модераторы."
+
+msgid "Choose the articles and what to do with them."
+msgstr "Выберите статьи и действие с ними."
+
+msgid "Select at most %d articles."
+msgstr "Выберите не больше %d статей."
+
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Выбранных статей больше нет: их кто-то удалил."
+
+msgid "Publish the articles"
+msgstr "Публикация статей"
+
+msgid "Unpublish the articles"
+msgstr "Снятие статей с публикации"
+
+msgid "Move the articles"
+msgstr "Перенос статей"
+
+msgid "Delete the articles"
+msgstr "Удаление статей"
+
+msgid "Bulk actions"
+msgstr "Массовые действия"
+
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Статьи будут опубликованы. Уже опубликованные останутся как есть."
+
+msgid "The articles will be hidden from the readers and will wait for moderation again."
+msgstr "Статьи будут скрыты от читателей и снова попадут на модерацию."
+
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Статьи будут перенесены в раздел «%s». Их адреса изменятся, но старые ссылки продолжат работать."
+
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Статьи будут удалены вместе с обложками, комментариями, тегами и оценками. Это нельзя отменить."
+
+msgid "Chosen articles: %d"
+msgstr "Выбрано статей: %d"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Move"
+msgstr "Перенести"
+
+msgid "Move to"
+msgstr "Перенести в"
+
+msgid "Selected: %d"
+msgstr "Выбрано: %d"
+
+msgid "%d not shown"
+msgstr "%d не на этой странице"
+
+msgid "Clear selection"
+msgstr "Снять выделение"
+
+msgid "Continue"
+msgstr "Продолжить"
+
+msgid "Select all articles on this page"
+msgstr "Выбрать все статьи на странице"
+
+msgid "Select articles"
+msgstr "Выбор статей"
+
+msgid "Select article: %s"
+msgstr "Выбрать статью: %s"
+
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "%d статья опубликована."
+msgstr[1] "%d статьи опубликовано."
+msgstr[2] "%d статей опубликовано."
+msgstr[3] "%d статьи опубликовано."
+
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "%d статья снята с публикации."
+msgstr[1] "%d статьи снято с публикации."
+msgstr[2] "%d статей снято с публикации."
+msgstr[3] "%d статьи снято с публикации."
+
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "%d статья перенесена."
+msgstr[1] "%d статьи перенесено."
+msgstr[2] "%d статей перенесено."
+msgstr[3] "%d статьи перенесено."
+
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "%d статья удалена."
+msgstr[1] "%d статьи удалено."
+msgstr[2] "%d статей удалено."
+msgstr[3] "%d статьи удалено."
+
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d статья оставлена как была."
+msgstr[1] "%d статьи оставлено как было."
+msgstr[2] "%d статей оставлено как было."
+msgstr[3] "%d статьи оставлено как было."

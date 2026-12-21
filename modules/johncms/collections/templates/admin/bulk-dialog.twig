@@ -37,7 +37,7 @@
                 {% else %}{{ __('Selected records and their associated data will be deleted permanently.') }}{% endif %}
             </p>
             <div class="fw-semibold mb-1">{{ __('Selected records: %d.')|format(items|length) }}</div>
-            <ul class="collection-bulk-names">
+            <ul class="admin-bulk-names">
                 {% for item in items %}<li{% if item.blocked %} class="text-danger"{% endif %}>{{ item.name }}</li>{% endfor %}
             </ul>
             {% if preview.relations and preview.relations.clearValues > 0 %}

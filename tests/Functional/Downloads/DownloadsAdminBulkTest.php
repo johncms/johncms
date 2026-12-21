@@ -172,7 +172,7 @@ final class DownloadsAdminBulkTest extends FunctionalTestCase
     private function names(HTMLDocument $dialog): array
     {
         $names = [];
-        foreach ($dialog->querySelectorAll('.admin-downloads-bulk-names li') as $item) {
+        foreach ($dialog->querySelectorAll('.admin-bulk-names li') as $item) {
             // The title is the first text of the item; a badge may follow it.
             $names[] = trim((string) $item->firstChild?->textContent);
         }

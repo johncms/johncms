@@ -3,10 +3,15 @@
     is applied, the section the list is narrowed to, the table with its
     sortable columns and the pages.
 
+    A box on each row chooses the article for a bulk action. The boxes belong to the form above the
+    table, which the script of the selection (src/admin/js/bulk-selection.ts) hides for the bar at
+    the foot of the page; without the script the form does the same for one page.
+
     @var array        controls   Built by ArticleListControls.
     @var array        rows       Built by ArticleListRows.
     @var int          total
     @var \Twig\Markup pagination
+    @var array        bulk       action, back, limit, sections (id, name).
     @var array        queue      count, shown, url, publish_all_url — the articles waiting for a moderator.
     @var string       new_url    The form of a new article, opened on the section of the list.
 #}
@@ -61,10 +66,36 @@
                 </a>
             </div>
         {% else %}
+            <form method="post" action="{{ bulk.action }}" id="library-bulk-form" class="card-header d-flex flex-wrap gap-2 align-items-end" data-bulk-form>
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <input type="hidden" name="back" value="{{ bulk.back }}">
+                <div>
+                    <label class="form-label" for="library-bulk-action">{{ __('Bulk actions') }}</label>
+                    <select class="form-select" name="bulk_action" id="library-bulk-action">
+                        <option value="publish">{{ __('Publish') }}</option>
+                        <option value="unpublish">{{ __('Unpublish') }}</option>
+                        {% if bulk.sections %}<option value="move">{{ __('Move') }}</option>{% endif %}
+                        <option value="delete">{{ __('Delete') }}</option>
+                    </select>
+                </div>
+                {% if bulk.sections %}
+                    <div>
+                        <label class="form-label" for="library-bulk-section">{{ __('Move to') }}</label>
+                        <select class="form-select" name="target_section" id="library-bulk-section">
+                            {% for section in bulk.sections %}<option value="{{ section.id }}">{{ section.name }}</option>{% endfor %}
+                        </select>
+                    </div>
+                {% endif %}
+                <button class="btn btn-outline-primary" type="submit">{{ __('Continue') }}</button>
+            </form>
             <div class="table-responsive">
                 <table class="table table-hover admin-library-articles">
                     <thead>
                         <tr>
+                            <th scope="col" class="admin-list-select">
+                                <input class="form-check-input" type="checkbox" data-bulk-all hidden aria-label="{{ __('Select all articles on this page') }}">
+                                <span class="visually-hidden" data-bulk-all-label>{{ __('Select articles') }}</span>
+                            </th>
                             {% include '@admin/components/ui/sort-header.twig' with {title: __('Article'), link: controls.sort.title} only %}
                             <th scope="col" class="d-none d-md-table-cell">{{ __('Section') }}</th>
                             <th scope="col" class="d-none d-lg-table-cell">{{ __('Author') }}</th>
@@ -77,6 +108,9 @@
                         {% for row in rows %}
                             {% set profile = row.author_id ? profile_url(row.author_id) : null %}
                             <tr>
+                                <td class="admin-list-select">
+                                    <input class="form-check-input" type="checkbox" name="ids[]" value="{{ row.id }}" form="library-bulk-form" aria-label="{{ __('Select article: %s')|format(row.title) }}">
+                                </td>
                                 <td class="admin-library-articles__main">
                                     <div class="admin-library-articles__article">
                                         <span class="admin-library-articles__cover" aria-hidden="true">

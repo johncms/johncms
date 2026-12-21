@@ -41,7 +41,7 @@
             {% endif %}
 
             <div class="fw-semibold mb-1">{{ __('Chosen files: %d')|format(files|length) }}</div>
-            <ul class="admin-downloads-bulk-names">
+            <ul class="admin-bulk-names">
                 {% for file in files %}
                     <li>
                         {{ file.title }}

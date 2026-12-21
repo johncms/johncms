@@ -71,6 +71,14 @@ interface LibraryTextRepositoryInterface
         int $offset,
     ): Collection;
 
+    /**
+     * The given articles without their texts, by title.
+     *
+     * @param list<int> $ids
+     * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
+     */
+    public function findManyForPanel(array $ids): Collection;
+
     /** @param array<string, mixed> $fields */
     public function create(array $fields): LibraryText;
 
@@ -78,6 +86,16 @@ interface LibraryTextRepositoryInterface
     public function update(LibraryText $article, array $fields): void;
 
     public function setPublished(int $id, bool $published): void;
+
+    /** @param list<int> $ids */
+    public function setPublishedMany(array $ids, bool $published): void;
+
+    /**
+     * Puts the articles into another section.
+     *
+     * @param list<int> $ids
+     */
+    public function moveMany(array $ids, int $sectionId): void;
 
     public function publishAllAwaiting(): void;
 

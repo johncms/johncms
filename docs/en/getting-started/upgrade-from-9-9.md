@@ -1,5 +1,5 @@
 ---
-source: acb096ec67
+source: 5462eaa25a
 ---
 
 # Upgrading from version 9.9
@@ -374,7 +374,7 @@ The downloads comments switch has moved from the system settings to `/admin/down
 
 ## The library is managed in the admin panel
 
-Management of the library has moved to the `/admin/library` section of the admin panel: the article list with search and filters, the article form, and publishing, unpublishing and deleting articles; the “Sections” tab holds the section tree with creating, editing, ordering and deleting. The moderation queue is the same article list with a filter: `/admin/library?status=awaiting`.
+Management of the library has moved to the `/admin/library` section of the admin panel: the article list with search, filters and sorting, the article form, and publishing, unpublishing, moving and deleting articles, one by one or several at once; the “Sections” tab holds the section tree with creating, editing, ordering and deleting. The moderation queue is the same article list with a filter: `/admin/library?status=awaiting`.
 
 Moderators write and edit articles in the admin panel, where the section, address, publication, comments and number of readings are set. The public part keeps reading and a simple form for authors: members write into the sections open to them and edit their own articles. The buttons on the site that write or edit an article lead a moderator to the panel.
 

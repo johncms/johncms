@@ -11,6 +11,7 @@
     @var array        rows            Built by ArticleListRows.
     @var int          total
     @var \Twig\Markup pagination
+    @var array        bulk            action, back, limit, sections — see articles/results.twig.
     @var array        queue           count, shown, url, publish_all_url — see articles/results.twig.
     @var string       new_url         The same form opened on the section of the list — see articles/results.twig.
     @var array        tabs            Built by LibraryAdminTabs.
@@ -53,8 +54,42 @@
             rows: rows,
             total: total,
             pagination: pagination,
+            bulk: bulk,
             queue: queue,
             new_url: new_url,
         } only %}
+
+        {# Outside the regions, so the choice and the bar outlive a search and another page. #}
+        <div class="admin-bulk-bar" data-bulk-bar data-limit="{{ bulk.limit }}"
+             data-count-label="{{ __('Selected: %d') }}" data-hidden-label="{{ __('%d not shown') }}"
+             data-limit-label="{{ __('Select at most %d articles.') }}" hidden>
+            <span class="admin-bulk-bar__count" data-bulk-count></span>
+            <div class="admin-bulk-bar__actions">
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-bulk-action="publish">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
+                    {{ __('Publish') }}
+                </button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" data-bulk-action="unpublish">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'eye-off', size: 14} only %}
+                    {{ __('Unpublish') }}
+                </button>
+                {% if bulk.sections %}
+                    <div class="dropup">
+                        <button type="button" class="btn btn-outline-secondary btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{{ __('Move to') }}</button>
+                        <ul class="dropdown-menu admin-bulk-bar__sections">
+                            {% for section in bulk.sections %}
+                                <li><button type="button" class="dropdown-item" data-bulk-action="move" data-bulk-target="{{ section.id }}">{{ section.name }}</button></li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                {% endif %}
+                <button type="button" class="btn btn-outline-danger btn-sm" data-bulk-action="delete">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                    {{ __('Delete') }}
+                </button>
+            </div>
+            <button type="button" class="btn btn-link btn-sm admin-bulk-bar__clear" data-bulk-clear>{{ __('Clear selection') }}</button>
+            <span class="admin-bulk-bar__limit text-danger" data-bulk-limit hidden></span>
+        </div>
     </div>
 {% endblock %}

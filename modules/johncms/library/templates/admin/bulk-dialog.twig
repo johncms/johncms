@@ -1,0 +1,73 @@
+{#
+    Confirming what is done at once to the articles chosen in the list. Answered to the modal of the
+    panel as it is, and put into a page (dialog-page.twig) for a plain visit. A refusal comes with
+    the error alone and no form.
+
+    @var string     title
+    @var string     action      Empty for a refusal.
+    @var string     bulk_action publish | unpublish | move | delete; empty for a refusal.
+    @var array|null target      id, title — the section the articles are moved to.
+    @var array      articles    id, title, awaiting.
+    @var string     error       Empty unless the choice cannot be carried out.
+    @var string     close_url
+    @var string     back        The list as it was, where the action leads back.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {
+    title: title,
+    action: action,
+    close_url: close_url,
+    bulk_action: bulk_action,
+    target: target,
+    articles: articles,
+    error: error,
+    back: back,
+} only %}
+    {% block body %}
+        {% if error %}
+            <div class="alert alert-danger mb-0">{{ error }}</div>
+        {% else %}
+            <input type="hidden" name="bulk_action" value="{{ bulk_action }}">
+            <input type="hidden" name="target_section" value="{{ target ? target.id : 0 }}">
+            <input type="hidden" name="back" value="{{ back }}">
+            <input type="hidden" name="confirmed" value="1">
+            {% for article in articles %}<input type="hidden" name="ids[]" value="{{ article.id }}">{% endfor %}
+
+            {% if bulk_action == 'publish' %}
+                <p>{{ __('The articles will be published. Those already published are left as they are.') }}</p>
+            {% elseif bulk_action == 'unpublish' %}
+                <p>{{ __('The articles will be hidden from the readers and will wait for moderation again.') }}</p>
+            {% elseif bulk_action == 'move' %}
+                <p>{{ __('The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.')|format(target.title) }}</p>
+            {% else %}
+                <div class="alert alert-danger">{{ __('The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.') }}</div>
+            {% endif %}
+
+            <div class="fw-semibold mb-1">{{ __('Chosen articles: %d')|format(articles|length) }}</div>
+            <ul class="admin-bulk-names">
+                {% for article in articles %}
+                    <li>
+                        {{ article.title }}
+                        {% if article.awaiting %}
+                            <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ error ? __('Close') : __('Cancel') }}</a>
+        {% if not error %}
+            {% if bulk_action == 'delete' %}
+                <button type="submit" class="btn btn-danger">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                    {{ __('Delete') }}
+                </button>
+            {% elseif bulk_action == 'move' %}
+                <button type="submit" class="btn btn-primary">{{ __('Move') }}</button>
+            {% else %}
+                <button type="submit" class="btn btn-primary">{{ bulk_action == 'publish' ? __('Publish') : __('Unpublish') }}</button>
+            {% endif %}
+        {% endif %}
+    {% endblock %}
+{% endembed %}
