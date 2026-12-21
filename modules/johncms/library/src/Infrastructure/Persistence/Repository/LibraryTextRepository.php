@@ -19,7 +19,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     public function getTopByField(string $field, int $limit): Collection
     {
         return LibraryText::query()
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->where($field, '>', 0)
             ->orderByDesc($field)
             ->limit($limit)
@@ -34,7 +34,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 
         return LibraryText::query()
             ->joinSub($subquery, 'r', 'r.st_id', '=', 'library_texts.id')
-            ->where('library_texts.premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->select('library_texts.*')
             ->orderByDesc('r.avg')
             ->orderByDesc('r.cnt')
@@ -46,20 +46,20 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     {
         return LibraryText::query()
             ->where('time', '>', time() - 259200)
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->count();
     }
 
     public function countAwaitingModeration(): int
     {
-        return LibraryText::query()->where('premod', 0)->count();
+        return $this->awaitingQuery()->count();
     }
 
     public function getNew(int $page, int $perPage): Collection
     {
         return LibraryText::query()
             ->where('time', '>', time() - 259200)
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->orderByDesc('time')
             ->forPage($page, $perPage)
             ->get();
@@ -69,7 +69,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     {
         $field = $inTitle ? 'name' : 'text';
         return LibraryText::query()
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->whereRaw('MATCH (`' . $field . '`) AGAINST (? IN BOOLEAN MODE)', [$query])
             ->count();
     }
@@ -79,7 +79,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
         $field = $inTitle ? 'name' : 'text';
         return LibraryText::query()
             ->selectRaw('*, MATCH (`' . $field . '`) AGAINST (? IN BOOLEAN MODE) AS `rel`', [$query])
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->whereRaw('MATCH (`' . $field . '`) AGAINST (? IN BOOLEAN MODE)', [$query])
             ->orderByDesc('rel')
             ->forPage($page, $perPage)
@@ -88,7 +88,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 
     public function countAddedByDay(int $start, int $days): array
     {
-        return DailyCounts::count(LibraryText::query()->where('premod', 1), 'time', $start, $days);
+        return DailyCounts::count(LibraryText::query()->where(LibraryText::PUBLISHED), 'time', $start, $days);
     }
 
     public function findById(int $id): ?LibraryText
@@ -117,7 +117,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
         };
 
         return $this->panelQuery($search, $sectionIds, $status)
-            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'premod'])
+            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'premod', 'active'])
             ->orderBy($column, $direction->value)
             ->orderByDesc('time')
             ->orderByDesc('id')
@@ -129,7 +129,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     public function findManyForPanel(array $ids): Collection
     {
         return LibraryText::query()
-            ->select(['id', 'cat_id', 'name', 'premod'])
+            ->select(['id', 'cat_id', 'name', 'premod', 'active'])
             ->whereIn('id', $ids)
             ->orderBy('name')
             ->orderBy('id')
@@ -148,12 +148,12 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 
     public function setPublished(int $id, bool $published): void
     {
-        LibraryText::query()->whereKey($id)->update(['premod' => $published ? 1 : 0]);
+        $this->setPublishedMany([$id], $published);
     }
 
     public function setPublishedMany(array $ids, bool $published): void
     {
-        LibraryText::query()->whereIn('id', $ids)->update(['premod' => $published ? 1 : 0]);
+        LibraryText::query()->whereIn('id', $ids)->update(['premod' => 1, 'active' => $published ? 1 : 0]);
     }
 
     public function moveMany(array $ids, int $sectionId): void
@@ -163,7 +163,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 
     public function publishAllAwaiting(): void
     {
-        LibraryText::query()->where('premod', 0)->update(['premod' => 1]);
+        $this->awaitingQuery()->update(['premod' => 1]);
     }
 
     public function deleteMany(array $ids): void
@@ -190,7 +190,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 
     public function getUnpublishedIds(): array
     {
-        return array_map('intval', LibraryText::query()->where('premod', 0)->pluck('id')->all());
+        return array_map('intval', LibraryText::query()->where('premod', 0)->orWhere('active', 0)->pluck('id')->all());
     }
 
     public function ratings(array $ids): array
@@ -213,16 +213,27 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     }
 
     /**
+     * The queue of the moderators; an article they have hidden is not in it.
+     *
+     * @return Builder<LibraryText>
+     */
+    private function awaitingQuery(): Builder
+    {
+        return LibraryText::query()->where('premod', 0)->where('active', 1);
+    }
+
+    /**
      * @param list<int>|null $sectionIds
      * @return Builder<LibraryText>
      */
     private function panelQuery(string $search, ?array $sectionIds, ArticleListStatus $status): Builder
     {
-        $query = LibraryText::query();
-
-        if ($status !== ArticleListStatus::ANY) {
-            $query->where('premod', $status === ArticleListStatus::PUBLISHED ? 1 : 0);
-        }
+        $query = match ($status) {
+            ArticleListStatus::ANY       => LibraryText::query(),
+            ArticleListStatus::PUBLISHED => LibraryText::query()->where(LibraryText::PUBLISHED),
+            ArticleListStatus::AWAITING  => $this->awaitingQuery(),
+            ArticleListStatus::HIDDEN    => LibraryText::query()->where('active', 0),
+        };
 
         if ($sectionIds !== null) {
             $query->whereIn('cat_id', $sectionIds);

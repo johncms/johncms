@@ -1590,7 +1590,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/category-form.twig:25
 #: modules/johncms/downloads/templates/admin/file.twig:47
 #: modules/johncms/downloads/templates/admin/files.twig:27
-#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:53
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:54
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:63
 #: modules/johncms/library/templates/admin/article-form.twig:30
 #: modules/johncms/library/templates/admin/articles.twig:27
@@ -2067,7 +2067,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 #: modules/johncms/downloads/templates/admin/files/results.twig:182
-#: modules/johncms/library/templates/admin/articles/results.twig:172
+#: modules/johncms/library/templates/admin/articles/results.twig:174
 msgid "Found: %s"
 msgstr ""
 

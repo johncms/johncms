@@ -469,12 +469,6 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$premod\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$text\.$#'
 			identifier: property.notFound
 			count: 1

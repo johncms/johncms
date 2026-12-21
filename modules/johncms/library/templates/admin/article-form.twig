@@ -119,7 +119,7 @@
                         <div class="form-check form-switch">
                             <input type="checkbox" class="form-check-input" role="switch" name="published" value="1" id="article-published"{% if fields.published %} checked{% endif %} aria-describedby="article-published-help">
                             <label class="form-check-label" for="article-published">{{ __('Published') }}</label>
-                            <div class="form-text" id="article-published-help">{{ __('Turned off, the article waits for moderation and only the moderators see it.') }}</div>
+                            <div class="form-text" id="article-published-help">{{ awaiting ? __('The article is waiting for moderation. It stays in the queue until you turn this on.') : __('Turned off, the article is hidden: only the moderators see it.') }}</div>
                         </div>
                         <div class="form-check form-switch">
                             <input type="checkbox" class="form-check-input" role="switch" name="comments" value="1" id="article-comments"{% if fields.comments %} checked{% endif %}>

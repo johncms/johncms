@@ -31,7 +31,7 @@ class Hashtags
         $stmt = $this->db->prepare(
             'SELECT `library_texts`.`id`, `library_tags`.`lib_text_id` FROM `library_tags`'
             . ' JOIN `library_texts` ON `library_texts`.`id` = `library_tags`.`lib_text_id`'
-            . ' WHERE `tag_name` = ? AND `library_texts`.`premod` = 1'
+            . ' WHERE `tag_name` = ? AND `library_texts`.`premod` = 1 AND `library_texts`.`active` = 1'
         );
         $stmt->execute([$tag]);
         $ids = $stmt->fetchAll(PDO::FETCH_COLUMN, 0);

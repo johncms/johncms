@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
+use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpFoundation\StreamedResponse;
@@ -14,6 +16,7 @@ final readonly class DownloadArticleController
 {
     public function __construct(
         private LibraryCoverStorage $covers,
+        private AccessCheckerInterface $access,
     ) {
     }
 
@@ -25,7 +28,8 @@ final readonly class DownloadArticleController
 
         $article = LibraryText::query()->find($id);
 
-        if ($article === null) {
+        // The readers download what they may read.
+        if ($article === null || (! $article->isPublished() && ! $this->access->allows(LibraryPermissions::MODERATE))) {
             return new Response('', Response::HTTP_NOT_FOUND);
         }
 

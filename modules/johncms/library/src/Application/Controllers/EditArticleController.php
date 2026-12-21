@@ -85,7 +85,7 @@ final readonly class EditArticleController
             'page_title'    => __('Edit Article'),
             'creating'      => false,
             'action_url'    => '/library/article/' . $id . '/edit',
-            // An article waiting for moderation has no page its author could open.
+            // An article waiting for moderation or hidden has no page its author could open.
             'cancel_url'    => $this->returnUrl($article),
             'section'       => null,
             'values'        => $form,
@@ -112,7 +112,6 @@ final readonly class EditArticleController
             },
             tags: $posted ? $request->body('tags') : implode(', ', new Hashtags((int) $article->getKey())->getTagNames()),
             comments: (bool) $article->getAttribute('comments'),
-            published: (bool) $article->getAttribute('premod'),
             slug: (string) $article->getAttribute('slug'),
             slugLinked: false,
             coverPath: $cover instanceof UploadedFile ? $cover->getPathname() : null,
@@ -124,16 +123,20 @@ final readonly class EditArticleController
         if (! $coverSaved) {
             $this->messages->add(__('The changes are saved, but the cover could not be uploaded.'), 'warning');
         } else {
-            $this->messages->add($article->getAttribute('premod') ? __('Changes saved successfully.') : __('Changes saved. The article is shown once a moderator publishes it.'));
+            $this->messages->add(match (true) {
+                $article->isPublished() => __('Changes saved successfully.'),
+                $article->isHidden()    => __('Changes saved. The article is hidden by the moderators: the readers do not see it.'),
+                default                 => __('Changes saved. The article is shown once a moderator publishes it.'),
+            });
         }
 
         return new RedirectResponse($this->returnUrl($article));
     }
 
-    /** The article, or its section while it waits for a moderator: only they see it then. */
+    /** The article, or its section while the article waits for a moderator or is hidden: only they see it then. */
     private function returnUrl(LibraryText $article): string
     {
-        if ($article->getAttribute('premod')) {
+        if ($article->isPublished()) {
             return $this->articlePathService->getArticleUrl($article);
         }
 

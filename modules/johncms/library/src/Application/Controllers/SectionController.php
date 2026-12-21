@@ -108,7 +108,7 @@ final readonly class SectionController
     private function renderBookList(Request $request, LibraryCategory $category): ViewResponse
     {
         $id = $category->id;
-        $total = LibraryText::query()->where('cat_id', $id)->where('premod', 1)->count();
+        $total = LibraryText::query()->where('cat_id', $id)->where(LibraryText::PUBLISHED)->count();
 
         $pagination = $this->paginationFactory->create($total);
         $pageRedirect = $this->paginationGuard->redirect($pagination);
@@ -124,7 +124,7 @@ final readonly class SectionController
         $articles = LibraryText::query()
             ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count', 'announce'])
             ->where('cat_id', $id)
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->orderByDesc('id')
             ->offset($pagination->getOffset())
             ->limit($pagination->getPerPage())

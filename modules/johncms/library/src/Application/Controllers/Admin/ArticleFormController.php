@@ -52,7 +52,7 @@ final readonly class ArticleFormController
 
     public function store(Request $request): ViewResponse
     {
-        $form = $this->fromRequest($request, textEditable: true, linkedByDefault: true);
+        $form = $this->fromRequest(request: $request, article: null, textEditable: true, linkedByDefault: true);
 
         try {
             $saved = $this->saveArticle->create($form, (int) $this->currentUser->id(), $this->currentUser->user()->name);
@@ -79,7 +79,7 @@ final readonly class ArticleFormController
             text: $this->saveArticle->mayEditText($article) ? (string) $article->getAttribute('text') : null,
             tags: implode(', ', new Hashtags($id)->getTagNames()),
             comments: (bool) $article->getAttribute('comments'),
-            published: (bool) $article->getAttribute('premod'),
+            published: $article->isPublished(),
             views: (int) $article->getAttribute('count_views'),
             slug: $this->articlePaths->getArticleSlug($article),
             // A saved article keeps its address when it is renamed.
@@ -90,7 +90,12 @@ final readonly class ArticleFormController
     public function update(Request $request, int $id): ViewResponse
     {
         $article = $this->article($id);
-        $form = $this->fromRequest($request, $this->saveArticle->mayEditText($article), linkedByDefault: false);
+        $form = $this->fromRequest(
+            request: $request,
+            article: $article,
+            textEditable: $this->saveArticle->mayEditText($article),
+            linkedByDefault: false,
+        );
 
         try {
             $saved = $this->saveArticle->update($article, $form);
@@ -118,7 +123,7 @@ final readonly class ArticleFormController
         return $this->articles->findById($id) ?? pageNotFound('@admin/pages/errors/404.twig');
     }
 
-    private function fromRequest(Request $request, bool $textEditable, bool $linkedByDefault): ArticleFormDTO
+    private function fromRequest(Request $request, ?LibraryText $article, bool $textEditable, bool $linkedByDefault): ArticleFormDTO
     {
         $cover = $request->files->get('image');
 
@@ -129,7 +134,8 @@ final readonly class ArticleFormController
             text: $textEditable ? $request->body('text') : null,
             tags: $request->body('tags'),
             comments: $request->hasBody('comments'),
-            published: $request->hasBody('published'),
+            // An article of the queue stays in it until it is published here or hidden from the list.
+            published: $request->hasBody('published') ? true : ($article?->isAwaiting() ? null : false),
             views: max(0, $request->bodyInt('views')),
             slug: $request->body('slug'),
             slugLinked: $request->hasBody('slug_binding_present') ? $request->hasBody('slug_linked') : $linkedByDefault,
@@ -143,6 +149,7 @@ final readonly class ArticleFormController
         return $this->render(__('Write Article'), $form, $errors, $back, [
             'form_action'      => ArticleListControls::ARTICLES_PATH . '/new',
             'is_new'           => true,
+            'awaiting'         => false,
             'text_editable'    => true,
             'site_url'         => '',
             'delete_url'       => '',
@@ -163,6 +170,7 @@ final readonly class ArticleFormController
         return $this->render(__('Edit Article'), $form, $errors, $back, [
             'form_action'      => $baseUrl . '/edit',
             'is_new'           => false,
+            'awaiting'         => $article->isAwaiting(),
             'text_editable'    => $form->text !== null,
             'site_url'         => $this->articlePaths->getArticleUrl($article),
             'delete_url'       => $baseUrl . '/delete?' . http_build_query(['back' => $listUrl]),

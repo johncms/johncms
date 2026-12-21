@@ -41,8 +41,9 @@ final readonly class ArticleListRows
     {
         $id = (int) $article->getKey();
         $sectionId = (int) $article->getAttribute('cat_id');
-        $awaiting = ! $article->getAttribute('premod');
+        $awaiting = $article->isAwaiting();
         $baseUrl = ArticleListControls::ARTICLES_PATH . '/' . $id;
+        $publish = $this->action('post', $baseUrl . '/publish', __('Publish'), 'check', fields: ['back' => $backUrl]);
         $dialogQuery = '?' . http_build_query(['back' => $backUrl]);
         $editUrl = ArticleListControls::editUrl($id, $backUrl);
         $cover = $this->covers->pageCoverUrl($id);
@@ -52,9 +53,10 @@ final readonly class ArticleListRows
             $this->action('get', $editUrl, __('Edit'), 'pencil'),
             $this->action('get', (string) $article->getAttribute('url'), d__('admin', 'Open on the site'), 'external-link'),
         ];
-        if (! $awaiting) {
-            $actions[] = $this->action('post', $baseUrl . '/unpublish', __('Unpublish'), 'eye-off', fields: ['back' => $backUrl]);
-        }
+        // An article of the queue has a button of its own to publish it; hiding declines it.
+        $actions[] = $article->isHidden()
+            ? $publish
+            : $this->action('post', $baseUrl . '/unpublish', $awaiting ? __('Hide') : __('Unpublish'), 'eye-off', fields: ['back' => $backUrl]);
         if ($cover !== '') {
             $actions[] = $this->action('get', $baseUrl . '/cover/delete' . $dialogQuery, __('Delete Cover Image'), 'image', danger: true, dialog: true);
         }
@@ -72,9 +74,8 @@ final readonly class ArticleListRows
             'views'       => (int) $article->getAttribute('count_views'),
             'date'        => $this->dateFormatter->format((int) $article->getAttribute('time')),
             'awaiting'    => $awaiting,
-            'publish'     => $awaiting
-                ? $this->action('post', $baseUrl . '/publish', __('Publish'), 'check', fields: ['back' => $backUrl])
-                : null,
+            'hidden'      => $article->isHidden(),
+            'publish'     => $awaiting ? $publish : null,
             'actions'     => $actions,
         ];
     }

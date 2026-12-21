@@ -158,7 +158,8 @@ final readonly class ArticleController
             'article'     => [
                 'id'        => $id,
                 'url'       => $article->url,
-                'published' => (bool) $article->premod,
+                'awaiting'  => $article->isAwaiting(),
+                'hidden'    => $article->isHidden(),
                 'date'      => $this->dateFormatter->format((int) $article->time),
                 'views'     => (int) $article->count_views,
                 'author_id' => (int) $article->uploader_id > 0 ? (int) $article->uploader_id : null,

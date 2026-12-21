@@ -1,7 +1,7 @@
 {#
     An article: one page of its text, what is known about it, the vote and the discussion under it.
 
-    @var article    array      id, url, published, date, views, author_id, author, cover, tags, rate, votes.
+    @var article    array      id, url, awaiting, hidden, date, views, author_id, author, cover, tags, rate, votes.
     @var section    array|null name, url of the section the article is in.
     @var text       \Twig\Markup The page of the text, sanitized.
     @var parts      \Twig\Markup|null Pages of a long text.
@@ -31,7 +31,9 @@
         {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
     <div class="site-library site-lib-page">
-        {% if not article.published %}
+        {% if article.hidden %}
+            <div class="alert alert-warning mb-0">{{ __('The article is hidden: only the moderators see it.') }}</div>
+        {% elseif article.awaiting %}
             <div class="alert alert-warning mb-0">{{ __('The article is waiting for moderation: only the moderators see it.') }}</div>
         {% endif %}
 

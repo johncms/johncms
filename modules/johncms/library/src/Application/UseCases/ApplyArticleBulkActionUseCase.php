@@ -50,11 +50,9 @@ final readonly class ApplyArticleBulkActionUseCase
 
     private function concerns(ArticleBulkAction $action, LibraryText $article, int $target): bool
     {
-        $published = (int) $article->getAttribute('premod') === 1;
-
         return match ($action) {
-            ArticleBulkAction::PUBLISH   => ! $published,
-            ArticleBulkAction::UNPUBLISH => $published,
+            ArticleBulkAction::PUBLISH   => ! $article->isPublished(),
+            ArticleBulkAction::UNPUBLISH => ! $article->isHidden(),
             ArticleBulkAction::MOVE      => (int) $article->getAttribute('cat_id') !== $target,
             ArticleBulkAction::DELETE    => true,
         };

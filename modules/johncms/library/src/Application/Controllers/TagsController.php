@@ -73,7 +73,7 @@ final readonly class TagsController
         $articles = LibraryText::query()
             ->select(['id', 'cat_id', 'slug', 'name', 'announce', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count'])
             ->whereIn('id', $ids)
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->get()
             ->sortBy(static fn (LibraryText $article): int => (int) array_search((int) $article->getKey(), $ids, true));
 

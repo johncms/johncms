@@ -28,7 +28,7 @@ final readonly class ArticleStructuredData
      */
     public function describe(LibraryText $article, string $url, string $description, string $cover): void
     {
-        if (! (bool) $article->getAttribute('premod')) {
+        if (! $article->isPublished()) {
             return;
         }
 

@@ -741,7 +741,7 @@ msgstr "Здесь появятся статьи, опубликованные �
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr "Ждут модерации"
+msgstr "Ждёт модерации"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
@@ -898,8 +898,8 @@ msgstr "Статус"
 msgid "Unpublish"
 msgstr "Снять с публикации"
 
-msgid "The article \"%s\" is hidden from the readers and waits for moderation again."
-msgstr "Статья «%s» скрыта от читателей и снова ждёт модерации."
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "Статья «%s» скрыта от читателей."
 
 msgid "Publish all"
 msgstr "Опубликовать все"
@@ -960,8 +960,8 @@ msgstr "Статья не сохранена: проверьте отмечен�
 msgid "Its part of the address on the site, before the number of the article: latin letters, digits and hyphens. The old links keep working when it changes."
 msgstr "Его часть адреса на сайте перед номером статьи: латинские буквы, цифры и дефисы. Если его изменить, старые ссылки продолжат работать."
 
-msgid "Turned off, the article waits for moderation and only the moderators see it."
-msgstr "Если выключить, статья ждёт модерации и её видят только модераторы."
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Если выключить, статья будет скрыта: её увидят только модераторы."
 
 msgid "Choose the articles and what to do with them."
 msgstr "Выберите статьи и действие с ними."
@@ -990,8 +990,8 @@ msgstr "Массовые действия"
 msgid "The articles will be published. Those already published are left as they are."
 msgstr "Статьи будут опубликованы. Уже опубликованные останутся как есть."
 
-msgid "The articles will be hidden from the readers and will wait for moderation again."
-msgstr "Статьи будут скрыты от читателей и снова попадут на модерацию."
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Статьи будут скрыты от читателей. В очередь модерации они не вернутся."
 
 msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
 msgstr "Статьи будут перенесены в раздел «%s». Их адреса изменятся, но старые ссылки продолжат работать."
@@ -1066,3 +1066,18 @@ msgstr[0] "%d статья оставлена как была."
 msgstr[1] "%d статьи оставлено как было."
 msgstr[2] "%d статей оставлено как было."
 msgstr[3] "%d статьи оставлено как было."
+
+msgid "Hidden"
+msgstr "Скрыта"
+
+msgid "Hide"
+msgstr "Скрыть"
+
+msgid "The article is hidden: only the moderators see it."
+msgstr "Статья скрыта: её видят только модераторы."
+
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Изменения сохранены. Статья скрыта модераторами: читатели её не видят."
+
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Статья ждёт модерации. Она останется в очереди, пока вы не включите публикацию."

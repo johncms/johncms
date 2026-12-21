@@ -15,7 +15,7 @@ use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
 
 /**
- * What a moderator does to an article from the list of the panel: publishing it, taking it back
+ * What a moderator does to an article from the list of the panel: publishing it, hiding it
  * from the readers, deleting it or its cover. Each action leads back to the list as it was; what
  * cannot be undone asks first in a dialog.
  */
@@ -47,7 +47,7 @@ final readonly class ArticleActionsController
         $article = $this->article($id);
         $this->articles->setPublished($id, false);
 
-        $this->report(__('The article "%s" is hidden from the readers and waits for moderation again.', $this->name($article)));
+        $this->report(__('The article "%s" is hidden from the readers.', $this->name($article)));
         redirect($this->listControls->returnUrl($request->body('back')));
     }
 

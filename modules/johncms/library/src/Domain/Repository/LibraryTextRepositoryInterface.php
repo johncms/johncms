@@ -28,7 +28,7 @@ interface LibraryTextRepositoryInterface
 
     public function countNew(): int;
 
-    /** The articles a moderator has not let through yet. */
+    /** The queue of the moderators; the articles they have hidden are not in it. */
     public function countAwaitingModeration(): int;
 
     /** @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText> */
@@ -85,6 +85,7 @@ interface LibraryTextRepositoryInterface
     /** @param array<string, mixed> $fields */
     public function update(LibraryText $article, array $fields): void;
 
+    /** Shows the article to the readers or hides it from them; either way it leaves the queue of the moderators. */
     public function setPublished(int $id, bool $published): void;
 
     /** @param list<int> $ids */
@@ -110,7 +111,7 @@ interface LibraryTextRepositoryInterface
     public function changeCommentCount(int $id, int $delta): void;
 
     /**
-     * The articles waiting for a moderator.
+     * The articles the readers do not see: waiting for a moderator or hidden by one.
      *
      * @return list<int>
      */

@@ -52,7 +52,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface, C
     public function find(int $id): ?CommentSubjectDTO
     {
         $article = $this->articles->findById($id);
-        if ($article === null || (! $article->getAttribute('premod') && ! $this->access->allows(LibraryPermissions::MODERATE))) {
+        if ($article === null || (! $article->isPublished() && ! $this->access->allows(LibraryPermissions::MODERATE))) {
             return null;
         }
 
@@ -84,7 +84,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface, C
         $article = $this->articles->findById($id);
 
         return $article !== null
-            && ($article->getAttribute('premod') || $this->access->allowsFor($identity, LibraryPermissions::MODERATE));
+            && ($article->isPublished() || $this->access->allowsFor($identity, LibraryPermissions::MODERATE));
     }
 
     public function hiddenIds(): array

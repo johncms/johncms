@@ -89,7 +89,14 @@ final class LibraryAdminBulkTest extends FunctionalTestCase
 
         $this->bulk('unpublish', [$waiting, $published]);
 
-        self::assertSame([0, 0], [$this->value($waiting, 'premod'), $this->value($published, 'premod')]);
+        self::assertSame([0, 0], [$this->value($waiting, 'active'), $this->value($published, 'active')]);
+        self::assertSame([1, 1], [$this->value($waiting, 'premod'), $this->value($published, 'premod')], 'They do not go back to the queue.');
+
+        $this->bulk('unpublish', [$other]);
+        self::assertSame([1, 0], [$this->value($other, 'premod'), $this->value($other, 'active')], 'An article of the queue is declined.');
+
+        $this->bulk('publish', [$waiting, $other]);
+        self::assertSame([1, 1], [$this->value($waiting, 'active'), $this->value($other, 'active')]);
     }
 
     public function testAMovedArticleOpensAtItsNewAddressAndByTheOldLinks(): void

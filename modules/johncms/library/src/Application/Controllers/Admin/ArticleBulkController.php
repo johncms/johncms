@@ -113,7 +113,8 @@ final readonly class ArticleBulkController
             'articles'    => $articles->map(static fn (LibraryText $article): array => [
                 'id'       => (int) $article->getKey(),
                 'title'    => (string) $article->getAttribute('name'),
-                'awaiting' => (int) $article->getAttribute('premod') !== 1,
+                'awaiting' => $article->isAwaiting(),
+                'hidden'   => $article->isHidden(),
             ])->values()->all(),
             'error'       => '',
         ]);

@@ -33,7 +33,7 @@ final readonly class VoteArticleController
     public function __invoke(Request $request, int $id): RedirectResponse|ViewResponse
     {
         $article = LibraryText::query()->find($id);
-        if ($article === null || (! $article->getAttribute('premod') && ! $this->accessChecker->allows(LibraryPermissions::MODERATE))) {
+        if ($article === null || (! $article->isPublished() && ! $this->accessChecker->allows(LibraryPermissions::MODERATE))) {
             throw new PageNotFoundException();
         }
 

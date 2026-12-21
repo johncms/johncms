@@ -47,7 +47,7 @@ final class LibraryUrlsProvider implements SitemapUrlProviderInterface
         }
 
         $articles = LibraryText::query()
-            ->where('premod', 1)
+            ->where(LibraryText::PUBLISHED)
             ->select(['id', 'cat_id', 'slug', 'time'])
             ->orderBy('id')
             ->cursor();

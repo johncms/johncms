@@ -204,6 +204,7 @@ final readonly class ArticleListControls
                     ArticleListStatus::ANY       => __('Any'),
                     ArticleListStatus::PUBLISHED => __('Published'),
                     ArticleListStatus::AWAITING  => __('Waiting for moderation'),
+                    ArticleListStatus::HIDDEN    => __('Hidden'),
                 },
                 'url'    => $this->url($filter->withStatus($status)),
                 'active' => $filter->status === $status,

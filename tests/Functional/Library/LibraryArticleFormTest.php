@@ -83,6 +83,19 @@ final class LibraryArticleFormTest extends FunctionalTestCase
         self::assertStringContainsString('data-toast="success"', (string) $this->handleRequest('/library/shelf/', cookies: $this->actingAs($author))->getContent());
     }
 
+    public function testAHiddenArticleStaysHiddenWhenItsAuthorChangesIt(): void
+    {
+        $author = FunctionalUserFactory::create();
+        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf', 'user_add' => 1]);
+        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'text' => '<p>Old</p>', 'premod' => 1, 'active' => 0, 'uploader_id' => $author->id]);
+
+        $sent = $this->postForm('/library/article/' . $article . '/edit', ['name' => 'New', 'text' => '<p>New</p>'], $author);
+
+        self::assertSame('/library/shelf/', $sent->headers->get('Location'), 'The author has no page of it to open.');
+        $row = Capsule::table('library_texts')->where('id', $article)->first();
+        self::assertSame(['New', 1, 0], [$row->name, (int) $row->premod, (int) $row->active]);
+    }
+
     public function testAnArticleOfAnotherIsNotChangedOnTheSite(): void
     {
         $article = Fixture::insert('library_texts', ['cat_id' => Fixture::insert('library_cats', ['name' => 'Shelf']), 'name' => 'Old', 'text' => '<p>Old</p>', 'premod' => 1, 'uploader_id' => FunctionalUserFactory::create()->id]);

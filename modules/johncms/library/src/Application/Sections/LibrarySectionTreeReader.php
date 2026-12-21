@@ -35,7 +35,7 @@ final readonly class LibrarySectionTreeReader
 
         $articles = [];
         $counts = LibraryText::query()
-            ->selectRaw('`cat_id`, COUNT(*) AS `total`, SUM(CASE WHEN `premod` = 1 THEN 1 ELSE 0 END) AS `published`')
+            ->selectRaw('`cat_id`, COUNT(*) AS `total`, SUM(CASE WHEN `premod` = 1 AND `active` = 1 THEN 1 ELSE 0 END) AS `published`')
             ->groupBy('cat_id')
             ->toBase()
             ->get();

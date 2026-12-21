@@ -86,9 +86,16 @@ final readonly class SaveArticleUseCase
             'name'     => $name,
             'slug'     => $slug !== '' ? $slug : $this->slugs->generateArticleSlug($name, $form->sectionId, $id),
             'announce' => mb_substr(trim($form->announce), 0, self::MAX_ANNOUNCE),
-            'premod'   => $form->published ? 1 : 0,
             'comments' => $form->comments ? 1 : 0,
         ];
+        if ($form->published !== null) {
+            // Whoever may set it has looked at the article: hidden or not, it leaves the queue.
+            $fields['premod'] = 1;
+            $fields['active'] = $form->published ? 1 : 0;
+        } elseif ($id === null) {
+            $fields['premod'] = 0;
+            $fields['active'] = 1;
+        }
         if ($form->views !== null) {
             $fields['count_views'] = max(0, $form->views);
         }

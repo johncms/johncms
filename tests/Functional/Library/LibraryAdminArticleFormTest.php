@@ -58,6 +58,37 @@ final class LibraryAdminArticleFormTest extends FunctionalTestCase
         self::assertSame(['Renamed', 'my-address', $other, 1, 0, 40], [$row->name, $row->slug, (int) $row->cat_id, (int) $row->premod, (int) $row->comments, (int) $row->count_views]);
     }
 
+    public function testTheSwitchHidesAnArticleAndLeavesAWaitingOneInTheQueue(): void
+    {
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $section = Fixture::insert('library_cats', ['name' => 'Other']);
+        $off = array_diff_key($this->fields($section, []), ['published' => '']);
+        $state = static function (int $article): array {
+            $row = Capsule::table('library_texts')->where('id', $article)->first();
+
+            return [(int) $row->premod, (int) $row->active];
+        };
+
+        $insert = static fn (array $state): int => Fixture::insert('library_texts', $state + ['cat_id' => $section, 'name' => 'An article', 'text' => 'Body', 'premod' => 1]);
+
+        $published = $insert([]);
+        $waiting = $insert(['premod' => 0]);
+        $hidden = $insert(['active' => 0]);
+        foreach ([$published, $waiting, $hidden] as $article) {
+            $this->postForm('/admin/library/articles/' . $article . '/edit', $off, $moderator);
+        }
+        $this->postForm('/admin/library/articles/new', $off, $moderator);
+        $new = (int) Capsule::table('library_texts')->max('id');
+
+        self::assertSame([1, 0], $state($published), 'Hidden, not sent to the queue.');
+        self::assertSame([0, 1], $state($waiting), 'Editing decides nothing.');
+        self::assertSame([1, 0], $state($hidden));
+        self::assertSame([1, 0], $state($new));
+
+        $this->postForm('/admin/library/articles/' . $hidden . '/edit', $this->fields($section, []), $moderator);
+        self::assertSame([1, 1], $state($hidden));
+    }
+
     public function testAnArticleGoesOnlyIntoASectionOfArticles(): void
     {
         $folder = Fixture::insert('library_cats', ['name' => 'Folder', 'dir' => 1]);
