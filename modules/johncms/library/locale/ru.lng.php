@@ -223,6 +223,7 @@
       'Sort' => 'Сортировка',
       'Top articles' => 'Лучшие статьи',
       'The articles read, rated and discussed will appear here.' => 'Здесь появятся читаемые, оценённые и обсуждаемые статьи.',
+      'Members write' => 'Пишут пользователи',
     ),
   ),
 );

@@ -884,3 +884,5 @@ msgstr "Лучшие статьи"
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Здесь появятся читаемые, оценённые и обсуждаемые статьи."
 
+msgid "Members write"
+msgstr "Пишут пользователи"

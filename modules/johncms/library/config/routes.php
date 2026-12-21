@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Johncms\Modules\Library\Application\Controllers\ArticleController;
+use Johncms\Modules\Library\Application\Controllers\Admin\SectionListController;
 use Johncms\Modules\Library\Application\Controllers\LibraryIndexController;
 use Johncms\Modules\Library\Application\Controllers\LibraryPathController;
 use Johncms\Modules\Library\Application\Controllers\MoveSectionController;
@@ -23,6 +23,7 @@ use Johncms\Modules\Library\Application\Controllers\SearchController;
 use Johncms\Modules\Library\Application\Controllers\TopController;
 use Johncms\Modules\Library\Application\Controllers\VoteArticleController;
 use Johncms\Modules\Library\Application\Middlewares\LibraryAccessMiddleware;
+use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Router\RouteCollection;
 use Johncms\Comments\CommentRoutes;
@@ -65,4 +66,12 @@ return static function (RouteCollection $router): void {
             ->requirements(['libraryPath' => '[a-z0-9\\-/]+']);
     })
         ->addMiddleware(LibraryAccessMiddleware::class);
+
+    // The library in the panel: admin.access lets the visitor into the panel, the permission of the
+    // module opens this section of it.
+    $admin = $router->group('', function (RouteCollection $r): void {
+        // The library opens on the tree of its sections.
+        $r->get('/admin/library', SectionListController::class)->name('library.admin.index');
+    });
+    $admin->permission(LibraryPermissions::MODERATE)->adminArea();
 };

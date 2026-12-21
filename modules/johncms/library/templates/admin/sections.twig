@@ -1,0 +1,59 @@
+{#
+    The tree of the sections of the library, each under its parent and indented by how deep it
+    stands. A section the members write into says so beside its name.
+
+    @var array  rows        Built by LibrarySectionRows.
+    @var string library_url
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    <a class="btn btn-secondary" href="{{ library_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+        {{ d__('admin', 'Open on the site') }}
+    </a>
+{% endblock %}
+
+{% block content %}
+    <div class="card">
+        {% if rows is empty %}
+            {% include '@admin/components/ui/empty-state.twig' with {
+                icon: 'folder',
+                title: __('The library has no sections yet'),
+                description: '',
+            } only %}
+        {% else %}
+            <div class="table-responsive">
+                <table class="table table-hover admin-library-tree">
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ __('Section') }}</th>
+                            <th scope="col" class="text-end">{{ __('Articles') }}</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in rows %}
+                            <tr class="{{ row.depth == 0 ? 'admin-library-tree__root' }}">
+                                <td>
+                                    <div class="admin-library-tree__section" style="--depth: {{ row.depth }}">
+                                        {% include '@admin/components/ui/icon.twig' with {name: row.holds_sections ? 'folder' : 'book-open', size: 15, class: 'admin-library-tree__icon'} only %}
+                                        <div class="admin-library-tree__text">
+                                            <a class="admin-library-tree__name" href="{{ row.url }}">{{ row.title }}</a>
+                                            {% if row.open_to_write %}
+                                                <span class="badge rounded-pill badge-dot text-bg-light admin-library-tree__open">{{ __('Members write') }}</span>
+                                            {% endif %}
+                                            {% if row.description %}
+                                                <div class="admin-library-tree__description">{{ row.description }}</div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="admin-library-tree__count">{{ row.articles is null ? '' : row.articles|format_number }}</td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

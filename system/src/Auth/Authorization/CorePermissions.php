@@ -133,7 +133,7 @@ final class CorePermissions implements PermissionProviderInterface
                 $adminGroup,
                 // The moderator of a module works in the section of the module; the entrance opens
                 // no other screen of the panel by itself.
-                [SystemRole::DownloadsModerator->value, ...$seniorStaff]
+                [SystemRole::DownloadsModerator->value, SystemRole::LibraryModerator->value, ...$seniorStaff]
             ),
             new PermissionDefinition(
                 self::ADMIN_SETTINGS_MANAGE,

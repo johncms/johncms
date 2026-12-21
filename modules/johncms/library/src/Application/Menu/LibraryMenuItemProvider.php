@@ -14,6 +14,8 @@ use Johncms\View\Menu\MenuItemProviderInterface;
 /**
  * The library in the main menu, with the articles of the last days. The count is the same for
  * every visitor, so it is kept for a while under the tag of the counters.
+ *
+ * And in the menu of the panel, for those who manage it.
  */
 final readonly class LibraryMenuItemProvider implements MenuItemProviderInterface
 {
@@ -38,6 +40,17 @@ final readonly class LibraryMenuItemProvider implements MenuItemProviderInterfac
                 fn (): int => $this->texts->countNew(),
                 ['counters']
             ),
+        );
+
+        yield new MenuItem(
+            area: MenuArea::Admin,
+            title: d__('library', 'Library'),
+            url: '/admin/library',
+            icon: 'book-open',
+            permission: LibraryPermissions::MODERATE,
+            weight: 50,
+            // The articles waiting for a moderator: the staff see there is work without opening the module.
+            counter: fn (): int => $this->texts->countAwaitingModeration(),
         );
     }
 }

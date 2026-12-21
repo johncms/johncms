@@ -1806,19 +1806,19 @@ msgstr ""
 msgid "Powered by %s"
 msgstr ""
 
-#: themes/default/templates/components/site-preferences.twig:34
+#: themes/default/templates/components/site-preferences.twig:37
 msgid "Theme"
 msgstr ""
 
-#: themes/default/templates/components/site-preferences.twig:38
+#: themes/default/templates/components/site-preferences.twig:41
 msgid "Light theme"
 msgstr ""
 
-#: themes/default/templates/components/site-preferences.twig:38
+#: themes/default/templates/components/site-preferences.twig:41
 msgid "Dark theme"
 msgstr ""
 
-#: themes/default/templates/components/site-preferences.twig:38
+#: themes/default/templates/components/site-preferences.twig:41
 msgid "System theme"
 msgstr ""
 

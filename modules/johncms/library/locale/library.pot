@@ -4,6 +4,7 @@ msgstr ""
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:71
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:29
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:110
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:135
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:67
@@ -30,7 +31,8 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/TopController.php:40
 #: modules/johncms/library/src/Application/Controllers/TopController.php:43
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:44
-#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:30
+#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:32
+#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:47
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:37
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
@@ -431,6 +433,28 @@ msgstr ""
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr ""
 
+#: modules/johncms/library/templates/admin/sections.twig:22
+#: modules/johncms/library/templates/public/index.twig:43
+msgid "The library has no sections yet"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/sections.twig:30
+#: modules/johncms/library/templates/public/article-form.twig:95
+#: modules/johncms/library/templates/public/components/section-delete.twig:20
+#: modules/johncms/library/templates/public/section-form.twig:21
+msgid "Section"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/sections.twig:31
+#: modules/johncms/library/templates/public/components/section-card.twig:16
+#: modules/johncms/library/templates/public/section-form.twig:55
+msgid "Articles"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/sections.twig:43
+msgid "Members write"
+msgstr ""
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr ""
@@ -490,12 +514,6 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article-form.twig:95
-#: modules/johncms/library/templates/public/components/section-delete.twig:20
-#: modules/johncms/library/templates/public/section-form.twig:21
-msgid "Section"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:107
@@ -655,11 +673,6 @@ msgstr ""
 msgid "click a star from 1 to 5"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/section-card.twig:16
-#: modules/johncms/library/templates/public/section-form.twig:55
-msgid "Articles"
-msgstr ""
-
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
 msgstr ""
@@ -708,10 +721,6 @@ msgstr ""
 msgid "%s section"
 msgid_plural "%s sections"
 msgstr[0] ""
-
-#: modules/johncms/library/templates/public/index.twig:43
-msgid "The library has no sections yet"
-msgstr ""
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
