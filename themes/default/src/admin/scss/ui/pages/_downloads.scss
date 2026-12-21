@@ -65,10 +65,6 @@
   color: var(--fg-dim);
 }
 .admin-downloads-tree__root {
-  > td {
-    background-color: color-mix(in oklab, var(--fg) 2.5%, transparent);
-  }
-
   .admin-downloads-tree__name {
     font-weight: 600;
   }

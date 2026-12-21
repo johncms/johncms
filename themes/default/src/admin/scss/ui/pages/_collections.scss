@@ -134,10 +134,6 @@
 }
 
 .admin-collection-tree__root {
-  > td {
-    background-color: color-mix(in oklab, var(--fg) 2.5%, transparent);
-  }
-
   .admin-collection-tree__name {
     font-weight: 600;
   }

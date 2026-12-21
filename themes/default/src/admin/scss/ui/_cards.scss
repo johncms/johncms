@@ -60,3 +60,15 @@
     border-bottom-width: 0;
   }
 }
+
+// The shade of a row under the cursor reaches the edges of the card, so a table that starts or ends
+// the card is cut along its rounded corners.
+.card > .table-responsive:first-child {
+  border-start-start-radius: var(--bs-card-inner-border-radius);
+  border-start-end-radius: var(--bs-card-inner-border-radius);
+}
+
+.card > .table-responsive:last-child {
+  border-end-start-radius: var(--bs-card-inner-border-radius);
+  border-end-end-radius: var(--bs-card-inner-border-radius);
+}
