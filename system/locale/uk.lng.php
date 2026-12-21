@@ -298,6 +298,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'Хибні дані',
       'Error uploading file' => 'Помилка додавання файлу',
       'Method Not Allowed' => 'Метод не підтримується',
+      'Page not found' => 'Сторінку не знайдено',
       'ERROR: 404 Not Found' => 'Помилка 404: сторінку не знайдено',
       'You are looking for something that doesn\'t exist or may have moved' => 'Сторінка яку Ви шукаєте не існує, або була перенесена',
       'The session has expired' => 'Сесія застаріла',
@@ -354,9 +355,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'Бан вже діє',
       'Ban' => 'Бан',
       'Ban not active' => 'Бан не активний',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Укажіть день, місяць і рік або залиште всі три поля порожніми',
+      'There is no such date of birth' => 'Такої дати народження не існує',
       'Man' => 'Чоловік',
       'Woman' => 'Жінка',
       'The nickname needs at least one letter or digit' => 'Нік має містити хоча б одну літеру або цифру',
+      'Enter a Telegram username, for example @username' => 'Укажіть ім\'я користувача в Telegram, наприклад @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Укажіть ім\'я користувача у WhatsApp, наприклад @username, або номер із кодом країни, наприклад +12025550123',
       'Somewhere on the site' => 'Десь на сайті',
       'Day' => 
       array (
@@ -469,6 +474,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'Опубліковано',
       'Draft' => 'Чернетка',
       'Warning' => 'Попередження',
+      'Birthday' => 'День народження',
       'Cards' => 'Картки',
       'Title' => 'Назва',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Текст сторінки: опис, підказка, абзац довідки.',
@@ -559,6 +565,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'Входить',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'День',
+      'Month' => 'Місяць',
+      'Year' => 'Рік',
     ),
   ),
 );

@@ -1184,6 +1184,10 @@ msgstr "خطأ في رفع الملف"
 msgid "Method Not Allowed"
 msgstr "الطريقة غير مسموح بها"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "خطأ 404: الصفحة غير موجودة"
@@ -1402,6 +1406,14 @@ msgstr "الحظر"
 msgid "Ban not active"
 msgstr "الحظر غير فعال"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "يرجى إدخال اليوم والشهر والسنة، أو ترك الحقول الثلاثة فارغة"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "لا يوجد تاريخ ميلاد كهذا"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "ذكر"
@@ -1413,6 +1425,14 @@ msgstr "أنثى"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "يجب أن تتضمن الكنية حرفًا أو رقمًا واحدًا على الأقل"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "يرجى إدخال اسم مستخدم Telegram، مثل @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "يرجى إدخال اسم مستخدم WhatsApp، مثل @username، أو رقم مع رمز البلد، مثل +12025550123"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1581,6 +1601,22 @@ msgstr "جارٍ تحديث الرمز..."
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "رجوع"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "اليوم"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "الشهر"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "السنة"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1906,6 +1942,10 @@ msgstr "مسودة"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "تحذير"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "تاريخ الميلاد"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2328,4 +2368,3 @@ msgstr "ترقيم الصفحات"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "القوائم المنسدلة"
-

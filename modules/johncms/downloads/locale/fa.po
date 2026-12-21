@@ -169,6 +169,14 @@ msgid "The chosen files are gone: somebody has deleted them."
 msgstr "فایل‌های انتخاب‌شده دیگر وجود ندارند. کاربر دیگری آن‌ها را حذف کرده است."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Publish the files"
+msgstr "انتشار فایل‌ها"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Unpublish the files"
+msgstr "لغو انتشار فایل‌ها"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
 msgstr "تأیید فایل‌ها"
 
@@ -184,6 +192,20 @@ msgstr "حذف فایل‌ها"
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
 msgstr "اقدامات گروهی"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+#, php-format
+msgid "%d file is published."
+msgid_plural "%d files are published."
+msgstr[0] "%d فایل منتشر شد."
+msgstr[1] "%d فایل منتشر شد."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:166
+#, php-format
+msgid "%d file is hidden."
+msgid_plural "%d files are hidden."
+msgstr[0] "%d فایل پنهان شد."
+msgstr[1] "%d فایل پنهان شد."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
@@ -267,10 +289,20 @@ msgstr "پایگاه داده به‌روزرسانی شد"
 msgid "Counters updated"
 msgstr "شمارنده‌ها به‌روزرسانی شدند"
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:44
+#, php-format
+msgid "The file \"%s\" is published."
+msgstr "فایل «%s» منتشر شد."
+
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "فایل «%s» تأیید شد."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:57
+#, php-format
+msgid "The file \"%s\" is hidden from the visitors."
+msgstr "فایل «%s» از بازدیدکنندگان پنهان شد."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
@@ -370,6 +402,11 @@ msgstr "بازگشت"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "فایل یافت نشد"
+
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
+msgstr "فایل حذف شده یا نشانی آن تغییر کرده است."
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
@@ -574,6 +611,14 @@ msgstr "منتشرشده"
 msgid "Waiting for moderation"
 msgstr "در انتظار بررسی"
 
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:231
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/downloads/templates/admin/file.twig:212
+#: modules/johncms/downloads/templates/admin/files/results.twig:125
+#: modules/johncms/downloads/templates/public/view.twig:39
+msgid "Hidden"
+msgstr "پنهان"
+
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
@@ -586,6 +631,24 @@ msgstr "وضعیت"
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
 msgstr "تأیید"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Publish"
+msgstr "انتشار"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+msgid "Hide"
+msgstr "پنهان کردن"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Unpublish"
+msgstr "لغو انتشار"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -863,6 +926,10 @@ msgid "The files will be published. Those already published are left as they are
 msgstr "فایل‌ها منتشر می‌شوند. فایل‌های از پیش منتشرشده بدون تغییر می‌مانند."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be hidden from the visitors. They will not go back to the moderation queue."
+msgstr "فایل‌ها از بازدیدکنندگان پنهان می‌شوند و به صف بررسی برنمی‌گردند."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
 msgstr "فایل‌ها همراه با فایل‌های اضافی خود به بخش «%s» منتقل می‌شوند."
 
@@ -1099,6 +1166,10 @@ msgstr "فایل روی دیسک نیست و بازدیدکنندگان نمی�
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "فایل در انتظار بررسی است و هنوز بازدیدکنندگان آن را نمی‌بینند."
+
+#: modules/johncms/downloads/templates/admin/file.twig:101
+msgid "The file is hidden: only the moderators see it."
+msgstr "فایل پنهان است: فقط ناظران آن را می‌بینند."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
@@ -1641,4 +1712,3 @@ msgstr "برداشتن از علاقه‌مندی‌ها"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "افزودن به علاقه‌مندی‌ها"
-

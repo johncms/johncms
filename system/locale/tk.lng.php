@@ -286,6 +286,7 @@ Köne usul heniz ulanylýarka onuň goldawy aýrylmaz ýaly bu san görkezilýä
       'Wrong data' => 'Nädogry maglumatlar',
       'Error uploading file' => 'Faýly ýükläp bolmady',
       'Method Not Allowed' => 'Bu usula rugsat ýok',
+      'Page not found' => 'Sahypa tapylmady',
       'ERROR: 404 Not Found' => 'SÄWLIK: 404 Tapylmady',
       'You are looking for something that doesn\'t exist or may have moved' => 'Gözleýän sahypaňyz ýok ýa-da başga ýere göçürilen bolmagy mümkin',
       'The session has expired' => 'Seansyň möhleti gutardy',
@@ -340,9 +341,13 @@ Köne usul heniz ulanylýarka onuň goldawy aýrylmaz ýaly bu san görkezilýä
       'Ban already active' => 'Gadaganlyk eýýäm güýjünde',
       'Ban' => 'Gadaganlyk',
       'Ban not active' => 'Gadaganlyk güýjünde däl',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Güni, aýy we ýyly giriziň ýa-da üç meýdany hem boş goýuň',
+      'There is no such date of birth' => 'Beýle doglan sene ýok',
       'Man' => 'Erkek',
       'Woman' => 'Aýal',
       'The nickname needs at least one letter or digit' => 'Lakamda azyndan bir harp ýa-da san bolmaly',
+      'Enter a Telegram username, for example @username' => 'Telegram ulanyjy adyny giriziň, meselem, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp ulanyjy adyny, meselem, @username, ýa-da ýurduň kody bilen belgini, meselem, +12025550123, giriziň',
       'Somewhere on the site' => 'Saýtyň bir ýerinde',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Köne usul heniz ulanylýarka onuň goldawy aýrylmaz ýaly bu san görkezilýä
       'Published' => 'Çap edildi',
       'Draft' => 'Garalama',
       'Warning' => 'Duýduryş',
+      'Birthday' => 'Doglan güni',
       'Cards' => 'Kartlar',
       'Title' => 'Sözbaşy',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Sahypanyň teksti: düşündiriş, yşarat ýa-da kömek abzasy.',
@@ -541,6 +547,12 @@ Köne usul heniz ulanylýarka onuň goldawy aýrylmaz ýaly bu san görkezilýä
     'place' => 
     array (
       'Login' => 'Hasabyna girýär',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Gün',
+      'Month' => 'Aý',
+      'Year' => 'Ýyl',
     ),
   ),
 );

@@ -262,6 +262,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'ข้อมูลไม่ถูกต้อง',
       'Error uploading file' => 'อัปโหลดไฟล์ไม่สำเร็จ',
       'Method Not Allowed' => 'ไม่อนุญาตให้ใช้เมธอดนี้',
+      'Page not found' => 'ไม่พบหน้านี้',
       'ERROR: 404 Not Found' => 'ข้อผิดพลาด 404: ไม่พบหน้า',
       'You are looking for something that doesn\'t exist or may have moved' => 'สิ่งที่คุณค้นหาไม่มีอยู่หรืออาจย้ายไปแล้ว',
       'The session has expired' => 'เซสชันหมดอายุแล้ว',
@@ -312,9 +313,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'การแบนมีผลอยู่แล้ว',
       'Ban' => 'การแบน',
       'Ban not active' => 'การแบนไม่มีผลอยู่',
+      'Fill in the day, the month and the year, or leave all three empty' => 'กรอกวัน เดือน และปี หรือเว้นว่างทั้งสามช่อง',
+      'There is no such date of birth' => 'ไม่มีวันเกิดนี้',
       'Man' => 'ผู้ชาย',
       'Woman' => 'ผู้หญิง',
       'The nickname needs at least one letter or digit' => 'ชื่อเล่นต้องมีตัวอักษรหรือตัวเลขอย่างน้อยหนึ่งตัว',
+      'Enter a Telegram username, for example @username' => 'กรอกชื่อผู้ใช้ Telegram เช่น @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'กรอกชื่อผู้ใช้ WhatsApp เช่น @username หรือหมายเลขพร้อมรหัสประเทศ เช่น +12025550123',
       'Somewhere on the site' => 'อยู่ที่อื่นในเว็บไซต์',
       'Day' => 'วัน',
       'Value is required and can\'t be empty' => 'ต้องระบุค่าและห้ามเว้นว่าง',
@@ -415,6 +420,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'เผยแพร่แล้ว',
       'Draft' => 'ฉบับร่าง',
       'Warning' => 'คำเตือน',
+      'Birthday' => 'วันเกิด',
       'Cards' => 'การ์ด',
       'Title' => 'ชื่อเรื่อง',
       'The text of a page: a description, a hint, a paragraph of help.' => 'ข้อความบนหน้า เช่น คำอธิบาย คำแนะนำ หรือย่อหน้าช่วยเหลือ',
@@ -505,6 +511,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'กำลังเข้าสู่ระบบ',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'วัน',
+      'Month' => 'เดือน',
+      'Year' => 'ปี',
     ),
   ),
 );

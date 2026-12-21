@@ -298,6 +298,7 @@ Licznik pomaga utrzymać obsługę starej metody, dopóki jest jeszcze używana.
       'Wrong data' => 'Nieprawidłowe dane',
       'Error uploading file' => 'Nie udało się przesłać pliku',
       'Method Not Allowed' => 'Niedozwolona metoda żądania',
+      'Page not found' => 'Nie znaleziono strony',
       'ERROR: 404 Not Found' => 'BŁĄD 404: nie znaleziono strony',
       'You are looking for something that doesn\'t exist or may have moved' => 'To, czego szukasz, nie istnieje lub zostało przeniesione',
       'The session has expired' => 'Sesja wygasła',
@@ -354,9 +355,13 @@ Licznik pomaga utrzymać obsługę starej metody, dopóki jest jeszcze używana.
       'Ban already active' => 'Ban jest już aktywny',
       'Ban' => 'Ban',
       'Ban not active' => 'Ban nie jest aktywny',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Podaj dzień, miesiąc i rok albo pozostaw wszystkie trzy pola puste',
+      'There is no such date of birth' => 'Taka data urodzenia nie istnieje',
       'Man' => 'Mężczyzna',
       'Woman' => 'Kobieta',
       'The nickname needs at least one letter or digit' => 'Pseudonim musi zawierać co najmniej jedną literę lub cyfrę',
+      'Enter a Telegram username, for example @username' => 'Podaj nazwę użytkownika Telegrama, na przykład @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Podaj nazwę użytkownika WhatsAppa, na przykład @username, albo numer z kodem kraju, na przykład +12025550123',
       'Somewhere on the site' => 'W innej części serwisu',
       'Day' => 
       array (
@@ -469,6 +474,7 @@ Licznik pomaga utrzymać obsługę starej metody, dopóki jest jeszcze używana.
       'Published' => 'Opublikowany',
       'Draft' => 'Szkic',
       'Warning' => 'Ostrzeżenie',
+      'Birthday' => 'Urodziny',
       'Cards' => 'Karty',
       'Title' => 'Tytuł',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Tekst strony, na przykład opis, wskazówka lub akapit pomocy.',
@@ -559,6 +565,12 @@ Licznik pomaga utrzymać obsługę starej metody, dopóki jest jeszcze używana.
     'place' => 
     array (
       'Login' => 'Loguje się',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Dzień',
+      'Month' => 'Miesiąc',
+      'Year' => 'Rok',
     ),
   ),
 );

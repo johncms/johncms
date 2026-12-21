@@ -1166,6 +1166,10 @@ msgstr "Eroare la încărcarea fișierului"
 msgid "Method Not Allowed"
 msgstr "Metodă nepermisă"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Pagina nu a fost găsită"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "EROARE: 404 Pagina nu a fost găsită"
@@ -1381,6 +1385,14 @@ msgstr "Ban"
 msgid "Ban not active"
 msgstr "Banul nu este activ"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "Completați ziua, luna și anul sau lăsați goale toate cele trei câmpuri"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "Această dată de naștere nu există"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "Masculin"
@@ -1392,6 +1404,14 @@ msgstr "Feminin"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "Porecla trebuie să conțină cel puțin o literă sau o cifră"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "Introduceți un nume de utilizator Telegram, de exemplu @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "Introduceți un nume de utilizator WhatsApp, de exemplu @username, sau un număr cu prefixul țării, de exemplu +12025550123"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1557,6 +1577,22 @@ msgstr "Se actualizează codul..."
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "Înapoi"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "Zi"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "Lună"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "An"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1879,6 +1915,10 @@ msgstr "Ciornă"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "Avertisment"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "Zi de naștere"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2301,4 +2341,3 @@ msgstr "Paginare"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Meniuri derulante"
-

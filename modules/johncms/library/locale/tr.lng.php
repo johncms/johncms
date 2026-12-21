@@ -23,6 +23,8 @@
       'Access forbidden' => 'Erişim yasak',
       'Article "%s" has been deleted.' => '“%s” makalesi silindi.',
       'Cover image for article "%s" has been deleted.' => '“%s” makalesinin kapak görseli silindi.',
+      'Choose the articles and what to do with them.' => 'Makaleleri seçin ve uygulanacak işlemi belirtin.',
+      'Select at most %d articles.' => 'En fazla %d makale seçin.',
       'Section "%s" has been deleted.' => '“%s” bölümü silindi.',
       'Section "%s" has been deleted with all its contents.' => '“%s” bölümü tüm içeriğiyle birlikte silindi.',
       'Section "%s" has been deleted, its contents moved to "%s".' => '“%s” bölümü silindi ve içeriği “%s” bölümüne taşındı.',
@@ -35,7 +37,39 @@
       'Date' => 'Tarih',
       'Edit Article' => 'Makaleyi düzenle',
       'Choose a section of articles' => 'Makalelerin yer aldığı bir bölüm seçin',
+      'The chosen articles are gone: somebody has deleted them.' => 'Seçilen makaleler artık yok. Başka biri makaleleri silmiş.',
+      'Publish the articles' => 'Makaleleri yayımla',
+      'Unpublish the articles' => 'Makaleleri yayından kaldır',
+      'Move the articles' => 'Makaleleri taşı',
+      'Delete the articles' => 'Makaleleri sil',
+      'Bulk actions' => 'Toplu işlemler',
+      '%d article is published.' => 
+      array (
+        0 => '%d makale yayımlandı.',
+        1 => '%d makale yayımlandı.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d makale yayından kaldırıldı.',
+        1 => '%d makale yayından kaldırıldı.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d makale taşındı.',
+        1 => '%d makale taşındı.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d makale silindi.',
+        1 => '%d makale silindi.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d makale olduğu gibi bırakıldı.',
+        1 => '%d makale olduğu gibi bırakıldı.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Değişiklikler kaydedildi ancak kapak görseli yüklenemedi.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Değişiklikler kaydedildi. Makale moderatörler tarafından gizlendi: okuyucular makaleyi görmez.',
       'Changes saved successfully.' => 'Değişiklikler kaydedildi.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Değişiklikler kaydedildi. Makale, bir moderatör yayımladığında görünür.',
       'Edit Section' => 'Bölümü düzenle',
@@ -48,6 +82,7 @@
       'New Articles' => 'Yeni makaleler',
       'Moderation Articles' => 'Makale inceleme',
       'The article "%s" is published.' => '“%s” makalesi yayımlandı.',
+      'The article "%s" is hidden from the readers.' => '“%s” makalesi okuyuculardan gizlendi.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => '“%s” makalesi okuyuculardan gizlendi ve yeniden inceleme bekliyor.',
       'Publish all' => 'Tümünü yayımla',
       'All the articles waiting for moderation are published.' => 'İnceleme bekleyen tüm makaleler yayımlandı.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Metin dosyası seçin',
       'A .txt file takes the place of the text above.' => '.txt dosyasının içeriği yukarıdaki metnin yerine geçer.',
       'Separated by commas.' => 'Virgülle ayırın.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Makale inceleme bekliyor. Bu seçeneği açana kadar sırada kalır.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Bu seçeneği kapatırsanız makale gizlenir: yalnızca moderatörler görür.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Bu ayar kapalıyken makale inceleme bekler ve onu yalnızca moderatörler görür.',
       'Cover' => 'Kapak',
       'Delete Cover Image' => 'Kapak görselini sil',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Makale kapaksız kalacak. Bu işlem geri alınamaz.',
       'From the section “%s”' => '“%s” bölümünden',
       'published %s' => 'Yayımlanma: %s',
+      'The article is hidden: only the moderators see it.' => 'Makale gizli: yalnızca moderatörler görür.',
       '%s reading' => 
       array (
         0 => '%s okunma',
         1 => '%s okunma',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Makaleler yayımlanır. Daha önce yayımlanan makaleler olduğu gibi kalır.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Makaleler okuyuculardan gizlenir. İnceleme sırasına geri dönmez.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Makaleler “%s” bölümüne taşınır. Adresleri değişir, ancak eski bağlantılar çalışmaya devam eder.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Makaleler kapakları, yorumları, etiketleri ve puanlarıyla birlikte silinir. Bu işlem geri alınamaz.',
+      'Chosen articles: %d' => 'Seçilen makale sayısı: %d',
+      'Close' => 'Kapat',
       'The article is waiting for moderation: only the moderators see it.' => 'Makale inceleme bekliyor. Şu anda yalnızca moderatörler görebilir.',
       'Download file' => 'Dosyayı indir',
       'Edit' => 'Düzenle',
+      'Hide' => 'Gizle',
       'Unpublish' => 'Yayından kaldır',
       'Delete the article?' => 'Makale silinsin mi?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Yorumları, etiketleri ve puanı da silinir. Bu işlem geri alınamaz.',
@@ -154,6 +199,10 @@
       'Comments' => 'Yorumlar',
       'Search articles' => 'Makalelerde ara',
       'Title or ID' => 'Başlık veya ID',
+      'Selected: %d' => 'Seçilen: %d',
+      '%d not shown' => '%d tanesi gösterilmiyor',
+      'Move to' => 'Taşıma hedefi',
+      'Clear selection' => 'Seçimi temizle',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s makale inceleme bekliyor.',
@@ -162,6 +211,10 @@
       'Show them' => 'Makaleleri göster',
       'No articles found' => 'Makale bulunamadı',
       'Change the search or reset the filters.' => 'Aramayı değiştirin veya filtreleri sıfırlayın.',
+      'Move' => 'Taşı',
+      'Continue' => 'Devam et',
+      'Select all articles on this page' => 'Bu sayfadaki tüm makaleleri seç',
+      'Select articles' => 'Makale seç',
       '%s article' => 
       array (
         0 => '%s makale',
@@ -175,6 +228,7 @@
       'Author:' => 'Yazar:',
       'Readings' => 'Okunma',
       'Actions' => 'İşlemler',
+      'Select article: %s' => 'Makaleyi seç: %s',
       'go to the discussion' => 'Tartışmaya git',
       'Your score: %d of 5' => 'Puanınız: 5 üzerinden %d',
       'Rate the article' => 'Makaleyi puanla',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'İnceleme bekleyen tüm makaleler yayımlansın mı?',
       'Approve all' => 'Tümünü onayla',
       'Waiting for moderation' => 'İnceleme bekliyor',
+      'Hidden' => 'Gizli',
       'Status' => 'Durum',
       'No articles pending moderation.' => 'İnceleme bekleyen makale yok.',
       'The articles the members write appear here before they are published.' => 'Kullanıcıların yazdığı makaleler yayımlanmadan önce burada görünür.',

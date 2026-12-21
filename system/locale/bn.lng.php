@@ -286,6 +286,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'তথ্য সঠিক নয়',
       'Error uploading file' => 'ফাইল আপলোডে ত্রুটি',
       'Method Not Allowed' => 'অনুরোধের পদ্ধতি অনুমোদিত নয়',
+      'Page not found' => 'পৃষ্ঠাটি পাওয়া যায়নি',
       'ERROR: 404 Not Found' => 'ত্রুটি 404: পৃষ্ঠা পাওয়া যায়নি',
       'You are looking for something that doesn\'t exist or may have moved' => 'আপনি যা খুঁজছেন, তা নেই বা অন্য ঠিকানায় সরানো হয়েছে',
       'The session has expired' => 'সেশনের মেয়াদ শেষ হয়েছে',
@@ -340,9 +341,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'নিষেধাজ্ঞা ইতিমধ্যেই সক্রিয়',
       'Ban' => 'নিষেধাজ্ঞা',
       'Ban not active' => 'নিষেধাজ্ঞা সক্রিয় নয়',
+      'Fill in the day, the month and the year, or leave all three empty' => 'দিন, মাস ও বছর লিখুন অথবা তিনটিই খালি রাখুন',
+      'There is no such date of birth' => 'এমন কোনো জন্মতারিখ নেই',
       'Man' => 'পুরুষ',
       'Woman' => 'নারী',
       'The nickname needs at least one letter or digit' => 'ডাকনামে অন্তত একটি বর্ণ বা অঙ্ক থাকতে হবে',
+      'Enter a Telegram username, for example @username' => 'Telegram ব্যবহারকারীর নাম লিখুন, যেমন @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp ব্যবহারকারীর নাম লিখুন, যেমন @username, অথবা দেশের কোডসহ নম্বর, যেমন +12025550123',
       'Somewhere on the site' => 'সাইটের কোনো এক জায়গায় আছেন',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'প্রকাশিত',
       'Draft' => 'খসড়া',
       'Warning' => 'সতর্কতা',
+      'Birthday' => 'জন্মদিন',
       'Cards' => 'কার্ড',
       'Title' => 'শিরোনাম',
       'The text of a page: a description, a hint, a paragraph of help.' => 'পৃষ্ঠার লেখা: বিবরণ, ইঙ্গিত বা সহায়তার জন্য একটি অনুচ্ছেদ।',
@@ -541,6 +547,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'সাইন ইন করছেন',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'দিন',
+      'Month' => 'মাস',
+      'Year' => 'বছর',
     ),
   ),
 );

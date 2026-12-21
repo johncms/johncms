@@ -627,6 +627,42 @@ msgstr "বাতিল করুন"
 msgid "Hidden"
 msgstr "লুকানো"
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr "ছবিটি খোলা যায়নি। একটি JPG, PNG, GIF বা WebP ফাইল বেছে নিন।"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr "অ্যাভাটার সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr "অ্যাভাটার ক্রপ করুন"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr "বন্ধ করুন"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr "ছবির অবস্থান"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr "ছবিটি সরাতে টেনে নিন। তীর, প্লাস ও মাইনাস কি-ও ব্যবহার করতে পারেন।"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr "জুম"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr "ঘোরান"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr "সাইটে অ্যাভাটারটি এমন দেখাবে"
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr "মোট:"
@@ -643,6 +679,10 @@ msgstr "অ্যাভাটারটি মুছে ফেলবেন?"
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
 msgstr "ছবিটি মুছে ফেলবেন?"
+
+#: modules/johncms/profile/templates/public/edit.twig:71
+msgid "Open in the admin panel"
+msgstr "অ্যাডমিন প্যানেলে খুলুন"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -663,6 +703,10 @@ msgstr "সর্বনিম্ন ২, সর্বোচ্চ ২০"
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr "অবস্থা"
+
+#: modules/johncms/profile/templates/public/edit.twig:117
+msgid "Name"
+msgstr "নাম"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -727,6 +771,10 @@ msgstr "আমার সম্পর্কে"
 msgid "Contacts"
 msgstr "যোগাযোগের তথ্য"
 
+#: modules/johncms/profile/templates/public/edit.twig:150
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "যাঁরা প্রোফাইল খুলতে পারেন, তাঁরা সবাই যোগাযোগের তথ্য দেখতে পান। আপনি অনুমতি দিলেই কেবল ইমেইল দেখানো হয়।"
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
@@ -739,6 +787,10 @@ msgstr "ফোন নম্বর"
 msgid "E-mail"
 msgstr "ইমেইল"
 
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "এই ঠিকানার মাধ্যমে অ্যাকাউন্টে প্রবেশাধিকার ফিরে পাওয়া যায়, তাই এটি সঠিক কি না নিশ্চিত করুন।"
+
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
 msgstr "নতুন ইমেইল ঠিকানা:"
@@ -746,6 +798,10 @@ msgstr "নতুন ইমেইল ঠিকানা:"
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
 msgstr "আপনার ইমেইল দেখে ঠিকানাটি নিশ্চিত করুন।"
+
+#: modules/johncms/profile/templates/public/edit.twig:163
+msgid "Show the e-mail in the profile"
+msgstr "প্রোফাইলে ইমেইল দেখান"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -766,6 +822,10 @@ msgstr "Skype"
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
 msgstr "ওয়েবসাইট"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "সর্বোচ্চ %dটি অক্ষর"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
@@ -1186,4 +1246,3 @@ msgstr[1] "%sটি ঠিকানা"
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "প্রশাসকের নোট"
-

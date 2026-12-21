@@ -286,6 +286,7 @@ Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını ön
       'Wrong data' => 'Geçersiz veri',
       'Error uploading file' => 'Dosya yüklenemedi',
       'Method Not Allowed' => 'Yönteme izin verilmiyor',
+      'Page not found' => 'Sayfa bulunamadı',
       'ERROR: 404 Not Found' => 'Hata 404: Sayfa bulunamadı',
       'You are looking for something that doesn\'t exist or may have moved' => 'Aradığınız sayfa mevcut değil veya taşınmış olabilir',
       'The session has expired' => 'Oturumun süresi doldu',
@@ -340,9 +341,13 @@ Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını ön
       'Ban already active' => 'Yasak zaten etkin',
       'Ban' => 'Yasak',
       'Ban not active' => 'Yasak etkin değil',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Gün, ay ve yılı girin veya üç alanı da boş bırakın',
+      'There is no such date of birth' => 'Böyle bir doğum tarihi yok',
       'Man' => 'Erkek',
       'Woman' => 'Kadın',
       'The nickname needs at least one letter or digit' => 'Takma ad en az bir harf veya rakam içermelidir',
+      'Enter a Telegram username, for example @username' => 'Telegram kullanıcı adını girin, örneğin @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp kullanıcı adını, örneğin @username, veya ülke koduyla birlikte numarayı, örneğin +12025550123, girin',
       'Somewhere on the site' => 'Sitenin bir bölümünde',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını ön
       'Published' => 'Yayımlandı',
       'Draft' => 'Taslak',
       'Warning' => 'Uyarı',
+      'Birthday' => 'Doğum günü',
       'Cards' => 'Kartlar',
       'Title' => 'Başlık',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Sayfa metni: açıklama, ipucu veya yardım paragrafı.',
@@ -541,6 +547,12 @@ Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını ön
     'place' => 
     array (
       'Login' => 'Giriş yapıyor',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Gün',
+      'Month' => 'Ay',
+      'Year' => 'Yıl',
     ),
   ),
 );

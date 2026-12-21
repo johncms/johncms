@@ -154,6 +154,16 @@ msgstr "«%s» makalasy pozuldy."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "«%s» makalasynyň gapak suraty pozuldy."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "Makalalary we ýerine ýetiriljek amaly saýlaň."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "Iň köp %d makala saýlaň."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,73 @@ msgstr "Makalany üýtget"
 msgid "Choose a section of articles"
 msgstr "Makalalar bölümini saýlaň"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Saýlanan makalalary başga biri pozupdyr."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "Makalalary çap et"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "Makalalary çapdan aýyr"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "Makalalary geçir"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "Makalalary poz"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "Köpçülikleýin amallar"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "%d makala çap edildi."
+msgstr[1] "%d makala çap edildi."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "%d makala çapdan aýryldy."
+msgstr[1] "%d makala çapdan aýryldy."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "%d makala geçirildi."
+msgstr[1] "%d makala geçirildi."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "%d makala pozuldy."
+msgstr[1] "%d makala pozuldy."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d makala üýtgedilmedi."
+msgstr[1] "%d makala üýtgedilmedi."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "Üýtgeşmeler saklandy, ýöne gapak suratyny ýükläp bolmady."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Üýtgeşmeler saklandy. Makalany moderatorlar gizledi: okyjylar ony görmeýär."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +346,11 @@ msgstr "Makalalary barlamak"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "«%s» makalasy çap edildi."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "«%s» makalasy okyjylardan gizlendi."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +623,14 @@ msgstr ".txt faýly ýokardaky tekstiň ornuny tutar."
 msgid "Separated by commas."
 msgstr "Oturlar bilen aýryň."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Makala barlaga garaşýar. Bu saýlawy açýançaňyz, ol nobatda galar."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Bu saýlawy öçürseňiz, makala gizlener: ony diňe moderatorlar görer."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Öçürilse, makala barlaga garaşýar we ony diňe moderatorlar görýär."
@@ -625,11 +712,39 @@ msgstr "«%s» bölüminden"
 msgid "published %s"
 msgstr "çap edilen wagty: %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "Makala gizlenen: ony diňe moderatorlar görýär."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s gezek okaldy"
 msgstr[1] "%s gezek okaldy"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Makalalar çap ediler. Öň çap edilen makalalar üýtgemez."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Makalalar okyjylardan gizlener. Olar barlag nobatyna gaýdyp barmaz."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Makalalar «%s» bölümine geçiriler. Olaryň salgylary üýtgär, ýöne köne baglanyşyklar işlemegini dowam etdirer."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Makalalar gapak suratlary, teswirleri, bellikleri we bahalary bilen bile pozular. Bu amaly yzyna gaýtaryp bolmaz."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "Saýlanan makalalar: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "Ýap"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -646,6 +761,10 @@ msgstr "Faýly ýükläp al"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "Üýtget"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "Gizle"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -702,6 +821,23 @@ msgstr "Makalalary gözle"
 msgid "Title or ID"
 msgstr "Ady ýa-da ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "Saýlanan: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "%d sany görkezilmeýär"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "Şu ýere geçir"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "Saýlawy arassala"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -719,6 +855,23 @@ msgstr "Makala tapylmady"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "Gözlegi üýtgediň ýa-da süzgüçleri arassalaň."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "Geçir"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "Dowam et"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "Bu sahypadaky ähli makalalary saýla"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "Makalalary saýla"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -765,6 +918,10 @@ msgstr "Okalma sany"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "Amallar"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "Makalany saýla: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -922,6 +1079,12 @@ msgstr "Ählisini tassykla"
 msgid "Waiting for moderation"
 msgstr "Barlaga garaşýar"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "Gizlenen"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "Ýagdaýy"
@@ -1047,4 +1210,3 @@ msgstr "Iň meşhur makalalar"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Okalan, baha berlen we ara alnyp maslahatlaşylan makalalar şu ýerde peýda bolar."
-

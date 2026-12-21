@@ -286,6 +286,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'არასწორი მონაცემები',
       'Error uploading file' => 'ფაილის ატვირთვა ვერ მოხერხდა',
       'Method Not Allowed' => 'მეთოდი დაუშვებელია',
+      'Page not found' => 'გვერდი ვერ მოიძებნა',
       'ERROR: 404 Not Found' => 'შეცდომა 404: გვერდი ვერ მოიძებნა',
       'You are looking for something that doesn\'t exist or may have moved' => 'ის, რასაც ეძებთ, არ არსებობს ან სხვა მისამართზე გადავიდა',
       'The session has expired' => 'სესიას ვადა გაუვიდა',
@@ -340,9 +341,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'აკრძალვა უკვე აქტიურია',
       'Ban' => 'აკრძალვა',
       'Ban not active' => 'აკრძალვა აქტიური არ არის',
+      'Fill in the day, the month and the year, or leave all three empty' => 'მიუთითეთ დღე, თვე და წელი ან სამივე ველი ცარიელი დატოვეთ',
+      'There is no such date of birth' => 'ასეთი დაბადების თარიღი არ არსებობს',
       'Man' => 'კაცი',
       'Woman' => 'ქალი',
       'The nickname needs at least one letter or digit' => 'მეტსახელი მინიმუმ ერთ ასოს ან ციფრს უნდა შეიცავდეს',
+      'Enter a Telegram username, for example @username' => 'შეიყვანეთ Telegram-ის მომხმარებლის სახელი, მაგალითად, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'შეიყვანეთ WhatsApp-ის მომხმარებლის სახელი, მაგალითად, @username, ან ნომერი ქვეყნის კოდით, მაგალითად, +12025550123',
       'Somewhere on the site' => 'საიტის სხვა გვერდზე',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'გამოქვეყნებული',
       'Draft' => 'მონახაზი',
       'Warning' => 'გაფრთხილება',
+      'Birthday' => 'დაბადების დღე',
       'Cards' => 'ბარათები',
       'Title' => 'სათაური',
       'The text of a page: a description, a hint, a paragraph of help.' => 'გვერდის ტექსტი, მაგალითად, აღწერა, მინიშნება ან დახმარების აბზაცი.',
@@ -541,6 +547,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'ანგარიშში შედის',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'დღე',
+      'Month' => 'თვე',
+      'Year' => 'წელი',
     ),
   ),
 );

@@ -627,6 +627,42 @@ msgstr "Ləğv et"
 msgid "Hidden"
 msgstr "Gizli"
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr "Şəkli açmaq mümkün olmadı. JPG, PNG, GIF və ya WebP faylı seçin."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr "Avatarı saxlamaq mümkün olmadı. Yenidən cəhd edin."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr "Avatarı kəs"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr "Bağla"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr "Şəklin mövqeyi"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr "Yerini dəyişmək üçün şəkli sürüşdürün. Ox, plus və minus düymələrindən də istifadə edə bilərsiniz."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr "Miqyas"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr "Döndər"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr "Avatar saytda belə görünəcək"
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr "Cəmi:"
@@ -643,6 +679,10 @@ msgstr "Avatar silinsin?"
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
 msgstr "Şəkil silinsin?"
+
+#: modules/johncms/profile/templates/public/edit.twig:71
+msgid "Open in the admin panel"
+msgstr "İdarəetmə panelində aç"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -663,6 +703,10 @@ msgstr "Minimum 2, maksimum 20"
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr "Status"
+
+#: modules/johncms/profile/templates/public/edit.twig:117
+msgid "Name"
+msgstr "Ad"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -727,6 +771,10 @@ msgstr "Haqqımda"
 msgid "Contacts"
 msgstr "Əlaqə"
 
+#: modules/johncms/profile/templates/public/edit.twig:150
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "Əlaqə məlumatlarını profili aça bilən hər kəs görür. E-poçt yalnız siz icazə verdikdə göstərilir."
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
@@ -739,6 +787,10 @@ msgstr "Telefon nömrəsi"
 msgid "E-mail"
 msgstr "E-poçt"
 
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "Hesaba giriş bu ünvan vasitəsilə bərpa olunur, ona görə də düzgün olduğuna əmin olun."
+
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
 msgstr "Yeni e-poçt ünvanı:"
@@ -746,6 +798,10 @@ msgstr "Yeni e-poçt ünvanı:"
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
 msgstr "E-poçtunuzu yoxlayın və yeni ünvanı təsdiqləyin."
+
+#: modules/johncms/profile/templates/public/edit.twig:163
+msgid "Show the e-mail in the profile"
+msgstr "E-poçtu profildə göstər"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -766,6 +822,10 @@ msgstr "Skype"
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
 msgstr "Sayt"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "Maksimum %d simvol"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
@@ -1186,4 +1246,3 @@ msgstr[1] "%s ünvan"
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "Administrator qeydləri"
-

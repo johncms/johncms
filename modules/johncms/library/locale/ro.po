@@ -154,6 +154,16 @@ msgstr "Articolul „%s” a fost șters."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "Imaginea de copertă a articolului „%s” a fost ștearsă."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "Alegeți articolele și acțiunea de aplicat."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "Numărul maxim de articole pe care le puteți selecta este %d."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,78 @@ msgstr "Editează articolul"
 msgid "Choose a section of articles"
 msgstr "Alege o secțiune cu articole"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Articolele selectate nu mai sunt disponibile. Cineva le-a șters."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "Publică articolele"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "Retrage articolele din publicare"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "Mută articolele"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "Șterge articolele"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "Acțiuni în masă"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "A fost publicat %d articol."
+msgstr[1] "Au fost publicate %d articole."
+msgstr[2] "Au fost publicate %d de articole."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "A fost retras din publicare %d articol."
+msgstr[1] "Au fost retrase din publicare %d articole."
+msgstr[2] "Au fost retrase din publicare %d de articole."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "A fost mutat %d articol."
+msgstr[1] "Au fost mutate %d articole."
+msgstr[2] "Au fost mutate %d de articole."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "A fost șters %d articol."
+msgstr[1] "Au fost șterse %d articole."
+msgstr[2] "Au fost șterse %d de articole."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d articol a rămas neschimbat."
+msgstr[1] "%d articole au rămas neschimbate."
+msgstr[2] "%d de articole au rămas neschimbate."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "Modificările au fost salvate, dar coperta nu a putut fi încărcată."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Modificările au fost salvate. Articolul a fost ascuns de moderatori: cititorii nu îl văd."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +351,11 @@ msgstr "Moderarea articolelor"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "Articolul „%s” a fost publicat."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "Articolul „%s” este ascuns pentru cititori."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +628,14 @@ msgstr "Fișierul .txt înlocuiește textul de mai sus."
 msgid "Separated by commas."
 msgstr "Separați valorile prin virgule."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Articolul așteaptă moderarea. Rămâne în coadă până când activați această opțiune."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Dacă dezactivați această opțiune, articolul va fi ascuns: îl vor vedea doar moderatorii."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Dacă opțiunea este dezactivată, articolul așteaptă moderarea și este vizibil doar moderatorilor."
@@ -625,12 +717,40 @@ msgstr "Din secțiunea „%s”"
 msgid "published %s"
 msgstr "publicat la %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "Articolul este ascuns: îl văd doar moderatorii."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s lectură"
 msgstr[1] "%s lecturi"
 msgstr[2] "%s de lecturi"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Articolele vor fi publicate. Cele deja publicate rămân neschimbate."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Articolele vor fi ascunse pentru cititori. Nu se vor întoarce în coada de moderare."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Articolele vor fi mutate în secțiunea „%s”. Adresele lor se vor schimba, dar linkurile vechi vor funcționa în continuare."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Articolele vor fi șterse împreună cu coperțile, comentariile, etichetele și evaluările lor. Acțiunea nu poate fi anulată."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "Articole selectate: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "Închide"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -647,6 +767,10 @@ msgstr "Descarcă fișierul"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "Editează"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "Ascunde"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -704,6 +828,23 @@ msgstr "Caută articole"
 msgid "Title or ID"
 msgstr "Titlu sau ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "Selectate: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "Neafișate: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "Mută în"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "Deselectează toate"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -722,6 +863,23 @@ msgstr "Nu s-a găsit niciun articol"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "Modificați căutarea sau resetați filtrele."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "Mută"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "Continuă"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "Selectează toate articolele de pe această pagină"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "Selectează articole"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -769,6 +927,10 @@ msgstr "Lecturi"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "Acțiuni"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "Selectează articolul: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -929,6 +1091,12 @@ msgstr "Aprobă toate articolele"
 msgid "Waiting for moderation"
 msgstr "În așteptarea moderării"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "Ascuns"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "Stare"
@@ -1055,4 +1223,3 @@ msgstr "Articole populare"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Aici vor apărea articolele citite, evaluate și discutate."
-

@@ -169,6 +169,14 @@ msgid "The chosen files are gone: somebody has deleted them."
 msgstr "Tanlangan fayllar oʻchirib yuborilgan."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Publish the files"
+msgstr "Fayllarni eʼlon qilish"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Unpublish the files"
+msgstr "Fayllarni eʼlondan olish"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
 msgstr "Fayllarni tasdiqlash"
 
@@ -184,6 +192,20 @@ msgstr "Fayllarni oʻchirish"
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
 msgstr "Ommaviy amallar"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+#, php-format
+msgid "%d file is published."
+msgid_plural "%d files are published."
+msgstr[0] "%d ta fayl eʼlon qilindi."
+msgstr[1] "%d ta fayl eʼlon qilindi."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:166
+#, php-format
+msgid "%d file is hidden."
+msgid_plural "%d files are hidden."
+msgstr[0] "%d ta fayl yashirildi."
+msgstr[1] "%d ta fayl yashirildi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
@@ -267,10 +289,20 @@ msgstr "Malumotlar bazasi muvaffaqqiyatli yangilangan"
 msgid "Counters updated"
 msgstr "Hisoblagichlar yangilandi"
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:44
+#, php-format
+msgid "The file \"%s\" is published."
+msgstr "«%s» fayli eʼlon qilindi."
+
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "«%s» fayli tasdiqlandi."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:57
+#, php-format
+msgid "The file \"%s\" is hidden from the visitors."
+msgstr "«%s» fayli tashrif buyuruvchilardan yashirildi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
@@ -370,6 +402,11 @@ msgstr "Orqaga"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "Fayl topilmadi"
+
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
+msgstr "Fayl oʻchirilgan yoki uning manzili oʻzgargan."
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
@@ -574,6 +611,14 @@ msgstr "Eʼlon qilingan"
 msgid "Waiting for moderation"
 msgstr "Tekshiruv kutilmoqda"
 
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:231
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/downloads/templates/admin/file.twig:212
+#: modules/johncms/downloads/templates/admin/files/results.twig:125
+#: modules/johncms/downloads/templates/public/view.twig:39
+msgid "Hidden"
+msgstr "Yashirilgan"
+
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
@@ -586,6 +631,24 @@ msgstr "Holati"
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
 msgstr "Roziman"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Publish"
+msgstr "Eʼlon qilish"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+msgid "Hide"
+msgstr "Yashirish"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Unpublish"
+msgstr "Eʼlondan olish"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -863,6 +926,10 @@ msgid "The files will be published. Those already published are left as they are
 msgstr "Fayllar eʼlon qilinadi. Avval eʼlon qilinganlari oʻzgarmaydi."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be hidden from the visitors. They will not go back to the moderation queue."
+msgstr "Fayllar tashrif buyuruvchilardan yashiriladi. Ular tekshiruv navbatiga qaytmaydi."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
 msgstr "Fayllar qoʻshimcha fayllari bilan birga «%s» boʻlimiga koʻchiriladi."
 
@@ -1099,6 +1166,10 @@ msgstr "Fayl diskda yoʻq. Mehmonlar uni yuklab ololmaydi."
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "Fayl tekshiruvni kutmoqda va mehmonlarga hali koʻrinmaydi."
+
+#: modules/johncms/downloads/templates/admin/file.twig:101
+msgid "The file is hidden: only the moderators see it."
+msgstr "Fayl yashirilgan: uni faqat moderatorlar koʻradi."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
@@ -1641,4 +1712,3 @@ msgstr "Sevimlilardan olib tashlash"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "Sevimlilarga qoʻsh"
-

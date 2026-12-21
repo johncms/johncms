@@ -286,6 +286,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'داده‌های نامعتبر',
       'Error uploading file' => 'خطا در بارگذاری فایل',
       'Method Not Allowed' => 'روش درخواست مجاز نیست',
+      'Page not found' => 'صفحه پیدا نشد',
       'ERROR: 404 Not Found' => 'خطای 404: صفحه پیدا نشد',
       'You are looking for something that doesn\'t exist or may have moved' => 'آنچه به دنبالش هستید وجود ندارد یا شاید جابه‌جا شده باشد',
       'The session has expired' => 'نشست منقضی شده است',
@@ -340,9 +341,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'مسدودیت از قبل فعال است',
       'Ban' => 'مسدودیت',
       'Ban not active' => 'مسدودیت فعال نیست',
+      'Fill in the day, the month and the year, or leave all three empty' => 'روز، ماه و سال را وارد کنید یا هر سه را خالی بگذارید',
+      'There is no such date of birth' => 'چنین تاریخ تولدی وجود ندارد',
       'Man' => 'مرد',
       'Woman' => 'زن',
       'The nickname needs at least one letter or digit' => 'نام مستعار باید دست‌کم یک حرف یا رقم داشته باشد',
+      'Enter a Telegram username, for example @username' => 'نام کاربری Telegram را وارد کنید، برای مثال @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'نام کاربری WhatsApp را وارد کنید، برای مثال @username، یا شماره‌ای همراه با کد کشور، برای مثال +12025550123',
       'Somewhere on the site' => 'جایی در سایت',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'منتشرشده',
       'Draft' => 'پیش‌نویس',
       'Warning' => 'هشدار',
+      'Birthday' => 'زادروز',
       'Cards' => 'کارت‌ها',
       'Title' => 'عنوان',
       'The text of a page: a description, a hint, a paragraph of help.' => 'متن صفحه، مانند توضیح، راهنمای کوتاه یا یک بند راهنما.',
@@ -541,6 +547,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'در حال ورود',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'روز',
+      'Month' => 'ماه',
+      'Year' => 'سال',
     ),
   ),
 );

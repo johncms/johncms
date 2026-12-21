@@ -23,6 +23,8 @@
       'Access forbidden' => 'প্রবেশের অনুমতি নেই',
       'Article "%s" has been deleted.' => '“%s” নিবন্ধটি মুছে ফেলা হয়েছে।',
       'Cover image for article "%s" has been deleted.' => '“%s” নিবন্ধের প্রচ্ছদের ছবি মুছে ফেলা হয়েছে।',
+      'Choose the articles and what to do with them.' => 'নিবন্ধগুলো বেছে নিন এবং সেগুলো নিয়ে কী করবেন, তা ঠিক করুন।',
+      'Select at most %d articles.' => 'সর্বোচ্চ %dটি নিবন্ধ বেছে নিন।',
       'Section "%s" has been deleted.' => '“%s” বিভাগটি মুছে ফেলা হয়েছে।',
       'Section "%s" has been deleted with all its contents.' => '“%s” বিভাগটি এর সব বিষয়বস্তুসহ মুছে ফেলা হয়েছে।',
       'Section "%s" has been deleted, its contents moved to "%s".' => '“%s” বিভাগটি মুছে ফেলা হয়েছে এবং এর বিষয়বস্তু “%s” বিভাগে সরানো হয়েছে।',
@@ -35,7 +37,39 @@
       'Date' => 'তারিখ',
       'Edit Article' => 'নিবন্ধ সম্পাদনা করুন',
       'Choose a section of articles' => 'নিবন্ধ রয়েছে এমন একটি বিভাগ বেছে নিন',
+      'The chosen articles are gone: somebody has deleted them.' => 'বেছে নেওয়া নিবন্ধগুলো আর নেই। কেউ সেগুলো মুছে ফেলেছেন।',
+      'Publish the articles' => 'নিবন্ধগুলো প্রকাশ করুন',
+      'Unpublish the articles' => 'নিবন্ধগুলো অপ্রকাশিত করুন',
+      'Move the articles' => 'নিবন্ধগুলো সরান',
+      'Delete the articles' => 'নিবন্ধগুলো মুছুন',
+      'Bulk actions' => 'একসঙ্গে একাধিক নিবন্ধে কাজ',
+      '%d article is published.' => 
+      array (
+        0 => '%dটি নিবন্ধ প্রকাশ করা হয়েছে।',
+        1 => '%dটি নিবন্ধ প্রকাশ করা হয়েছে।',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%dটি নিবন্ধ অপ্রকাশিত করা হয়েছে।',
+        1 => '%dটি নিবন্ধ অপ্রকাশিত করা হয়েছে।',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%dটি নিবন্ধ সরানো হয়েছে।',
+        1 => '%dটি নিবন্ধ সরানো হয়েছে।',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%dটি নিবন্ধ মুছে ফেলা হয়েছে।',
+        1 => '%dটি নিবন্ধ মুছে ফেলা হয়েছে।',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%dটি নিবন্ধ আগের মতোই রাখা হয়েছে।',
+        1 => '%dটি নিবন্ধ আগের মতোই রাখা হয়েছে।',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'পরিবর্তনগুলো সংরক্ষণ করা হয়েছে, তবে প্রচ্ছদ আপলোড করা যায়নি।',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'পরিবর্তনগুলো সংরক্ষণ করা হয়েছে। মডারেটররা নিবন্ধটি লুকিয়ে রেখেছেন: পাঠকেরা এটি দেখতে পান না।',
       'Changes saved successfully.' => 'পরিবর্তনগুলো সংরক্ষণ করা হয়েছে।',
       'Changes saved. The article is shown once a moderator publishes it.' => 'পরিবর্তনগুলো সংরক্ষণ করা হয়েছে। মডারেটর প্রকাশ করার পর নিবন্ধটি দেখা যাবে।',
       'Edit Section' => 'বিভাগ সম্পাদনা করুন',
@@ -48,6 +82,7 @@
       'New Articles' => 'নতুন নিবন্ধ',
       'Moderation Articles' => 'নিবন্ধ পর্যালোচনা',
       'The article "%s" is published.' => '“%s” নিবন্ধটি প্রকাশ করা হয়েছে।',
+      'The article "%s" is hidden from the readers.' => '“%s” নিবন্ধটি পাঠকদের কাছ থেকে লুকানো হয়েছে।',
       'The article "%s" is hidden from the readers and waits for moderation again.' => '“%s” নিবন্ধটি পাঠকদের কাছ থেকে লুকানো হয়েছে এবং আবার পর্যালোচনার অপেক্ষায় আছে।',
       'Publish all' => 'সব প্রকাশ করুন',
       'All the articles waiting for moderation are published.' => 'পর্যালোচনার অপেক্ষায় থাকা সব নিবন্ধ প্রকাশিত হয়েছে।',
@@ -111,6 +146,8 @@
       'Select the text file' => 'টেক্সট ফাইল বেছে নিন',
       'A .txt file takes the place of the text above.' => '.txt ফাইলের লেখা ওপরের লেখার জায়গায় বসবে।',
       'Separated by commas.' => 'কমা দিয়ে আলাদা করুন।',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'নিবন্ধটি পর্যালোচনার অপেক্ষায় আছে। আপনি এটি চালু না করা পর্যন্ত নিবন্ধটি সারিতে থাকবে।',
+      'Turned off, the article is hidden: only the moderators see it.' => 'এটি বন্ধ করলে নিবন্ধটি লুকানো হবে: শুধু মডারেটররা দেখতে পাবেন।',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'বন্ধ করলে নিবন্ধটি পর্যালোচনার অপেক্ষায় থাকবে এবং শুধু মডারেটররা এটি দেখতে পাবেন।',
       'Cover' => 'প্রচ্ছদ',
       'Delete Cover Image' => 'প্রচ্ছদের ছবি মুছে ফেলুন',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'নিবন্ধটিতে কোনো প্রচ্ছদ থাকবে না। এটি পূর্বাবস্থায় ফেরানো যাবে না।',
       'From the section “%s”' => '“%s” বিভাগ থেকে',
       'published %s' => 'প্রকাশের তারিখ: %s',
+      'The article is hidden: only the moderators see it.' => 'নিবন্ধটি লুকানো আছে: শুধু মডারেটররা দেখতে পান।',
       '%s reading' => 
       array (
         0 => '%s বার পড়া হয়েছে',
         1 => '%s বার পড়া হয়েছে',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'নিবন্ধগুলো প্রকাশিত হবে। যেগুলো আগেই প্রকাশিত হয়েছে, সেগুলো আগের মতোই থাকবে।',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'নিবন্ধগুলো পাঠকদের কাছ থেকে লুকানো হবে। সেগুলো পর্যালোচনার সারিতে ফিরে যাবে না।',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'নিবন্ধগুলো “%s” বিভাগে সরানো হবে। সেগুলোর ঠিকানা বদলে যাবে, তবে পুরোনো লিংকগুলো কাজ করতে থাকবে।',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'নিবন্ধগুলো প্রচ্ছদ, মন্তব্য, ট্যাগ ও রেটিংসহ মুছে ফেলা হবে। এটি আর ফেরানো যাবে না।',
+      'Chosen articles: %d' => 'বেছে নেওয়া নিবন্ধ: %dটি',
+      'Close' => 'বন্ধ করুন',
       'The article is waiting for moderation: only the moderators see it.' => 'নিবন্ধটি পর্যালোচনার অপেক্ষায় আছে। শুধু মডারেটররা এটি দেখতে পাবেন।',
       'Download file' => 'ফাইল ডাউনলোড করুন',
       'Edit' => 'সম্পাদনা করুন',
+      'Hide' => 'লুকান',
       'Unpublish' => 'অপ্রকাশিত করুন',
       'Delete the article?' => 'নিবন্ধটি মুছে ফেলবেন?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'নিবন্ধটির সঙ্গে এর মন্তব্য, ট্যাগ ও রেটিংও মুছে যাবে। এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না।',
@@ -154,6 +199,10 @@
       'Comments' => 'মন্তব্য',
       'Search articles' => 'নিবন্ধ অনুসন্ধান',
       'Title or ID' => 'শিরোনাম বা আইডি',
+      'Selected: %d' => 'বেছে নেওয়া হয়েছে: %dটি',
+      '%d not shown' => '%dটি এই পৃষ্ঠায় নেই',
+      'Move to' => 'যেখানে সরাবেন',
+      'Clear selection' => 'নির্বাচন বাতিল করুন',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%sটি নিবন্ধ পর্যালোচনার অপেক্ষায় আছে।',
@@ -162,6 +211,10 @@
       'Show them' => 'নিবন্ধগুলো দেখুন',
       'No articles found' => 'কোনো নিবন্ধ পাওয়া যায়নি',
       'Change the search or reset the filters.' => 'অনুসন্ধানের লেখা বদলান অথবা ফিল্টারগুলো রিসেট করুন।',
+      'Move' => 'সরান',
+      'Continue' => 'এগিয়ে যান',
+      'Select all articles on this page' => 'এই পৃষ্ঠার সব নিবন্ধ বেছে নিন',
+      'Select articles' => 'নিবন্ধ বেছে নিন',
       '%s article' => 
       array (
         0 => '%sটি নিবন্ধ',
@@ -175,6 +228,7 @@
       'Author:' => 'লেখক:',
       'Readings' => 'পঠনের সংখ্যা',
       'Actions' => 'করণীয়',
+      'Select article: %s' => 'নিবন্ধ বেছে নিন: %s',
       'go to the discussion' => 'আলোচনায় যান',
       'Your score: %d of 5' => 'আপনার রেটিং: 5-এর মধ্যে %d',
       'Rate the article' => 'নিবন্ধটিকে রেটিং দিন',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'পর্যালোচনার অপেক্ষায় থাকা সব নিবন্ধ প্রকাশ করবেন?',
       'Approve all' => 'সব অনুমোদন করুন',
       'Waiting for moderation' => 'পর্যালোচনার অপেক্ষায়',
+      'Hidden' => 'লুকানো',
       'Status' => 'অবস্থা',
       'No articles pending moderation.' => 'পর্যালোচনার অপেক্ষায় কোনো নিবন্ধ নেই।',
       'The articles the members write appear here before they are published.' => 'সদস্যদের লেখা নিবন্ধ প্রকাশের আগে এখানে দেখা যাবে।',

@@ -262,6 +262,7 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
       'Wrong data' => 'Data salah',
       'Error uploading file' => 'Gagal mengunggah berkas',
       'Method Not Allowed' => 'Metode tidak diizinkan',
+      'Page not found' => 'Halaman tidak ditemukan',
       'ERROR: 404 Not Found' => 'GALAT: 404 Tidak Ditemukan',
       'You are looking for something that doesn\'t exist or may have moved' => 'Anda sedang mencari sesuatu yang tidak ada atau mungkin telah pindah',
       'The session has expired' => 'Sesi telah kedaluwarsa',
@@ -312,9 +313,13 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
       'Ban already active' => 'Blokir telah aktif',
       'Ban' => 'Blokir',
       'Ban not active' => 'Blokir tidak aktif',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Isi hari, bulan, dan tahun, atau kosongkan ketiganya',
+      'There is no such date of birth' => 'Tanggal lahir tersebut tidak ada',
       'Man' => 'Pria',
       'Woman' => 'Wanita',
       'The nickname needs at least one letter or digit' => 'Nama panggilan harus memuat setidaknya satu huruf atau angka',
+      'Enter a Telegram username, for example @username' => 'Masukkan nama pengguna Telegram, misalnya @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Masukkan nama pengguna WhatsApp, misalnya @username, atau nomor dengan kode negara, misalnya +12025550123',
       'Somewhere on the site' => 'Di suatu tempat di situs',
       'Day' => 'Hari',
       'Value is required and can\'t be empty' => 'Nilai wajib diisi',
@@ -415,6 +420,7 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
       'Published' => 'Diterbitkan',
       'Draft' => 'Draf',
       'Warning' => 'Peringatan',
+      'Birthday' => 'Tanggal lahir',
       'Cards' => 'Kartu',
       'Title' => 'Judul',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Teks halaman, seperti deskripsi, petunjuk, atau paragraf bantuan.',
@@ -505,6 +511,12 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
     'place' => 
     array (
       'Login' => 'Sedang masuk',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Hari',
+      'Month' => 'Bulan',
+      'Year' => 'Tahun',
     ),
   ),
 );

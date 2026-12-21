@@ -310,6 +310,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'بيانات خاطئة',
       'Error uploading file' => 'خطأ في رفع الملف',
       'Method Not Allowed' => 'الطريقة غير مسموح بها',
+      'Page not found' => 'الصفحة غير موجودة',
       'ERROR: 404 Not Found' => 'خطأ 404: الصفحة غير موجودة',
       'You are looking for something that doesn\'t exist or may have moved' => 'الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها',
       'The session has expired' => 'انتهت صلاحية الجلسة',
@@ -368,9 +369,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'الحظر نشط بالفعل',
       'Ban' => 'الحظر',
       'Ban not active' => 'الحظر غير فعال',
+      'Fill in the day, the month and the year, or leave all three empty' => 'يرجى إدخال اليوم والشهر والسنة، أو ترك الحقول الثلاثة فارغة',
+      'There is no such date of birth' => 'لا يوجد تاريخ ميلاد كهذا',
       'Man' => 'ذكر',
       'Woman' => 'أنثى',
       'The nickname needs at least one letter or digit' => 'يجب أن تتضمن الكنية حرفًا أو رقمًا واحدًا على الأقل',
+      'Enter a Telegram username, for example @username' => 'يرجى إدخال اسم مستخدم Telegram، مثل @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'يرجى إدخال اسم مستخدم WhatsApp، مثل @username، أو رقم مع رمز البلد، مثل +12025550123',
       'Somewhere on the site' => 'مكان ما على الموقع',
       'Day' => 
       array (
@@ -487,6 +492,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'منشور',
       'Draft' => 'مسودة',
       'Warning' => 'تحذير',
+      'Birthday' => 'تاريخ الميلاد',
       'Cards' => 'البطاقات',
       'Title' => 'عنوان',
       'The text of a page: a description, a hint, a paragraph of help.' => 'نص الصفحة، مثل وصف أو تلميح أو فقرة إرشادية.',
@@ -577,6 +583,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'يسجّل الدخول',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'اليوم',
+      'Month' => 'الشهر',
+      'Year' => 'السنة',
     ),
   ),
 );

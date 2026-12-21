@@ -169,6 +169,14 @@ msgid "The chosen files are gone: somebody has deleted them."
 msgstr "Pasirinktų failų nebėra, nes kažkas juos ištrynė."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Publish the files"
+msgstr "Skelbti failus"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Unpublish the files"
+msgstr "Atšaukti failų paskelbimą"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
 msgstr "Priimti failus"
 
@@ -184,6 +192,24 @@ msgstr "Ištrinti failus"
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
 msgstr "Grupiniai veiksmai"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+#, php-format
+msgid "%d file is published."
+msgid_plural "%d files are published."
+msgstr[0] "Paskelbtas %d failas."
+msgstr[1] "Paskelbti %d failai."
+msgstr[2] "Paskelbta %d failo."
+msgstr[3] "Paskelbta %d failų."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:166
+#, php-format
+msgid "%d file is hidden."
+msgid_plural "%d files are hidden."
+msgstr[0] "Paslėptas %d failas."
+msgstr[1] "Paslėpti %d failai."
+msgstr[2] "Paslėpta %d failo."
+msgstr[3] "Paslėpta %d failų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
@@ -277,10 +303,20 @@ msgstr "Duomenų bazė sėkmingai atnaujinta"
 msgid "Counters updated"
 msgstr "Skaitikliai atnaujinti"
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:44
+#, php-format
+msgid "The file \"%s\" is published."
+msgstr "Failas „%s“ paskelbtas."
+
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "Failas „%s“ patvirtintas."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:57
+#, php-format
+msgid "The file \"%s\" is hidden from the visitors."
+msgstr "Failas „%s“ paslėptas nuo lankytojų."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
@@ -380,6 +416,11 @@ msgstr "Atgal"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "Failas nerastas"
+
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
+msgstr "Failas ištrintas arba pasikeitė jo adresas."
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
@@ -584,6 +625,14 @@ msgstr "Paskelbta"
 msgid "Waiting for moderation"
 msgstr "Laukia moderavimo"
 
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:231
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/downloads/templates/admin/file.twig:212
+#: modules/johncms/downloads/templates/admin/files/results.twig:125
+#: modules/johncms/downloads/templates/public/view.twig:39
+msgid "Hidden"
+msgstr "Paslėptas"
+
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
@@ -596,6 +645,24 @@ msgstr "Būsena"
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
 msgstr "Priimti"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Publish"
+msgstr "Skelbti"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+msgid "Hide"
+msgstr "Paslėpti"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Unpublish"
+msgstr "Atšaukti paskelbimą"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -875,6 +942,10 @@ msgid "The files will be published. Those already published are left as they are
 msgstr "Failai bus paskelbti. Jau paskelbti failai liks nepakeisti."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be hidden from the visitors. They will not go back to the moderation queue."
+msgstr "Failai bus paslėpti nuo lankytojų. Į moderavimo eilę jie negrįš."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
 msgstr "Failai kartu su papildomais failais bus perkelti į skyrių „%s“."
 
@@ -1115,6 +1186,10 @@ msgstr "Failo diske nėra, todėl lankytojai negali jo atsisiųsti."
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "Failas laukia moderavimo ir lankytojams dar nerodomas."
+
+#: modules/johncms/downloads/templates/admin/file.twig:101
+msgid "The file is hidden: only the moderators see it."
+msgstr "Failas paslėptas: jį mato tik moderatoriai."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
@@ -1671,4 +1746,3 @@ msgstr "Pašalinti iš mėgstamiausių"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "Pridėti prie mėgstamiausių"
-

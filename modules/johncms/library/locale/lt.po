@@ -154,6 +154,16 @@ msgstr "Straipsnis „%s“ ištrintas."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "Straipsnio „%s“ viršelis ištrintas."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "Pasirinkite straipsnius ir norimą veiksmą."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "Pasirinkite ne daugiau kaip %d straipsnių."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,83 @@ msgstr "Redaguoti straipsnį"
 msgid "Choose a section of articles"
 msgstr "Pasirinkti straipsnių skyrių"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Pasirinktų straipsnių nebėra, nes kažkas juos ištrynė."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "Skelbti straipsnius"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "Atšaukti straipsnių paskelbimą"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "Perkelti straipsnius"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "Ištrinti straipsnius"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "Grupiniai veiksmai"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "Paskelbtas %d straipsnis."
+msgstr[1] "Paskelbti %d straipsniai."
+msgstr[2] "Paskelbta %d straipsnio."
+msgstr[3] "Paskelbta %d straipsnių."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "Atšauktas %d straipsnio paskelbimas."
+msgstr[1] "Atšauktas %d straipsnių paskelbimas."
+msgstr[2] "Atšauktas %d straipsnio paskelbimas."
+msgstr[3] "Atšauktas %d straipsnių paskelbimas."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "Perkeltas %d straipsnis."
+msgstr[1] "Perkelti %d straipsniai."
+msgstr[2] "Perkelta %d straipsnio."
+msgstr[3] "Perkelta %d straipsnių."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "Ištrintas %d straipsnis."
+msgstr[1] "Ištrinti %d straipsniai."
+msgstr[2] "Ištrinta %d straipsnio."
+msgstr[3] "Ištrinta %d straipsnių."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "Nepakeistas %d straipsnis."
+msgstr[1] "Nepakeisti %d straipsniai."
+msgstr[2] "Nepakeista %d straipsnio."
+msgstr[3] "Nepakeista %d straipsnių."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "Pakeitimai išsaugoti, bet nepavyko įkelti viršelio."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Pakeitimai išsaugoti. Straipsnį paslėpė moderatoriai: skaitytojai jo nemato."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +356,11 @@ msgstr "Straipsnių moderavimas"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "Straipsnis „%s“ paskelbtas."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "Straipsnis „%s“ paslėptas nuo skaitytojų."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +633,14 @@ msgstr ".txt failas pakeičia pirmiau pateiktą tekstą."
 msgid "Separated by commas."
 msgstr "Atskirkite kableliais."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Straipsnis laukia moderavimo. Jis liks eilėje, kol įjungsite šią parinktį."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Išjungus šią parinktį, straipsnis bus paslėptas: jį matys tik moderatoriai."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Išjungus šį nustatymą straipsnis laukia moderavimo ir jį mato tik moderatoriai."
@@ -625,6 +722,10 @@ msgstr "Iš skyriaus „%s“"
 msgid "published %s"
 msgstr "paskelbta %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "Straipsnis paslėptas: jį mato tik moderatoriai."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
@@ -632,6 +733,30 @@ msgstr[0] "%s perskaitymas"
 msgstr[1] "%s perskaitymai"
 msgstr[2] "%s perskaitymo"
 msgstr[3] "%s perskaitymų"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Straipsniai bus paskelbti. Jau paskelbti straipsniai liks nepakeisti."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Straipsniai bus paslėpti nuo skaitytojų. Į moderavimo eilę jie negrįš."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Straipsniai bus perkelti į skyrių „%s“. Jų adresai pasikeis, tačiau senosios nuorodos veiks toliau."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Straipsniai bus ištrinti kartu su viršeliais, komentarais, žymomis ir įvertinimais. Šio veiksmo atšaukti negalima."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "Pasirinkta straipsnių: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "Užverti"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -648,6 +773,10 @@ msgstr "Atsisiųsti failą"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "Redaguoti"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "Paslėpti"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -706,6 +835,23 @@ msgstr "Ieškoti straipsnių"
 msgid "Title or ID"
 msgstr "Pavadinimas arba ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "Pasirinkta: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "Nerodoma: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "Perkelti į"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "Atšaukti pasirinkimą"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -725,6 +871,23 @@ msgstr "Straipsnių nerasta"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "Pakeiskite paieškos užklausą arba išvalykite filtrus."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "Perkelti"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "Tęsti"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "Pasirinkti visus šio puslapio straipsnius"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "Pasirinkti straipsnius"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -773,6 +936,10 @@ msgstr "Perskaitymai"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "Veiksmai"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "Pasirinkti straipsnį: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -936,6 +1103,12 @@ msgstr "Patvirtinti visus"
 msgid "Waiting for moderation"
 msgstr "Laukia moderavimo"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "Paslėptas"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "Būsena"
@@ -1063,4 +1236,3 @@ msgstr "Populiariausi straipsniai"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Čia bus rodomi skaitomi, vertinami ir aptariami straipsniai."
-

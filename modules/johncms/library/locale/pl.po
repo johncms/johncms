@@ -154,6 +154,16 @@ msgstr "Usunięto artykuł „%s”."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "Usunięto okładkę artykułu „%s”."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "Wybierz artykuły i operację, którą chcesz wykonać."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "Wybierz maksymalnie %d artykułów."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,83 @@ msgstr "Edytuj artykuł"
 msgid "Choose a section of articles"
 msgstr "Wybierz sekcję z artykułami"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Wybrane artykuły już nie istnieją. Ktoś je usunął."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "Opublikuj artykuły"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "Cofnij publikację artykułów"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "Przenieś artykuły"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "Usuń artykuły"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "Operacje zbiorcze"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "Opublikowano %d artykuł."
+msgstr[1] "Opublikowano %d artykuły."
+msgstr[2] "Opublikowano %d artykułów."
+msgstr[3] "Opublikowano %d artykułów."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "Cofnięto publikację %d artykułu."
+msgstr[1] "Cofnięto publikację %d artykułów."
+msgstr[2] "Cofnięto publikację %d artykułów."
+msgstr[3] "Cofnięto publikację %d artykułów."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "Przeniesiono %d artykuł."
+msgstr[1] "Przeniesiono %d artykuły."
+msgstr[2] "Przeniesiono %d artykułów."
+msgstr[3] "Przeniesiono %d artykułów."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "Usunięto %d artykuł."
+msgstr[1] "Usunięto %d artykuły."
+msgstr[2] "Usunięto %d artykułów."
+msgstr[3] "Usunięto %d artykułów."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "Pozostawiono bez zmian %d artykuł."
+msgstr[1] "Pozostawiono bez zmian %d artykuły."
+msgstr[2] "Pozostawiono bez zmian %d artykułów."
+msgstr[3] "Pozostawiono bez zmian %d artykułów."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "Zmiany zapisano, ale nie udało się przesłać okładki."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Zmiany zostały zapisane. Moderatorzy ukryli artykuł: czytelnicy go nie widzą."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +356,11 @@ msgstr "Moderacja artykułów"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "Artykuł „%s” został opublikowany."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "Artykuł „%s” jest ukryty przed czytelnikami."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +633,14 @@ msgstr "Plik .txt zastąpi tekst powyżej."
 msgid "Separated by commas."
 msgstr "Oddziel przecinkami."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Artykuł oczekuje na moderację. Pozostanie w kolejce, dopóki nie włączysz tej opcji."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Po wyłączeniu tej opcji artykuł zostanie ukryty: zobaczą go tylko moderatorzy."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Po wyłączeniu artykuł oczekuje na moderację i widzą go tylko moderatorzy."
@@ -625,6 +722,10 @@ msgstr "Z sekcji „%s”"
 msgid "published %s"
 msgstr "Opublikowano %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "Artykuł jest ukryty: widzą go tylko moderatorzy."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
@@ -632,6 +733,30 @@ msgstr[0] "%s odczyt"
 msgstr[1] "%s odczyty"
 msgstr[2] "%s odczytów"
 msgstr[3] "%s odczytów"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Artykuły zostaną opublikowane. Już opublikowane artykuły pozostaną bez zmian."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Artykuły zostaną ukryte przed czytelnikami. Nie wrócą do kolejki moderacji."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Artykuły zostaną przeniesione do sekcji „%s”. Ich adresy się zmienią, ale stare odnośniki będą nadal działać."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Artykuły zostaną usunięte wraz z okładkami, komentarzami, tagami i ocenami. Tej operacji nie można cofnąć."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "Wybrane artykuły: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "Zamknij"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -648,6 +773,10 @@ msgstr "Pobierz plik"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "Edytuj"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "Ukryj"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -706,6 +835,23 @@ msgstr "Szukaj artykułów"
 msgid "Title or ID"
 msgstr "Tytuł lub ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "Wybrano: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "Nie pokazano: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "Przenieś do"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "Wyczyść wybór"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -725,6 +871,23 @@ msgstr "Nie znaleziono artykułów"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "Zmień szukaną frazę lub zresetuj filtry."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "Przenieś"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "Kontynuuj"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "Wybierz wszystkie artykuły na tej stronie"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "Wybierz artykuły"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -773,6 +936,10 @@ msgstr "Odczyty"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "Operacje"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "Wybierz artykuł: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -936,6 +1103,12 @@ msgstr "Zatwierdź wszystkie"
 msgid "Waiting for moderation"
 msgstr "Oczekuje na moderację"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "Ukryty"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "Status"
@@ -1063,4 +1236,3 @@ msgstr "Najpopularniejsze artykuły"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Tutaj pojawią się artykuły, które są czytane, oceniane i komentowane."
-

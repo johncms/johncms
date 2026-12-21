@@ -298,6 +298,7 @@ Skaičius rodomas, kad senasis metodas nebūtų pašalintas, kol jis vis dar nau
       'Wrong data' => 'Netinkami duomenys',
       'Error uploading file' => 'Įkeliant failą įvyko klaida',
       'Method Not Allowed' => 'Metodas neleidžiamas',
+      'Page not found' => 'Puslapis nerastas',
       'ERROR: 404 Not Found' => 'KLAIDA: 404 Nerasta',
       'You are looking for something that doesn\'t exist or may have moved' => 'Ieškomas turinys neegzistuoja arba buvo perkeltas',
       'The session has expired' => 'Sesijos galiojimas baigėsi',
@@ -354,9 +355,13 @@ Skaičius rodomas, kad senasis metodas nebūtų pašalintas, kol jis vis dar nau
       'Ban already active' => 'Blokavimas jau galioja',
       'Ban' => 'Blokavimas',
       'Ban not active' => 'Blokavimas negalioja',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Nurodykite dieną, mėnesį ir metus arba palikite visus tris laukus tuščius',
+      'There is no such date of birth' => 'Tokios gimimo datos nėra',
       'Man' => 'Vyras',
       'Woman' => 'Moteris',
       'The nickname needs at least one letter or digit' => 'Slapyvardyje turi būti bent viena raidė arba skaitmuo',
+      'Enter a Telegram username, for example @username' => 'Įveskite „Telegram“ vartotojo vardą, pavyzdžiui, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Įveskite „WhatsApp“ vartotojo vardą, pavyzdžiui, @username, arba numerį su šalies kodu, pavyzdžiui, +12025550123',
       'Somewhere on the site' => 'Kažkur svetainėje',
       'Day' => 
       array (
@@ -469,6 +474,7 @@ Skaičius rodomas, kad senasis metodas nebūtų pašalintas, kol jis vis dar nau
       'Published' => 'Paskelbta',
       'Draft' => 'Juodraštis',
       'Warning' => 'Įspėjimas',
+      'Birthday' => 'Gimtadienis',
       'Cards' => 'Kortelės',
       'Title' => 'Antraštė',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Puslapio tekstas: aprašymas, patarimas arba pagalbos pastraipa.',
@@ -559,6 +565,12 @@ Skaičius rodomas, kad senasis metodas nebūtų pašalintas, kol jis vis dar nau
     'place' => 
     array (
       'Login' => 'Prisijungimas',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Diena',
+      'Month' => 'Mėnuo',
+      'Year' => 'Metai',
     ),
   ),
 );

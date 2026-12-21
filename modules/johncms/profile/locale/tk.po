@@ -627,6 +627,42 @@ msgstr "Ýatyr"
 msgid "Hidden"
 msgstr "Gizlenen"
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr "Suraty açyp bolmady. JPG, PNG, GIF ýa-da WebP faýlyny saýlaň."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr "Awatary saklap bolmady. Gaýtadan synanyşyň."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr "Awatary kes"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr "Ýap"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr "Suratyň ýerleşişi"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr "Suraty süýşürmek üçin ony süýräň. Ok, goşmak we aýyrmak düwmelerini hem ulanyp bilersiňiz."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr "Ulaltmak"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr "Aýla"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr "Awatar saýtda şeýle görner"
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr "Jemi:"
@@ -643,6 +679,10 @@ msgstr "Awatar pozulsynmy?"
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
 msgstr "Surat pozulsynmy?"
+
+#: modules/johncms/profile/templates/public/edit.twig:71
+msgid "Open in the admin panel"
+msgstr "Dolandyryş panelinde aç"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -663,6 +703,10 @@ msgstr "Iň az 2, iň köp 20"
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr "Ýagdaýy"
+
+#: modules/johncms/profile/templates/public/edit.twig:117
+msgid "Name"
+msgstr "At"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -727,6 +771,10 @@ msgstr "Özüm hakda"
 msgid "Contacts"
 msgstr "Habarlaşmak"
 
+#: modules/johncms/profile/templates/public/edit.twig:150
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "Habarlaşmak üçin maglumatlary profili açyp bilýänleriň hemmesi görýär. Elektron poçta diňe siz rugsat berseňiz görkezilýär."
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
@@ -739,6 +787,10 @@ msgstr "Telefon belgisi"
 msgid "E-mail"
 msgstr "Elektron poçta"
 
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "Hasaba giriş şu salgynyň üsti bilen dikeldilýär, şonuň üçin onuň dogrudygyna göz ýetiriň."
+
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
 msgstr "Täze e-poçta salgysy:"
@@ -746,6 +798,10 @@ msgstr "Täze e-poçta salgysy:"
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
 msgstr "E-poçtaňyzy barlaň we salgyňyzy tassyklaň."
+
+#: modules/johncms/profile/templates/public/edit.twig:163
+msgid "Show the e-mail in the profile"
+msgstr "Elektron poçtany profilde görkez"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -766,6 +822,10 @@ msgstr "Skype"
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
 msgstr "Saýt"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "Iň köp %d nyşan"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
@@ -1186,4 +1246,3 @@ msgstr[1] "%s salgy"
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "Dolandyryjylaryň bellikleri"
-

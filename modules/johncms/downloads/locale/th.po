@@ -169,6 +169,14 @@ msgid "The chosen files are gone: somebody has deleted them."
 msgstr "ไม่มีไฟล์ที่เลือกแล้ว เนื่องจากมีผู้ลบไปแล้ว"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Publish the files"
+msgstr "เผยแพร่ไฟล์"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Unpublish the files"
+msgstr "ยกเลิกการเผยแพร่ไฟล์"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
 msgstr "อนุมัติไฟล์"
 
@@ -184,6 +192,18 @@ msgstr "ลบไฟล์"
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
 msgstr "ดำเนินการหลายรายการ"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+#, php-format
+msgid "%d file is published."
+msgid_plural "%d files are published."
+msgstr[0] "เผยแพร่แล้ว %d ไฟล์"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:166
+#, php-format
+msgid "%d file is hidden."
+msgid_plural "%d files are hidden."
+msgstr[0] "ซ่อนแล้ว %d ไฟล์"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
@@ -262,10 +282,20 @@ msgstr "อัปเดตฐานข้อมูลแล้ว"
 msgid "Counters updated"
 msgstr "อัปเดตตัวนับแล้ว"
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:44
+#, php-format
+msgid "The file \"%s\" is published."
+msgstr "เผยแพร่ไฟล์ “%s” แล้ว"
+
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "อนุมัติไฟล์ “%s” แล้ว"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:57
+#, php-format
+msgid "The file \"%s\" is hidden from the visitors."
+msgstr "ซ่อนไฟล์ “%s” จากผู้เยี่ยมชมแล้ว"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
@@ -365,6 +395,11 @@ msgstr "ย้อนกลับ"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "ไม่พบไฟล์"
+
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
+msgstr "ไฟล์ถูกลบหรือที่อยู่ของไฟล์เปลี่ยนไปแล้ว"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
@@ -569,6 +604,14 @@ msgstr "เผยแพร่แล้ว"
 msgid "Waiting for moderation"
 msgstr "รอตรวจสอบ"
 
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:231
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/downloads/templates/admin/file.twig:212
+#: modules/johncms/downloads/templates/admin/files/results.twig:125
+#: modules/johncms/downloads/templates/public/view.twig:39
+msgid "Hidden"
+msgstr "ซ่อนอยู่"
+
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
@@ -581,6 +624,24 @@ msgstr "สถานะ"
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
 msgstr "อนุมัติ"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Publish"
+msgstr "เผยแพร่"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+msgid "Hide"
+msgstr "ซ่อน"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Unpublish"
+msgstr "ยกเลิกการเผยแพร่"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -857,6 +918,10 @@ msgid "The files will be published. Those already published are left as they are
 msgstr "ไฟล์จะได้รับการเผยแพร่ ไฟล์ที่เผยแพร่แล้วจะยังคงเดิม"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be hidden from the visitors. They will not go back to the moderation queue."
+msgstr "ไฟล์จะถูกซ่อนจากผู้เยี่ยมชม และจะไม่กลับไปอยู่ในคิวรอตรวจสอบ"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
 msgstr "ระบบจะย้ายไฟล์ไปยังหมวด “%s” พร้อมไฟล์เพิ่มเติม"
 
@@ -1091,6 +1156,10 @@ msgstr "ไม่พบไฟล์บนดิสก์ ผู้เยี่�
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "ไฟล์กำลังรอตรวจสอบ ผู้เยี่ยมชมยังไม่เห็นไฟล์"
+
+#: modules/johncms/downloads/templates/admin/file.twig:101
+msgid "The file is hidden: only the moderators see it."
+msgstr "ไฟล์นี้ถูกซ่อนอยู่ มีเพียงผู้ดูแลเนื้อหาเท่านั้นที่เห็น"
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
@@ -1626,4 +1695,3 @@ msgstr "นำออกจากรายการโปรด"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "เพิ่มในรายการโปรด"
-

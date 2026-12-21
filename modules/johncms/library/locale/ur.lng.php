@@ -23,6 +23,8 @@
       'Access forbidden' => 'رسائی کی اجازت نہیں ہے',
       'Article "%s" has been deleted.' => '«%s» مضمون حذف کر دیا گیا۔',
       'Cover image for article "%s" has been deleted.' => '«%s» مضمون کی سرورق کی تصویر حذف کر دی گئی۔',
+      'Choose the articles and what to do with them.' => 'مضامین اور مطلوبہ کارروائی منتخب کریں۔',
+      'Select at most %d articles.' => 'زیادہ سے زیادہ %d مضامین منتخب کریں۔',
       'Section "%s" has been deleted.' => '«%s» سیکشن حذف کر دیا گیا۔',
       'Section "%s" has been deleted with all its contents.' => '«%s» سیکشن اس کے تمام مواد سمیت حذف کر دیا گیا۔',
       'Section "%s" has been deleted, its contents moved to "%s".' => '«%s» سیکشن حذف کر دیا گیا اور اس کا مواد «%s» میں منتقل ہو گیا۔',
@@ -35,7 +37,39 @@
       'Date' => 'تاریخ',
       'Edit Article' => 'مضمون میں ترمیم کریں',
       'Choose a section of articles' => 'مضامین والا سیکشن منتخب کریں',
+      'The chosen articles are gone: somebody has deleted them.' => 'منتخب مضامین موجود نہیں ہیں۔ کسی نے انہیں حذف کر دیا ہے۔',
+      'Publish the articles' => 'مضامین شائع کریں',
+      'Unpublish the articles' => 'مضامین کی اشاعت ختم کریں',
+      'Move the articles' => 'مضامین منتقل کریں',
+      'Delete the articles' => 'مضامین حذف کریں',
+      'Bulk actions' => 'اجتماعی کارروائیاں',
+      '%d article is published.' => 
+      array (
+        0 => '%d مضمون شائع کر دیا گیا۔',
+        1 => '%d مضامین شائع کر دیے گئے۔',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d مضمون کی اشاعت ختم کر دی گئی۔',
+        1 => '%d مضامین کی اشاعت ختم کر دی گئی۔',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d مضمون منتقل کر دیا گیا۔',
+        1 => '%d مضامین منتقل کر دیے گئے۔',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d مضمون حذف کر دیا گیا۔',
+        1 => '%d مضامین حذف کر دیے گئے۔',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d مضمون جوں کا توں رہا۔',
+        1 => '%d مضامین جوں کے توں رہے۔',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'تبدیلیاں محفوظ ہو گئیں، لیکن سرورق کی تصویر اپ لوڈ نہیں ہو سکی۔',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'تبدیلیاں محفوظ ہو گئیں۔ ماڈریٹرز نے یہ مضمون چھپا دیا ہے: قارئین اسے نہیں دیکھ سکتے۔',
       'Changes saved successfully.' => 'تبدیلیاں محفوظ ہو گئیں۔',
       'Changes saved. The article is shown once a moderator publishes it.' => 'تبدیلیاں محفوظ ہو گئیں۔ ماڈریٹر کی طرف سے شائع ہونے کے بعد مضمون دکھائی دے گا۔',
       'Edit Section' => 'سیکشن میں ترمیم کریں',
@@ -48,6 +82,7 @@
       'New Articles' => 'نئے مضامین',
       'Moderation Articles' => 'مضامین کا جائزہ',
       'The article "%s" is published.' => '«%s» مضمون شائع ہو گیا۔',
+      'The article "%s" is hidden from the readers.' => '«%s» مضمون قارئین سے چھپا دیا گیا ہے۔',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'مضمون «%s» قارئین سے چھپا دیا گیا ہے اور دوبارہ جائزے کا منتظر ہے۔',
       'Publish all' => 'سب شائع کریں',
       'All the articles waiting for moderation are published.' => 'جائزے کے منتظر تمام مضامین شائع کر دیے گئے۔',
@@ -111,6 +146,8 @@
       'Select the text file' => 'متن کی فائل منتخب کریں',
       'A .txt file takes the place of the text above.' => '.txt فائل اوپر کے متن کی جگہ لے گی۔',
       'Separated by commas.' => 'کوموں سے الگ کریں۔',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'مضمون جائزے کا منتظر ہے۔ جب تک آپ یہ اختیار آن نہیں کرتے، یہ قطار میں رہے گا۔',
+      'Turned off, the article is hidden: only the moderators see it.' => 'یہ اختیار بند کرنے پر مضمون چھپ جائے گا: اسے صرف ماڈریٹرز دیکھ سکیں گے۔',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'بند ہونے پر مضمون جائزے کا منتظر رہے گا اور اسے صرف ماڈریٹرز دیکھ سکیں گے۔',
       'Cover' => 'سرورق',
       'Delete Cover Image' => 'سرورق کی تصویر حذف کریں',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'مضمون سرورق کے بغیر رہ جائے گا۔ یہ کارروائی واپس نہیں لی جا سکتی۔',
       'From the section “%s”' => '«%s» سیکشن سے',
       'published %s' => '%s کو شائع ہوا',
+      'The article is hidden: only the moderators see it.' => 'مضمون پوشیدہ ہے: اسے صرف ماڈریٹرز دیکھ سکتے ہیں۔',
       '%s reading' => 
       array (
         0 => '%s بار پڑھا گیا',
         1 => '%s بار پڑھا گیا',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'مضامین شائع ہو جائیں گے۔ پہلے سے شائع شدہ مضامین جوں کے توں رہیں گے۔',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'مضامین قارئین سے چھپ جائیں گے۔ یہ جائزے کی قطار میں واپس نہیں جائیں گے۔',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'مضامین «%s» سیکشن میں منتقل ہو جائیں گے۔ ان کے پتے بدل جائیں گے، لیکن پرانے لنکس کام کرتے رہیں گے۔',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'مضامین اپنے سرورق، تبصروں، ٹیگز اور درجہ بندی سمیت حذف ہو جائیں گے۔ یہ عمل واپس نہیں ہو سکتا۔',
+      'Chosen articles: %d' => 'منتخب مضامین: %d',
+      'Close' => 'بند کریں',
       'The article is waiting for moderation: only the moderators see it.' => 'مضمون جائزے کا منتظر ہے۔ فی الحال صرف ماڈریٹرز اسے دیکھ سکتے ہیں۔',
       'Download file' => 'فائل ڈاؤن لوڈ کریں',
       'Edit' => 'ترمیم کریں',
+      'Hide' => 'چھپائیں',
       'Unpublish' => 'اشاعت ختم کریں',
       'Delete the article?' => 'کیا مضمون حذف کر دیں؟',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'اس کے ساتھ تبصرے، ٹیگز اور درجہ بندی بھی حذف ہو جائیں گے۔ یہ کارروائی واپس نہیں لی جا سکتی۔',
@@ -154,6 +199,10 @@
       'Comments' => 'تبصرے',
       'Search articles' => 'مضامین تلاش کریں',
       'Title or ID' => 'عنوان یا ID',
+      'Selected: %d' => 'منتخب: %d',
+      '%d not shown' => '%d نہیں دکھائے گئے',
+      'Move to' => 'یہاں منتقل کریں',
+      'Clear selection' => 'انتخاب صاف کریں',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s مضمون جائزے کا منتظر ہے۔',
@@ -162,6 +211,10 @@
       'Show them' => 'دکھائیں',
       'No articles found' => 'کوئی مضمون نہیں ملا',
       'Change the search or reset the filters.' => 'تلاش بدلیں یا فلٹرز ری سیٹ کریں۔',
+      'Move' => 'منتقل کریں',
+      'Continue' => 'جاری رکھیں',
+      'Select all articles on this page' => 'اس صفحے کے تمام مضامین منتخب کریں',
+      'Select articles' => 'مضامین منتخب کریں',
       '%s article' => 
       array (
         0 => '%s مضمون',
@@ -175,6 +228,7 @@
       'Author:' => 'مصنف:',
       'Readings' => 'پڑھے جانے کی تعداد',
       'Actions' => 'کارروائیاں',
+      'Select article: %s' => 'مضمون منتخب کریں: %s',
       'go to the discussion' => 'گفتگو پر جائیں',
       'Your score: %d of 5' => 'آپ کا اسکور: 5 میں سے %d',
       'Rate the article' => 'مضمون کو اسکور دیں',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'کیا جائزے کے منتظر تمام مضامین شائع کر دیں؟',
       'Approve all' => 'سب منظور کریں',
       'Waiting for moderation' => 'جائزے کا منتظر',
+      'Hidden' => 'پوشیدہ',
       'Status' => 'حالت',
       'No articles pending moderation.' => 'کوئی مضمون جائزے کا منتظر نہیں ہے۔',
       'The articles the members write appear here before they are published.' => 'اراکین کے لکھے ہوئے مضامین اشاعت سے پہلے یہاں دکھائی دیتے ہیں۔',

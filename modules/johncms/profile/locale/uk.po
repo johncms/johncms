@@ -635,6 +635,42 @@ msgstr "Скасувати"
 msgid "Hidden"
 msgstr "Приховано"
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr "Не вдалося відкрити зображення. Виберіть файл JPG, PNG, GIF або WebP."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr "Не вдалося зберегти аватар. Спробуйте ще раз."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr "Кадрування аватара"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr "Закрити"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr "Положення зображення"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr "Перетягніть зображення, щоб вибрати потрібну частину. Можна й клавішами: стрілки, плюс і мінус."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr "Масштаб"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr "Повернути"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr "Так аватар виглядатиме на сайті"
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr "Всього:"
@@ -651,6 +687,10 @@ msgstr "Видалити аватар?"
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
 msgstr "Видалити фото?"
+
+#: modules/johncms/profile/templates/public/edit.twig:71
+msgid "Open in the admin panel"
+msgstr "Відкрити в панелі адміністратора"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -671,6 +711,10 @@ msgstr "Мін.2, макс. 20"
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr "Статус"
+
+#: modules/johncms/profile/templates/public/edit.twig:117
+msgid "Name"
+msgstr "Ім'я"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -735,6 +779,10 @@ msgstr "Про себе"
 msgid "Contacts"
 msgstr "Контакти"
 
+#: modules/johncms/profile/templates/public/edit.twig:150
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "Контакти бачать усі, кому доступний профіль. Електронна пошта показується, лише якщо ви це дозволите."
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
@@ -747,6 +795,10 @@ msgstr "Номер телефону"
 msgid "E-mail"
 msgstr "Ел. пошта"
 
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "Через цю адресу відновлюється доступ до облікового запису, тому перевірте, чи правильно її вказано."
+
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
 msgstr "Нова адреса електронної пошти:"
@@ -754,6 +806,10 @@ msgstr "Нова адреса електронної пошти:"
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
 msgstr "Перевірте свою електронну пошту та підтвердьте її."
+
+#: modules/johncms/profile/templates/public/edit.twig:163
+msgid "Show the e-mail in the profile"
+msgstr "Показувати електронну пошту в профілі"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -774,6 +830,10 @@ msgstr "Skype"
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
 msgstr "Сайт"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "Не більше %d символів"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
@@ -1218,4 +1278,3 @@ msgstr[3] "%s адреси"
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "Примітки адміністратора"
-

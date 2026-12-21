@@ -262,6 +262,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => '資料錯誤',
       'Error uploading file' => '上傳檔案時發生錯誤',
       'Method Not Allowed' => '不允許此請求方法',
+      'Page not found' => '找不到頁面',
       'ERROR: 404 Not Found' => '錯誤：404 找不到頁面',
       'You are looking for something that doesn\'t exist or may have moved' => '您要找的內容不存在或已被移動',
       'The session has expired' => '工作階段已逾時',
@@ -312,9 +313,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => '已有生效中的封鎖',
       'Ban' => '封鎖',
       'Ban not active' => '封鎖已失效',
+      'Fill in the day, the month and the year, or leave all three empty' => '請填寫日、月、年，或將三項全部留空',
+      'There is no such date of birth' => '此出生日期不存在',
       'Man' => '男',
       'Woman' => '女',
       'The nickname needs at least one letter or digit' => '暱稱至少須包含一個字母或數字',
+      'Enter a Telegram username, for example @username' => '請輸入 Telegram 使用者名稱，例如 @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => '請輸入 WhatsApp 使用者名稱（例如 @username），或含國碼的號碼（例如 +12025550123）',
       'Somewhere on the site' => '在網站某處',
       'Day' => '天',
       'Value is required and can\'t be empty' => '此為必填欄位，不能為空',
@@ -415,6 +420,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => '已發布',
       'Draft' => '草稿',
       'Warning' => '警告',
+      'Birthday' => '生日',
       'Cards' => '卡片',
       'Title' => '標題',
       'The text of a page: a description, a hint, a paragraph of help.' => '頁面上的文字，例如說明、提示或一段使用指引。',
@@ -505,6 +511,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => '正在登入',
+    ),
+    'birthday' => 
+    array (
+      'Day' => '日',
+      'Month' => '月',
+      'Year' => '年',
     ),
   ),
 );

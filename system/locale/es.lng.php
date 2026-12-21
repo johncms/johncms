@@ -286,6 +286,7 @@ Esta cifra indica cuántas cuentas aún necesitan compatibilidad con el método 
       'Wrong data' => 'Datos no válidos',
       'Error uploading file' => 'No se pudo subir el archivo',
       'Method Not Allowed' => 'Método no permitido',
+      'Page not found' => 'Página no encontrada',
       'ERROR: 404 Not Found' => 'ERROR 404: Página no encontrada',
       'You are looking for something that doesn\'t exist or may have moved' => 'El contenido que buscas no existe o pudo haberse movido',
       'The session has expired' => 'La sesión caducó',
@@ -340,9 +341,13 @@ Esta cifra indica cuántas cuentas aún necesitan compatibilidad con el método 
       'Ban already active' => 'El bloqueo ya está activo',
       'Ban' => 'Bloqueo',
       'Ban not active' => 'El bloqueo no está activo',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Indica el día, el mes y el año, o deja los tres campos vacíos',
+      'There is no such date of birth' => 'Esa fecha de nacimiento no existe',
       'Man' => 'Hombre',
       'Woman' => 'Mujer',
       'The nickname needs at least one letter or digit' => 'El apodo debe tener al menos una letra o un dígito',
+      'Enter a Telegram username, for example @username' => 'Escribe un nombre de usuario de Telegram, por ejemplo, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Escribe un nombre de usuario de WhatsApp, por ejemplo, @username, o un número con el código de país, por ejemplo, +12025550123',
       'Somewhere on the site' => 'En algún lugar del sitio',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Esta cifra indica cuántas cuentas aún necesitan compatibilidad con el método 
       'Published' => 'Publicado',
       'Draft' => 'Borrador',
       'Warning' => 'Advertencia',
+      'Birthday' => 'Fecha de nacimiento',
       'Cards' => 'Tarjetas',
       'Title' => 'Título',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Texto de una página: una descripción, una indicación o un párrafo de ayuda.',
@@ -541,6 +547,12 @@ Esta cifra indica cuántas cuentas aún necesitan compatibilidad con el método 
     'place' => 
     array (
       'Login' => 'Iniciando sesión',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Día',
+      'Month' => 'Mes',
+      'Year' => 'Año',
     ),
   ),
 );

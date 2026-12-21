@@ -154,6 +154,16 @@ msgstr "Статтю «%s» видалено."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "Обкладинку статті «%s» видалено."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "Виберіть статті й що з ними зробити."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "Виберіть не більше %d статей."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,83 @@ msgstr "Редагувати статтю"
 msgid "Choose a section of articles"
 msgstr "Виберіть розділ зі статтями"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Вибраних статей уже немає: їх хтось видалив."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "Опублікувати статті"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "Зняти статті з публікації"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "Перенести статті"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "Видалити статті"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "Масові дії"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "%d статтю опубліковано."
+msgstr[1] "%d статті опубліковано."
+msgstr[2] "%d статей опубліковано."
+msgstr[3] "%d статті опубліковано."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "%d статтю знято з публікації."
+msgstr[1] "%d статті знято з публікації."
+msgstr[2] "%d статей знято з публікації."
+msgstr[3] "%d статті знято з публікації."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "%d статтю перенесено."
+msgstr[1] "%d статті перенесено."
+msgstr[2] "%d статей перенесено."
+msgstr[3] "%d статті перенесено."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "%d статтю видалено."
+msgstr[1] "%d статті видалено."
+msgstr[2] "%d статей видалено."
+msgstr[3] "%d статті видалено."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d статтю залишено без змін."
+msgstr[1] "%d статті залишено без змін."
+msgstr[2] "%d статей залишено без змін."
+msgstr[3] "%d статті залишено без змін."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "Зміни збережено, але обкладинку завантажити не вдалося."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Зміни збережено. Статтю приховали модератори: читачі її не бачать."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +356,11 @@ msgstr "Модерація статей"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "Статтю «%s» опубліковано."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "Статтю «%s» приховано від читачів."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +633,14 @@ msgstr "Файл .txt замінює текст вище."
 msgid "Separated by commas."
 msgstr "Через кому."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Стаття очікує на модерацію. Вона залишатиметься в черзі, доки ви не ввімкнете цей параметр."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Якщо вимкнути, статтю буде приховано: її бачитимуть лише модератори."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Якщо вимкнути, стаття очікує модерації і її бачать лише модератори."
@@ -625,6 +722,10 @@ msgstr "З розділу «%s»"
 msgid "published %s"
 msgstr "опубліковано %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "Статтю приховано: її бачать лише модератори."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
@@ -632,6 +733,30 @@ msgstr[0] "%s прочитання"
 msgstr[1] "%s прочитання"
 msgstr[2] "%s прочитань"
 msgstr[3] "%s прочитання"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Статті буде опубліковано. Уже опубліковані залишаться як є."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Статті буде приховано від читачів. До черги модерації вони не повернуться."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Статті буде перенесено до розділу «%s». Їхні адреси зміняться, але старі посилання працюватимуть і далі."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Статті буде видалено разом з обкладинками, коментарями, тегами й оцінками. Цю дію не можна скасувати."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "Вибрано статей: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "Закрити"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -648,6 +773,10 @@ msgstr "Завантаження файлу"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "Редагувати"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "Приховати"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -706,6 +835,23 @@ msgstr "Пошук статей"
 msgid "Title or ID"
 msgstr "Назва або ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "Вибрано: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "%d не на цій сторінці"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "Перенести до"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "Зняти виділення"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -725,6 +871,23 @@ msgstr "Статей не знайдено"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "Змініть запит або скиньте фільтри."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "Перенести"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "Продовжити"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "Вибрати всі статті на сторінці"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "Вибір статей"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -773,6 +936,10 @@ msgstr "Прочитання"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "Дії"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "Вибрати статтю: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -936,6 +1103,12 @@ msgstr "Затвердити всі"
 msgid "Waiting for moderation"
 msgstr "Очікують модерації"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "Приховано"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "Статус"
@@ -1063,4 +1236,3 @@ msgstr "Найкращі статті"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Тут з'являться статті, які читають, оцінюють і обговорюють."
-

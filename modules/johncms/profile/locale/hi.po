@@ -627,6 +627,42 @@ msgstr "रद्द करें"
 msgid "Hidden"
 msgstr "छिपा हुआ"
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr "चित्र नहीं खुल सका। JPG, PNG, GIF या WebP फ़ाइल चुनें।"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr "अवतार सहेजा नहीं जा सका। फिर से कोशिश करें।"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr "अवतार काटें"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr "बंद करें"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr "चित्र की स्थिति"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr "चित्र को खिसकाने के लिए उसे खींचें। तीर, प्लस और माइनस कुंजियाँ भी काम करती हैं।"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr "ज़ूम"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr "घुमाएँ"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr "साइट पर अवतार ऐसा दिखेगा"
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr "कुल:"
@@ -643,6 +679,10 @@ msgstr "क्या अवतार मिटाएँ?"
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
 msgstr "क्या फ़ोटो मिटाएँ?"
+
+#: modules/johncms/profile/templates/public/edit.twig:71
+msgid "Open in the admin panel"
+msgstr "एडमिन पैनल में खोलें"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -663,6 +703,10 @@ msgstr "कम से कम 2, अधिकतम 20"
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr "स्थिति"
+
+#: modules/johncms/profile/templates/public/edit.twig:117
+msgid "Name"
+msgstr "नाम"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -727,6 +771,10 @@ msgstr "मेरे बारे में"
 msgid "Contacts"
 msgstr "संपर्क"
 
+#: modules/johncms/profile/templates/public/edit.twig:150
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "जो भी प्रोफ़ाइल खोल सकता है, वह संपर्क देख सकता है। ईमेल केवल आपकी अनुमति से दिखाया जाता है।"
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
@@ -739,6 +787,10 @@ msgstr "फ़ोन नंबर"
 msgid "E-mail"
 msgstr "ईमेल"
 
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "खाते की पहुँच इसी पते से वापस मिलती है, इसलिए पक्का करें कि यह सही है।"
+
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
 msgstr "नया ईमेल पता:"
@@ -746,6 +798,10 @@ msgstr "नया ईमेल पता:"
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
 msgstr "अपना ईमेल देखें और पते की पुष्टि करें।"
+
+#: modules/johncms/profile/templates/public/edit.twig:163
+msgid "Show the e-mail in the profile"
+msgstr "प्रोफ़ाइल में ईमेल दिखाएँ"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -766,6 +822,10 @@ msgstr "Skype"
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
 msgstr "साइट"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "अधिकतम %d वर्ण"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
@@ -1186,4 +1246,3 @@ msgstr[1] "%s पते"
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "एडमिन के नोट"
-

@@ -23,6 +23,8 @@
       'Access forbidden' => 'Рұқсат жоқ',
       'Article "%s" has been deleted.' => '«%s» мақаласы жойылды.',
       'Cover image for article "%s" has been deleted.' => '«%s» мақаласының мұқаба суреті жойылды.',
+      'Choose the articles and what to do with them.' => 'Мақалаларды және олармен орындалатын әрекетті таңдаңыз.',
+      'Select at most %d articles.' => 'Ең көбі %d мақала таңдаңыз.',
       'Section "%s" has been deleted.' => '«%s» бөлімі жойылды.',
       'Section "%s" has been deleted with all its contents.' => '«%s» бөлімі бүкіл мазмұнымен бірге жойылды.',
       'Section "%s" has been deleted, its contents moved to "%s".' => '«%s» бөлімі жойылып, мазмұны «%s» бөліміне жылжытылды.',
@@ -35,7 +37,39 @@
       'Date' => 'Күні',
       'Edit Article' => 'Мақаланы өңдеу',
       'Choose a section of articles' => 'Мақалалар бөлімін таңдаңыз',
+      'The chosen articles are gone: somebody has deleted them.' => 'Таңдалған мақалалар жойылып кеткен.',
+      'Publish the articles' => 'Мақалаларды жариялау',
+      'Unpublish the articles' => 'Мақалаларды жариялаудан алып тастау',
+      'Move the articles' => 'Мақалаларды жылжыту',
+      'Delete the articles' => 'Мақалаларды жою',
+      'Bulk actions' => 'Жаппай әрекеттер',
+      '%d article is published.' => 
+      array (
+        0 => '%d мақала жарияланды.',
+        1 => '%d мақала жарияланды.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d мақала жариялаудан алып тасталды.',
+        1 => '%d мақала жариялаудан алып тасталды.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d мақала жылжытылды.',
+        1 => '%d мақала жылжытылды.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d мақала жойылды.',
+        1 => '%d мақала жойылды.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d мақала өзгеріссіз қалды.',
+        1 => '%d мақала өзгеріссіз қалды.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Өзгерістер сақталды, бірақ мұқабаны жүктеп салу мүмкін болмады.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Өзгерістер сақталды. Мақаланы модераторлар жасырған: оқырмандар оны көрмейді.',
       'Changes saved successfully.' => 'Өзгерістер сәтті сақталды.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Өзгерістер сақталды. Модератор жариялағаннан кейін мақала көрсетіледі.',
       'Edit Section' => 'Бөлімді өңдеу',
@@ -48,6 +82,7 @@
       'New Articles' => 'Жаңа мақалалар',
       'Moderation Articles' => 'Модерациядағы мақалалар',
       'The article "%s" is published.' => '«%s» мақаласы жарияланды.',
+      'The article "%s" is hidden from the readers.' => '«%s» мақаласы оқырмандардан жасырылды.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => '«%s» мақаласы оқырмандардан жасырылды және қайтадан тексеруді күтіп тұр.',
       'Publish all' => 'Барлығын жариялау',
       'All the articles waiting for moderation are published.' => 'Тексеруді күтіп тұрған барлық мақала жарияланды.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Мәтіндік файлды таңдаңыз',
       'A .txt file takes the place of the text above.' => '.txt файлы жоғарыдағы мәтіннің орнына пайдаланылады.',
       'Separated by commas.' => 'Үтірмен бөліңіз.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Мақала модерацияны күтіп тұр. Бұл параметрді қоспайынша, ол кезекте қалады.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Бұл параметр өшірілсе, мақала жасырылады: оны тек модераторлар көреді.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Өшірулі кезде мақала тексеруді күтіп тұрады және оны тек модераторлар көреді.',
       'Cover' => 'Мұқаба',
       'Delete Cover Image' => 'Мұқаба суретін жою',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Мақала мұқабасыз қалады. Бұл әрекетті болдырмау мүмкін емес.',
       'From the section “%s”' => '«%s» бөлімінен',
       'published %s' => 'жарияланды: %s',
+      'The article is hidden: only the moderators see it.' => 'Мақала жасырын: оны тек модераторлар көреді.',
       '%s reading' => 
       array (
         0 => '%s оқылым',
         1 => '%s оқылым',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Мақалалар жарияланады. Бұрын жарияланған мақалалар өзгеріссіз қалады.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Мақалалар оқырмандардан жасырылады. Олар модерация кезегіне қайтпайды.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Мақалалар «%s» бөліміне жылжытылады. Олардың мекенжайлары өзгереді, бірақ ескі сілтемелер жұмыс істей береді.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Мақалалар мұқабаларымен, пікірлерімен, тегтерімен және бағаларымен бірге жойылады. Бұл әрекетті қайтару мүмкін емес.',
+      'Chosen articles: %d' => 'Таңдалған мақалалар: %d',
+      'Close' => 'Жабу',
       'The article is waiting for moderation: only the moderators see it.' => 'Мақала модерацияны күтіп тұр: оны тек модераторлар көре алады.',
       'Download file' => 'Файлды жүктеп алу',
       'Edit' => 'Өзгерту',
+      'Hide' => 'Жасыру',
       'Unpublish' => 'Жариялаудан алып тастау',
       'Delete the article?' => 'Мақаланы жоясыз ба?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Онымен бірге пікірлері, тегтері мен рейтингі жойылады. Бұл әрекетті болдырмау мүмкін емес.',
@@ -154,6 +199,10 @@
       'Comments' => 'Пікірлер',
       'Search articles' => 'Мақалаларды іздеу',
       'Title or ID' => 'Тақырып немесе ID',
+      'Selected: %d' => 'Таңдалды: %d',
+      '%d not shown' => '%d көрсетілмеген',
+      'Move to' => 'Жылжыту',
+      'Clear selection' => 'Таңдауды тазалау',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s мақала тексеруді күтіп тұр.',
@@ -162,6 +211,10 @@
       'Show them' => 'Мақалаларды көрсету',
       'No articles found' => 'Мақалалар табылмады',
       'Change the search or reset the filters.' => 'Іздеу сұрауын өзгертіңіз немесе сүзгілерді қалпына келтіріңіз.',
+      'Move' => 'Жылжыту',
+      'Continue' => 'Жалғастыру',
+      'Select all articles on this page' => 'Осы беттегі барлық мақаланы таңдау',
+      'Select articles' => 'Мақалаларды таңдау',
       '%s article' => 
       array (
         0 => '%s мақала',
@@ -175,6 +228,7 @@
       'Author:' => 'Автор:',
       'Readings' => 'Оқылымдар',
       'Actions' => 'Іс-әрекеттер',
+      'Select article: %s' => 'Мақаланы таңдау: %s',
       'go to the discussion' => 'талқылауға өту',
       'Your score: %d of 5' => 'Сіздің бағаңыз: 5-тен %d',
       'Rate the article' => 'Мақаланы бағалау',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Модерацияны күтіп тұрған барлық мақаланы жариялайсыз ба?',
       'Approve all' => 'Барлығын мақұлдау',
       'Waiting for moderation' => 'Модерацияны күтіп тұр',
+      'Hidden' => 'Жасырын',
       'Status' => 'Мәртебе',
       'No articles pending moderation.' => 'Модерацияны күтіп тұрған мақалалар жоқ.',
       'The articles the members write appear here before they are published.' => 'Пайдаланушылар жазған мақалалар жарияланбай тұрып осында көрсетіледі.',

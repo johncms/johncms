@@ -286,6 +286,7 @@ Ce nombre permet de savoir si l’ancienne méthode est encore utilisée avant d
       'Wrong data' => 'Données non valides',
       'Error uploading file' => 'Erreur lors du téléversement du fichier',
       'Method Not Allowed' => 'Méthode non autorisée',
+      'Page not found' => 'Page introuvable',
       'ERROR: 404 Not Found' => 'ERREUR : page introuvable (404)',
       'You are looking for something that doesn\'t exist or may have moved' => 'Ce que vous cherchez n’existe pas ou a peut-être été déplacé',
       'The session has expired' => 'La session a expiré',
@@ -340,9 +341,13 @@ Ce nombre permet de savoir si l’ancienne méthode est encore utilisée avant d
       'Ban already active' => 'Un bannissement est déjà actif',
       'Ban' => 'Bannissement',
       'Ban not active' => 'Le bannissement n’est plus actif',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Indiquez le jour, le mois et l’année, ou laissez les trois champs vides',
+      'There is no such date of birth' => 'Cette date de naissance n’existe pas',
       'Man' => 'Homme',
       'Woman' => 'Femme',
       'The nickname needs at least one letter or digit' => 'Le pseudo doit comporter au moins une lettre ou un chiffre',
+      'Enter a Telegram username, for example @username' => 'Saisissez un nom d’utilisateur Telegram, par exemple @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Saisissez un nom d’utilisateur WhatsApp, par exemple @username, ou un numéro avec l’indicatif du pays, par exemple +12025550123',
       'Somewhere on the site' => 'Quelque part sur le site',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Ce nombre permet de savoir si l’ancienne méthode est encore utilisée avant d
       'Published' => 'Publié',
       'Draft' => 'Brouillon',
       'Warning' => 'Avertissement',
+      'Birthday' => 'Anniversaire',
       'Cards' => 'Cartes',
       'Title' => 'Titre',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Texte d’une page : description, conseil ou paragraphe d’aide.',
@@ -541,6 +547,12 @@ Ce nombre permet de savoir si l’ancienne méthode est encore utilisée avant d
     'place' => 
     array (
       'Login' => 'Se connecte',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Jour',
+      'Month' => 'Mois',
+      'Year' => 'Année',
     ),
   ),
 );

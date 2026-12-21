@@ -627,6 +627,42 @@ msgstr "Abbrechen"
 msgid "Hidden"
 msgstr "Verborgen"
 
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:11
+msgid "The picture could not be opened. Choose a JPG, PNG, GIF or WebP file."
+msgstr "Das Bild konnte nicht geöffnet werden. Wähle eine JPG-, PNG-, GIF- oder WebP-Datei aus."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:12
+msgid "The avatar could not be saved. Try again."
+msgstr "Der Avatar konnte nicht gespeichert werden. Versuche es noch einmal."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:17
+msgid "Crop the avatar"
+msgstr "Avatar zuschneiden"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:18
+msgid "Close"
+msgstr "Schließen"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:21
+msgid "Position of the picture"
+msgstr "Position des Bildes"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:24
+msgid "Drag the picture to move it. The arrow keys and the plus and minus keys work too."
+msgstr "Ziehe das Bild, um es zu verschieben. Auch die Pfeiltasten sowie die Plus- und die Minustaste funktionieren."
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:26
+msgid "Zoom"
+msgstr "Zoom"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:29
+msgid "Rotate"
+msgstr "Drehen"
+
+#: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
+msgid "This is how the avatar will look on the site"
+msgstr "So sieht der Avatar auf der Website aus"
+
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
 msgstr "Gesamt:"
@@ -643,6 +679,10 @@ msgstr "Möchtest du den Avatar löschen?"
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
 msgstr "Möchtest du das Foto löschen?"
+
+#: modules/johncms/profile/templates/public/edit.twig:71
+msgid "Open in the admin panel"
+msgstr "Im Adminbereich öffnen"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -663,6 +703,10 @@ msgstr "Mindestens 2, höchstens 20"
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
 msgstr "Status"
+
+#: modules/johncms/profile/templates/public/edit.twig:117
+msgid "Name"
+msgstr "Name"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -727,6 +771,10 @@ msgstr "Über mich"
 msgid "Contacts"
 msgstr "Kontaktdaten"
 
+#: modules/johncms/profile/templates/public/edit.twig:150
+msgid "Everyone who can open the profile sees the contacts. The e-mail is shown only if you allow it."
+msgstr "Die Kontaktdaten sehen alle, die das Profil öffnen können. Die E-Mail-Adresse wird nur angezeigt, wenn du es erlaubst."
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
@@ -739,6 +787,10 @@ msgstr "Telefonnummer"
 msgid "E-mail"
 msgstr "E-Mail"
 
+#: modules/johncms/profile/templates/public/edit.twig:153
+msgid "Access to the account is restored through this address, so make sure it is correct."
+msgstr "Über diese Adresse wird der Zugang zum Konto wiederhergestellt. Achte darauf, dass sie stimmt."
+
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
 msgstr "Die neue E-Mail-Adresse lautet:"
@@ -746,6 +798,10 @@ msgstr "Die neue E-Mail-Adresse lautet:"
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
 msgstr "Bitte prüfe dein E-Mail-Postfach und bestätige die Adresse."
+
+#: modules/johncms/profile/templates/public/edit.twig:163
+msgid "Show the e-mail in the profile"
+msgstr "E-Mail-Adresse im Profil anzeigen"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -766,6 +822,10 @@ msgstr "Skype"
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
 msgstr "Website"
+
+#: modules/johncms/profile/templates/public/edit.twig:31
+msgid "Max. %d"
+msgstr "Höchstens %d Zeichen"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
@@ -1186,4 +1246,3 @@ msgstr[1] "%s Adressen"
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "Admin-Notizen"
-

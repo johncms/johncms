@@ -286,6 +286,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'Туура эмес маалымат',
       'Error uploading file' => 'Жүктөөдө катачылык',
       'Method Not Allowed' => 'Сурам ыкмасына уруксат берилген эмес',
+      'Page not found' => 'Барак табылган жок',
       'ERROR: 404 Not Found' => 'КАТА: 404 Табылган жок',
       'You are looking for something that doesn\'t exist or may have moved' => 'Сиз издеп жаткан барак жок же башка жерге көчүрүлгөн',
       'The session has expired' => 'Сеанстын мөөнөтү бүттү',
@@ -340,9 +341,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'Мындай тыюу салуу буга чейин бар эле ',
       'Ban' => 'Тыюу салуу',
       'Ban not active' => 'Тыюу салуу мындан ары активдүү эмес',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Күндү, айды жана жылды көрсөтүңүз же үч талааны тең бош калтырыңыз',
+      'There is no such date of birth' => 'Мындай туулган күн жок',
       'Man' => 'Эркек',
       'Woman' => 'Аял',
       'The nickname needs at least one letter or digit' => 'Никте жок дегенде бир тамга же цифра болушу керек',
+      'Enter a Telegram username, for example @username' => 'Telegram колдонуучу атын киргизиңиз, мисалы, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp колдонуучу атын, мисалы, @username, же өлкө коду менен номерди, мисалы, +12025550123, киргизиңиз',
       'Somewhere on the site' => 'Сайттын бир жеринде',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'Жарыяланган',
       'Draft' => 'Каралама',
       'Warning' => 'Эскертүү',
+      'Birthday' => 'Туулган күн',
       'Cards' => 'Карточкалар',
       'Title' => 'Аталышы',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Барактын тексти: сүрөттөмө, кеңеш же жардам берүүчү абзац.',
@@ -541,6 +547,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'Кирип жатат',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Күн',
+      'Month' => 'Ай',
+      'Year' => 'Жыл',
     ),
   ),
 );

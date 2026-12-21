@@ -286,6 +286,7 @@ Bu say köhnə üsul hələ istifadə olunarkən onun dəstəyinin silinməməsi
       'Wrong data' => 'Yanlış məlumat',
       'Error uploading file' => 'Faylı yükləmək mümkün olmadı',
       'Method Not Allowed' => 'Sorğu metoduna icazə verilmir',
+      'Page not found' => 'Səhifə tapılmadı',
       'ERROR: 404 Not Found' => 'XƏTA 404: Səhifə tapılmadı',
       'You are looking for something that doesn\'t exist or may have moved' => 'Axtardığınız məzmun mövcud deyil və ya başqa yerə köçürülüb',
       'The session has expired' => 'Sessiyanın vaxtı bitdi',
@@ -340,9 +341,13 @@ Bu say köhnə üsul hələ istifadə olunarkən onun dəstəyinin silinməməsi
       'Ban already active' => 'Qadağa artıq aktivdir',
       'Ban' => 'Qadağa',
       'Ban not active' => 'Qadağa aktiv deyil',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Günü, ayı və ili daxil edin və ya hər üç sahəni boş saxlayın',
+      'There is no such date of birth' => 'Belə doğum tarixi yoxdur',
       'Man' => 'Kişi',
       'Woman' => 'Qadın',
       'The nickname needs at least one letter or digit' => 'Nikdə ən azı bir hərf və ya rəqəm olmalıdır',
+      'Enter a Telegram username, for example @username' => 'Telegram istifadəçi adını daxil edin, məsələn, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp istifadəçi adını, məsələn, @username, və ya ölkə kodu ilə nömrəni, məsələn, +12025550123, daxil edin',
       'Somewhere on the site' => 'Saytın başqa bir hissəsində',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Bu say köhnə üsul hələ istifadə olunarkən onun dəstəyinin silinməməsi
       'Published' => 'Dərc edilib',
       'Draft' => 'Qaralama',
       'Warning' => 'Xəbərdarlıq',
+      'Birthday' => 'Ad günü',
       'Cards' => 'Kartlar',
       'Title' => 'Başlıq',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Səhifə mətni: təsvir, ipucu və ya yardım abzası.',
@@ -541,6 +547,12 @@ Bu say köhnə üsul hələ istifadə olunarkən onun dəstəyinin silinməməsi
     'place' => 
     array (
       'Login' => 'Hesaba daxil olur',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Gün',
+      'Month' => 'Ay',
+      'Year' => 'İl',
     ),
   ),
 );

@@ -154,6 +154,16 @@ msgstr "مقالهٔ «%s» حذف شد."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "تصویر جلد مقالهٔ «%s» حذف شد."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "مقاله‌ها و اقدام موردنظر را انتخاب کنید."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "حداکثر %d مقاله انتخاب کنید."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,73 @@ msgstr "ویرایش مقاله"
 msgid "Choose a section of articles"
 msgstr "بخشی را انتخاب کنید که مقاله می‌پذیرد"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "مقاله‌های انتخاب‌شده دیگر وجود ندارند. کاربر دیگری آن‌ها را حذف کرده است."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "انتشار مقاله‌ها"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "لغو انتشار مقاله‌ها"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "انتقال مقاله‌ها"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "حذف مقاله‌ها"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "اقدامات گروهی"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "%d مقاله منتشر شد."
+msgstr[1] "%d مقاله منتشر شد."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "انتشار %d مقاله لغو شد."
+msgstr[1] "انتشار %d مقاله لغو شد."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "%d مقاله منتقل شد."
+msgstr[1] "%d مقاله منتقل شد."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "%d مقاله حذف شد."
+msgstr[1] "%d مقاله حذف شد."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d مقاله بدون تغییر ماند."
+msgstr[1] "%d مقاله بدون تغییر ماند."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "تغییرات ذخیره شد، اما بارگذاری تصویر جلد ممکن نشد."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "تغییرات ذخیره شد. ناظران این مقاله را پنهان کرده‌اند: خوانندگان آن را نمی‌بینند."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +346,11 @@ msgstr "بررسی مقاله‌ها"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "مقالهٔ «%s» منتشر شد."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "مقالهٔ «%s» از خوانندگان پنهان شد."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +623,14 @@ msgstr "فایل .txt جایگزین متن بالا می‌شود."
 msgid "Separated by commas."
 msgstr "موارد را با ویرگول جدا کنید."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "مقاله در انتظار بررسی است. تا زمانی که این گزینه را روشن نکنید، در صف می‌ماند."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "اگر این گزینه را خاموش کنید، مقاله پنهان می‌شود: فقط ناظران آن را می‌بینند."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "اگر غیرفعال باشد، مقاله در انتظار بررسی می‌ماند و فقط ناظران آن را می‌بینند."
@@ -625,11 +712,39 @@ msgstr "از بخش «%s»"
 msgid "published %s"
 msgstr "انتشار: %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "مقاله پنهان است: فقط ناظران آن را می‌بینند."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s بار خوانده شده"
 msgstr[1] "%s بار خوانده شده"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "مقاله‌ها منتشر می‌شوند. مقاله‌های از پیش منتشرشده بدون تغییر می‌مانند."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "مقاله‌ها از خوانندگان پنهان می‌شوند و به صف بررسی برنمی‌گردند."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "مقاله‌ها به بخش «%s» منتقل می‌شوند. نشانی آن‌ها تغییر می‌کند، اما پیوندهای قدیمی همچنان کار می‌کنند."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "مقاله‌ها همراه با تصویر جلد، نظرها، برچسب‌ها و امتیازهایشان حذف می‌شوند. این کار بازگشت‌پذیر نیست."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "مقاله‌های انتخاب‌شده: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "بستن"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -646,6 +761,10 @@ msgstr "دانلود فایل"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "ویرایش"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "پنهان کردن"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -702,6 +821,23 @@ msgstr "جستجوی مقاله‌ها"
 msgid "Title or ID"
 msgstr "عنوان یا شناسه"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "انتخاب‌شده: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "%d مورد نمایش داده نشده"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "انتقال به"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "پاک کردن انتخاب"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -719,6 +855,23 @@ msgstr "هیچ مقاله‌ای یافت نشد"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "جستجو را تغییر دهید یا فیلترها را بازنشانی کنید."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "انتقال"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "ادامه"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "انتخاب همهٔ مقاله‌های این صفحه"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "انتخاب مقاله‌ها"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -765,6 +918,10 @@ msgstr "دفعات خواندن"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "اقدامات"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "انتخاب مقاله: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -922,6 +1079,12 @@ msgstr "تأیید همه"
 msgid "Waiting for moderation"
 msgstr "در انتظار بررسی"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "پنهان"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "وضعیت"
@@ -1047,4 +1210,3 @@ msgstr "مقاله‌های برتر"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "مقاله‌هایی که خوانده شده‌اند، امتیاز یا دیدگاه گرفته‌اند، اینجا نمایش داده می‌شوند."
-

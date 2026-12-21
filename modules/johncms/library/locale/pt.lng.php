@@ -23,6 +23,8 @@
       'Access forbidden' => 'Acesso proibido',
       'Article "%s" has been deleted.' => 'O artigo "%s" foi excluído.',
       'Cover image for article "%s" has been deleted.' => 'A capa do artigo "%s" foi excluída.',
+      'Choose the articles and what to do with them.' => 'Selecione os artigos e a ação que deseja aplicar.',
+      'Select at most %d articles.' => 'Selecione no máximo %d artigos.',
       'Section "%s" has been deleted.' => 'A seção "%s" foi excluída.',
       'Section "%s" has been deleted with all its contents.' => 'A seção "%s" e todo o seu conteúdo foram excluídos.',
       'Section "%s" has been deleted, its contents moved to "%s".' => 'A seção "%s" foi excluída e seu conteúdo foi movido para "%s".',
@@ -35,7 +37,39 @@
       'Date' => 'Data',
       'Edit Article' => 'Editar artigo',
       'Choose a section of articles' => 'Escolha uma seção de artigos',
+      'The chosen articles are gone: somebody has deleted them.' => 'Os artigos selecionados já foram excluídos.',
+      'Publish the articles' => 'Publicar os artigos',
+      'Unpublish the articles' => 'Cancelar a publicação dos artigos',
+      'Move the articles' => 'Mover os artigos',
+      'Delete the articles' => 'Excluir os artigos',
+      'Bulk actions' => 'Ações em lote',
+      '%d article is published.' => 
+      array (
+        0 => '%d artigo foi publicado.',
+        1 => '%d artigos foram publicados.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => 'A publicação de %d artigo foi cancelada.',
+        1 => 'A publicação de %d artigos foi cancelada.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d artigo foi movido.',
+        1 => '%d artigos foram movidos.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d artigo foi excluído.',
+        1 => '%d artigos foram excluídos.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d artigo ficou como estava.',
+        1 => '%d artigos ficaram como estavam.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'As alterações foram salvas, mas não foi possível enviar a capa.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Alterações salvas. O artigo foi ocultado pelos moderadores: os leitores não o veem.',
       'Changes saved successfully.' => 'Alterações salvas com sucesso.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Alterações salvas. O artigo será exibido quando um moderador o publicar.',
       'Edit Section' => 'Editar seção',
@@ -48,6 +82,7 @@
       'New Articles' => 'Artigos novos',
       'Moderation Articles' => 'Artigos em moderação',
       'The article "%s" is published.' => 'O artigo "%s" foi publicado.',
+      'The article "%s" is hidden from the readers.' => 'O artigo "%s" está oculto para os leitores.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'O artigo "%s" foi ocultado dos leitores e aguarda moderação novamente.',
       'Publish all' => 'Publicar todos',
       'All the articles waiting for moderation are published.' => 'Todos os artigos que aguardavam moderação foram publicados.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Selecione o arquivo de texto',
       'A .txt file takes the place of the text above.' => 'Um arquivo .txt substitui o texto acima.',
       'Separated by commas.' => 'Separados por vírgulas.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'O artigo está aguardando moderação. Ele ficará na fila até você ativar esta opção.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Se você desativar esta opção, o artigo ficará oculto: só os moderadores o verão.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Quando desativada, o artigo aguarda moderação e só os moderadores o veem.',
       'Cover' => 'Capa',
       'Delete Cover Image' => 'Excluir capa',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'O artigo ficará sem capa. Esta ação não pode ser desfeita.',
       'From the section “%s”' => 'Da seção “%s”',
       'published %s' => 'publicado %s',
+      'The article is hidden: only the moderators see it.' => 'O artigo está oculto: só os moderadores o veem.',
       '%s reading' => 
       array (
         0 => '%s leitura',
         1 => '%s leituras',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Os artigos serão publicados. Os que já foram publicados ficarão como estão.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Os artigos ficarão ocultos para os leitores. Eles não voltarão para a fila de moderação.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Os artigos serão movidos para a seção "%s". Os endereços vão mudar, mas os links antigos continuarão funcionando.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Os artigos serão excluídos com suas capas, comentários, tags e avaliações. Não é possível desfazer esta ação.',
+      'Chosen articles: %d' => 'Artigos selecionados: %d',
+      'Close' => 'Fechar',
       'The article is waiting for moderation: only the moderators see it.' => 'O artigo está aguardando moderação e só pode ser visto pelos moderadores.',
       'Download file' => 'Baixar arquivo',
       'Edit' => 'Editar',
+      'Hide' => 'Ocultar',
       'Unpublish' => 'Cancelar publicação',
       'Delete the article?' => 'Excluir o artigo?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Os comentários, tags e avaliações também serão excluídos. Esta ação não pode ser desfeita.',
@@ -154,6 +199,10 @@
       'Comments' => 'Comentários',
       'Search articles' => 'Pesquisar artigos',
       'Title or ID' => 'Título ou ID',
+      'Selected: %d' => 'Selecionados: %d',
+      '%d not shown' => '%d não exibidos',
+      'Move to' => 'Mover para',
+      'Clear selection' => 'Limpar seleção',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s artigo aguarda moderação.',
@@ -162,6 +211,10 @@
       'Show them' => 'Ver artigos',
       'No articles found' => 'Nenhum artigo encontrado',
       'Change the search or reset the filters.' => 'Altere a pesquisa ou redefina os filtros.',
+      'Move' => 'Mover',
+      'Continue' => 'Continuar',
+      'Select all articles on this page' => 'Selecionar todos os artigos desta página',
+      'Select articles' => 'Selecionar artigos',
       '%s article' => 
       array (
         0 => '%s artigo',
@@ -175,6 +228,7 @@
       'Author:' => 'Autor:',
       'Readings' => 'Leituras',
       'Actions' => 'Ações',
+      'Select article: %s' => 'Selecionar artigo: %s',
       'go to the discussion' => 'ir para a discussão',
       'Your score: %d of 5' => 'Sua nota: %d de 5',
       'Rate the article' => 'Avalie o artigo',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Publicar todos os artigos que aguardam moderação?',
       'Approve all' => 'Aprovar todos',
       'Waiting for moderation' => 'Aguardando moderação',
+      'Hidden' => 'Oculto',
       'Status' => 'Status',
       'No articles pending moderation.' => 'Não há artigos aguardando moderação.',
       'The articles the members write appear here before they are published.' => 'Os artigos enviados pelos usuários aparecem aqui antes da publicação.',

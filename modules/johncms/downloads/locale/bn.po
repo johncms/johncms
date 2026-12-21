@@ -169,6 +169,14 @@ msgid "The chosen files are gone: somebody has deleted them."
 msgstr "বেছে নেওয়া ফাইলগুলো আর নেই। কেউ সেগুলো মুছে ফেলেছেন।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Publish the files"
+msgstr "ফাইলগুলো প্রকাশ করুন"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Unpublish the files"
+msgstr "ফাইলগুলো অপ্রকাশিত করুন"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
 msgstr "ফাইলগুলো অনুমোদন করুন"
 
@@ -184,6 +192,20 @@ msgstr "ফাইলগুলো মুছুন"
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
 msgstr "একসঙ্গে একাধিক ফাইলে কাজ"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+#, php-format
+msgid "%d file is published."
+msgid_plural "%d files are published."
+msgstr[0] "%dটি ফাইল প্রকাশ করা হয়েছে।"
+msgstr[1] "%dটি ফাইল প্রকাশ করা হয়েছে।"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:166
+#, php-format
+msgid "%d file is hidden."
+msgid_plural "%d files are hidden."
+msgstr[0] "%dটি ফাইল লুকানো হয়েছে।"
+msgstr[1] "%dটি ফাইল লুকানো হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
@@ -267,10 +289,20 @@ msgstr "ডেটাবেস হালনাগাদ হয়েছে"
 msgid "Counters updated"
 msgstr "ফাইলের সংখ্যা হালনাগাদ হয়েছে"
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:44
+#, php-format
+msgid "The file \"%s\" is published."
+msgstr "“%s” ফাইলটি প্রকাশ করা হয়েছে।"
+
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "‘%s’ ফাইলটি অনুমোদন করা হয়েছে।"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:57
+#, php-format
+msgid "The file \"%s\" is hidden from the visitors."
+msgstr "“%s” ফাইলটি দর্শনার্থীদের কাছ থেকে লুকানো হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
@@ -370,6 +402,11 @@ msgstr "ফিরে যান"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "ফাইল পাওয়া যায়নি"
+
+#: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:263
+msgid "The file has been deleted or its address has changed."
+msgstr "ফাইলটি মুছে ফেলা হয়েছে অথবা এর ঠিকানা বদলে গেছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
@@ -574,6 +611,14 @@ msgstr "প্রকাশিত"
 msgid "Waiting for moderation"
 msgstr "পর্যালোচনার অপেক্ষায়"
 
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:231
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/downloads/templates/admin/file.twig:212
+#: modules/johncms/downloads/templates/admin/files/results.twig:125
+#: modules/johncms/downloads/templates/public/view.twig:39
+msgid "Hidden"
+msgstr "লুকানো"
+
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
@@ -586,6 +631,24 @@ msgstr "অবস্থা"
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
 msgstr "অনুমোদন করুন"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Publish"
+msgstr "প্রকাশ করুন"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+msgid "Hide"
+msgstr "লুকান"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:53
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:71
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Unpublish"
+msgstr "অপ্রকাশিত করুন"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -863,6 +926,10 @@ msgid "The files will be published. Those already published are left as they are
 msgstr "ফাইলগুলো প্রকাশিত হবে। যেগুলো আগেই প্রকাশিত হয়েছে, সেগুলো আগের মতোই থাকবে।"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be hidden from the visitors. They will not go back to the moderation queue."
+msgstr "ফাইলগুলো দর্শনার্থীদের কাছ থেকে লুকানো হবে। সেগুলো পর্যালোচনার সারিতে ফিরে যাবে না।"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
 msgstr "ফাইলগুলো তাদের অতিরিক্ত ফাইলসহ ‘%s’ বিভাগে সরানো হবে।"
 
@@ -1099,6 +1166,10 @@ msgstr "ফাইলটি ডিস্কে নেই, তাই দর্শ�
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "ফাইলটি পর্যালোচনার অপেক্ষায় আছে। দর্শনার্থীরা এখনো এটি দেখতে পাচ্ছেন না।"
+
+#: modules/johncms/downloads/templates/admin/file.twig:101
+msgid "The file is hidden: only the moderators see it."
+msgstr "ফাইলটি লুকানো আছে: শুধু মডারেটররা দেখতে পান।"
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
@@ -1641,4 +1712,3 @@ msgstr "পছন্দের তালিকা থেকে সরান"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "পছন্দের তালিকায় যোগ করুন"
-

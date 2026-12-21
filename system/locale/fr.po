@@ -1160,6 +1160,10 @@ msgstr "Erreur lors du téléversement du fichier"
 msgid "Method Not Allowed"
 msgstr "Méthode non autorisée"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Page introuvable"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "ERREUR : page introuvable (404)"
@@ -1374,6 +1378,14 @@ msgstr "Bannissement"
 msgid "Ban not active"
 msgstr "Le bannissement n’est plus actif"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "Indiquez le jour, le mois et l’année, ou laissez les trois champs vides"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "Cette date de naissance n’existe pas"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "Homme"
@@ -1385,6 +1397,14 @@ msgstr "Femme"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "Le pseudo doit comporter au moins une lettre ou un chiffre"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "Saisissez un nom d’utilisateur Telegram, par exemple @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "Saisissez un nom d’utilisateur WhatsApp, par exemple @username, ou un numéro avec l’indicatif du pays, par exemple +12025550123"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1549,6 +1569,22 @@ msgstr "Mise à jour du code…"
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "Retour"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "Jour"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "Mois"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "Année"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1870,6 +1906,10 @@ msgstr "Brouillon"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "Avertissement"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "Anniversaire"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2292,4 +2332,3 @@ msgstr "Pagination"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Menus déroulants"
-

@@ -154,6 +154,16 @@ msgstr "სტატია „%s“ წაიშალა."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "სტატიის „%s“ ყდის სურათი წაიშალა."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "აირჩიეთ სტატიები და მოქმედება."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "აირჩიეთ მაქსიმუმ %d სტატია."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,73 @@ msgstr "სტატიის შეცვლა"
 msgid "Choose a section of articles"
 msgstr "აირჩიეთ სტატიების განყოფილება"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "არჩეული სტატიები აღარ არსებობს: ვიღაცამ ისინი წაშალა."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "სტატიების გამოქვეყნება"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "სტატიების გამოქვეყნების გაუქმება"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "სტატიების გადატანა"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "სტატიების წაშლა"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "ჯგუფური მოქმედებები"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "გამოქვეყნდა %d სტატია."
+msgstr[1] "გამოქვეყნდა %d სტატია."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "გამოქვეყნება გაუქმდა: %d სტატია."
+msgstr[1] "გამოქვეყნება გაუქმდა: %d სტატია."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "გადატანილია %d სტატია."
+msgstr[1] "გადატანილია %d სტატია."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "წაიშალა %d სტატია."
+msgstr[1] "წაიშალა %d სტატია."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "უცვლელად დარჩა %d სტატია."
+msgstr[1] "უცვლელად დარჩა %d სტატია."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "ცვლილებები შენახულია, მაგრამ ყდა ვერ აიტვირთა."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "ცვლილებები შენახულია. სტატია მოდერატორებმა დამალეს: მკითხველები მას ვერ ხედავენ."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +346,11 @@ msgstr "სტატიების შემოწმება"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "სტატია „%s“ გამოქვეყნდა."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "სტატია „%s“ დამალულია მკითხველებისგან."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +623,14 @@ msgstr ".txt ფაილი ზემოთ მოყვანილ ტექ�
 msgid "Separated by commas."
 msgstr "გამოყავით მძიმეებით."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "სტატია შემოწმებას ელოდება. ის რიგში დარჩება, სანამ ამ პარამეტრს არ ჩართავთ."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "თუ ამ პარამეტრს გამორთავთ, სტატია დაიმალება: მას მხოლოდ მოდერატორები დაინახავენ."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "გათიშვისას სტატია შემოწმებას ელოდება და მას მხოლოდ მოდერატორები ხედავენ."
@@ -625,11 +712,39 @@ msgstr "განყოფილებიდან „%s“"
 msgid "published %s"
 msgstr "გამოქვეყნდა: %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "სტატია დამალულია: მას მხოლოდ მოდერატორები ხედავენ."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s წაკითხვა"
 msgstr[1] "%s წაკითხვა"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "სტატიები გამოქვეყნდება. უკვე გამოქვეყნებული სტატიები უცვლელად დარჩება."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "სტატიები დაიმალება მკითხველებისგან. შემოწმების რიგში ისინი აღარ დაბრუნდება."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "სტატიები გადავა განყოფილებაში „%s“. მათი მისამართები შეიცვლება, მაგრამ ძველი ბმულები კვლავ იმუშავებს."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "სტატიები წაიშლება ყდებთან, კომენტარებთან, ტეგებთან და შეფასებებთან ერთად. ამ მოქმედების გაუქმება შეუძლებელია."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "არჩეული სტატიები: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "დახურვა"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -646,6 +761,10 @@ msgstr "ფაილის ჩამოტვირთვა"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "შეცვლა"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "დამალვა"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -702,6 +821,23 @@ msgstr "სტატიების ძიება"
 msgid "Title or ID"
 msgstr "სათაური ან ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "არჩეულია: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "არ ჩანს %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "გადატანა აქ"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "არჩევანის გასუფთავება"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -719,6 +855,23 @@ msgstr "სტატიები ვერ მოიძებნა"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "შეცვალეთ საძიებო ფრაზა ან გაასუფთავეთ ფილტრები."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "გადატანა"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "გაგრძელება"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "ამ გვერდზე ყველა სტატიის არჩევა"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "სტატიების არჩევა"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -765,6 +918,10 @@ msgstr "წაკითხვები"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "მოქმედებები"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "სტატიის არჩევა: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -922,6 +1079,12 @@ msgstr "ყველას დამტკიცება"
 msgid "Waiting for moderation"
 msgstr "ელოდება შემოწმებას"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "დამალული"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "სტატუსი"
@@ -1047,4 +1210,3 @@ msgstr "პოპულარული სტატიები"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "წაკითხული, შეფასებული და განხილული სტატიები აქ გამოჩნდება."
-

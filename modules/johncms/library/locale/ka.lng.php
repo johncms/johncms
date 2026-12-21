@@ -23,6 +23,8 @@
       'Access forbidden' => 'წვდომა აკრძალულია',
       'Article "%s" has been deleted.' => 'სტატია „%s“ წაიშალა.',
       'Cover image for article "%s" has been deleted.' => 'სტატიის „%s“ ყდის სურათი წაიშალა.',
+      'Choose the articles and what to do with them.' => 'აირჩიეთ სტატიები და მოქმედება.',
+      'Select at most %d articles.' => 'აირჩიეთ მაქსიმუმ %d სტატია.',
       'Section "%s" has been deleted.' => 'განყოფილება „%s“ წაიშალა.',
       'Section "%s" has been deleted with all its contents.' => 'განყოფილება „%s“ მთელი შიგთავსით წაიშალა.',
       'Section "%s" has been deleted, its contents moved to "%s".' => 'განყოფილება „%s“ წაიშალა, შიგთავსი კი გადავიდა განყოფილებაში „%s“.',
@@ -35,7 +37,39 @@
       'Date' => 'თარიღი',
       'Edit Article' => 'სტატიის შეცვლა',
       'Choose a section of articles' => 'აირჩიეთ სტატიების განყოფილება',
+      'The chosen articles are gone: somebody has deleted them.' => 'არჩეული სტატიები აღარ არსებობს: ვიღაცამ ისინი წაშალა.',
+      'Publish the articles' => 'სტატიების გამოქვეყნება',
+      'Unpublish the articles' => 'სტატიების გამოქვეყნების გაუქმება',
+      'Move the articles' => 'სტატიების გადატანა',
+      'Delete the articles' => 'სტატიების წაშლა',
+      'Bulk actions' => 'ჯგუფური მოქმედებები',
+      '%d article is published.' => 
+      array (
+        0 => 'გამოქვეყნდა %d სტატია.',
+        1 => 'გამოქვეყნდა %d სტატია.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => 'გამოქვეყნება გაუქმდა: %d სტატია.',
+        1 => 'გამოქვეყნება გაუქმდა: %d სტატია.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => 'გადატანილია %d სტატია.',
+        1 => 'გადატანილია %d სტატია.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => 'წაიშალა %d სტატია.',
+        1 => 'წაიშალა %d სტატია.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => 'უცვლელად დარჩა %d სტატია.',
+        1 => 'უცვლელად დარჩა %d სტატია.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'ცვლილებები შენახულია, მაგრამ ყდა ვერ აიტვირთა.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'ცვლილებები შენახულია. სტატია მოდერატორებმა დამალეს: მკითხველები მას ვერ ხედავენ.',
       'Changes saved successfully.' => 'ცვლილებები შენახულია.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'ცვლილებები შენახულია. სტატია გამოჩნდება, როდესაც მას მოდერატორი გამოაქვეყნებს.',
       'Edit Section' => 'განყოფილების შეცვლა',
@@ -48,6 +82,7 @@
       'New Articles' => 'ახალი სტატიები',
       'Moderation Articles' => 'სტატიების შემოწმება',
       'The article "%s" is published.' => 'სტატია „%s“ გამოქვეყნდა.',
+      'The article "%s" is hidden from the readers.' => 'სტატია „%s“ დამალულია მკითხველებისგან.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'სტატია „%s“ მკითხველებისთვის დამალულია და კვლავ შემოწმებას ელოდება.',
       'Publish all' => 'ყველას გამოქვეყნება',
       'All the articles waiting for moderation are published.' => 'შემოწმების მომლოდინე ყველა სტატია გამოქვეყნდა.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'ტექსტური ფაილის არჩევა',
       'A .txt file takes the place of the text above.' => '.txt ფაილი ზემოთ მოყვანილ ტექსტს ჩაანაცვლებს.',
       'Separated by commas.' => 'გამოყავით მძიმეებით.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'სტატია შემოწმებას ელოდება. ის რიგში დარჩება, სანამ ამ პარამეტრს არ ჩართავთ.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'თუ ამ პარამეტრს გამორთავთ, სტატია დაიმალება: მას მხოლოდ მოდერატორები დაინახავენ.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'გათიშვისას სტატია შემოწმებას ელოდება და მას მხოლოდ მოდერატორები ხედავენ.',
       'Cover' => 'ყდა',
       'Delete Cover Image' => 'ყდის სურათის წაშლა',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'სტატია ყდის გარეშე დარჩება. ამ მოქმედების გაუქმება შეუძლებელია.',
       'From the section “%s”' => 'განყოფილებიდან „%s“',
       'published %s' => 'გამოქვეყნდა: %s',
+      'The article is hidden: only the moderators see it.' => 'სტატია დამალულია: მას მხოლოდ მოდერატორები ხედავენ.',
       '%s reading' => 
       array (
         0 => '%s წაკითხვა',
         1 => '%s წაკითხვა',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'სტატიები გამოქვეყნდება. უკვე გამოქვეყნებული სტატიები უცვლელად დარჩება.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'სტატიები დაიმალება მკითხველებისგან. შემოწმების რიგში ისინი აღარ დაბრუნდება.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'სტატიები გადავა განყოფილებაში „%s“. მათი მისამართები შეიცვლება, მაგრამ ძველი ბმულები კვლავ იმუშავებს.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'სტატიები წაიშლება ყდებთან, კომენტარებთან, ტეგებთან და შეფასებებთან ერთად. ამ მოქმედების გაუქმება შეუძლებელია.',
+      'Chosen articles: %d' => 'არჩეული სტატიები: %d',
+      'Close' => 'დახურვა',
       'The article is waiting for moderation: only the moderators see it.' => 'სტატია შემოწმებას ელოდება. მას მხოლოდ მოდერატორები ხედავენ.',
       'Download file' => 'ფაილის ჩამოტვირთვა',
       'Edit' => 'შეცვლა',
+      'Hide' => 'დამალვა',
       'Unpublish' => 'გამოქვეყნების გაუქმება',
       'Delete the article?' => 'წაიშალოს სტატია?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'მასთან ერთად წაიშლება კომენტარები, ტეგები და რეიტინგი. ამ მოქმედების გაუქმება შეუძლებელია.',
@@ -154,6 +199,10 @@
       'Comments' => 'კომენტარები',
       'Search articles' => 'სტატიების ძიება',
       'Title or ID' => 'სათაური ან ID',
+      'Selected: %d' => 'არჩეულია: %d',
+      '%d not shown' => 'არ ჩანს %d',
+      'Move to' => 'გადატანა აქ',
+      'Clear selection' => 'არჩევანის გასუფთავება',
       '%s article is waiting for moderation.' => 
       array (
         0 => 'შემოწმებას ელოდება %s სტატია.',
@@ -162,6 +211,10 @@
       'Show them' => 'ჩვენება',
       'No articles found' => 'სტატიები ვერ მოიძებნა',
       'Change the search or reset the filters.' => 'შეცვალეთ საძიებო ფრაზა ან გაასუფთავეთ ფილტრები.',
+      'Move' => 'გადატანა',
+      'Continue' => 'გაგრძელება',
+      'Select all articles on this page' => 'ამ გვერდზე ყველა სტატიის არჩევა',
+      'Select articles' => 'სტატიების არჩევა',
       '%s article' => 
       array (
         0 => '%s სტატია',
@@ -175,6 +228,7 @@
       'Author:' => 'ავტორი:',
       'Readings' => 'წაკითხვები',
       'Actions' => 'მოქმედებები',
+      'Select article: %s' => 'სტატიის არჩევა: %s',
       'go to the discussion' => 'განხილვაზე გადასვლა',
       'Your score: %d of 5' => 'თქვენი შეფასება: %d / 5',
       'Rate the article' => 'სტატიის შეფასება',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'გამოქვეყნდეს ყველა სტატია, რომელიც შემოწმებას ელოდება?',
       'Approve all' => 'ყველას დამტკიცება',
       'Waiting for moderation' => 'ელოდება შემოწმებას',
+      'Hidden' => 'დამალული',
       'Status' => 'სტატუსი',
       'No articles pending moderation.' => 'შესამოწმებელი სტატიები არ არის.',
       'The articles the members write appear here before they are published.' => 'წევრების სტატიები აქ გამოჩნდება გამოქვეყნებამდე.',

@@ -23,6 +23,8 @@
       'Access forbidden' => 'دسترسی مجاز نیست',
       'Article "%s" has been deleted.' => 'مقالهٔ «%s» حذف شد.',
       'Cover image for article "%s" has been deleted.' => 'تصویر جلد مقالهٔ «%s» حذف شد.',
+      'Choose the articles and what to do with them.' => 'مقاله‌ها و اقدام موردنظر را انتخاب کنید.',
+      'Select at most %d articles.' => 'حداکثر %d مقاله انتخاب کنید.',
       'Section "%s" has been deleted.' => 'بخش «%s» حذف شد.',
       'Section "%s" has been deleted with all its contents.' => 'بخش «%s» همراه با همهٔ محتوایش حذف شد.',
       'Section "%s" has been deleted, its contents moved to "%s".' => 'بخش «%s» حذف و محتوای آن به «%s» منتقل شد.',
@@ -35,7 +37,39 @@
       'Date' => 'تاریخ',
       'Edit Article' => 'ویرایش مقاله',
       'Choose a section of articles' => 'بخشی را انتخاب کنید که مقاله می‌پذیرد',
+      'The chosen articles are gone: somebody has deleted them.' => 'مقاله‌های انتخاب‌شده دیگر وجود ندارند. کاربر دیگری آن‌ها را حذف کرده است.',
+      'Publish the articles' => 'انتشار مقاله‌ها',
+      'Unpublish the articles' => 'لغو انتشار مقاله‌ها',
+      'Move the articles' => 'انتقال مقاله‌ها',
+      'Delete the articles' => 'حذف مقاله‌ها',
+      'Bulk actions' => 'اقدامات گروهی',
+      '%d article is published.' => 
+      array (
+        0 => '%d مقاله منتشر شد.',
+        1 => '%d مقاله منتشر شد.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => 'انتشار %d مقاله لغو شد.',
+        1 => 'انتشار %d مقاله لغو شد.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d مقاله منتقل شد.',
+        1 => '%d مقاله منتقل شد.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d مقاله حذف شد.',
+        1 => '%d مقاله حذف شد.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d مقاله بدون تغییر ماند.',
+        1 => '%d مقاله بدون تغییر ماند.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'تغییرات ذخیره شد، اما بارگذاری تصویر جلد ممکن نشد.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'تغییرات ذخیره شد. ناظران این مقاله را پنهان کرده‌اند: خوانندگان آن را نمی‌بینند.',
       'Changes saved successfully.' => 'تغییرات ذخیره شد.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'تغییرات ذخیره شد. مقاله پس از انتشار توسط ناظر نمایش داده می‌شود.',
       'Edit Section' => 'ویرایش بخش',
@@ -48,6 +82,7 @@
       'New Articles' => 'مقاله‌های جدید',
       'Moderation Articles' => 'بررسی مقاله‌ها',
       'The article "%s" is published.' => 'مقالهٔ «%s» منتشر شد.',
+      'The article "%s" is hidden from the readers.' => 'مقالهٔ «%s» از خوانندگان پنهان شد.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'مقالهٔ «%s» از دید خوانندگان پنهان شد و دوباره در انتظار بررسی است.',
       'Publish all' => 'انتشار همه',
       'All the articles waiting for moderation are published.' => 'همهٔ مقاله‌های در انتظار بررسی منتشر شدند.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'انتخاب فایل متنی',
       'A .txt file takes the place of the text above.' => 'فایل .txt جایگزین متن بالا می‌شود.',
       'Separated by commas.' => 'موارد را با ویرگول جدا کنید.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'مقاله در انتظار بررسی است. تا زمانی که این گزینه را روشن نکنید، در صف می‌ماند.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'اگر این گزینه را خاموش کنید، مقاله پنهان می‌شود: فقط ناظران آن را می‌بینند.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'اگر غیرفعال باشد، مقاله در انتظار بررسی می‌ماند و فقط ناظران آن را می‌بینند.',
       'Cover' => 'تصویر جلد',
       'Delete Cover Image' => 'حذف تصویر جلد',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'مقاله بدون تصویر جلد می‌ماند. این کار بازگشت‌پذیر نیست.',
       'From the section “%s”' => 'از بخش «%s»',
       'published %s' => 'انتشار: %s',
+      'The article is hidden: only the moderators see it.' => 'مقاله پنهان است: فقط ناظران آن را می‌بینند.',
       '%s reading' => 
       array (
         0 => '%s بار خوانده شده',
         1 => '%s بار خوانده شده',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'مقاله‌ها منتشر می‌شوند. مقاله‌های از پیش منتشرشده بدون تغییر می‌مانند.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'مقاله‌ها از خوانندگان پنهان می‌شوند و به صف بررسی برنمی‌گردند.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'مقاله‌ها به بخش «%s» منتقل می‌شوند. نشانی آن‌ها تغییر می‌کند، اما پیوندهای قدیمی همچنان کار می‌کنند.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'مقاله‌ها همراه با تصویر جلد، نظرها، برچسب‌ها و امتیازهایشان حذف می‌شوند. این کار بازگشت‌پذیر نیست.',
+      'Chosen articles: %d' => 'مقاله‌های انتخاب‌شده: %d',
+      'Close' => 'بستن',
       'The article is waiting for moderation: only the moderators see it.' => 'مقاله در انتظار بررسی است. فقط ناظران می‌توانند آن را ببینند.',
       'Download file' => 'دانلود فایل',
       'Edit' => 'ویرایش',
+      'Hide' => 'پنهان کردن',
       'Unpublish' => 'لغو انتشار',
       'Delete the article?' => 'مقاله حذف شود؟',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'دیدگاه‌ها، برچسب‌ها و امتیاز مقاله نیز حذف می‌شوند. این کار بازگشت‌پذیر نیست.',
@@ -154,6 +199,10 @@
       'Comments' => 'دیدگاه‌ها',
       'Search articles' => 'جستجوی مقاله‌ها',
       'Title or ID' => 'عنوان یا شناسه',
+      'Selected: %d' => 'انتخاب‌شده: %d',
+      '%d not shown' => '%d مورد نمایش داده نشده',
+      'Move to' => 'انتقال به',
+      'Clear selection' => 'پاک کردن انتخاب',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s مقاله در انتظار بررسی است.',
@@ -162,6 +211,10 @@
       'Show them' => 'نمایش مقاله‌ها',
       'No articles found' => 'هیچ مقاله‌ای یافت نشد',
       'Change the search or reset the filters.' => 'جستجو را تغییر دهید یا فیلترها را بازنشانی کنید.',
+      'Move' => 'انتقال',
+      'Continue' => 'ادامه',
+      'Select all articles on this page' => 'انتخاب همهٔ مقاله‌های این صفحه',
+      'Select articles' => 'انتخاب مقاله‌ها',
       '%s article' => 
       array (
         0 => '%s مقاله',
@@ -175,6 +228,7 @@
       'Author:' => 'نویسنده:',
       'Readings' => 'دفعات خواندن',
       'Actions' => 'اقدامات',
+      'Select article: %s' => 'انتخاب مقاله: %s',
       'go to the discussion' => 'رفتن به گفتگو',
       'Your score: %d of 5' => 'امتیاز شما: %d از 5',
       'Rate the article' => 'امتیاز دادن به مقاله',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'همهٔ مقاله‌های در انتظار بررسی منتشر شوند؟',
       'Approve all' => 'تأیید همه',
       'Waiting for moderation' => 'در انتظار بررسی',
+      'Hidden' => 'پنهان',
       'Status' => 'وضعیت',
       'No articles pending moderation.' => 'مقاله‌ای در انتظار بررسی نیست.',
       'The articles the members write appear here before they are published.' => 'مقاله‌هایی که اعضا می‌نویسند، پیش از انتشار اینجا نمایش داده می‌شوند.',

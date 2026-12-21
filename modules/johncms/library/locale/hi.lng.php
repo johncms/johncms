@@ -23,6 +23,8 @@
       'Access forbidden' => 'पहुँच की अनुमति नहीं है',
       'Article "%s" has been deleted.' => '“%s” लेख मिटा दिया गया है।',
       'Cover image for article "%s" has been deleted.' => '“%s” लेख का कवर चित्र मिटा दिया गया है।',
+      'Choose the articles and what to do with them.' => 'लेख चुनें और तय करें कि उनके साथ क्या करना है।',
+      'Select at most %d articles.' => 'अधिकतम %d लेख चुनें।',
       'Section "%s" has been deleted.' => '“%s” अनुभाग मिटा दिया गया है।',
       'Section "%s" has been deleted with all its contents.' => '“%s” अनुभाग और उसकी सारी सामग्री मिटा दी गई है।',
       'Section "%s" has been deleted, its contents moved to "%s".' => '“%s” अनुभाग मिटा दिया गया है और उसकी सामग्री “%s” में ले जाई गई है।',
@@ -35,7 +37,39 @@
       'Date' => 'तारीख',
       'Edit Article' => 'लेख संपादित करें',
       'Choose a section of articles' => 'लेखों वाला अनुभाग चुनें',
+      'The chosen articles are gone: somebody has deleted them.' => 'चुने गए लेख मौजूद नहीं हैं। किसी ने उन्हें मिटा दिया है।',
+      'Publish the articles' => 'लेख प्रकाशित करें',
+      'Unpublish the articles' => 'लेख अप्रकाशित करें',
+      'Move the articles' => 'लेख स्थानांतरित करें',
+      'Delete the articles' => 'लेख मिटाएँ',
+      'Bulk actions' => 'एक साथ कार्रवाइयाँ',
+      '%d article is published.' => 
+      array (
+        0 => '%d लेख प्रकाशित किया गया।',
+        1 => '%d लेख प्रकाशित किए गए।',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d लेख अप्रकाशित किया गया।',
+        1 => '%d लेख अप्रकाशित किए गए।',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d लेख स्थानांतरित किया गया।',
+        1 => '%d लेख स्थानांतरित किए गए।',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d लेख मिटा दिया गया।',
+        1 => '%d लेख मिटा दिए गए।',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d लेख वैसा ही रखा गया।',
+        1 => '%d लेख वैसे ही रखे गए।',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'बदलाव सहेज लिए गए, लेकिन कवर अपलोड नहीं हो सका।',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'बदलाव सहेजे गए। मॉडरेटरों ने इस लेख को छिपा दिया है: पाठक इसे नहीं देख सकते।',
       'Changes saved successfully.' => 'बदलाव सहेज लिए गए।',
       'Changes saved. The article is shown once a moderator publishes it.' => 'बदलाव सहेज लिए गए। मॉडरेटर के प्रकाशित करने के बाद लेख दिखाई देगा।',
       'Edit Section' => 'अनुभाग संपादित करें',
@@ -48,6 +82,7 @@
       'New Articles' => 'नए लेख',
       'Moderation Articles' => 'समीक्षा के लिए लेख',
       'The article "%s" is published.' => '“%s” लेख प्रकाशित हो गया है।',
+      'The article "%s" is hidden from the readers.' => '“%s” लेख पाठकों से छिपा दिया गया है।',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'लेख “%s” पाठकों से छिपा दिया गया है और इसकी समीक्षा फिर से बाकी है।',
       'Publish all' => 'सभी प्रकाशित करें',
       'All the articles waiting for moderation are published.' => 'समीक्षा की प्रतीक्षा कर रहे सभी लेख प्रकाशित कर दिए गए।',
@@ -111,6 +146,8 @@
       'Select the text file' => 'टेक्स्ट फ़ाइल चुनें',
       'A .txt file takes the place of the text above.' => '.txt फ़ाइल ऊपर दिए गए टेक्स्ट की जगह लेगी।',
       'Separated by commas.' => 'कॉमा से अलग करें।',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'लेख समीक्षा की प्रतीक्षा में है। जब तक आप इसे चालू नहीं करते, लेख कतार में रहेगा।',
+      'Turned off, the article is hidden: only the moderators see it.' => 'इसे बंद करने पर लेख छिप जाएगा: उसे केवल मॉडरेटर देख सकेंगे।',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'बंद रखने पर लेख समीक्षा की प्रतीक्षा करेगा और उसे सिर्फ़ मॉडरेटर देख सकेंगे।',
       'Cover' => 'कवर',
       'Delete Cover Image' => 'कवर चित्र मिटाएँ',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'लेख बिना कवर के रह जाएगा। इसे वापस नहीं किया जा सकता।',
       'From the section “%s”' => '“%s” अनुभाग से',
       'published %s' => '%s को प्रकाशित',
+      'The article is hidden: only the moderators see it.' => 'लेख छिपा हुआ है: उसे केवल मॉडरेटर देख सकते हैं।',
       '%s reading' => 
       array (
         0 => '%s बार पढ़ा गया',
         1 => '%s बार पढ़ा गया',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'लेख प्रकाशित होंगे। पहले से प्रकाशित लेख वैसे ही रहेंगे।',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'लेख पाठकों से छिप जाएँगे। वे समीक्षा की कतार में वापस नहीं जाएँगे।',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'लेख “%s” अनुभाग में ले जाए जाएँगे। उनके पते बदल जाएँगे, लेकिन पुराने लिंक काम करते रहेंगे।',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'लेख अपने कवर, टिप्पणियों, टैग और रेटिंग के साथ मिटा दिए जाएँगे। इसे वापस नहीं किया जा सकता।',
+      'Chosen articles: %d' => 'चुने गए लेख: %d',
+      'Close' => 'बंद करें',
       'The article is waiting for moderation: only the moderators see it.' => 'लेख की समीक्षा बाकी है। अभी इसे सिर्फ़ मॉडरेटर देख सकते हैं।',
       'Download file' => 'फ़ाइल डाउनलोड करें',
       'Edit' => 'संपादित करें',
+      'Hide' => 'छिपाएँ',
       'Unpublish' => 'अप्रकाशित करें',
       'Delete the article?' => 'क्या लेख मिटाएँ?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'इसके साथ टिप्पणियाँ, टैग और रेटिंग भी मिट जाएँगी। इसे वापस नहीं किया जा सकता।',
@@ -154,6 +199,10 @@
       'Comments' => 'टिप्पणियाँ',
       'Search articles' => 'लेख खोजें',
       'Title or ID' => 'शीर्षक या ID',
+      'Selected: %d' => 'चुने गए: %d',
+      '%d not shown' => '%d नहीं दिखाए गए',
+      'Move to' => 'यहाँ ले जाएँ',
+      'Clear selection' => 'चयन साफ़ करें',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s लेख की समीक्षा बाकी है।',
@@ -162,6 +211,10 @@
       'Show them' => 'दिखाएँ',
       'No articles found' => 'कोई लेख नहीं मिला',
       'Change the search or reset the filters.' => 'खोज बदलें या फ़िल्टर रीसेट करें।',
+      'Move' => 'स्थानांतरित करें',
+      'Continue' => 'जारी रखें',
+      'Select all articles on this page' => 'इस पेज के सभी लेख चुनें',
+      'Select articles' => 'लेख चुनें',
       '%s article' => 
       array (
         0 => '%s लेख',
@@ -175,6 +228,7 @@
       'Author:' => 'लेखक:',
       'Readings' => 'पढ़े जाने की संख्या',
       'Actions' => 'कार्रवाइयाँ',
+      'Select article: %s' => 'लेख चुनें: %s',
       'go to the discussion' => 'चर्चा पर जाएँ',
       'Your score: %d of 5' => 'आपका स्कोर: 5 में से %d',
       'Rate the article' => 'लेख को रेटिंग दें',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'क्या समीक्षा की प्रतीक्षा कर रहे सभी लेख प्रकाशित करें?',
       'Approve all' => 'सभी को मंज़ूरी दें',
       'Waiting for moderation' => 'समीक्षा की प्रतीक्षा में',
+      'Hidden' => 'छिपा हुआ',
       'Status' => 'स्थिति',
       'No articles pending moderation.' => 'समीक्षा के लिए कोई लेख नहीं है।',
       'The articles the members write appear here before they are published.' => 'सदस्यों के लिखे लेख प्रकाशित होने से पहले यहाँ दिखते हैं।',

@@ -1154,6 +1154,10 @@ msgstr "Lỗi tải lên tập tin"
 msgid "Method Not Allowed"
 msgstr "Phương thức không được phép"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Không tìm thấy trang"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "LỖI: 404 Không tìm thấy"
@@ -1367,6 +1371,14 @@ msgstr "Lệnh cấm"
 msgid "Ban not active"
 msgstr "Lệnh cấm vô hiệu lực"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "Nhập ngày, tháng và năm hoặc để trống cả ba ô"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "Không có ngày sinh như vậy"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "Hot Boy"
@@ -1378,6 +1390,14 @@ msgstr "Hot Girl"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "Biệt danh phải có ít nhất một chữ cái hoặc chữ số"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "Nhập tên người dùng Telegram, ví dụ @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "Nhập tên người dùng WhatsApp, ví dụ @username, hoặc số điện thoại kèm mã quốc gia, ví dụ +12025550123"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1541,6 +1561,22 @@ msgstr "Đang cập nhật mã..."
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "Quay lại"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "Ngày"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "Tháng"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "Năm"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1861,6 +1897,10 @@ msgstr "Bản nháp"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "Cảnh báo"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "Ngày sinh"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2283,4 +2323,3 @@ msgstr "Phân trang"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Menu thả xuống"
-

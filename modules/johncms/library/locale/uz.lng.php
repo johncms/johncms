@@ -23,6 +23,8 @@
       'Access forbidden' => 'Ruxsat yoʻq',
       'Article "%s" has been deleted.' => '«%s» maqolasi oʻchirildi.',
       'Cover image for article "%s" has been deleted.' => '«%s» maqolasining muqovasi oʻchirildi.',
+      'Choose the articles and what to do with them.' => 'Maqolalarni va bajariladigan amalni tanlang.',
+      'Select at most %d articles.' => 'Koʻpi bilan %d ta maqola tanlang.',
       'Section "%s" has been deleted.' => '«%s» boʻlimi oʻchirildi.',
       'Section "%s" has been deleted with all its contents.' => '«%s» boʻlimi barcha mazmuni bilan oʻchirildi.',
       'Section "%s" has been deleted, its contents moved to "%s".' => '«%s» boʻlimi oʻchirildi, mazmuni «%s» boʻlimiga koʻchirildi.',
@@ -35,7 +37,39 @@
       'Date' => 'Sana',
       'Edit Article' => 'Maqolani tahrirlash',
       'Choose a section of articles' => 'Maqolalar boʻlimini tanlang',
+      'The chosen articles are gone: somebody has deleted them.' => 'Tanlangan maqolalar oʻchirib yuborilgan.',
+      'Publish the articles' => 'Maqolalarni eʼlon qilish',
+      'Unpublish the articles' => 'Maqolalarni eʼlondan olish',
+      'Move the articles' => 'Maqolalarni koʻchirish',
+      'Delete the articles' => 'Maqolalarni oʻchirish',
+      'Bulk actions' => 'Ommaviy amallar',
+      '%d article is published.' => 
+      array (
+        0 => '%d ta maqola eʼlon qilindi.',
+        1 => '%d ta maqola eʼlon qilindi.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d ta maqola eʼlondan olindi.',
+        1 => '%d ta maqola eʼlondan olindi.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d ta maqola koʻchirildi.',
+        1 => '%d ta maqola koʻchirildi.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d ta maqola oʻchirildi.',
+        1 => '%d ta maqola oʻchirildi.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d ta maqola oʻzgarishsiz qoldi.',
+        1 => '%d ta maqola oʻzgarishsiz qoldi.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Oʻzgarishlar saqlandi, ammo muqovani yuklab boʻlmadi.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Oʻzgarishlar saqlandi. Maqolani moderatorlar yashirgan: oʻquvchilar uni koʻrmaydi.',
       'Changes saved successfully.' => 'Oʻzgarishlar saqlandi.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Oʻzgarishlar saqlandi. Maqola moderator eʼlon qilgach koʻrinadi.',
       'Edit Section' => 'Boʻlimni tahrirlash',
@@ -48,6 +82,7 @@
       'New Articles' => 'Yangi maqolalar',
       'Moderation Articles' => 'Tekshiruvdagi  Maqolalar',
       'The article "%s" is published.' => '«%s» maqolasi eʼlon qilindi.',
+      'The article "%s" is hidden from the readers.' => '«%s» maqolasi oʻquvchilardan yashirildi.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => '«%s» maqolasi oʻquvchilardan yashirildi va yana tekshiruvni kutmoqda.',
       'Publish all' => 'Hammasini eʼlon qilish',
       'All the articles waiting for moderation are published.' => 'Tekshiruvni kutayotgan barcha maqolalar eʼlon qilindi.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Matn faylini tanlang',
       'A .txt file takes the place of the text above.' => '.txt fayli yuqoridagi matn oʻrnini egallaydi.',
       'Separated by commas.' => 'Vergul bilan ajrating.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Maqola tekshiruvni kutmoqda. Bu parametrni yoqmaguningizcha u navbatda qoladi.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Bu parametr oʻchirilsa, maqola yashiriladi: uni faqat moderatorlar koʻradi.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Oʻchirilsa, maqola tekshiruvni kutadi va uni faqat moderatorlar koʻradi.',
       'Cover' => 'Muqova',
       'Delete Cover Image' => 'Muqova rasmini oʻchirish',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Maqola muqovasiz qoladi. Buni ortga qaytarib boʻlmaydi.',
       'From the section “%s”' => '«%s» boʻlimidan',
       'published %s' => '%s kuni eʼlon qilingan',
+      'The article is hidden: only the moderators see it.' => 'Maqola yashirilgan: uni faqat moderatorlar koʻradi.',
       '%s reading' => 
       array (
         0 => '%s marta oʻqilgan',
         1 => '%s marta oʻqilgan',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Maqolalar eʼlon qilinadi. Avval eʼlon qilinganlari oʻzgarmaydi.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Maqolalar oʻquvchilardan yashiriladi. Ular tekshiruv navbatiga qaytmaydi.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Maqolalar «%s» boʻlimiga koʻchiriladi. Ularning manzillari oʻzgaradi, ammo eski havolalar ishlashda davom etadi.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Maqolalar muqovalari, izohlari, teglari va baholari bilan birga oʻchiriladi. Bu amalni ortga qaytarib boʻlmaydi.',
+      'Chosen articles: %d' => 'Tanlangan maqolalar: %d',
+      'Close' => 'Yopish',
       'The article is waiting for moderation: only the moderators see it.' => 'Maqola tekshiruvni kutmoqda: uni faqat moderatorlar koʻra oladi.',
       'Download file' => 'Yuklab olish',
       'Edit' => 'Tahrirlash',
+      'Hide' => 'Yashirish',
       'Unpublish' => 'Eʼlondan olish',
       'Delete the article?' => 'Maqola oʻchirilsinmi?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Maqola bilan birga uning sharhlari, teglari va bahosi ham oʻchiriladi. Buni ortga qaytarib boʻlmaydi.',
@@ -154,6 +199,10 @@
       'Comments' => 'Sharhlar',
       'Search articles' => 'Maqolalarni izlash',
       'Title or ID' => 'Sarlavha yoki ID',
+      'Selected: %d' => 'Tanlangan: %d',
+      '%d not shown' => '%d tasi bu sahifada koʻrinmaydi',
+      'Move to' => 'Koʻchiriladigan joy',
+      'Clear selection' => 'Tanlovni bekor qilish',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s ta maqola tekshiruvni kutmoqda.',
@@ -162,6 +211,10 @@
       'Show them' => 'Koʻrsatish',
       'No articles found' => 'Maqolalar topilmadi',
       'Change the search or reset the filters.' => 'Soʻrovni oʻzgartiring yoki filtrlarni asliga qaytaring.',
+      'Move' => 'Koʻchirib oʻtkazish',
+      'Continue' => 'Davom etish',
+      'Select all articles on this page' => 'Bu sahifadagi barcha maqolalarni tanlash',
+      'Select articles' => 'Maqolalarni tanlash',
       '%s article' => 
       array (
         0 => '%s maqola',
@@ -175,6 +228,7 @@
       'Author:' => 'Muallif',
       'Readings' => 'Oʻqilganlar soni',
       'Actions' => 'Amallar',
+      'Select article: %s' => 'Maqolani tanlash: %s',
       'go to the discussion' => 'muhokamaga oʻtish',
       'Your score: %d of 5' => 'Bahoyingiz: 5 balldan %d',
       'Rate the article' => 'Maqolani baholang',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Tekshiruvni kutayotgan barcha maqolalar eʼlon qilinsinmi?',
       'Approve all' => 'Barchasini tasdiqlash',
       'Waiting for moderation' => 'Tekshiruv kutilmoqda',
+      'Hidden' => 'Yashirilgan',
       'Status' => 'Holati',
       'No articles pending moderation.' => 'Tekshiruvni kutayotgan maqolalar yoʻq.',
       'The articles the members write appear here before they are published.' => 'Aʼzolar yozgan maqolalar eʼlon qilinishidan oldin shu yerda koʻrinadi.',

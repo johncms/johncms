@@ -23,6 +23,8 @@
       'Access forbidden' => 'Giriş qadağandır',
       'Article "%s" has been deleted.' => '«%s» məqaləsi silindi.',
       'Cover image for article "%s" has been deleted.' => '«%s» məqaləsinin üz qabığı silindi.',
+      'Choose the articles and what to do with them.' => 'Məqalələri və onlarla aparılacaq əməliyyatı seçin.',
+      'Select at most %d articles.' => 'Maksimum %d məqalə seçin.',
       'Section "%s" has been deleted.' => '«%s» bölməsi silindi.',
       'Section "%s" has been deleted with all its contents.' => '«%s» bölməsi bütün məzmunu ilə silindi.',
       'Section "%s" has been deleted, its contents moved to "%s".' => '«%s» bölməsi silindi, məzmunu isə «%s» bölməsinə köçürüldü.',
@@ -35,7 +37,39 @@
       'Date' => 'Tarix',
       'Edit Article' => 'Məqaləyə düzəliş et',
       'Choose a section of articles' => 'Məqalələr üçün bölmə seç',
+      'The chosen articles are gone: somebody has deleted them.' => 'Seçilmiş məqalələr artıq mövcud deyil, onları kimsə silib.',
+      'Publish the articles' => 'Məqalələri dərc et',
+      'Unpublish the articles' => 'Məqalələri dərcdən çıxar',
+      'Move the articles' => 'Məqalələri köçür',
+      'Delete the articles' => 'Məqalələri sil',
+      'Bulk actions' => 'Toplu əməliyyatlar',
+      '%d article is published.' => 
+      array (
+        0 => '%d məqalə dərc edildi.',
+        1 => '%d məqalə dərc edildi.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d məqalə dərcdən çıxarıldı.',
+        1 => '%d məqalə dərcdən çıxarıldı.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d məqalə köçürüldü.',
+        1 => '%d məqalə köçürüldü.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d məqalə silindi.',
+        1 => '%d məqalə silindi.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d məqalə olduğu kimi saxlanıldı.',
+        1 => '%d məqalə olduğu kimi saxlanıldı.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Dəyişikliklər saxlanıldı, amma üz qabığı yüklənmədi.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Dəyişikliklər saxlanıldı. Məqaləni moderatorlar gizlədib: oxucular onu görmür.',
       'Changes saved successfully.' => 'Dəyişikliklər saxlanıldı.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Dəyişikliklər saxlanıldı. Məqalə moderator onu dərc edəndə görünəcək.',
       'Edit Section' => 'Bölməyə düzəliş et',
@@ -48,6 +82,7 @@
       'New Articles' => 'Yeni məqalələr',
       'Moderation Articles' => 'Məqalələrin yoxlanması',
       'The article "%s" is published.' => '«%s» məqaləsi dərc edildi.',
+      'The article "%s" is hidden from the readers.' => '«%s» məqaləsi oxuculardan gizlədilib.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => '«%s» məqaləsi oxuculardan gizlədildi və yenidən yoxlama gözləyir.',
       'Publish all' => 'Hamısını dərc et',
       'All the articles waiting for moderation are published.' => 'Yoxlama gözləyən bütün məqalələr dərc edildi.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Mətn faylını seç',
       'A .txt file takes the place of the text above.' => '.txt faylı yuxarıdakı mətni əvəz edəcək.',
       'Separated by commas.' => 'Vergüllə ayırın.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Məqalə yoxlama gözləyir. Bu seçimi yandırana qədər növbədə qalacaq.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Bu seçimi söndürsəniz, məqalə gizlədiləcək: onu yalnız moderatorlar görəcək.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Söndürüldükdə məqalə yoxlama gözləyir və onu yalnız moderatorlar görür.',
       'Cover' => 'Üz qabığı',
       'Delete Cover Image' => 'Üz qabığını sil',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Məqalə üz qabığı olmadan qalacaq. Bu əməliyyatı geri qaytarmaq mümkün deyil.',
       'From the section “%s”' => '«%s» bölməsindən',
       'published %s' => 'Dərc vaxtı: %s',
+      'The article is hidden: only the moderators see it.' => 'Məqalə gizlidir: onu yalnız moderatorlar görür.',
       '%s reading' => 
       array (
         0 => '%s oxunma',
         1 => '%s oxunma',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Məqalələr dərc ediləcək. Artıq dərc edilmiş məqalələr olduğu kimi qalacaq.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Məqalələr oxuculardan gizlədiləcək. Onlar yoxlama növbəsinə qayıtmayacaq.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Məqalələr «%s» bölməsinə köçürüləcək. Ünvanları dəyişəcək, amma köhnə keçidlər işləməyə davam edəcək.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Məqalələr üz qabıqları, şərhləri, teqləri və qiymətləri ilə birlikdə silinəcək. Bu əməliyyatı geri qaytarmaq olmaz.',
+      'Chosen articles: %d' => 'Seçilmiş məqalələr: %d',
+      'Close' => 'Bağla',
       'The article is waiting for moderation: only the moderators see it.' => 'Məqalə yoxlama gözləyir. Onu yalnız moderatorlar görə bilər.',
       'Download file' => 'Faylı yüklə',
       'Edit' => 'Düzəliş et',
+      'Hide' => 'Gizlət',
       'Unpublish' => 'Dərcdən çıxar',
       'Delete the article?' => 'Məqalə silinsin?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Şərhlər, teqlər və reytinq də məqalə ilə birlikdə silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil.',
@@ -154,6 +199,10 @@
       'Comments' => 'Şərhlər',
       'Search articles' => 'Məqalələri axtar',
       'Title or ID' => 'Başlıq və ya ID',
+      'Selected: %d' => 'Seçilib: %d',
+      '%d not shown' => '%d ədəd göstərilmir',
+      'Move to' => 'Hədəf bölmə',
+      'Clear selection' => 'Seçimi təmizlə',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s məqalə yoxlama gözləyir.',
@@ -162,6 +211,10 @@
       'Show them' => 'Göstər',
       'No articles found' => 'Məqalə tapılmadı',
       'Change the search or reset the filters.' => 'Sorğunu dəyişin və ya filtrləri sıfırlayın.',
+      'Move' => 'Köçür',
+      'Continue' => 'Davam et',
+      'Select all articles on this page' => 'Bu səhifədəki bütün məqalələri seç',
+      'Select articles' => 'Məqalələri seç',
       '%s article' => 
       array (
         0 => '%s məqalə',
@@ -175,6 +228,7 @@
       'Author:' => 'Müəllif:',
       'Readings' => 'Oxunmalar',
       'Actions' => 'Əməliyyatlar',
+      'Select article: %s' => 'Məqaləni seç: %s',
       'go to the discussion' => 'Müzakirəyə keç',
       'Your score: %d of 5' => 'Qiymətiniz: %d / 5',
       'Rate the article' => 'Məqaləni qiymətləndir',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Yoxlama gözləyən bütün məqalələr dərc edilsin?',
       'Approve all' => 'Hamısını təsdiqlə',
       'Waiting for moderation' => 'Yoxlama gözləyir',
+      'Hidden' => 'Gizli',
       'Status' => 'Status',
       'No articles pending moderation.' => 'Yoxlama gözləyən məqalə yoxdur.',
       'The articles the members write appear here before they are published.' => 'Üzvlərin yazdığı məqalələr dərc edilməzdən əvvəl burada görünür.',

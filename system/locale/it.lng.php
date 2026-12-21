@@ -286,6 +286,7 @@ Il numero è mostrato per evitare di rimuovere il supporto al vecchio schema men
       'Wrong data' => 'Dati non validi',
       'Error uploading file' => 'Errore durante il caricamento del file',
       'Method Not Allowed' => 'Metodo non consentito',
+      'Page not found' => 'Pagina non trovata',
       'ERROR: 404 Not Found' => 'ERRORE: 404 Pagina non trovata',
       'You are looking for something that doesn\'t exist or may have moved' => 'La pagina che cerchi non esiste o potrebbe essere stata spostata',
       'The session has expired' => 'La sessione è scaduta',
@@ -340,9 +341,13 @@ Il numero è mostrato per evitare di rimuovere il supporto al vecchio schema men
       'Ban already active' => 'Blocco già attivo',
       'Ban' => 'Blocco',
       'Ban not active' => 'Blocco non attivo',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Inserisci giorno, mese e anno oppure lascia vuoti tutti e tre i campi',
+      'There is no such date of birth' => 'Questa data di nascita non esiste',
       'Man' => 'Uomo',
       'Woman' => 'Donna',
       'The nickname needs at least one letter or digit' => 'Il nickname deve contenere almeno una lettera o una cifra',
+      'Enter a Telegram username, for example @username' => 'Inserisci un nome utente Telegram, ad esempio @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Inserisci un nome utente WhatsApp, ad esempio @username, oppure un numero con il prefisso internazionale, ad esempio +12025550123',
       'Somewhere on the site' => 'In una pagina del sito',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Il numero è mostrato per evitare di rimuovere il supporto al vecchio schema men
       'Published' => 'Pubblicato',
       'Draft' => 'Bozza',
       'Warning' => 'Avviso',
+      'Birthday' => 'Compleanno',
       'Cards' => 'Schede',
       'Title' => 'Titolo',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Testo di una pagina: una descrizione, un suggerimento o un paragrafo di aiuto.',
@@ -541,6 +547,12 @@ Il numero è mostrato per evitare di rimuovere il supporto al vecchio schema men
     'place' => 
     array (
       'Login' => 'Sta accedendo',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Giorno',
+      'Month' => 'Mese',
+      'Year' => 'Anno',
     ),
   ),
 );

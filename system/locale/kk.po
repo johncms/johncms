@@ -1160,6 +1160,10 @@ msgstr "Файлды жүктеу қатесі"
 msgid "Method Not Allowed"
 msgstr "Әдіске рұқсат етілмеген"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Бет табылмады"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "ҚАТЕ: 404 Табылмады"
@@ -1374,6 +1378,14 @@ msgstr "Бұғаттау"
 msgid "Ban not active"
 msgstr "Бұғаттау белсенді емес"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "Күнді, айды және жылды көрсетіңіз немесе үш өрісті де бос қалдырыңыз"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "Мұндай туған күн жоқ"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "Ер адам"
@@ -1385,6 +1397,14 @@ msgstr "Әйел адам"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "Лақап атта кемінде бір әріп немесе сан болуы керек"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "Telegram пайдаланушы атын енгізіңіз, мысалы, @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "WhatsApp пайдаланушы атын, мысалы, @username, немесе ел коды бар нөмірді, мысалы, +12025550123, енгізіңіз"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1549,6 +1569,22 @@ msgstr "Код жаңартылуда..."
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "Артқа"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "Күн"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "Ай"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "Жыл"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1870,6 +1906,10 @@ msgstr "Нобай"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "Ескерту"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "Туған күні"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2292,4 +2332,3 @@ msgstr "Беттерге бөлу"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Ашылмалы мәзірлер"
-

@@ -262,6 +262,7 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
       'Wrong data' => 'Dữ liệu không hợp lệ',
       'Error uploading file' => 'Lỗi tải lên tập tin',
       'Method Not Allowed' => 'Phương thức không được phép',
+      'Page not found' => 'Không tìm thấy trang',
       'ERROR: 404 Not Found' => 'LỖI: 404 Không tìm thấy',
       'You are looking for something that doesn\'t exist or may have moved' => 'Bạn đang tìm kiếm một cái gì đó không tồn tại hay đã bị xóa',
       'The session has expired' => 'Phiên đã hết hạn',
@@ -312,9 +313,13 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
       'Ban already active' => 'Người dùng đã bị cấm từ trước',
       'Ban' => 'Lệnh cấm',
       'Ban not active' => 'Lệnh cấm vô hiệu lực',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Nhập ngày, tháng và năm hoặc để trống cả ba ô',
+      'There is no such date of birth' => 'Không có ngày sinh như vậy',
       'Man' => 'Hot Boy',
       'Woman' => 'Hot Girl',
       'The nickname needs at least one letter or digit' => 'Biệt danh phải có ít nhất một chữ cái hoặc chữ số',
+      'Enter a Telegram username, for example @username' => 'Nhập tên người dùng Telegram, ví dụ @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Nhập tên người dùng WhatsApp, ví dụ @username, hoặc số điện thoại kèm mã quốc gia, ví dụ +12025550123',
       'Somewhere on the site' => 'Ở đâu đó trên trang web',
       'Day' => 'Ngày',
       'Value is required and can\'t be empty' => 'Giá trị là bắt buộc, không được để trống',
@@ -415,6 +420,7 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
       'Published' => 'Đã xuất bản',
       'Draft' => 'Bản nháp',
       'Warning' => 'Cảnh báo',
+      'Birthday' => 'Ngày sinh',
       'Cards' => 'Thẻ',
       'Title' => 'Tiêu đề',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Văn bản trên trang: mô tả, gợi ý hoặc đoạn trợ giúp.',
@@ -505,6 +511,12 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
     'place' => 
     array (
       'Login' => 'Đang đăng nhập',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Ngày',
+      'Month' => 'Tháng',
+      'Year' => 'Năm',
     ),
   ),
 );

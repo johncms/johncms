@@ -286,6 +286,7 @@ Die Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nich
       'Wrong data' => 'Ungültige Daten',
       'Error uploading file' => 'Fehler beim Hochladen der Datei',
       'Method Not Allowed' => 'Methode nicht zulässig',
+      'Page not found' => 'Seite nicht gefunden',
       'ERROR: 404 Not Found' => 'FEHLER: 404 Nicht gefunden',
       'You are looking for something that doesn\'t exist or may have moved' => 'Du suchst etwas, das nicht existiert oder verschoben wurde',
       'The session has expired' => 'Die Sitzung ist abgelaufen',
@@ -340,9 +341,13 @@ Die Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nich
       'Ban already active' => 'Sperre bereits aktiv',
       'Ban' => 'Sperre',
       'Ban not active' => 'Sperre nicht aktiv',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Gib Tag, Monat und Jahr an oder lass alle drei Felder leer',
+      'There is no such date of birth' => 'Dieses Geburtsdatum gibt es nicht',
       'Man' => 'Männlich',
       'Woman' => 'Weiblich',
       'The nickname needs at least one letter or digit' => 'Der Spitzname muss mindestens einen Buchstaben oder eine Ziffer enthalten',
+      'Enter a Telegram username, for example @username' => 'Gib einen Telegram-Benutzernamen ein, zum Beispiel @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Gib einen WhatsApp-Benutzernamen ein, zum Beispiel @username, oder eine Nummer mit Ländervorwahl, zum Beispiel +12025550123',
       'Somewhere on the site' => 'Irgendwo auf der Website',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Die Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nich
       'Published' => 'Veröffentlicht',
       'Draft' => 'Entwurf',
       'Warning' => 'Warnung',
+      'Birthday' => 'Geburtstag',
       'Cards' => 'Karten',
       'Title' => 'Titel',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Der Text einer Seite: eine Beschreibung, ein Hinweis oder ein Hilfsabsatz.',
@@ -541,6 +547,12 @@ Die Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nich
     'place' => 
     array (
       'Login' => 'Meldet sich an',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Tag',
+      'Month' => 'Monat',
+      'Year' => 'Jahr',
     ),
   ),
 );

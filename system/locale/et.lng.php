@@ -286,6 +286,7 @@ Arv kuvatakse selleks, et vana skeemi tuge ei eemaldataks enne, kui seda enam ei
       'Wrong data' => 'Sobimatud andmed',
       'Error uploading file' => 'Faili üleslaadimine ebaõnnestus',
       'Method Not Allowed' => 'Meetod pole lubatud',
+      'Page not found' => 'Lehte ei leitud',
       'ERROR: 404 Not Found' => 'VIGA: 404 Ei leitud',
       'You are looking for something that doesn\'t exist or may have moved' => 'Otsitavat sisu pole olemas või see on teisaldatud',
       'The session has expired' => 'Seanss aegus',
@@ -340,9 +341,13 @@ Arv kuvatakse selleks, et vana skeemi tuge ei eemaldataks enne, kui seda enam ei
       'Ban already active' => 'Bänn juba kehtib',
       'Ban' => 'Bänn',
       'Ban not active' => 'Bänn ei kehti',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Sisesta päev, kuu ja aasta või jäta kõik kolm välja tühjaks',
+      'There is no such date of birth' => 'Sellist sünnikuupäeva pole olemas',
       'Man' => 'Mees',
       'Woman' => 'Naine',
       'The nickname needs at least one letter or digit' => 'Hüüdnimi peab sisaldama vähemalt üht tähte või numbrit',
+      'Enter a Telegram username, for example @username' => 'Sisesta Telegrami kasutajanimi, näiteks @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Sisesta WhatsAppi kasutajanimi, näiteks @username, või number koos riigikoodiga, näiteks +12025550123',
       'Somewhere on the site' => 'Kuskil saidil',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Arv kuvatakse selleks, et vana skeemi tuge ei eemaldataks enne, kui seda enam ei
       'Published' => 'Avaldatud',
       'Draft' => 'Mustand',
       'Warning' => 'Hoiatus',
+      'Birthday' => 'Sünnipäev',
       'Cards' => 'Kaardid',
       'Title' => 'Pealkiri',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Lehe tekst: kirjeldus, vihje või abiteksti lõik.',
@@ -541,6 +547,12 @@ Arv kuvatakse selleks, et vana skeemi tuge ei eemaldataks enne, kui seda enam ei
     'place' => 
     array (
       'Login' => 'Sisselogimine',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Päev',
+      'Month' => 'Kuu',
+      'Year' => 'Aasta',
     ),
   ),
 );

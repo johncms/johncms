@@ -23,6 +23,8 @@
       'Access forbidden' => 'Zugriff verweigert',
       'Article "%s" has been deleted.' => 'Der Artikel „%s“ wurde gelöscht.',
       'Cover image for article "%s" has been deleted.' => 'Das Titelbild des Artikels „%s“ wurde gelöscht.',
+      'Choose the articles and what to do with them.' => 'Wähle die Artikel und die gewünschte Aktion aus.',
+      'Select at most %d articles.' => 'Wähle höchstens %d Artikel aus.',
       'Section "%s" has been deleted.' => 'Der Bereich „%s“ wurde gelöscht.',
       'Section "%s" has been deleted with all its contents.' => 'Der Bereich „%s“ wurde mit seinem gesamten Inhalt gelöscht.',
       'Section "%s" has been deleted, its contents moved to "%s".' => 'Der Bereich „%s“ wurde gelöscht. Sein Inhalt wurde nach „%s“ verschoben.',
@@ -35,7 +37,39 @@
       'Date' => 'Datum',
       'Edit Article' => 'Artikel bearbeiten',
       'Choose a section of articles' => 'Wähle einen Bereich mit Artikeln aus.',
+      'The chosen articles are gone: somebody has deleted them.' => 'Die ausgewählten Artikel wurden inzwischen gelöscht.',
+      'Publish the articles' => 'Artikel veröffentlichen',
+      'Unpublish the articles' => 'Veröffentlichung der Artikel zurücknehmen',
+      'Move the articles' => 'Artikel verschieben',
+      'Delete the articles' => 'Artikel löschen',
+      'Bulk actions' => 'Massenaktionen',
+      '%d article is published.' => 
+      array (
+        0 => '%d Artikel wurde veröffentlicht.',
+        1 => '%d Artikel wurden veröffentlicht.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => 'Die Veröffentlichung von %d Artikel wurde zurückgenommen.',
+        1 => 'Die Veröffentlichung von %d Artikeln wurde zurückgenommen.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d Artikel wurde verschoben.',
+        1 => '%d Artikel wurden verschoben.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d Artikel wurde gelöscht.',
+        1 => '%d Artikel wurden gelöscht.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d Artikel blieb unverändert.',
+        1 => '%d Artikel blieben unverändert.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Die Änderungen wurden gespeichert, aber das Titelbild konnte nicht hochgeladen werden.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Die Änderungen wurden gespeichert. Die Moderatoren haben den Artikel ausgeblendet: Leser sehen ihn nicht.',
       'Changes saved successfully.' => 'Änderungen erfolgreich gespeichert.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Die Änderungen wurden gespeichert. Der Artikel wird angezeigt, sobald ein Moderator ihn veröffentlicht.',
       'Edit Section' => 'Bereich bearbeiten',
@@ -48,6 +82,7 @@
       'New Articles' => 'Neue Artikel',
       'Moderation Articles' => 'Artikel zur Moderation',
       'The article "%s" is published.' => 'Der Artikel „%s“ wurde veröffentlicht.',
+      'The article "%s" is hidden from the readers.' => 'Der Artikel „%s“ ist für die Leser ausgeblendet.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'Der Artikel „%s“ ist für Leser nicht mehr sichtbar und wartet wieder auf Freigabe.',
       'Publish all' => 'Alle veröffentlichen',
       'All the articles waiting for moderation are published.' => 'Alle auf Freigabe wartenden Artikel wurden veröffentlicht.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Textdatei auswählen',
       'A .txt file takes the place of the text above.' => 'Eine .txt-Datei ersetzt den obigen Text.',
       'Separated by commas.' => 'Durch Kommas getrennt.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Der Artikel wartet auf Freigabe. Er bleibt in der Warteschlange, bis du diese Option einschaltest.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Ist die Option ausgeschaltet, wird der Artikel ausgeblendet: Nur Moderatoren sehen ihn.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Wenn die Option deaktiviert ist, wartet der Artikel auf Freigabe und ist nur für Moderatoren sichtbar.',
       'Cover' => 'Titelbild',
       'Delete Cover Image' => 'Titelbild löschen',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Der Artikel hat danach kein Titelbild mehr. Das kann nicht rückgängig gemacht werden.',
       'From the section “%s”' => 'Aus dem Bereich „%s“',
       'published %s' => 'veröffentlicht %s',
+      'The article is hidden: only the moderators see it.' => 'Der Artikel ist ausgeblendet: Nur Moderatoren sehen ihn.',
       '%s reading' => 
       array (
         0 => '%s Aufruf',
         1 => '%s Aufrufe',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Die Artikel werden veröffentlicht. Bereits veröffentlichte Artikel bleiben unverändert.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Die Artikel werden für die Leser ausgeblendet. In die Warteschlange der Moderation kommen sie nicht zurück.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Die Artikel werden in den Bereich „%s“ verschoben. Ihre Adressen ändern sich, die alten Links funktionieren aber weiterhin.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Die Artikel werden samt Titelbildern, Kommentaren, Tags und Bewertungen gelöscht. Das lässt sich nicht rückgängig machen.',
+      'Chosen articles: %d' => 'Ausgewählte Artikel: %d',
+      'Close' => 'Schließen',
       'The article is waiting for moderation: only the moderators see it.' => 'Der Artikel wartet auf Freigabe und ist nur für Moderatoren sichtbar.',
       'Download file' => 'Datei herunterladen',
       'Edit' => 'Bearbeiten',
+      'Hide' => 'Ausblenden',
       'Unpublish' => 'Veröffentlichung zurücknehmen',
       'Delete the article?' => 'Artikel löschen?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Zusammen mit dem Artikel werden auch seine Kommentare, Tags und Bewertungen gelöscht. Das kann nicht rückgängig gemacht werden.',
@@ -154,6 +199,10 @@
       'Comments' => 'Kommentare',
       'Search articles' => 'Artikel suchen',
       'Title or ID' => 'Titel oder ID',
+      'Selected: %d' => 'Ausgewählt: %d',
+      '%d not shown' => '%d nicht auf dieser Seite',
+      'Move to' => 'Verschieben nach',
+      'Clear selection' => 'Auswahl aufheben',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s Artikel wartet auf Freigabe.',
@@ -162,6 +211,10 @@
       'Show them' => 'Anzeigen',
       'No articles found' => 'Keine Artikel gefunden',
       'Change the search or reset the filters.' => 'Ändere die Suchanfrage oder setze die Filter zurück.',
+      'Move' => 'Verschieben',
+      'Continue' => 'Weiter',
+      'Select all articles on this page' => 'Alle Artikel auf dieser Seite auswählen',
+      'Select articles' => 'Artikel auswählen',
       '%s article' => 
       array (
         0 => '%s Artikel',
@@ -175,6 +228,7 @@
       'Author:' => 'Autor:',
       'Readings' => 'Aufrufe',
       'Actions' => 'Aktionen',
+      'Select article: %s' => 'Artikel auswählen: %s',
       'go to the discussion' => 'Zur Diskussion',
       'Your score: %d of 5' => 'Deine Bewertung: %d von 5',
       'Rate the article' => 'Artikel bewerten',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Möchtest du alle Artikel freigeben, die auf Moderation warten?',
       'Approve all' => 'Alle freigeben',
       'Waiting for moderation' => 'Warten auf Freigabe',
+      'Hidden' => 'Ausgeblendet',
       'Status' => 'Status',
       'No articles pending moderation.' => 'Keine Artikel warten auf Freigabe.',
       'The articles the members write appear here before they are published.' => 'Hier erscheinen die von Mitgliedern verfassten Artikel vor ihrer Veröffentlichung.',

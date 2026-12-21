@@ -154,6 +154,16 @@ msgstr "“%s” makalesi silindi."
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "“%s” makalesinin kapak görseli silindi."
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "Makaleleri seçin ve uygulanacak işlemi belirtin."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "En fazla %d makale seçin."
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,73 @@ msgstr "Makaleyi düzenle"
 msgid "Choose a section of articles"
 msgstr "Makalelerin yer aldığı bir bölüm seçin"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "Seçilen makaleler artık yok. Başka biri makaleleri silmiş."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "Makaleleri yayımla"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "Makaleleri yayından kaldır"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "Makaleleri taşı"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "Makaleleri sil"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "Toplu işlemler"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "%d makale yayımlandı."
+msgstr[1] "%d makale yayımlandı."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "%d makale yayından kaldırıldı."
+msgstr[1] "%d makale yayından kaldırıldı."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "%d makale taşındı."
+msgstr[1] "%d makale taşındı."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "%d makale silindi."
+msgstr[1] "%d makale silindi."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d makale olduğu gibi bırakıldı."
+msgstr[1] "%d makale olduğu gibi bırakıldı."
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "Değişiklikler kaydedildi ancak kapak görseli yüklenemedi."
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "Değişiklikler kaydedildi. Makale moderatörler tarafından gizlendi: okuyucular makaleyi görmez."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +346,11 @@ msgstr "Makale inceleme"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "“%s” makalesi yayımlandı."
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "“%s” makalesi okuyuculardan gizlendi."
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +623,14 @@ msgstr ".txt dosyasının içeriği yukarıdaki metnin yerine geçer."
 msgid "Separated by commas."
 msgstr "Virgülle ayırın."
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "Makale inceleme bekliyor. Bu seçeneği açana kadar sırada kalır."
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "Bu seçeneği kapatırsanız makale gizlenir: yalnızca moderatörler görür."
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "Bu ayar kapalıyken makale inceleme bekler ve onu yalnızca moderatörler görür."
@@ -625,11 +712,39 @@ msgstr "“%s” bölümünden"
 msgid "published %s"
 msgstr "Yayımlanma: %s"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "Makale gizli: yalnızca moderatörler görür."
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s okunma"
 msgstr[1] "%s okunma"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "Makaleler yayımlanır. Daha önce yayımlanan makaleler olduğu gibi kalır."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "Makaleler okuyuculardan gizlenir. İnceleme sırasına geri dönmez."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "Makaleler “%s” bölümüne taşınır. Adresleri değişir, ancak eski bağlantılar çalışmaya devam eder."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "Makaleler kapakları, yorumları, etiketleri ve puanlarıyla birlikte silinir. Bu işlem geri alınamaz."
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "Seçilen makale sayısı: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "Kapat"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -646,6 +761,10 @@ msgstr "Dosyayı indir"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "Düzenle"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "Gizle"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -702,6 +821,23 @@ msgstr "Makalelerde ara"
 msgid "Title or ID"
 msgstr "Başlık veya ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "Seçilen: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "%d tanesi gösterilmiyor"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "Taşıma hedefi"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "Seçimi temizle"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -719,6 +855,23 @@ msgstr "Makale bulunamadı"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "Aramayı değiştirin veya filtreleri sıfırlayın."
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "Taşı"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "Devam et"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "Bu sayfadaki tüm makaleleri seç"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "Makale seç"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -765,6 +918,10 @@ msgstr "Okunma"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "İşlemler"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "Makaleyi seç: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -922,6 +1079,12 @@ msgstr "Tümünü onayla"
 msgid "Waiting for moderation"
 msgstr "İnceleme bekliyor"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "Gizli"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "Durum"
@@ -1047,4 +1210,3 @@ msgstr "Öne çıkan makaleler"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Okunan, puanlanan ve yorumlanan makaleler burada görünür."
-

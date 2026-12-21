@@ -23,6 +23,8 @@
       'Access forbidden' => 'Juurdepääs keelatud',
       'Article "%s" has been deleted.' => 'Artikkel „%s“ kustutati.',
       'Cover image for article "%s" has been deleted.' => 'Artikli „%s“ kaanepilt kustutati.',
+      'Choose the articles and what to do with them.' => 'Vali artiklid ja nendega tehtav toiming.',
+      'Select at most %d articles.' => 'Vali kuni %d artiklit.',
       'Section "%s" has been deleted.' => 'Jaotis „%s“ kustutati.',
       'Section "%s" has been deleted with all its contents.' => 'Jaotis „%s“ kustutati koos kogu sisuga.',
       'Section "%s" has been deleted, its contents moved to "%s".' => 'Jaotis „%s“ kustutati ja selle sisu teisaldati jaotisse „%s“.',
@@ -35,7 +37,39 @@
       'Date' => 'Kuupäev',
       'Edit Article' => 'Muuda artiklit',
       'Choose a section of articles' => 'Vali artiklijaotis',
+      'The chosen articles are gone: somebody has deleted them.' => 'Valitud artikleid pole enam, sest keegi kustutas need.',
+      'Publish the articles' => 'Avalda artiklid',
+      'Unpublish the articles' => 'Tühista artiklite avaldamine',
+      'Move the articles' => 'Teisalda artiklid',
+      'Delete the articles' => 'Kustuta artiklid',
+      'Bulk actions' => 'Hulgitoimingud',
+      '%d article is published.' => 
+      array (
+        0 => 'Avaldati %d artikkel.',
+        1 => 'Avaldati %d artiklit.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => 'Tühistati %d artikli avaldamine.',
+        1 => 'Tühistati %d artikli avaldamine.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => 'Teisaldati %d artikkel.',
+        1 => 'Teisaldati %d artiklit.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => 'Kustutati %d artikkel.',
+        1 => 'Kustutati %d artiklit.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => 'Muutmata jäi %d artikkel.',
+        1 => 'Muutmata jäi %d artiklit.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Muudatused salvestati, kuid kaanepilti ei õnnestunud üles laadida.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Muudatused salvestati. Moderaatorid on artikli peitnud: lugejad seda ei näe.',
       'Changes saved successfully.' => 'Muudatused on salvestatud.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Muudatused salvestati. Artikkel ilmub pärast seda, kui moderaator selle avaldab.',
       'Edit Section' => 'Muuda jaotist',
@@ -48,6 +82,7 @@
       'New Articles' => 'Uued artiklid',
       'Moderation Articles' => 'Artiklite modereerimine',
       'The article "%s" is published.' => 'Artikkel „%s“ avaldati.',
+      'The article "%s" is hidden from the readers.' => 'Artikkel „%s“ on lugejate eest peidetud.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => 'Artikkel „%s“ on lugejate eest peidetud ja ootab taas modereerimist.',
       'Publish all' => 'Avalda kõik',
       'All the articles waiting for moderation are published.' => 'Kõik modereerimist oodanud artiklid on avaldatud.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Vali tekstifail',
       'A .txt file takes the place of the text above.' => '.txt-fail asendab ülal oleva teksti.',
       'Separated by commas.' => 'Eralda komadega.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Artikkel ootab modereerimist. See jääb järjekorda, kuni sa selle valiku sisse lülitad.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Kui lülitad selle valiku välja, peidetakse artikkel: seda näevad ainult moderaatorid.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Kui see on välja lülitatud, ootab artikkel modereerimist ja seda näevad ainult moderaatorid.',
       'Cover' => 'Kaanepilt',
       'Delete Cover Image' => 'Kustuta kaanepilt',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Artikkel jääb kaanepildita. Seda ei saa tagasi võtta.',
       'From the section “%s”' => 'Jaotisest „%s“',
       'published %s' => 'avaldatud %s',
+      'The article is hidden: only the moderators see it.' => 'Artikkel on peidetud: seda näevad ainult moderaatorid.',
       '%s reading' => 
       array (
         0 => '%s lugemine',
         1 => '%s lugemist',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Artiklid avaldatakse. Juba avaldatud artiklid jäävad muutmata.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Artiklid peidetakse lugejate eest. Modereerimise järjekorda need tagasi ei lähe.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Artiklid teisaldatakse jaotisse „%s“. Nende aadressid muutuvad, kuid vanad lingid töötavad edasi.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Artiklid kustutatakse koos kaanepiltide, kommentaaride, siltide ja hinnangutega. Seda ei saa tagasi võtta.',
+      'Chosen articles: %d' => 'Valitud artikleid: %d',
+      'Close' => 'Sulge',
       'The article is waiting for moderation: only the moderators see it.' => 'Artikkel ootab modereerimist ja seda näevad ainult moderaatorid.',
       'Download file' => 'Laadi fail alla',
       'Edit' => 'Muuda',
+      'Hide' => 'Peida',
       'Unpublish' => 'Tühista avaldamine',
       'Delete the article?' => 'Kas kustutada artikkel?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Koos artikliga kustutatakse selle kommentaarid, sildid ja hinnang. Seda ei saa tagasi võtta.',
@@ -154,6 +199,10 @@
       'Comments' => 'Kommentaarid',
       'Search articles' => 'Otsi artikleid',
       'Title or ID' => 'Pealkiri või ID',
+      'Selected: %d' => 'Valitud: %d',
+      '%d not shown' => 'Kuvamata: %d',
+      'Move to' => 'Teisalda jaotisse',
+      'Clear selection' => 'Tühjenda valik',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s artikkel ootab modereerimist.',
@@ -162,6 +211,10 @@
       'Show them' => 'Kuva artiklid',
       'No articles found' => 'Artikleid ei leitud',
       'Change the search or reset the filters.' => 'Muuda otsingut või lähtesta filtrid.',
+      'Move' => 'Teisalda',
+      'Continue' => 'Jätka',
+      'Select all articles on this page' => 'Vali kõik selle lehe artiklid',
+      'Select articles' => 'Vali artiklid',
       '%s article' => 
       array (
         0 => '%s artikkel',
@@ -175,6 +228,7 @@
       'Author:' => 'Autor:',
       'Readings' => 'Lugemised',
       'Actions' => 'Toimingud',
+      'Select article: %s' => 'Vali artikkel: %s',
       'go to the discussion' => 'mine arutelu juurde',
       'Your score: %d of 5' => 'Sinu hinnang: %d / 5',
       'Rate the article' => 'Hinda artiklit',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Kas avaldada kõik modereerimist ootavad artiklid?',
       'Approve all' => 'Kinnita kõik',
       'Waiting for moderation' => 'Ootab modereerimist',
+      'Hidden' => 'Peidetud',
       'Status' => 'Olek',
       'No articles pending moderation.' => 'Ükski artikkel ei oota modereerimist.',
       'The articles the members write appear here before they are published.' => 'Kasutajate kirjutatud artiklid ilmuvad siia enne avaldamist.',

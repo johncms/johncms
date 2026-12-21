@@ -286,6 +286,7 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
       'Wrong data' => 'Notoʻgʻri maʼlumotlar',
       'Error uploading file' => 'Faylni yuklashda xatolik yuz berdi',
       'Method Not Allowed' => 'Usulga ruxsat berilmagan',
+      'Page not found' => 'Sahifa topilmadi',
       'ERROR: 404 Not Found' => '404 xatosi: Sahifa topilmadi',
       'You are looking for something that doesn\'t exist or may have moved' => 'Siz mavjud boʻlmagan yoki koʻchirilgan narsani qidirmoqdasiz',
       'The session has expired' => 'Seans muddati tugadi',
@@ -340,9 +341,13 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
       'Ban already active' => 'Taqiq allaqachon faol',
       'Ban' => 'Taqiq',
       'Ban not active' => 'Taqiq faol emas',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Kun, oy va yilni kiriting yoki uchala maydonni ham boʻsh qoldiring',
+      'There is no such date of birth' => 'Bunday tugʻilgan sana mavjud emas',
       'Man' => 'Erkak',
       'Woman' => 'Ayol',
       'The nickname needs at least one letter or digit' => 'Taxallusda kamida bitta harf yoki raqam boʻlishi kerak',
+      'Enter a Telegram username, for example @username' => 'Telegram foydalanuvchi nomini kiriting, masalan, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp foydalanuvchi nomini, masalan, @username, yoki mamlakat kodi bilan raqamni, masalan, +12025550123, kiriting',
       'Somewhere on the site' => 'Saytning biron bir joyida',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
       'Published' => 'Eʼlon qilingan',
       'Draft' => 'Qoralama',
       'Warning' => 'Ogohlantirish',
+      'Birthday' => 'Tugʻilgan kun',
       'Cards' => 'Kartochkalar',
       'Title' => 'Sarlavha',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Sahifa matni: tavsif, koʻrsatma yoki yordam xatboshisi.',
@@ -541,6 +547,12 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
     'place' => 
     array (
       'Login' => 'Tizimga kirmoqda',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Kun',
+      'Month' => 'Oy',
+      'Year' => 'Yil',
     ),
   ),
 );

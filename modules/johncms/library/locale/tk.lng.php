@@ -23,6 +23,8 @@
       'Access forbidden' => 'Girmek gadagan',
       'Article "%s" has been deleted.' => '«%s» makalasy pozuldy.',
       'Cover image for article "%s" has been deleted.' => '«%s» makalasynyň gapak suraty pozuldy.',
+      'Choose the articles and what to do with them.' => 'Makalalary we ýerine ýetiriljek amaly saýlaň.',
+      'Select at most %d articles.' => 'Iň köp %d makala saýlaň.',
       'Section "%s" has been deleted.' => '«%s» bölümi pozuldy.',
       'Section "%s" has been deleted with all its contents.' => '«%s» bölümi ähli mazmuny bilen bile pozuldy.',
       'Section "%s" has been deleted, its contents moved to "%s".' => '«%s» bölümi pozuldy, mazmuny «%s» bölümine geçirildi.',
@@ -35,7 +37,39 @@
       'Date' => 'Sene',
       'Edit Article' => 'Makalany üýtget',
       'Choose a section of articles' => 'Makalalar bölümini saýlaň',
+      'The chosen articles are gone: somebody has deleted them.' => 'Saýlanan makalalary başga biri pozupdyr.',
+      'Publish the articles' => 'Makalalary çap et',
+      'Unpublish the articles' => 'Makalalary çapdan aýyr',
+      'Move the articles' => 'Makalalary geçir',
+      'Delete the articles' => 'Makalalary poz',
+      'Bulk actions' => 'Köpçülikleýin amallar',
+      '%d article is published.' => 
+      array (
+        0 => '%d makala çap edildi.',
+        1 => '%d makala çap edildi.',
+      ),
+      '%d article is unpublished.' => 
+      array (
+        0 => '%d makala çapdan aýryldy.',
+        1 => '%d makala çapdan aýryldy.',
+      ),
+      '%d article is moved.' => 
+      array (
+        0 => '%d makala geçirildi.',
+        1 => '%d makala geçirildi.',
+      ),
+      '%d article is deleted.' => 
+      array (
+        0 => '%d makala pozuldy.',
+        1 => '%d makala pozuldy.',
+      ),
+      '%d article is left as it was.' => 
+      array (
+        0 => '%d makala üýtgedilmedi.',
+        1 => '%d makala üýtgedilmedi.',
+      ),
       'The changes are saved, but the cover could not be uploaded.' => 'Üýtgeşmeler saklandy, ýöne gapak suratyny ýükläp bolmady.',
+      'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Üýtgeşmeler saklandy. Makalany moderatorlar gizledi: okyjylar ony görmeýär.',
       'Changes saved successfully.' => 'Üýtgeşmeler üstünlikli saklandy.',
       'Changes saved. The article is shown once a moderator publishes it.' => 'Üýtgeşmeler saklandy. Makala moderator çap edenden soň görkeziler.',
       'Edit Section' => 'Bölümi üýtget',
@@ -48,6 +82,7 @@
       'New Articles' => 'Täze makalalar',
       'Moderation Articles' => 'Makalalary barlamak',
       'The article "%s" is published.' => '«%s» makalasy çap edildi.',
+      'The article "%s" is hidden from the readers.' => '«%s» makalasy okyjylardan gizlendi.',
       'The article "%s" is hidden from the readers and waits for moderation again.' => '«%s» makalasy okyjylardan gizlenildi we ýene barlaga garaşýar.',
       'Publish all' => 'Hemmesini çap et',
       'All the articles waiting for moderation are published.' => 'Barlaga garaşýan ähli makalalar çap edildi.',
@@ -111,6 +146,8 @@
       'Select the text file' => 'Tekst faýlyny saýlaň',
       'A .txt file takes the place of the text above.' => '.txt faýly ýokardaky tekstiň ornuny tutar.',
       'Separated by commas.' => 'Oturlar bilen aýryň.',
+      'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Makala barlaga garaşýar. Bu saýlawy açýançaňyz, ol nobatda galar.',
+      'Turned off, the article is hidden: only the moderators see it.' => 'Bu saýlawy öçürseňiz, makala gizlener: ony diňe moderatorlar görer.',
       'Turned off, the article waits for moderation and only the moderators see it.' => 'Öçürilse, makala barlaga garaşýar we ony diňe moderatorlar görýär.',
       'Cover' => 'Gapak suraty',
       'Delete Cover Image' => 'Gapak suratyny poz',
@@ -130,14 +167,22 @@
       'The article stays without a cover. This cannot be undone.' => 'Makala gapak suratsyz galar. Bu amaly yzyna gaýtaryp bolmaýar.',
       'From the section “%s”' => '«%s» bölüminden',
       'published %s' => 'çap edilen wagty: %s',
+      'The article is hidden: only the moderators see it.' => 'Makala gizlenen: ony diňe moderatorlar görýär.',
       '%s reading' => 
       array (
         0 => '%s gezek okaldy',
         1 => '%s gezek okaldy',
       ),
+      'The articles will be published. Those already published are left as they are.' => 'Makalalar çap ediler. Öň çap edilen makalalar üýtgemez.',
+      'The articles will be hidden from the readers. They will not go back to the moderation queue.' => 'Makalalar okyjylardan gizlener. Olar barlag nobatyna gaýdyp barmaz.',
+      'The articles will be moved to the section "%s". Their addresses will change, but the old links will keep working.' => 'Makalalar «%s» bölümine geçiriler. Olaryň salgylary üýtgär, ýöne köne baglanyşyklar işlemegini dowam etdirer.',
+      'The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone.' => 'Makalalar gapak suratlary, teswirleri, bellikleri we bahalary bilen bile pozular. Bu amaly yzyna gaýtaryp bolmaz.',
+      'Chosen articles: %d' => 'Saýlanan makalalar: %d',
+      'Close' => 'Ýap',
       'The article is waiting for moderation: only the moderators see it.' => 'Makala barlaga garaşýar. Ony diňe moderatorlar görüp bilýär.',
       'Download file' => 'Faýly ýükläp al',
       'Edit' => 'Üýtget',
+      'Hide' => 'Gizle',
       'Unpublish' => 'Çapdan aýyr',
       'Delete the article?' => 'Makala pozulsynmy?',
       'Its comments, tags and rating are deleted with it. This cannot be undone.' => 'Onuň bilen bile teswirleri, bellikleri we reýtingi hem pozular. Bu amaly yzyna gaýtaryp bolmaýar.',
@@ -154,6 +199,10 @@
       'Comments' => 'Teswirler',
       'Search articles' => 'Makalalary gözle',
       'Title or ID' => 'Ady ýa-da ID',
+      'Selected: %d' => 'Saýlanan: %d',
+      '%d not shown' => '%d sany görkezilmeýär',
+      'Move to' => 'Şu ýere geçir',
+      'Clear selection' => 'Saýlawy arassala',
       '%s article is waiting for moderation.' => 
       array (
         0 => '%s makala barlaga garaşýar.',
@@ -162,6 +211,10 @@
       'Show them' => 'Olary görkez',
       'No articles found' => 'Makala tapylmady',
       'Change the search or reset the filters.' => 'Gözlegi üýtgediň ýa-da süzgüçleri arassalaň.',
+      'Move' => 'Geçir',
+      'Continue' => 'Dowam et',
+      'Select all articles on this page' => 'Bu sahypadaky ähli makalalary saýla',
+      'Select articles' => 'Makalalary saýla',
       '%s article' => 
       array (
         0 => '%s makala',
@@ -175,6 +228,7 @@
       'Author:' => 'Awtor:',
       'Readings' => 'Okalma sany',
       'Actions' => 'Amallar',
+      'Select article: %s' => 'Makalany saýla: %s',
       'go to the discussion' => 'çekişmä geç',
       'Your score: %d of 5' => 'Bahaňyz: 5-den %d',
       'Rate the article' => 'Makala baha ber',
@@ -224,6 +278,7 @@
       'Publish all the articles waiting for moderation?' => 'Barlaga garaşýan ähli makalalar çap edilsinmi?',
       'Approve all' => 'Ählisini tassykla',
       'Waiting for moderation' => 'Barlaga garaşýar',
+      'Hidden' => 'Gizlenen',
       'Status' => 'Ýagdaýy',
       'No articles pending moderation.' => 'Barlaga garaşýan makala ýok.',
       'The articles the members write appear here before they are published.' => 'Agzalaryň ýazan makalalary çap edilmezden öň şu ýerde görkezilýär.',

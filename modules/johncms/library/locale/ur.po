@@ -154,6 +154,16 @@ msgstr "«%s» مضمون حذف کر دیا گیا۔"
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "«%s» مضمون کی سرورق کی تصویر حذف کر دی گئی۔"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:49
+msgid "Choose the articles and what to do with them."
+msgstr "مضامین اور مطلوبہ کارروائی منتخب کریں۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:52
+#: modules/johncms/library/templates/admin/articles.twig:65
+#, php-format
+msgid "Select at most %d articles."
+msgstr "زیادہ سے زیادہ %d مضامین منتخب کریں۔"
+
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
@@ -208,9 +218,73 @@ msgstr "مضمون میں ترمیم کریں"
 msgid "Choose a section of articles"
 msgstr "مضامین والا سیکشن منتخب کریں"
 
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:67
+msgid "The chosen articles are gone: somebody has deleted them."
+msgstr "منتخب مضامین موجود نہیں ہیں۔ کسی نے انہیں حذف کر دیا ہے۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:105
+msgid "Publish the articles"
+msgstr "مضامین شائع کریں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:106
+msgid "Unpublish the articles"
+msgstr "مضامین کی اشاعت ختم کریں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:107
+msgid "Move the articles"
+msgstr "مضامین منتقل کریں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:108
+msgid "Delete the articles"
+msgstr "مضامین حذف کریں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:126
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+msgid "Bulk actions"
+msgstr "اجتماعی کارروائیاں"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:148
+#, php-format
+msgid "%d article is published."
+msgid_plural "%d articles are published."
+msgstr[0] "%d مضمون شائع کر دیا گیا۔"
+msgstr[1] "%d مضامین شائع کر دیے گئے۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:149
+#, php-format
+msgid "%d article is unpublished."
+msgid_plural "%d articles are unpublished."
+msgstr[0] "%d مضمون کی اشاعت ختم کر دی گئی۔"
+msgstr[1] "%d مضامین کی اشاعت ختم کر دی گئی۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:150
+#, php-format
+msgid "%d article is moved."
+msgid_plural "%d articles are moved."
+msgstr[0] "%d مضمون منتقل کر دیا گیا۔"
+msgstr[1] "%d مضامین منتقل کر دیے گئے۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:151
+#, php-format
+msgid "%d article is deleted."
+msgid_plural "%d articles are deleted."
+msgstr[0] "%d مضمون حذف کر دیا گیا۔"
+msgstr[1] "%d مضامین حذف کر دیے گئے۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleBulkController.php:156
+#, php-format
+msgid "%d article is left as it was."
+msgid_plural "%d articles are left as they were."
+msgstr[0] "%d مضمون جوں کا توں رہا۔"
+msgstr[1] "%d مضامین جوں کے توں رہے۔"
+
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr "تبدیلیاں محفوظ ہو گئیں، لیکن سرورق کی تصویر اپ لوڈ نہیں ہو سکی۔"
+
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Changes saved. The article is hidden by the moderators: the readers do not see it."
+msgstr "تبدیلیاں محفوظ ہو گئیں۔ ماڈریٹرز نے یہ مضمون چھپا دیا ہے: قارئین اسے نہیں دیکھ سکتے۔"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -272,6 +346,11 @@ msgstr "مضامین کا جائزہ"
 #, php-format
 msgid "The article \"%s\" is published."
 msgstr "«%s» مضمون شائع ہو گیا۔"
+
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
+#, php-format
+msgid "The article \"%s\" is hidden from the readers."
+msgstr "«%s» مضمون قارئین سے چھپا دیا گیا ہے۔"
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:50
 #, php-format
@@ -544,6 +623,14 @@ msgstr ".txt فائل اوپر کے متن کی جگہ لے گی۔"
 msgid "Separated by commas."
 msgstr "کوموں سے الگ کریں۔"
 
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
+msgstr "مضمون جائزے کا منتظر ہے۔ جب تک آپ یہ اختیار آن نہیں کرتے، یہ قطار میں رہے گا۔"
+
+#: modules/johncms/library/templates/admin/article-form.twig:122
+msgid "Turned off, the article is hidden: only the moderators see it."
+msgstr "یہ اختیار بند کرنے پر مضمون چھپ جائے گا: اسے صرف ماڈریٹرز دیکھ سکیں گے۔"
+
 #: modules/johncms/library/templates/admin/article-form.twig:130
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr "بند ہونے پر مضمون جائزے کا منتظر رہے گا اور اسے صرف ماڈریٹرز دیکھ سکیں گے۔"
@@ -625,11 +712,39 @@ msgstr "«%s» سیکشن سے"
 msgid "published %s"
 msgstr "%s کو شائع ہوا"
 
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is hidden: only the moderators see it."
+msgstr "مضمون پوشیدہ ہے: اسے صرف ماڈریٹرز دیکھ سکتے ہیں۔"
+
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s بار پڑھا گیا"
 msgstr[1] "%s بار پڑھا گیا"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:36
+msgid "The articles will be published. Those already published are left as they are."
+msgstr "مضامین شائع ہو جائیں گے۔ پہلے سے شائع شدہ مضامین جوں کے توں رہیں گے۔"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:38
+msgid "The articles will be hidden from the readers. They will not go back to the moderation queue."
+msgstr "مضامین قارئین سے چھپ جائیں گے۔ یہ جائزے کی قطار میں واپس نہیں جائیں گے۔"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:40
+msgid "The articles will be moved to the section \"%s\". Their addresses will change, but the old links will keep working."
+msgstr "مضامین «%s» سیکشن میں منتقل ہو جائیں گے۔ ان کے پتے بدل جائیں گے، لیکن پرانے لنکس کام کرتے رہیں گے۔"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:42
+msgid "The articles, their covers, comments, tags and ratings will be deleted. This cannot be undone."
+msgstr "مضامین اپنے سرورق، تبصروں، ٹیگز اور درجہ بندی سمیت حذف ہو جائیں گے۔ یہ عمل واپس نہیں ہو سکتا۔"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:45
+msgid "Chosen articles: %d"
+msgstr "منتخب مضامین: %d"
+
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:61
+msgid "Close"
+msgstr "بند کریں"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
@@ -646,6 +761,10 @@ msgstr "فائل ڈاؤن لوڈ کریں"
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr "ترمیم کریں"
+
+#: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
+msgid "Hide"
+msgstr "چھپائیں"
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:56
 msgid "Unpublish"
@@ -702,6 +821,23 @@ msgstr "مضامین تلاش کریں"
 msgid "Title or ID"
 msgstr "عنوان یا ID"
 
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "Selected: %d"
+msgstr "منتخب: %d"
+
+#: modules/johncms/library/templates/admin/articles.twig:64
+msgid "%d not shown"
+msgstr "%d نہیں دکھائے گئے"
+
+#: modules/johncms/library/templates/admin/articles.twig:78
+#: modules/johncms/library/templates/admin/articles/results.twig:83
+msgid "Move to"
+msgstr "یہاں منتقل کریں"
+
+#: modules/johncms/library/templates/admin/articles.twig:91
+msgid "Clear selection"
+msgstr "انتخاب صاف کریں"
+
 #: modules/johncms/library/templates/admin/articles/results.twig:15
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
@@ -719,6 +855,23 @@ msgstr "کوئی مضمون نہیں ملا"
 #: modules/johncms/library/templates/admin/articles/results.twig:53
 msgid "Change the search or reset the filters."
 msgstr "تلاش بدلیں یا فلٹرز ری سیٹ کریں۔"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:77
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:69
+msgid "Move"
+msgstr "منتقل کریں"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:89
+msgid "Continue"
+msgstr "جاری رکھیں"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:96
+msgid "Select all articles on this page"
+msgstr "اس صفحے کے تمام مضامین منتخب کریں"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:97
+msgid "Select articles"
+msgstr "مضامین منتخب کریں"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -765,6 +918,10 @@ msgstr "پڑھے جانے کی تعداد"
 #: modules/johncms/library/templates/admin/sections.twig:67
 msgid "Actions"
 msgstr "کارروائیاں"
+
+#: modules/johncms/library/templates/admin/articles/results.twig:112
+msgid "Select article: %s"
+msgstr "مضمون منتخب کریں: %s"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
@@ -922,6 +1079,12 @@ msgstr "سب منظور کریں"
 msgid "Waiting for moderation"
 msgstr "جائزے کا منتظر"
 
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:207
+#: modules/johncms/library/templates/admin/articles/results.twig:128
+#: modules/johncms/library/templates/admin/bulk-dialog.twig:53
+msgid "Hidden"
+msgstr "پوشیدہ"
+
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
 msgid "Status"
 msgstr "حالت"
@@ -1047,4 +1210,3 @@ msgstr "مقبول ترین مضامین"
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
 msgstr "پڑھے گئے، اسکور پانے والے اور زیر بحث مضامین یہاں دکھائی دیں گے۔"
-

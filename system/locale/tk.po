@@ -1160,6 +1160,10 @@ msgstr "Faýly ýükläp bolmady"
 msgid "Method Not Allowed"
 msgstr "Bu usula rugsat ýok"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Sahypa tapylmady"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "SÄWLIK: 404 Tapylmady"
@@ -1374,6 +1378,14 @@ msgstr "Gadaganlyk"
 msgid "Ban not active"
 msgstr "Gadaganlyk güýjünde däl"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "Güni, aýy we ýyly giriziň ýa-da üç meýdany hem boş goýuň"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "Beýle doglan sene ýok"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "Erkek"
@@ -1385,6 +1397,14 @@ msgstr "Aýal"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "Lakamda azyndan bir harp ýa-da san bolmaly"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "Telegram ulanyjy adyny giriziň, meselem, @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "WhatsApp ulanyjy adyny, meselem, @username, ýa-da ýurduň kody bilen belgini, meselem, +12025550123, giriziň"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1549,6 +1569,22 @@ msgstr "Kod täzelenýär..."
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "Yza"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "Gün"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "Aý"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "Ýyl"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1870,6 +1906,10 @@ msgstr "Garalama"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "Duýduryş"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "Doglan güni"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2292,4 +2332,3 @@ msgstr "Sahypalara bölmek"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Açylýan menýular"
-

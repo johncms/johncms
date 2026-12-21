@@ -286,6 +286,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'Мәліметтер дұрыс емес',
       'Error uploading file' => 'Файлды жүктеу қатесі',
       'Method Not Allowed' => 'Әдіске рұқсат етілмеген',
+      'Page not found' => 'Бет табылмады',
       'ERROR: 404 Not Found' => 'ҚАТЕ: 404 Табылмады',
       'You are looking for something that doesn\'t exist or may have moved' => 'Сіз іздеген бет жоқ немесе жылжытылған',
       'The session has expired' => 'Сессияның мерзімі аяқталды',
@@ -340,9 +341,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'Мұндай бұғаттау бұрыннан бар',
       'Ban' => 'Бұғаттау',
       'Ban not active' => 'Бұғаттау белсенді емес',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Күнді, айды және жылды көрсетіңіз немесе үш өрісті де бос қалдырыңыз',
+      'There is no such date of birth' => 'Мұндай туған күн жоқ',
       'Man' => 'Ер адам',
       'Woman' => 'Әйел адам',
       'The nickname needs at least one letter or digit' => 'Лақап атта кемінде бір әріп немесе сан болуы керек',
+      'Enter a Telegram username, for example @username' => 'Telegram пайдаланушы атын енгізіңіз, мысалы, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp пайдаланушы атын, мысалы, @username, немесе ел коды бар нөмірді, мысалы, +12025550123, енгізіңіз',
       'Somewhere on the site' => 'Сайттың бір жерінде',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'Жарияланған',
       'Draft' => 'Нобай',
       'Warning' => 'Ескерту',
+      'Birthday' => 'Туған күні',
       'Cards' => 'Карточкалар',
       'Title' => 'Тақырып',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Бет мәтіні: сипаттама, кеңес немесе көмек абзацы.',
@@ -541,6 +547,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'Кіріп жатыр',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Күн',
+      'Month' => 'Ай',
+      'Year' => 'Жыл',
     ),
   ),
 );

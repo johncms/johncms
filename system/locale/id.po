@@ -1154,6 +1154,10 @@ msgstr "Gagal mengunggah berkas"
 msgid "Method Not Allowed"
 msgstr "Metode tidak diizinkan"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "Halaman tidak ditemukan"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "GALAT: 404 Tidak Ditemukan"
@@ -1367,6 +1371,14 @@ msgstr "Blokir"
 msgid "Ban not active"
 msgstr "Blokir tidak aktif"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "Isi hari, bulan, dan tahun, atau kosongkan ketiganya"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "Tanggal lahir tersebut tidak ada"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "Pria"
@@ -1378,6 +1390,14 @@ msgstr "Wanita"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "Nama panggilan harus memuat setidaknya satu huruf atau angka"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "Masukkan nama pengguna Telegram, misalnya @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "Masukkan nama pengguna WhatsApp, misalnya @username, atau nomor dengan kode negara, misalnya +12025550123"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1541,6 +1561,22 @@ msgstr "Memperbarui kode..."
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "Kembali"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "Hari"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "Bulan"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "Tahun"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1861,6 +1897,10 @@ msgstr "Draf"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "Peringatan"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "Tanggal lahir"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2283,4 +2323,3 @@ msgstr "Paginasi"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Menu tarik-turun"
-

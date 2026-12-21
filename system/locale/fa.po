@@ -1160,6 +1160,10 @@ msgstr "خطا در بارگذاری فایل"
 msgid "Method Not Allowed"
 msgstr "روش درخواست مجاز نیست"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "خطای 404: صفحه پیدا نشد"
@@ -1374,6 +1378,14 @@ msgstr "مسدودیت"
 msgid "Ban not active"
 msgstr "مسدودیت فعال نیست"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "روز، ماه و سال را وارد کنید یا هر سه را خالی بگذارید"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "چنین تاریخ تولدی وجود ندارد"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "مرد"
@@ -1385,6 +1397,14 @@ msgstr "زن"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "نام مستعار باید دست‌کم یک حرف یا رقم داشته باشد"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "نام کاربری Telegram را وارد کنید، برای مثال @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "نام کاربری WhatsApp را وارد کنید، برای مثال @username، یا شماره‌ای همراه با کد کشور، برای مثال +12025550123"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1549,6 +1569,22 @@ msgstr "در حال به‌روزرسانی کد…"
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "بازگشت"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "روز"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "ماه"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "سال"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1870,6 +1906,10 @@ msgstr "پیش‌نویس"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "هشدار"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "زادروز"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2292,4 +2332,3 @@ msgstr "صفحه‌بندی"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "منوهای کشویی"
-

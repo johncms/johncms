@@ -286,6 +286,7 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Wrong data' => 'Dados inválidos',
       'Error uploading file' => 'Erro ao enviar o arquivo',
       'Method Not Allowed' => 'Método não permitido',
+      'Page not found' => 'Página não encontrada',
       'ERROR: 404 Not Found' => 'ERRO: 404 Não encontrado',
       'You are looking for something that doesn\'t exist or may have moved' => 'O que você procura não existe ou pode ter sido movido',
       'The session has expired' => 'A sessão expirou',
@@ -340,9 +341,13 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Ban already active' => 'O banimento já está ativo',
       'Ban' => 'Banimento',
       'Ban not active' => 'O banimento não está ativo',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Informe o dia, o mês e o ano ou deixe os três campos vazios',
+      'There is no such date of birth' => 'Essa data de nascimento não existe',
       'Man' => 'Homem',
       'Woman' => 'Mulher',
       'The nickname needs at least one letter or digit' => 'O apelido deve conter pelo menos uma letra ou um número',
+      'Enter a Telegram username, for example @username' => 'Informe um nome de usuário do Telegram, por exemplo, @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Informe um nome de usuário do WhatsApp, por exemplo, @username, ou um número com o código do país, por exemplo, +12025550123',
       'Somewhere on the site' => 'Em algum lugar do site',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Published' => 'Publicado',
       'Draft' => 'Rascunho',
       'Warning' => 'Aviso',
+      'Birthday' => 'Data de nascimento',
       'Cards' => 'Cartões',
       'Title' => 'Título',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Texto de uma página: uma descrição, uma dica, um parágrafo de ajuda.',
@@ -541,6 +547,12 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
     'place' => 
     array (
       'Login' => 'Entrando',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Dia',
+      'Month' => 'Mês',
+      'Year' => 'Ano',
     ),
   ),
 );

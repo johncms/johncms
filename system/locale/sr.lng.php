@@ -292,6 +292,7 @@ Broj se prikazuje da bi se podrška za stari način heširanja zadržala dok je 
       'Wrong data' => 'Neispravni podaci',
       'Error uploading file' => 'Greška pri otpremanju datoteke',
       'Method Not Allowed' => 'Metod nije dozvoljen',
+      'Page not found' => 'Stranica nije pronađena',
       'ERROR: 404 Not Found' => 'GREŠKA: 404 Stranica nije pronađena',
       'You are looking for something that doesn\'t exist or may have moved' => 'Sadržaj koji tražite ne postoji ili je premešten',
       'The session has expired' => 'Sesija je istekla',
@@ -347,9 +348,13 @@ Broj se prikazuje da bi se podrška za stari način heširanja zadržala dok je 
       'Ban already active' => 'Zabrana je već aktivna',
       'Ban' => 'Zabrana pristupa',
       'Ban not active' => 'Zabrana nije aktivna',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Unesite dan, mesec i godinu ili ostavite sva tri polja prazna',
+      'There is no such date of birth' => 'Takav datum rođenja ne postoji',
       'Man' => 'Muški',
       'Woman' => 'Ženski',
       'The nickname needs at least one letter or digit' => 'Nadimak mora da sadrži bar jedno slovo ili cifru',
+      'Enter a Telegram username, for example @username' => 'Unesite Telegram korisničko ime, na primer @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Unesite WhatsApp korisničko ime, na primer @username, ili broj sa pozivnim brojem zemlje, na primer +12025550123',
       'Somewhere on the site' => 'Negde na sajtu',
       'Day' => 
       array (
@@ -460,6 +465,7 @@ Broj se prikazuje da bi se podrška za stari način heširanja zadržala dok je 
       'Published' => 'Objavljeno',
       'Draft' => 'Nacrt',
       'Warning' => 'Upozorenje',
+      'Birthday' => 'Rođendan',
       'Cards' => 'Kartice',
       'Title' => 'Naslov',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Tekst stranice: opis, savet ili odlomak pomoći.',
@@ -550,6 +556,12 @@ Broj se prikazuje da bi se podrška za stari način heširanja zadržala dok je 
     'place' => 
     array (
       'Login' => 'Prijava',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Dan',
+      'Month' => 'Mesec',
+      'Year' => 'Godina',
     ),
   ),
 );

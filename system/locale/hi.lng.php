@@ -286,6 +286,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Wrong data' => 'अमान्य डेटा',
       'Error uploading file' => 'फ़ाइल अपलोड करते समय त्रुटि हुई',
       'Method Not Allowed' => 'इस मेथड की अनुमति नहीं है',
+      'Page not found' => 'पेज नहीं मिला',
       'ERROR: 404 Not Found' => 'त्रुटि 404: पेज नहीं मिला',
       'You are looking for something that doesn\'t exist or may have moved' => 'आप जिसे खोज रहे हैं वह मौजूद नहीं है या कहीं और चला गया है',
       'The session has expired' => 'सत्र की समय सीमा समाप्त हो गई',
@@ -340,9 +341,13 @@ The number is shown so that support for the old scheme is not removed while it i
       'Ban already active' => 'प्रतिबंध पहले से सक्रिय है',
       'Ban' => 'प्रतिबंध',
       'Ban not active' => 'प्रतिबंध सक्रिय नहीं है',
+      'Fill in the day, the month and the year, or leave all three empty' => 'दिन, महीना और साल भरें या तीनों खाली छोड़ दें',
+      'There is no such date of birth' => 'ऐसी कोई जन्मतिथि नहीं है',
       'Man' => 'पुरुष',
       'Woman' => 'महिला',
       'The nickname needs at least one letter or digit' => 'उपनाम में कम से कम एक अक्षर या अंक होना चाहिए',
+      'Enter a Telegram username, for example @username' => 'Telegram का उपयोगकर्ता नाम लिखें, जैसे @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'WhatsApp का उपयोगकर्ता नाम लिखें, जैसे @username, या देश कोड के साथ नंबर, जैसे +12025550123',
       'Somewhere on the site' => 'साइट पर कहीं',
       'Day' => 
       array (
@@ -451,6 +456,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Published' => 'प्रकाशित',
       'Draft' => 'ड्राफ़्ट',
       'Warning' => 'चेतावनी',
+      'Birthday' => 'जन्मदिन',
       'Cards' => 'कार्ड',
       'Title' => 'शीर्षक',
       'The text of a page: a description, a hint, a paragraph of help.' => 'पेज का टेक्स्ट, जैसे विवरण, संकेत या मदद का पैराग्राफ़।',
@@ -541,6 +547,12 @@ The number is shown so that support for the old scheme is not removed while it i
     'place' => 
     array (
       'Login' => 'साइन इन कर रहे हैं',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'दिन',
+      'Month' => 'महीना',
+      'Year' => 'साल',
     ),
   ),
 );

@@ -1154,6 +1154,10 @@ msgstr "上傳檔案時發生錯誤"
 msgid "Method Not Allowed"
 msgstr "不允許此請求方法"
 
+#: system/src/Http/ExceptionResponseFactory.php:65
+msgid "Page not found"
+msgstr "找不到頁面"
+
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
 msgstr "錯誤：404 找不到頁面"
@@ -1367,6 +1371,14 @@ msgstr "封鎖"
 msgid "Ban not active"
 msgstr "封鎖已失效"
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr "請填寫日、月、年，或將三項全部留空"
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr "此出生日期不存在"
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr "男"
@@ -1378,6 +1390,14 @@ msgstr "女"
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
 msgstr "暱稱至少須包含一個字母或數字"
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr "請輸入 Telegram 使用者名稱，例如 @username"
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
+msgstr "請輸入 WhatsApp 使用者名稱（例如 @username），或含國碼的號碼（例如 +12025550123）"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1541,6 +1561,22 @@ msgstr "正在更新代碼……"
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
 msgstr "返回"
+
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr "日"
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr "月"
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr "年"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -1861,6 +1897,10 @@ msgstr "草稿"
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
 msgstr "警告"
+
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr "生日"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
@@ -2283,4 +2323,3 @@ msgstr "分頁"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "下拉式選單"
-

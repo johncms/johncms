@@ -292,6 +292,7 @@ Numărul este afișat pentru a păstra suportul pentru metoda veche cât timp ac
       'Wrong data' => 'Date nevalide',
       'Error uploading file' => 'Eroare la încărcarea fișierului',
       'Method Not Allowed' => 'Metodă nepermisă',
+      'Page not found' => 'Pagina nu a fost găsită',
       'ERROR: 404 Not Found' => 'EROARE: 404 Pagina nu a fost găsită',
       'You are looking for something that doesn\'t exist or may have moved' => 'Conținutul pe care îl căutați nu există sau a fost mutat',
       'The session has expired' => 'Sesiunea a expirat',
@@ -347,9 +348,13 @@ Numărul este afișat pentru a păstra suportul pentru metoda veche cât timp ac
       'Ban already active' => 'Banul este deja activ',
       'Ban' => 'Ban',
       'Ban not active' => 'Banul nu este activ',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Completați ziua, luna și anul sau lăsați goale toate cele trei câmpuri',
+      'There is no such date of birth' => 'Această dată de naștere nu există',
       'Man' => 'Masculin',
       'Woman' => 'Feminin',
       'The nickname needs at least one letter or digit' => 'Porecla trebuie să conțină cel puțin o literă sau o cifră',
+      'Enter a Telegram username, for example @username' => 'Introduceți un nume de utilizator Telegram, de exemplu @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Introduceți un nume de utilizator WhatsApp, de exemplu @username, sau un număr cu prefixul țării, de exemplu +12025550123',
       'Somewhere on the site' => 'Undeva pe site',
       'Day' => 
       array (
@@ -460,6 +465,7 @@ Numărul este afișat pentru a păstra suportul pentru metoda veche cât timp ac
       'Published' => 'Publicat',
       'Draft' => 'Ciornă',
       'Warning' => 'Avertisment',
+      'Birthday' => 'Zi de naștere',
       'Cards' => 'Carduri',
       'Title' => 'Titlu',
       'The text of a page: a description, a hint, a paragraph of help.' => 'Textul unei pagini: o descriere, un indiciu sau un paragraf de ajutor.',
@@ -550,6 +556,12 @@ Numărul este afișat pentru a păstra suportul pentru metoda veche cât timp ac
     'place' => 
     array (
       'Login' => 'Autentificare',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'Zi',
+      'Month' => 'Lună',
+      'Year' => 'An',
     ),
   ),
 );
