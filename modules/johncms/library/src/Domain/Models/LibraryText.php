@@ -21,6 +21,7 @@ class LibraryText extends Model
         'text',
         'uploader',
         'uploader_id',
+        'count_views',
         'premod',
         'comments',
         'time',
