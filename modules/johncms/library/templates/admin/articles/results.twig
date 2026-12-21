@@ -1,12 +1,14 @@
 {#
     The articles the filter lets through: those waiting for a moderator over them, the chips of what
-    is applied, the section the list is narrowed to, the table and the pages.
+    is applied, the section the list is narrowed to, the table with its
+    sortable columns and the pages.
 
     @var array        controls   Built by ArticleListControls.
     @var array        rows       Built by ArticleListRows.
     @var int          total
     @var \Twig\Markup pagination
     @var array        queue      count, shown, url, publish_all_url — the articles waiting for a moderator.
+    @var string       new_url    The form of a new article, opened on the section of the list.
 #}
 <div class="admin-list-results" data-live-list-region="results">
     {% if queue.count %}
@@ -52,16 +54,22 @@
                 title: __('No articles found'),
                 description: controls.chips is empty ? '' : __('Change the search or reset the filters.'),
             } only %}
+            <div class="text-center pb-4">
+                <a class="btn btn-outline-primary" href="{{ new_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'file-plus', size: 14} only %}
+                    {{ __('Write Article') }}
+                </a>
+            </div>
         {% else %}
             <div class="table-responsive">
                 <table class="table table-hover admin-library-articles">
                     <thead>
                         <tr>
-                            <th scope="col">{{ __('Article') }}</th>
+                            {% include '@admin/components/ui/sort-header.twig' with {title: __('Article'), link: controls.sort.title} only %}
                             <th scope="col" class="d-none d-md-table-cell">{{ __('Section') }}</th>
                             <th scope="col" class="d-none d-lg-table-cell">{{ __('Author') }}</th>
-                            <th scope="col" class="d-none d-md-table-cell text-end">{{ __('Readings') }}</th>
-                            <th scope="col" class="d-none d-md-table-cell">{{ __('Date') }}</th>
+                            {% include '@admin/components/ui/sort-header.twig' with {title: __('Readings'), link: controls.sort.readings, class: 'd-none d-md-table-cell text-end'} only %}
+                            {% include '@admin/components/ui/sort-header.twig' with {title: __('Date'), link: controls.sort.date, class: 'd-none d-md-table-cell'} only %}
                             <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
                         </tr>
                     </thead>

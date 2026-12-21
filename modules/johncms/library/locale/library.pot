@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "X-Domain: library\n"
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:101
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:111
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #: modules/johncms/library/templates/public/components/toolbar.twig:15
@@ -10,36 +10,36 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:156
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:168
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:192
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:204
 msgid "Any"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:158
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:194
 #: modules/johncms/library/templates/admin/article-form.twig:108
-#: modules/johncms/library/templates/admin/articles/results.twig:61
+#: modules/johncms/library/templates/admin/articles/results.twig:69
 #: modules/johncms/library/templates/admin/delete-section-dialog.twig:43
 #: modules/johncms/library/templates/admin/sections.twig:42
 msgid "Section"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:169
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:205
 #: modules/johncms/library/templates/admin/article-form.twig:121
 msgid "Published"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:170
-#: modules/johncms/library/templates/admin/articles/results.twig:84
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:206
+#: modules/johncms/library/templates/admin/articles/results.twig:92
 msgid "Waiting for moderation"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:177
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:213
 msgid "Status"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:52
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:53
-#: modules/johncms/library/templates/admin/articles/results.twig:42
+#: modules/johncms/library/templates/admin/articles/results.twig:44
 #: modules/johncms/library/templates/public/article.twig:62
 msgid "Edit"
 msgstr ""
@@ -69,7 +69,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:74
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:189
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:84
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:90
 #: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:53
 #: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:151
 #: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:31
@@ -115,7 +115,7 @@ msgid "The article \"%s\" is hidden from the readers and waits for moderation ag
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleActionsController.php:57
-#: modules/johncms/library/templates/admin/articles/results.twig:19
+#: modules/johncms/library/templates/admin/articles/results.twig:21
 #: modules/johncms/library/templates/admin/publish-all-dialog.twig:18
 msgid "Publish all"
 msgstr ""
@@ -171,8 +171,9 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:105
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:106
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:56
-#: modules/johncms/library/templates/admin/articles.twig:29
-#: modules/johncms/library/templates/admin/articles/results.twig:37
+#: modules/johncms/library/templates/admin/articles.twig:30
+#: modules/johncms/library/templates/admin/articles/results.twig:39
+#: modules/johncms/library/templates/admin/articles/results.twig:60
 #: modules/johncms/library/templates/public/articles.twig:63
 #: modules/johncms/library/templates/public/components/section-card.twig:27
 msgid "Write Article"
@@ -272,7 +273,7 @@ msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 #: modules/johncms/library/templates/admin/article-form.twig:171
-#: modules/johncms/library/templates/admin/articles/results.twig:64
+#: modules/johncms/library/templates/admin/articles/results.twig:72
 msgid "Date"
 msgstr ""
 
@@ -609,7 +610,7 @@ msgid "About the article"
 msgstr ""
 
 #: modules/johncms/library/templates/admin/article-form.twig:170
-#: modules/johncms/library/templates/admin/articles/results.twig:62
+#: modules/johncms/library/templates/admin/articles/results.twig:70
 msgid "Author"
 msgstr ""
 
@@ -620,49 +621,49 @@ msgstr ""
 msgid "Comments"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles.twig:43
+#: modules/johncms/library/templates/admin/articles.twig:44
 msgid "Search articles"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles.twig:44
+#: modules/johncms/library/templates/admin/articles.twig:45
 msgid "Title or ID"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:15
+#: modules/johncms/library/templates/admin/articles/results.twig:17
 msgid "%s article is waiting for moderation."
 msgid_plural "%s articles are waiting for moderation."
 msgstr[0] ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:22
+#: modules/johncms/library/templates/admin/articles/results.twig:24
 msgid "Show them"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:52
+#: modules/johncms/library/templates/admin/articles/results.twig:54
 msgid "No articles found"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:53
+#: modules/johncms/library/templates/admin/articles/results.twig:55
 msgid "Change the search or reset the filters."
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:60
+#: modules/johncms/library/templates/admin/articles/results.twig:68
 #: modules/johncms/library/templates/public/article-form.twig:37
 msgid "Article"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:63
+#: modules/johncms/library/templates/admin/articles/results.twig:71
 #: modules/johncms/library/templates/public/components/article-card.twig:27
 msgid "Readings"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:65
-#: modules/johncms/library/templates/admin/articles/results.twig:121
+#: modules/johncms/library/templates/admin/articles/results.twig:73
+#: modules/johncms/library/templates/admin/articles/results.twig:129
 #: modules/johncms/library/templates/admin/sections.twig:44
 #: modules/johncms/library/templates/admin/sections.twig:64
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles/results.twig:89
+#: modules/johncms/library/templates/admin/articles/results.twig:97
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "%s reading"
 msgid_plural "%s readings"

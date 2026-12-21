@@ -57,17 +57,23 @@ final readonly class ArticleListController
             $filter->search,
             $sections,
             $filter->status,
+            $filter->sort,
+            $filter->direction,
             $pagination->getPerPage(),
             $pagination->getOffset(),
         );
 
+        // The script asks the same address as the page, so it is the list as it is seen.
+        $back = $this->controls->returnUrl($request->getRequestUri());
+
         $data = [
             'controls'   => $this->controls->map($filter, $tree),
             'search'     => $filter->search,
-            // The script asks the same address as the page, so it is the list as it is seen.
-            'rows'       => $this->rows->map($articles, $tree, $this->controls->returnUrl($request->getRequestUri())),
+            'rows'       => $this->rows->map($articles, $tree, $back),
             'total'      => $pagination->getTotal(),
             'pagination' => $pagination->render(),
+            // An article written from the results goes into the section the list is narrowed to.
+            'new_url'    => ArticleListControls::newUrl($tree->holdsArticles($filter->sectionId) ? $filter->sectionId : 0, $back),
             // The queue of the moderators: offered over the list, published at once when it is shown.
             'queue'      => [
                 'count'           => $this->articles->countAwaitingModeration(),

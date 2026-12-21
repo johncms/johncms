@@ -8,6 +8,8 @@ use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Johncms\Database\Query\DailyCounts;
+use Johncms\Modules\Admin\Domain\Enums\SortDirection;
+use Johncms\Modules\Library\Domain\Enums\ArticleListSort;
 use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
@@ -99,10 +101,24 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
         return $this->panelQuery($search, $sectionIds, $status)->count();
     }
 
-    public function getForPanel(string $search, ?array $sectionIds, ArticleListStatus $status, int $limit, int $offset): Collection
-    {
+    public function getForPanel(
+        string $search,
+        ?array $sectionIds,
+        ArticleListStatus $status,
+        ArticleListSort $sort,
+        SortDirection $direction,
+        int $limit,
+        int $offset,
+    ): Collection {
+        $column = match ($sort) {
+            ArticleListSort::DATE     => 'time',
+            ArticleListSort::TITLE    => 'name',
+            ArticleListSort::READINGS => 'count_views',
+        };
+
         return $this->panelQuery($search, $sectionIds, $status)
             ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'premod'])
+            ->orderBy($column, $direction->value)
             ->orderByDesc('time')
             ->orderByDesc('id')
             ->offset($offset)

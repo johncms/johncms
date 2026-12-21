@@ -1,6 +1,6 @@
 {#
-    Every article of the library: searched, narrowed to a section or a status, newest first. The
-    screen the library opens on in the panel.
+    Every article of the library: searched, narrowed to a section or a status, newest first unless a
+    column is clicked. The screen the library opens on in the panel.
 
     The page is a live list (src/admin/js/live-list.ts): the regions below are drawn by templates
     of their own, and as a search is typed or a filter is picked the same address is asked again
@@ -12,9 +12,10 @@
     @var int          total
     @var \Twig\Markup pagination
     @var array        queue           count, shown, url, publish_all_url — see articles/results.twig.
+    @var string       new_url         The same form opened on the section of the list — see articles/results.twig.
     @var array        tabs            Built by LibraryAdminTabs.
     @var string       library_url
-    @var string       write_url       The form of a new article.
+    @var string       write_url       The form of a new article, for the head of the page.
     @var string       success_message Empty unless an action has just been performed.
 #}
 {% extends '@library/admin/layout.twig' %}
@@ -53,6 +54,7 @@
             total: total,
             pagination: pagination,
             queue: queue,
+            new_url: new_url,
         } only %}
     </div>
 {% endblock %}

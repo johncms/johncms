@@ -5,14 +5,17 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Articles;
 
 use Johncms\Modules\Admin\Application\Services\ListFilterControl;
+use Johncms\Modules\Admin\Domain\Enums\SortDirection;
 use Johncms\Modules\Library\Application\DTO\ArticleListFilter;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTree;
+use Johncms\Modules\Library\Domain\Enums\ArticleListSort;
 use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
 
 /**
- * The filter of the list of the articles in the panel: read from the query string, and turned into
- * the links of its dropdowns and chips, so that the list works the same without its script.
+ * The filter and the order of the list of the articles in the panel: read from the query string, and
+ * turned into the links of its dropdowns, chips and columns, so that the list works the same without
+ * its script.
  */
 final readonly class ArticleListControls
 {
@@ -51,11 +54,15 @@ final readonly class ArticleListControls
     public function fromQuery(array $query): ArticleListFilter
     {
         $status = is_string($query['status'] ?? null) ? ArticleListStatus::tryFrom($query['status']) : null;
+        $sort = (is_string($query['sort'] ?? null) ? ArticleListSort::tryFrom($query['sort']) : null) ?? ArticleListSort::DATE;
+        $direction = is_string($query['dir'] ?? null) ? SortDirection::tryFrom($query['dir']) : null;
 
         return new ArticleListFilter(
             search: is_string($query['q'] ?? null) ? mb_substr(trim($query['q']), 0, 100) : '',
             sectionId: is_string($query['section'] ?? null) && ctype_digit($query['section']) ? (int) $query['section'] : 0,
             status: $status ?? ArticleListStatus::ANY,
+            sort: $sort,
+            direction: $direction ?? $sort->defaultDirection(),
         );
     }
 
@@ -66,6 +73,9 @@ final readonly class ArticleListControls
             'q'       => $filter->search,
             'section' => $filter->sectionId > 0 ? (string) $filter->sectionId : '',
             'status'  => $filter->status->value,
+            // The order the list takes when nothing is asked stays out of the address.
+            'sort'    => $filter->hasDefaultOrder() ? '' : $filter->sort->value,
+            'dir'     => $filter->hasDefaultOrder() ? '' : $filter->direction->value,
         ], static fn (string $value): bool => $value !== '');
     }
 
@@ -110,12 +120,38 @@ final readonly class ArticleListControls
             'action'    => self::PATH,
             'filters'   => $filters,
             'chips'     => $chips,
-            'clear_url' => $chips === [] ? '' : self::PATH,
+            // Resetting the filters keeps the order the list is seen in.
+            'clear_url' => $chips === [] ? '' : $this->url(new ArticleListFilter(sort: $filter->sort, direction: $filter->direction)),
             // The search field submits these along with what is typed, so the rest of the filter
             // stays as it is; the field itself carries the search.
             'state'     => $this->toQuery($filter->withSearch('')),
             'section'   => $this->section($filter, $tree),
+            'sort'      => $this->sortLinks($filter),
         ];
+    }
+
+    /**
+     * A sortable column links to the list ordered by it; the column the list is ordered by links
+     * to the reverse order.
+     *
+     * @return array<string, array{url: string, active: bool, direction: string}>
+     */
+    private function sortLinks(ArticleListFilter $filter): array
+    {
+        $links = [];
+
+        foreach (ArticleListSort::cases() as $sort) {
+            $active = $filter->sort === $sort;
+            $direction = $active ? $filter->direction->reverse() : $sort->defaultDirection();
+
+            $links[$sort->value] = [
+                'url'       => $this->url($filter->withSort($sort, $direction)),
+                'active'    => $active,
+                'direction' => $active ? $filter->direction->value : '',
+            ];
+        }
+
+        return $links;
     }
 
     /**

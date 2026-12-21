@@ -7,6 +7,7 @@
     @var int          total
     @var \Twig\Markup pagination
     @var array        queue
+    @var string       new_url
 #}
 {% include '@admin/components/list-state.twig' with {controls: controls} only %}
 {% include '@admin/components/list-filters.twig' with {controls: controls} only %}
@@ -16,4 +17,5 @@
     total: total,
     pagination: pagination,
     queue: queue,
+    new_url: new_url,
 } only %}

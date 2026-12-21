@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Domain\Repository;
 
 use Illuminate\Database\Eloquent\Collection;
+use Johncms\Modules\Admin\Domain\Enums\SortDirection;
+use Johncms\Modules\Library\Domain\Enums\ArticleListSort;
 use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 
@@ -54,12 +56,20 @@ interface LibraryTextRepositoryInterface
     public function countForPanel(string $search, ?array $sectionIds, ArticleListStatus $status): int;
 
     /**
-     * The same articles without their texts, the newest first.
+     * The same articles without their texts, in the asked order; those equal in it go the newest first.
      *
      * @param list<int>|null $sectionIds
      * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
      */
-    public function getForPanel(string $search, ?array $sectionIds, ArticleListStatus $status, int $limit, int $offset): Collection;
+    public function getForPanel(
+        string $search,
+        ?array $sectionIds,
+        ArticleListStatus $status,
+        ArticleListSort $sort,
+        SortDirection $direction,
+        int $limit,
+        int $offset,
+    ): Collection;
 
     /** @param array<string, mixed> $fields */
     public function create(array $fields): LibraryText;
