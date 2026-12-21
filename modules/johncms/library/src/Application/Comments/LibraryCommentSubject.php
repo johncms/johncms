@@ -15,6 +15,7 @@ use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Tree;
+use Johncms\Modules\Library\Domain\Repository\LibrarySettingsRepositoryInterface;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 
 /**
@@ -23,7 +24,8 @@ use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
  *
  * An article awaiting moderation is discussed by the moderators only. The one who uploaded it
  * removes the comments under it; the ban of the library closes its discussions too. An article
- * whose comments were switched off is still read with what it has, and takes no new ones.
+ * whose comments were switched off is still read with what it has, and takes no new ones; so is
+ * every article while the settings of the library keep the comments off.
  */
 final readonly class LibraryCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
@@ -38,6 +40,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface, C
         private LibraryArticlePathService $articlePaths,
         private LibraryCategoryPathService $categoryPaths,
         private ArticleTextRenderer $textRenderer,
+        private LibrarySettingsRepositoryInterface $settings,
     ) {
     }
 
@@ -64,7 +67,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface, C
             url: $url,
             discussionUrl: '/library/article/' . $id . '/comments',
             ownerId: $ownerId > 0 ? $ownerId : null,
-            open: (bool) $article->getAttribute('comments'),
+            open: $this->settings->commentsEnabled() && $article->getAttribute('comments'),
             ownerCanDelete: true,
             bans: self::BANS,
             breadcrumbs: [

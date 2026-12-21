@@ -88,6 +88,21 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         self::assertSame(0, Capsule::table('comments')->where('subject_id', $closed)->count());
     }
 
+    public function testTheSettingOfTheLibraryClosesEveryDiscussionAndKeepsWhatIsWritten(): void
+    {
+        $user = FunctionalUserFactory::create();
+        $id = $this->comment($user->id);
+
+        $page = $this->withConfig(['johncms' => ['mod_lib_comm' => false]], function () use ($user): string {
+            $this->postForm('/library/article/' . $this->articleId . '/comments', ['text' => '<p>Late</p>'], $user);
+
+            return (string) $this->handleRequest('/library/shelf/article-' . $this->articleId . '/', cookies: $this->actingAs($user))->getContent();
+        });
+
+        self::assertStringNotContainsString('data-comment-form', $page);
+        self::assertSame([$id], array_map('intval', Capsule::table('comments')->where('subject_id', $this->articleId)->pluck('id')->all()));
+    }
+
     public function testDeletingTheArticleDeletesItsComments(): void
     {
         $id = $this->comment(FunctionalUserFactory::create()->id);
