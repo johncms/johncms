@@ -27,11 +27,20 @@
     min-height: 12rem;
     max-height: 36rem;
     color: var(--fg);
-    background: var(--bg-elev);
     line-height: 1.6;
 
     > :first-child {
       margin-top: 0;
+    }
+  }
+
+  // Sunken like the other fields of a form, and lit up the same way while it is written in.
+  .ck.ck-editor__main > .ck-editor__editable {
+    background: var(--bg-inset);
+    transition: background-color 0.12s;
+
+    &.ck-focused {
+      background: var(--bg-elev);
     }
   }
 
@@ -42,7 +51,7 @@
   .ck-content {
     pre {
       color: var(--fg);
-      background: var(--bg-inset);
+      background: var(--bg-elev-2);
       border-color: var(--border);
     }
 
