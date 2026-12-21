@@ -65,8 +65,9 @@ msgid "Publish"
 msgstr ""
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
-#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:71
+#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:74
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:84
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:52
 #: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:150
 #: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:33
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:113
@@ -147,7 +148,7 @@ msgid "Cover image for article \"%s\" has been deleted."
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:85
-#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:34
+#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:40
 #: modules/johncms/library/templates/admin/section-form.twig:109
 #: modules/johncms/library/templates/admin/section-form.twig:137
 #: modules/johncms/library/templates/admin/sections.twig:43
@@ -176,6 +177,20 @@ msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
 msgid "Delete section"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:53
+#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:44
+#: modules/johncms/library/templates/public/article-form.twig:91
+msgid "Settings"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:49
@@ -405,7 +420,7 @@ msgstr ""
 msgid "Another section in the same place already has this address."
 msgstr ""
 
-#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:33
+#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:39
 #: modules/johncms/library/templates/admin/section-form.twig:113
 msgid "Sections"
 msgstr ""
@@ -698,6 +713,20 @@ msgstr ""
 msgid "Members write"
 msgstr ""
 
+#: modules/johncms/library/templates/admin/settings.twig:25
+#: modules/johncms/library/templates/public/article.twig:98
+#: modules/johncms/library/templates/public/components/article-card.twig:28
+msgid "Comments"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/settings.twig:31
+msgid "Comments in the library"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/settings.twig:32
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr ""
+
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
 msgstr ""
@@ -740,10 +769,6 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article-form.twig:91
-msgid "Settings"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:107
@@ -809,11 +834,6 @@ msgstr[0] ""
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Read"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article.twig:98
-#: modules/johncms/library/templates/public/components/article-card.twig:28
-msgid "Comments"
 msgstr ""
 
 #: modules/johncms/library/templates/public/articles.twig:40

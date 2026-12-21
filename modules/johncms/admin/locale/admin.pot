@@ -243,8 +243,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:75
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:123
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:130
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
 msgstr ""
@@ -956,7 +956,7 @@ msgstr ""
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:121
 msgid "System Settings"
 msgstr ""
 
@@ -2041,7 +2041,7 @@ msgid "Change the search or reset the filters."
 msgstr ""
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
-#: modules/johncms/admin/templates/settings.twig:160
+#: modules/johncms/admin/templates/settings.twig:159
 msgid "Time"
 msgstr ""
 
@@ -2431,7 +2431,7 @@ msgid "Max. picture size"
 msgstr ""
 
 #: modules/johncms/admin/templates/editor-images.twig:41
-#: modules/johncms/admin/templates/settings.twig:179
+#: modules/johncms/admin/templates/settings.twig:178
 msgid "KB"
 msgstr ""
 
@@ -3293,38 +3293,34 @@ msgid "An administrator lets every new account in by hand."
 msgstr ""
 
 #: modules/johncms/admin/templates/settings.twig:153
-msgid "Comments in the library"
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:155
+#: modules/johncms/admin/templates/settings.twig:154
 msgid "Who may open a module and write in it is set by the permissions of the roles."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:162
+#: modules/johncms/admin/templates/settings.twig:161
 msgid "Time of the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:168
+#: modules/johncms/admin/templates/settings.twig:167
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:173
+#: modules/johncms/admin/templates/settings.twig:172
 msgid "Files"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:176
+#: modules/johncms/admin/templates/settings.twig:175
 msgid "Max. file size"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:182
+#: modules/johncms/admin/templates/settings.twig:181
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:184
+#: modules/johncms/admin/templates/settings.twig:183
 msgid "The server accepts files up to %s: a larger limit here does not help."
 msgstr ""
 

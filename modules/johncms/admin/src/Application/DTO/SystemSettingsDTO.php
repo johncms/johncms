@@ -24,7 +24,6 @@ final readonly class SystemSettingsDTO
         public string $cookiePolicyUrl,
         // Switches of the modules that are not permissions of anybody: whether a module has
         // comments at all, and whether a new account waits for an administrator.
-        public bool $libraryComments,
         public bool $albumComments,
         public bool $registrationModeration,
         public string $homepageWelcome = '',

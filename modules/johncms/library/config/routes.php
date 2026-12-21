@@ -2,9 +2,11 @@
 
 declare(strict_types=1);
 
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleActionsController;
 use Johncms\Modules\Library\Application\Controllers\Admin\ArticleListController;
 use Johncms\Modules\Library\Application\Controllers\Admin\DeleteSectionController;
+use Johncms\Modules\Library\Application\Controllers\Admin\LibrarySettingsController;
 use Johncms\Modules\Library\Application\Controllers\Admin\LibrarySlugController;
 use Johncms\Modules\Library\Application\Controllers\Admin\SectionFormController;
 use Johncms\Modules\Library\Application\Controllers\Admin\SectionListController;
@@ -76,4 +78,11 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/library/slug', LibrarySlugController::class)->name('library.admin.slug');
     });
     $admin->permission(LibraryPermissions::MODERATE)->adminArea();
+
+    // The settings change the site as a whole, so they are for whoever manages its settings.
+    $settings = $router->group('', function (RouteCollection $r): void {
+        $r->get('/admin/library/settings', [LibrarySettingsController::class, 'form'])->name('library.admin.settings');
+        $r->post('/admin/library/settings', [LibrarySettingsController::class, 'save'])->name('library.admin.settings.save');
+    });
+    $settings->permission(CorePermissions::ADMIN_SETTINGS_MANAGE)->adminArea();
 };

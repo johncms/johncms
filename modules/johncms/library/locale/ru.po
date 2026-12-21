@@ -988,3 +988,15 @@ msgid_plural "%s articles waiting for a moderator are published at once."
 msgstr[0] "Сразу будет опубликована %s статья, ожидающая модерации."
 msgstr[1] "Сразу будут опубликованы %s статьи, ожидающие модерации."
 msgstr[2] "Сразу будут опубликованы %s статей, ожидающих модерации."
+
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ОШИБКА: не удалось записать файл `system.local.php`"
+
+msgid "Settings are saved successfully"
+msgstr "Настройки сохранены"
+
+msgid "Comments in the library"
+msgstr "Комментарии в библиотеке"
+
+msgid "Turned off, the articles take no new comments. Those already written stay under them."
+msgstr "Если выключить, новые комментарии к статьям не принимаются. Уже написанные останутся под статьями."

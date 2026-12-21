@@ -12,8 +12,10 @@ use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Johncms\Modules\Library\Domain\Repository\LibrarySectionRepositoryInterface;
+use Johncms\Modules\Library\Domain\Repository\LibrarySettingsRepositoryInterface;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
+use Johncms\Modules\Library\Infrastructure\Config\LocalLibrarySettingsRepository;
 use Johncms\Modules\Library\Infrastructure\Persistence\Repository\LibrarySectionRepository;
 use Johncms\Modules\Library\Infrastructure\Persistence\Repository\LibraryTextRepository;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
@@ -64,5 +66,6 @@ return static function (ContainerConfigurator $container): void {
     $services->alias(ArticleCoversInterface::class, LibraryCoverStorage::class);
 
     $services->set(LibrarySectionRepositoryInterface::class, LibrarySectionRepository::class)->public();
+    $services->set(LibrarySettingsRepositoryInterface::class, LocalLibrarySettingsRepository::class)->autowire()->public();
     $services->set(LibraryTextRepositoryInterface::class, LibraryTextRepository::class)->public();
 };

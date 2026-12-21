@@ -268,6 +268,10 @@
         2 => 'Сразу будут опубликованы %s статей, ожидающих модерации.',
         3 => '',
       ),
+      'ERROR: Can not write file `system.local.php`' => 'ОШИБКА: не удалось записать файл `system.local.php`',
+      'Settings are saved successfully' => 'Настройки сохранены',
+      'Comments in the library' => 'Комментарии в библиотеке',
+      'Turned off, the articles take no new comments. Those already written stay under them.' => 'Если выключить, новые комментарии к статьям не принимаются. Уже написанные останутся под статьями.',
     ),
   ),
 );
