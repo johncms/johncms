@@ -14,6 +14,7 @@ use Johncms\Auth\Authorization\RoleLevels;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentExcerpt;
+use Johncms\Comments\Application\MessageQuote;
 use Johncms\Config\ConfigRepository;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Content\Html\HtmlFragment;
@@ -184,6 +185,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
             new StaffTitles($this->roles),
             new FakeProfileLinks(),
             new CommentExcerpt(new HtmlFragment()),
+            new MessageQuote(new HtmlFragment()),
             $this->createStub(ReactionBarsInterface::class),
         );
     }

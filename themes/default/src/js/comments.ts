@@ -47,6 +47,17 @@ document.querySelectorAll('[data-comments]').forEach(discussion => {
         event.preventDefault();
         location.hash = target.id;
       }
+      return;
+    }
+
+    // So is the one a quote names.
+    const quoted = (event.target as Element).closest('[data-comment-body] blockquote a');
+    if (quoted && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+      const target = discussion.querySelector('[data-message-link][href="' + CSS.escape(quoted.getAttribute('href') ?? '') + '"]')?.closest('[data-comment]');
+      if (target) {
+        event.preventDefault();
+        location.hash = target.id;
+      }
     }
   });
 
@@ -95,6 +106,37 @@ function ownWords(comment: HTMLElement): string {
   return text.length > 80 ? text.slice(0, 80).trimEnd() + '…' : text;
 }
 
+// The words of the comment by paragraphs, the quotes it holds left out: under the name of its
+// author they would pass for their words.
+function ownParagraphs(comment: HTMLElement): string[] {
+  const body = required(comment, '[data-comment-body]', HTMLElement).cloneNode(true) as HTMLElement;
+  body.querySelectorAll('blockquote').forEach(quote => quote.remove());
+  // A paragraph separator is no character a text holds, unlike the line breaks of its markup.
+  body.querySelectorAll('p, li, h2, h3, h4, br, pre, figure, td').forEach(block => block.after('\u2029'));
+  return body.textContent.split('\u2029').map(line => line.replace(/\s+/g, ' ').trim()).filter(line => line !== '');
+}
+
+// The quote of a comment: the name of its author, the link to it, and its words. The server knows
+// by the link that the text quotes what it answers, and makes the same quote where the script does
+// not run (Johncms\Comments\Application\MessageQuote).
+function quoteOf(comment: HTMLElement): HTMLElement {
+  // Built from text nodes: the quoted comment is user content.
+  const quote = document.createElement('blockquote');
+  const author = required(comment, '[data-comment-author]', HTMLElement).textContent.trim();
+  const link = document.createElement('a');
+  link.setAttribute('href', required(comment, '[data-message-link]', HTMLElement).getAttribute('href') ?? '');
+  link.textContent = author;
+  const opening = document.createElement('p');
+  opening.append(link, ':');
+  quote.append(opening);
+  for (const line of ownParagraphs(comment)) {
+    const paragraph = document.createElement('p');
+    paragraph.textContent = line;
+    quote.append(paragraph);
+  }
+  return quote;
+}
+
 // A quote needs the editor of the form, so its buttons appear once the editor is ready. The text
 // quoted is answered too.
 function enableQuotes(discussion: HTMLElement, editor: ClassicEditor, reply: ReplyLabel | null): void {
@@ -111,15 +153,7 @@ function enableQuotes(discussion: HTMLElement, editor: ClassicEditor, reply: Rep
     if (!comment) return;
     // In the forum the button is a link to the page of the answer, the way without the script.
     event.preventDefault();
-    // Built from text nodes: the quoted comment is user content.
-    const author = required(comment, '[data-comment-author]', HTMLElement).textContent.trim();
-    const date = required(comment, '[data-comment-date]', HTMLElement).textContent.trim();
-    const text = required(comment, '[data-comment-body]', HTMLElement).textContent.trim();
-    const blockquote = document.createElement('blockquote');
-    const paragraph = document.createElement('p');
-    paragraph.textContent = author + ', ' + date + ': ' + text;
-    blockquote.append(paragraph);
-    const view = editor.data.processor.toView(blockquote.outerHTML + '<p></p>');
+    const view = editor.data.processor.toView(quoteOf(comment).outerHTML + '<p></p>');
     editor.model.insertContent(editor.data.toModel(view));
     reply?.set(comment);
     focusEditor(editor);

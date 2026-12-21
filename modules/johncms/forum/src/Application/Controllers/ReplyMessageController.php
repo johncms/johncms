@@ -7,6 +7,7 @@ namespace Johncms\Modules\Forum\Application\Controllers;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentExcerpt;
+use Johncms\Comments\Application\MessageQuote;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\Http\Environment;
@@ -55,6 +56,7 @@ final readonly class ReplyMessageController
         private ForumPostChecks $checks,
         private UploadedFileMapper $uploadedFiles,
         private CommentExcerpt $excerpt,
+        private MessageQuote $quote,
         private NavChain $navChain,
     ) {
     }
@@ -157,7 +159,11 @@ final readonly class ReplyMessageController
     private function opening(Request $request, ReplyMessageContextDTO $context): string
     {
         if ($request->query->has('quote')) {
-            return '<blockquote>' . $context->message->getRawOriginal('text') . '</blockquote><p></p>';
+            return $this->quote->of(
+                $context->message->user_name,
+                '/forum/post/' . $context->message->id . '/',
+                (string) $context->message->getRawOriginal('text'),
+            );
         }
 
         return '<p>' . htmlspecialchars($context->message->user_name) . ',&nbsp;</p>';

@@ -10,6 +10,8 @@ use Johncms\Auth\Authorization\RoleLevels;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentExcerpt;
+use Johncms\Comments\Application\MessageQuote;
+use Johncms\Comments\Application\QuoteKind;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryMetaDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryReplyDTO;
@@ -35,6 +37,7 @@ final readonly class ListGuestbookEntriesUseCase
         private StaffTitles $staffTitles,
         private ProfileLinksInterface $profileLinks,
         private CommentExcerpt $excerpt,
+        private MessageQuote $quote,
         private ReactionBarsInterface $reactions,
     ) {
     }
@@ -83,7 +86,7 @@ final readonly class ListGuestbookEntriesUseCase
                 userId:       $entry->user_id,
                 user:         $this->getUser($entry),
                 meta:         $this->getMeta($entry, $authorLevels),
-                replyTo:      $this->getReplyTo($answered[$entry->reply_to_id ?? 0] ?? null),
+                replyTo:      $this->getReplyTo($answered[$entry->reply_to_id ?? 0] ?? null, $entry->text),
                 reactions:    $bars[$entry->id] ?? null,
             );
         })->all();
@@ -103,10 +106,19 @@ final readonly class ListGuestbookEntriesUseCase
         return $this->getReplyTo($entry);
     }
 
-    /** The entry answered, or null when the entry answers none or the one it answered is gone. */
-    private function getReplyTo(?GuestbookEntry $answered): ?GuestbookEntryReplyDTO
+    /**
+     * The entry answered, or null when the entry answers none, the one it answered is gone, or its
+     * text quotes that one: the quote names the author and leads to the entry.
+     */
+    private function getReplyTo(?GuestbookEntry $answered, string $text = ''): ?GuestbookEntryReplyDTO
     {
         if ($answered === null) {
+            return null;
+        }
+
+        $url = '/guestbook/entry/' . $answered->id;
+        $quoted = $this->quote->kindIn($text, $url);
+        if ($quoted === QuoteKind::Linked) {
             return null;
         }
 
@@ -114,8 +126,8 @@ final readonly class ListGuestbookEntriesUseCase
             id:         $answered->id,
             // The model hands the name out escaped; the template escapes the stored one.
             authorName: $answered->user->name ?? (string) $answered->getRawOriginal('name'),
-            excerpt:    $this->excerpt->of($answered->text),
-            url:        '/guestbook/entry/' . $answered->id,
+            excerpt:    $quoted === QuoteKind::None ? $this->excerpt->of($answered->text) : '',
+            url:        $url,
         );
     }
 

@@ -49,6 +49,22 @@ final class GuestbookRepliesTest extends FunctionalTestCase
         self::assertStringContainsString('The first words', $link->textContent);
     }
 
+    public function testAnAnswerThatQuotesTheEntryDoesNotRepeatIt(): void
+    {
+        $author = FunctionalUserFactory::create();
+        $row = ['adm' => 0, 'user_id' => $author->id, 'name' => $author->name, 'time' => time() - 60];
+        $entry = Fixture::insert('guest', ['text' => '<p>The first words</p>'] + $row);
+        $linked = Fixture::insert('guest', ['text' => '<blockquote><p><a href="/guestbook/entry/' . $entry . '">Name</a>:</p><p>The first words</p></blockquote><p>Yes</p>', 'reply_to_id' => $entry] + $row);
+        $old = Fixture::insert('guest', ['text' => '<blockquote><p>Name, today: The first words</p></blockquote><p>Yes</p>', 'reply_to_id' => $entry] + $row);
+
+        $page = HTMLDocument::createFromString((string) $this->handleRequest('/guestbook/')->getContent(), LIBXML_NOERROR);
+
+        self::assertNotNull($page->querySelector('#guestbook-entry-' . $linked . ' blockquote a[href="/guestbook/entry/' . $entry . '"]'));
+        self::assertNull($page->querySelector('#guestbook-entry-' . $linked . ' .site-comment__reply-to'));
+        self::assertSame($author->name, $page->querySelector('#guestbook-entry-' . $old . ' .site-comment__reply-name')?->textContent);
+        self::assertNull($page->querySelector('#guestbook-entry-' . $old . ' .site-comment__reply-excerpt'));
+    }
+
     public function testTheNotificationSaysWhoAnsweredAndLeadsToTheAnswer(): void
     {
         $answered = FunctionalUserFactory::create();

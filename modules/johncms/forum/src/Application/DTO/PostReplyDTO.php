@@ -12,7 +12,7 @@ final readonly class PostReplyDTO
 {
     /**
      * @param string  $authorName The name the post was written under; empty when it is hidden from the visitor.
-     * @param string  $excerpt    The start of its own words, as plain text; empty when it holds none or is hidden from the visitor.
+     * @param string  $excerpt    The start of its own words, as plain text; empty when it holds none, is hidden from the visitor or the answer quotes it.
      * @param ?string $url        The permanent address of the post; null when it is hidden from the visitor.
      */
     public function __construct(

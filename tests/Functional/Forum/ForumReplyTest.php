@@ -115,6 +115,27 @@ final class ForumReplyTest extends FunctionalTestCase
         self::assertMatchesRegularExpression('~site-comment__reply-name">Author</span>~', $page);
     }
 
+    public function testAnAnswerThatQuotesThePostDoesNotRepeatIt(): void
+    {
+        $answered = $this->post($this->topic, $this->author, '<p>Which version?</p>');
+        $answer = $this->post(
+            $this->topic,
+            $this->writer,
+            '<blockquote><p><a href="/forum/post/' . $answered . '/">Author</a>:</p><p>Which version?</p></blockquote><p>The latest.</p>',
+            ['reply_to_id' => $answered],
+        );
+
+        $page = $this->topicPage($this->writer);
+        self::assertStringContainsString('<blockquote><p><a href="/forum/post/' . $answered . '/"', $page, 'The link outlives the cleaning.');
+        self::assertStringNotContainsString('site-comment__reply-to', $page);
+
+        // The quotes of old carry no link: the author is still named, their words are not repeated.
+        Capsule::table('forum_messages')->where('id', $answer)->update(['text' => '<blockquote><p>Author, today: Which version?</p></blockquote><p>The latest.</p>']);
+        $page = $this->topicPage($this->writer);
+        self::assertStringContainsString('site-comment__reply-name">Author</span>', $page);
+        self::assertStringNotContainsString('site-comment__reply-excerpt', $page);
+    }
+
     public function testAHiddenPostIsRecalledOnlyAsDeletedToWhoeverMayNotSeeIt(): void
     {
         $this->post($this->topic, $this->author, '<p>A question</p>');

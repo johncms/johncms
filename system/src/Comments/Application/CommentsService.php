@@ -67,6 +67,7 @@ final readonly class CommentsService
         private AntifloodCheckerInterface $antiflood,
         private DateFormatterInterface $dates,
         private CommentExcerpt $excerpt,
+        private MessageQuote $quote,
         private CommentReplyNotifier $replyNotifier,
         private MentionGuard $mentionGuard,
         private CommentMentions $mentions,
@@ -206,7 +207,7 @@ final readonly class CommentsService
                     'ip_via_proxy' => $row->author_ip_via_proxy ?? '',
                     'user_agent'   => $row->author_user_agent ?? '',
                 ] : null,
-                replyTo: $parent === null ? null : $this->recalled($subject, $parent, $users[$parent->user_id]->name ?? null),
+                replyTo: $parent === null ? null : $this->recalled($subject, $parent, $users[$parent->user_id]->name ?? null, $row->text),
                 reactions: $reactions,
             );
         }
@@ -239,14 +240,23 @@ final readonly class CommentsService
         return $this->recalled($subject, $comment, $author?->name);
     }
 
-    /** A comment as an answer recalls it; the name of the account wins over the one it was written under. */
-    private function recalled(CommentSubjectDTO $subject, Comment $comment, ?string $accountName): CommentReplyDTO
+    /**
+     * A comment as an answer recalls it; the name of the account wins over the one it was written
+     * under. Null when the text of the answer quotes it: the quote names its author and leads to it.
+     */
+    private function recalled(CommentSubjectDTO $subject, Comment $comment, ?string $accountName, string $text = ''): ?CommentReplyDTO
     {
+        $url = $subject->discussionUrl . '/comment/' . $comment->id;
+        $quoted = $this->quote->kindIn($text, $url);
+        if ($quoted === QuoteKind::Linked) {
+            return null;
+        }
+
         return new CommentReplyDTO(
             id: $comment->id,
             authorName: $accountName ?? $comment->author_name,
-            excerpt: $this->excerpt->of($comment->text),
-            url: $subject->discussionUrl . '/comment/' . $comment->id,
+            excerpt: $quoted === QuoteKind::None ? $this->excerpt->of($comment->text) : '',
+            url: $url,
         );
     }
 

@@ -78,7 +78,7 @@ final class ForumWritingFormsTest extends FunctionalTestCase
         $quote = (string) $this->handleRequest('/forum/reply-message/' . $this->question . '/?quote=1', cookies: $this->actingAs($this->writer))->getContent();
 
         self::assertStringContainsString('Author,&amp;nbsp;', $answer, 'The editor opens with the name to address.');
-        self::assertStringContainsString('&lt;blockquote&gt;&lt;p&gt;Which &lt;b&gt;editor&lt;/b&gt;', $quote, 'The editor opens with the post quoted.');
+        self::assertStringContainsString('&lt;/a&gt;:&lt;/p&gt;&lt;p&gt;Which &lt;b&gt;editor&lt;/b&gt;', $quote, 'The editor opens with the post quoted, its author named.');
         self::assertStringContainsString('action="/forum/reply-message/' . $this->question . '/?quote=1"', $quote);
     }
 

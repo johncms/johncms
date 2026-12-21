@@ -9,6 +9,8 @@ use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentExcerpt;
+use Johncms\Comments\Application\MessageQuote;
+use Johncms\Comments\Application\QuoteKind;
 use Johncms\Content\ContentContext;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Modules\Forum\Application\DTO\ForumPostDTO;
@@ -50,6 +52,7 @@ final readonly class ForumPostRows
         private DateFormatterInterface $dateFormatter,
         private ForumMessageRepositoryInterface $messageRepository,
         private CommentExcerpt $excerpt,
+        private MessageQuote $quote,
         private ReactionsService $reactions,
     ) {
     }
@@ -132,22 +135,29 @@ final readonly class ForumPostRows
                 )
                 : null,
             actions: $this->actions($message->id, $authorId, $canEdit, $canReply, $page, $deleted && $seesHidden),
-            replyTo: $answered === null ? null : $this->replyTo($answered, $seesHidden),
+            replyTo: $answered === null ? null : $this->replyTo($answered, (string) $message->text, $seesHidden),
             reactions: $reactions,
         );
     }
 
-    private function replyTo(ForumMessage $answered, bool $seesHidden): PostReplyDTO
+    /** The post answered, or null when the text quotes it: the quote names its author and leads to it. */
+    private function replyTo(ForumMessage $answered, string $text, bool $seesHidden): ?PostReplyDTO
     {
         if ($answered->deleted && ! $seesHidden) {
             return new PostReplyDTO(id: $answered->id, authorName: '', excerpt: '', url: null);
         }
 
+        $url = '/forum/post/' . $answered->id . '/';
+        $quoted = $this->quote->kindIn($text, $url);
+        if ($quoted === QuoteKind::Linked) {
+            return null;
+        }
+
         return new PostReplyDTO(
             id: $answered->id,
             authorName: $answered->user_name,
-            excerpt: $this->excerpt->of($answered->text),
-            url: '/forum/post/' . $answered->id . '/',
+            excerpt: $quoted === QuoteKind::None ? $this->excerpt->of($answered->text) : '',
+            url: $url,
         );
     }
 

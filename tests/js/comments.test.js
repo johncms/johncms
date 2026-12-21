@@ -1,5 +1,5 @@
 import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
-import { BlockQuote, ClassicEditor, Essentials, Paragraph } from 'ckeditor5';
+import { BlockQuote, ClassicEditor, Essentials, Link, Paragraph } from 'ckeditor5';
 
 // The editor module would load CKEditor for every field on its own; here the first discussion
 // gets a real editor made by the test, the second none, as when it could not start.
@@ -16,7 +16,7 @@ const {clearEditor, focusEditor} = await import('../../themes/default/src/js/edi
 const comment = (id, {author = 'Maria', date = '01.12.2026 10:00', body = `<p>Text of ${id}</p>`, answers = null} = {}) => `
     <article class="site-comment" id="comment-${id}" data-comment data-comment-id="${id}">
         <a href="/profile/1" data-comment-author> ${author} </a>
-        <time data-comment-date>${date}</time>
+        <a href="/comment/${id}" data-message-link><time data-comment-date>${date}</time></a>
         ${answers ? `<a href="/comments/${answers}" data-comment-reply-to="${answers}">In answer</a>` : ''}
         <div data-comment-body>${body}</div>
         <a href="#comment-form" data-comment-reply>Answer</a>
@@ -71,7 +71,7 @@ beforeAll(async () => {
     const field = section('article').querySelector('[data-editor]');
     editor = await ClassicEditor.create(field.querySelector('textarea'), {
         licenseKey: 'GPL',
-        plugins: [Essentials, Paragraph, BlockQuote],
+        plugins: [Essentials, Paragraph, BlockQuote, Link],
     });
     editors.set(field, editor);
 
@@ -164,13 +164,33 @@ describe('quoting', () => {
         expect(quoteButtons('guestbook').every(button => button.hidden)).toBe(true);
     });
 
-    it('puts the author, the date and the text in a quote, and answers the comment', () => {
+    it('puts the author, a link to the comment, and the text in a quote, and answers the comment', () => {
         const event = click(commentOf(2).querySelector('[data-comment-quote]'));
 
         expect(event.defaultPrevented).toBe(true);
-        expect(editor.getData()).toBe('<blockquote><p>Alex, 01.12.2026 10:00: ' + 'word '.repeat(30).trim() + '</p></blockquote><p>&nbsp;</p>');
+        expect(editor.getData()).toBe('<blockquote><p><a href="/comment/2">Alex</a>:</p><p>' + 'word '.repeat(30).trim() + '</p></blockquote><p>&nbsp;</p>');
         expect(replyTo('article')).toBe('2');
         expect(focusEditor).toHaveBeenCalledWith(editor);
+    });
+
+    it('keeps the paragraphs and leaves out the quotes the comment holds', () => {
+        const body = commentOf(3).querySelector('[data-comment-body]');
+        body.innerHTML = '<blockquote><p>Not mine</p></blockquote><p>One\n line</p><p>Two<br>Three</p>';
+
+        click(commentOf(3).querySelector('[data-comment-quote]'));
+
+        expect(editor.getData()).toBe('<blockquote><p><a href="/comment/3">Maria</a>:</p><p>One line</p><p>Two</p><p>Three</p></blockquote><p>&nbsp;</p>');
+    });
+
+    it('leads to the comment quoted where it is when it is on the page', () => {
+        history.replaceState(null, '', '/article');
+        const body = commentOf(3).querySelector('[data-comment-body]');
+        body.innerHTML = '<blockquote><p><a href="/comment/1">Maria</a>: <a id="far" href="/comment/99">Mark</a></p></blockquote>';
+
+        expect(click(body.querySelector('a'), {ctrlKey: true}).defaultPrevented).toBe(false);
+        expect(click(body.querySelector('#far')).defaultPrevented).toBe(false);
+        expect(click(body.querySelector('a')).defaultPrevented).toBe(true);
+        expect(location.hash).toBe('#comment-1');
     });
 
     it('takes what the comment says as text, never as markup', () => {

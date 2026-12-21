@@ -14,6 +14,8 @@ use Johncms\Comments\Application\CommentMentions;
 use Johncms\Comments\Application\CommentReactionSubject;
 use Johncms\Comments\Application\CommentReplyNotifier;
 use Johncms\Comments\Application\CommentsService;
+use Johncms\Comments\Application\DTO\CommentReplyDTO;
+use Johncms\Comments\Application\MessageQuote;
 use Johncms\Comments\Application\DTO\CommentPageDTO;
 use Johncms\Comments\Application\Exceptions\CommentAccessDeniedException;
 use Johncms\Comments\Application\Exceptions\CommentNotFoundException;
@@ -428,6 +430,7 @@ final class CommentsServiceTest extends FunctionalTestCase
             antiflood: $container->get(AntifloodCheckerInterface::class),
             dates: $container->get(DateFormatterInterface::class),
             excerpt: $excerpt = new CommentExcerpt(new HtmlFragment()),
+            quote: new MessageQuote(new HtmlFragment()),
             replyNotifier: new CommentReplyNotifier(
                 notifications: $container->get(NotificationRepositoryInterface::class),
                 ignoreList: $container->get(IgnoreListCheckerInterface::class),
@@ -509,6 +512,36 @@ final class CommentsServiceTest extends FunctionalTestCase
         self::assertSame('The first words', $view->replyTo->excerpt);
         self::assertSame('/test/' . self::OBJECT . '/comments/comment/' . $parent, $view->replyTo->url);
         self::assertNull($this->comments->page($this->object(), 10, 0)->comments[0]->replyTo);
+    }
+
+    public function testAnAnswerThatQuotesTheCommentDoesNotRepeatIt(): void
+    {
+        $answered = FunctionalUserFactory::create();
+        $parent = $this->insertComment($answered->id, text: '<p>The first words</p>');
+        $this->signIn(FunctionalUserFactory::create());
+        $url = '/test/' . self::OBJECT . '/comments/comment/' . $parent;
+
+        $linked = '<blockquote><p><a href="' . $url . '">Author</a>:</p><p>The first words</p></blockquote><p>An answer</p>';
+        $id = $this->comments->add($this->object(), $linked, $this->client(), $parent);
+        self::assertSame($parent, (int) Capsule::table('comments')->where('id', $id)->value('reply_to_id'));
+        self::assertNull($this->recalledBySecond());
+
+        // The quotes of old carry no link: the author is still named, their words are not repeated.
+        Capsule::table('comments')->where('id', $id)->update(['text' => '<blockquote><p>Author, today: The first words</p></blockquote><p>An answer</p>']);
+        $recalled = $this->recalledBySecond();
+        self::assertNotNull($recalled);
+        self::assertSame($answered->name, $recalled->authorName);
+        self::assertSame('', $recalled->excerpt);
+    }
+
+    /**
+     * What the second comment of the discussion recalls above its text.
+     *
+     * @phpstan-impure
+     */
+    private function recalledBySecond(): ?CommentReplyDTO
+    {
+        return $this->comments->page($this->object(), 10, 0)->comments[1]->replyTo;
     }
 
     public function testAnAnswerToACommentOfAnotherDiscussionAnswersNobody(): void
