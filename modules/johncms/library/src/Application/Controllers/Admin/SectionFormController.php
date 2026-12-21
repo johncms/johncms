@@ -7,6 +7,7 @@ namespace Johncms\Modules\Library\Application\Controllers\Admin;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\DTO\SectionFormDTO;
 use Johncms\Modules\Library\Application\Exceptions\SectionFormException;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
@@ -147,13 +148,14 @@ final readonly class SectionFormController
      */
     private function render(string $title, SectionFormDTO $form, array $errors, array $data): ViewResponse
     {
-        $this->navChain->add(__('Library'), SectionListController::URL);
+        $this->navChain->add(__('Library'), ArticleListControls::PATH);
+        $this->navChain->add(__('Sections'), SectionListController::URL);
         $this->navChain->add($title);
 
         return new ViewResponse('@library/admin/section-form.twig', $data + [
             'title'           => $title,
             'page_title'      => $title,
-            'module_menu'     => [SectionListController::URL => true],
+            'module_menu'     => [ArticleListControls::PATH => true],
             'fields'          => [
                 'parent'      => $form->parentId,
                 'title'       => $form->title,

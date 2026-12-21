@@ -21,7 +21,7 @@ final class LibraryAdminSectionsTest extends FunctionalTestCase
             Fixture::insert('library_texts', ['cat_id' => $php, 'name' => 'An article', 'text' => 'Body', 'premod' => $published]);
         }
 
-        $page = (string) $this->handleRequest('/admin/library', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
+        $page = (string) $this->handleRequest('/admin/library/sections', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
 
         self::assertStringContainsString('--depth: 1', $page, 'A subsection is indented under its parent.');
         self::assertSame(2, preg_match_all('#admin-tree__count text-end">\s*(<a[^>]*>)?2\s*<#', $page), 'The articles waiting for a moderator count too.');

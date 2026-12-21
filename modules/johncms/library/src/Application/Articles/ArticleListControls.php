@@ -16,7 +16,11 @@ use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
  */
 final readonly class ArticleListControls
 {
-    public const string PATH = '/admin/library/articles';
+    /** The library opens on the list of its articles in the panel. */
+    public const string PATH = '/admin/library';
+
+    /** Where the forms and the actions of an article live. */
+    public const string ARTICLES_PATH = self::PATH . '/articles';
 
     /** The queue of the moderators: the list narrowed to the articles waiting for one. */
     public const string AWAITING_URL = self::PATH . '?status=awaiting';
@@ -34,13 +38,13 @@ final readonly class ArticleListControls
      */
     public static function newUrl(int $sectionId = 0, string $back = ''): string
     {
-        return self::withQuery(self::PATH . '/new', ['section' => $sectionId > 0 ? (string) $sectionId : '', 'back' => $back]);
+        return self::withQuery(self::ARTICLES_PATH . '/new', ['section' => $sectionId > 0 ? (string) $sectionId : '', 'back' => $back]);
     }
 
     /** The form of an article; saving leads back to the list as it is, the whole one by default. */
     public static function editUrl(int $id, string $back = ''): string
     {
-        return self::withQuery(self::PATH . '/' . $id . '/edit', ['back' => $back === self::PATH ? '' : $back]);
+        return self::withQuery(self::ARTICLES_PATH . '/' . $id . '/edit', ['back' => $back === self::PATH ? '' : $back]);
     }
 
     /** @param array<string, mixed> $query */

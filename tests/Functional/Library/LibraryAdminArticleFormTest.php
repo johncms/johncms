@@ -20,7 +20,7 @@ use Tests\Support\FunctionalUserFactory;
  */
 final class LibraryAdminArticleFormTest extends FunctionalTestCase
 {
-    private const string LIST = '/admin/library/articles?status=awaiting';
+    private const string LIST = '/admin/library?status=awaiting';
 
     public function testAModeratorWritesAndPublishesAtOnce(): void
     {
@@ -34,7 +34,7 @@ final class LibraryAdminArticleFormTest extends FunctionalTestCase
 
         $article = Capsule::table('library_texts')->where('name', 'A new one')->first();
         self::assertNotNull($article);
-        self::assertSame('/admin/library/articles?section=' . $section, $sent->headers->get('Location'));
+        self::assertSame('/admin/library?section=' . $section, $sent->headers->get('Location'));
         self::assertSame(1, (int) $article->premod);
         self::assertSame('a-new-one', $article->slug);
         self::assertSame($moderator->id, (int) $article->uploader_id);

@@ -34,7 +34,7 @@ final class LibrarySectionDeletionTest extends FunctionalTestCase
 
         $deleted = $this->postForm('/admin/library/sections/' . $section . '/delete', [], $this->moderator);
 
-        self::assertSame('/admin/library', $deleted->headers->get('Location'));
+        self::assertSame('/admin/library/sections', $deleted->headers->get('Location'));
         self::assertFalse(Capsule::table('library_cats')->where('id', $section)->exists());
     }
 

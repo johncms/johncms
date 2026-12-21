@@ -37,7 +37,7 @@ final class LibraryAdminArticlesTest extends FunctionalTestCase
         $this->article('An article', Fixture::insert('library_cats', ['name' => 'Prose']), published: true);
 
         $fragment = (string) $this->handleRequest(
-            '/admin/library/articles',
+            '/admin/library',
             cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
             server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'],
         )->getContent();
@@ -62,7 +62,7 @@ final class LibraryAdminArticlesTest extends FunctionalTestCase
     /** @return list<int> The articles of the list in their order. */
     private function listed(string $query): array
     {
-        $page = (string) $this->handleRequest('/admin/library/articles' . $query, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
+        $page = (string) $this->handleRequest('/admin/library' . $query, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
         preg_match_all('#admin-list-name" href="/admin/library/articles/(\d+)/edit[^"]*"#', $page, $matches);
 
         return array_map('intval', $matches[1]);

@@ -25,7 +25,7 @@ final class LibrarySectionOrderTest extends FunctionalTestCase
 
         $moved = $this->postForm('/admin/library/sections/' . $second . '/order', ['direction' => 'up'], $moderator);
 
-        self::assertSame('/admin/library', $moved->headers->get('Location'));
+        self::assertSame('/admin/library/sections', $moved->headers->get('Location'));
         self::assertSame([$second, $first], array_map('intval', Capsule::table('library_cats')->where('parent', $parent)->orderBy('pos')->pluck('id')->all()));
     }
 

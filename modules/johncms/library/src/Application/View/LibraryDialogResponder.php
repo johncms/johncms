@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\View;
 
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\NavChain;
 
 /**
@@ -28,13 +29,13 @@ final readonly class LibraryDialogResponder
             return new ViewResponse($template, $data);
         }
 
-        $this->navChain->add(__('Library'), '/admin/library');
+        $this->navChain->add(__('Library'), ArticleListControls::PATH);
         $this->navChain->add($data['title']);
 
         return new ViewResponse('@library/admin/dialog-page.twig', [
             // The dialog carries the heading itself.
             'title'       => $data['title'],
-            'module_menu' => ['/admin/library' => true],
+            'module_menu' => [ArticleListControls::PATH => true],
             'dialog'      => $template,
             'data'        => $data,
         ]);

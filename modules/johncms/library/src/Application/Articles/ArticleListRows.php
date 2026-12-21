@@ -42,7 +42,7 @@ final readonly class ArticleListRows
         $id = (int) $article->getKey();
         $sectionId = (int) $article->getAttribute('cat_id');
         $awaiting = ! $article->getAttribute('premod');
-        $baseUrl = ArticleListControls::PATH . '/' . $id;
+        $baseUrl = ArticleListControls::ARTICLES_PATH . '/' . $id;
         $dialogQuery = '?' . http_build_query(['back' => $backUrl]);
         $editUrl = ArticleListControls::editUrl($id, $backUrl);
         $cover = $this->covers->pageCoverUrl($id);

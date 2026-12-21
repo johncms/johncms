@@ -141,7 +141,7 @@ final readonly class ArticleFormController
     private function renderCreate(ArticleFormDTO $form, array $errors, string $back): ViewResponse
     {
         return $this->render(__('Write Article'), $form, $errors, $back, [
-            'form_action'      => ArticleListControls::PATH . '/new',
+            'form_action'      => ArticleListControls::ARTICLES_PATH . '/new',
             'is_new'           => true,
             'text_editable'    => true,
             'site_url'         => '',
@@ -157,7 +157,7 @@ final readonly class ArticleFormController
     {
         $id = (int) $article->getKey();
         $listUrl = $this->listControls->returnUrl($back);
-        $baseUrl = ArticleListControls::PATH . '/' . $id;
+        $baseUrl = ArticleListControls::ARTICLES_PATH . '/' . $id;
         $authorId = (int) $article->getAttribute('uploader_id');
 
         return $this->render(__('Edit Article'), $form, $errors, $back, [
@@ -186,14 +186,13 @@ final readonly class ArticleFormController
     private function render(string $title, ArticleFormDTO $form, array $errors, string $back, array $data): ViewResponse
     {
         $listUrl = $this->listControls->returnUrl($back);
-        $this->navChain->add(__('Library'), SectionListController::URL);
-        $this->navChain->add(__('Articles'), $listUrl);
+        $this->navChain->add(__('Library'), $listUrl);
         $this->navChain->add($title);
 
         return new ViewResponse('@library/admin/article-form.twig', $data + [
             'title'           => $title,
             'page_title'      => $title,
-            'module_menu'     => [SectionListController::URL => true],
+            'module_menu'     => [ArticleListControls::PATH => true],
             'fields'          => $form,
             'sections'        => $this->sectionTree->read()->articleSections(),
             'limits'          => [

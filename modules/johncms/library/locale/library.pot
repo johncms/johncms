@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "X-Domain: library\n"
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:97
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:101
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #: modules/johncms/library/templates/public/components/toolbar.twig:15
@@ -10,12 +10,12 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:152
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:164
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:156
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:168
 msgid "Any"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:154
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:158
 #: modules/johncms/library/templates/admin/article-form.twig:108
 #: modules/johncms/library/templates/admin/articles/results.twig:61
 #: modules/johncms/library/templates/admin/delete-section-dialog.twig:43
@@ -23,17 +23,17 @@ msgstr ""
 msgid "Section"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:169
 #: modules/johncms/library/templates/admin/article-form.twig:121
 msgid "Published"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:166
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:170
 #: modules/johncms/library/templates/admin/articles/results.twig:84
 msgid "Waiting for moderation"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:173
+#: modules/johncms/library/src/Application/Articles/ArticleListControls.php:177
 msgid "Status"
 msgstr ""
 
@@ -70,9 +70,9 @@ msgstr ""
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:74
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:189
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:84
-#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:52
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:150
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:33
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:53
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:151
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:31
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:109
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:132
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:60
@@ -95,12 +95,12 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/TopController.php:40
 #: modules/johncms/library/src/Application/Controllers/TopController.php:43
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:44
-#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:32
-#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:47
+#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:33
+#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:48
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:37
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
-#: modules/johncms/library/src/Application/View/LibraryDialogResponder.php:31
+#: modules/johncms/library/src/Application/View/LibraryDialogResponder.php:32
 msgid "Library"
 msgstr ""
 
@@ -155,7 +155,7 @@ msgid "Article added"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:101
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:80
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:81
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 msgid "Changes saved successfully."
 msgstr ""
@@ -171,7 +171,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:105
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:106
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:56
-#: modules/johncms/library/templates/admin/articles.twig:28
+#: modules/johncms/library/templates/admin/articles.twig:29
 #: modules/johncms/library/templates/admin/articles/results.twig:37
 #: modules/johncms/library/templates/public/articles.twig:63
 #: modules/johncms/library/templates/public/components/section-card.twig:27
@@ -184,16 +184,6 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:84
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:85
 msgid "Edit Article"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:190
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:85
-#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:40
-#: modules/johncms/library/templates/admin/section-form.twig:109
-#: modules/johncms/library/templates/admin/section-form.twig:137
-#: modules/johncms/library/templates/admin/sections.twig:43
-#: modules/johncms/library/templates/public/components/section-card.twig:15
-msgid "Articles"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:67
@@ -219,33 +209,40 @@ msgstr ""
 msgid "Delete section"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:43
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:44
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:46
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:47
 msgid "Settings are saved successfully"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:53
+#: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:54
 #: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:44
 #: modules/johncms/library/templates/admin/article-form.twig:104
 #: modules/johncms/library/templates/public/article-form.twig:72
 msgid "Settings"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:49
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:50
 #, php-format
 msgid "Section \"%s\" has been created."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:110
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:111
 #: modules/johncms/library/templates/admin/sections.twig:21
 msgid "Create Section"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:129
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:130
 msgid "Edit Section"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:152
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:32
+#: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:40
+#: modules/johncms/library/templates/admin/section-form.twig:113
+msgid "Sections"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:77
@@ -423,8 +420,11 @@ msgid "Another section in the same place already has this address."
 msgstr ""
 
 #: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:39
-#: modules/johncms/library/templates/admin/section-form.twig:113
-msgid "Sections"
+#: modules/johncms/library/templates/admin/section-form.twig:109
+#: modules/johncms/library/templates/admin/section-form.twig:137
+#: modules/johncms/library/templates/admin/sections.twig:43
+#: modules/johncms/library/templates/public/components/section-card.twig:15
+msgid "Articles"
 msgstr ""
 
 #: modules/johncms/library/src/Install/Installer.php:35
@@ -620,11 +620,11 @@ msgstr ""
 msgid "Comments"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles.twig:42
+#: modules/johncms/library/templates/admin/articles.twig:43
 msgid "Search articles"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/articles.twig:43
+#: modules/johncms/library/templates/admin/articles.twig:44
 msgid "Title or ID"
 msgstr ""
 

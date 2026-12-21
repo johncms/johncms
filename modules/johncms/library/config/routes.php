@@ -54,8 +54,9 @@ return static function (RouteCollection $router): void {
     // The library in the panel: admin.access lets the visitor into the panel, the permission of the
     // module opens this section of it.
     $admin = $router->group('', function (RouteCollection $r): void {
-        // The library opens on the tree of its sections.
-        $r->get('/admin/library', SectionListController::class)->name('library.admin.index');
+        // The library opens on the list of its articles.
+        $r->get('/admin/library', ArticleListController::class)->name('library.admin.index');
+        $r->get('/admin/library/sections', SectionListController::class)->name('library.admin.sections');
         $r->get('/admin/library/sections/new', [SectionFormController::class, 'create'])->name('library.admin.sections.new');
         $r->post('/admin/library/sections/new', [SectionFormController::class, 'store'])->name('library.admin.sections.store');
         $r->get('/admin/library/sections/{id:number}/edit', [SectionFormController::class, 'edit'])->name('library.admin.sections.edit');
@@ -64,7 +65,6 @@ return static function (RouteCollection $router): void {
         $r->get('/admin/library/sections/{id:number}/delete', [DeleteSectionController::class, 'dialog'])->name('library.admin.sections.delete');
         $r->post('/admin/library/sections/{id:number}/delete', [DeleteSectionController::class, 'delete'])->name('library.admin.sections.delete.run');
         // The queue of the moderators is the list of the articles narrowed to it (?status=awaiting).
-        $r->get('/admin/library/articles', ArticleListController::class)->name('library.admin.articles');
         $r->get('/admin/library/articles/new', [ArticleFormController::class, 'create'])->name('library.admin.articles.new');
         $r->post('/admin/library/articles/new', [ArticleFormController::class, 'store'])->name('library.admin.articles.store');
         $r->get('/admin/library/articles/{id:number}/edit', [ArticleFormController::class, 'edit'])->name('library.admin.articles.edit');

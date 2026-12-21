@@ -6,18 +6,16 @@ namespace Johncms\Modules\Library\Application\Controllers\Admin;
 
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\View\LibraryAdminTabs;
 use Johncms\NavChain;
 
-/**
- * The whole tree of the sections of the library, each under its parent: the screen the library
- * opens on in the panel.
- */
+/** The whole tree of the sections of the library in the panel, each under its parent. */
 final readonly class SectionListController
 {
-    public const string URL = '/admin/library';
+    public const string URL = LibrarySectionRows::BASE_URL;
 
     public function __construct(
         private NavChain $navChain,
@@ -30,13 +28,15 @@ final readonly class SectionListController
 
     public function __invoke(): ViewResponse
     {
-        $title = __('Library');
+        $heading = __('Library');
+        $title = __('Sections');
+        $this->navChain->add($heading, ArticleListControls::PATH);
         $this->navChain->add($title);
 
         return new ViewResponse('@library/admin/sections.twig', [
-            'title'           => $title,
-            'page_title'      => $title,
-            'module_menu'     => [self::URL => true],
+            'title'           => $title . ' — ' . $heading,
+            'page_title'      => $heading,
+            'module_menu'     => [ArticleListControls::PATH => true],
             'tabs'            => $this->tabs->build(LibraryAdminTabs::SECTIONS),
             'rows'            => $this->rows->map($this->sections->read()),
             'library_url'     => '/library/',

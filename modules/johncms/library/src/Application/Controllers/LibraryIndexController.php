@@ -8,7 +8,7 @@ use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
-use Johncms\Modules\Library\Application\Controllers\Admin\SectionListController;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\LegacyRedirectHandler;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionCards;
@@ -49,7 +49,7 @@ final readonly class LibraryIndexController
                 'articles' => $tree->articlesWithin(0),
             ],
             'toolbar'    => $this->toolbar->data(),
-            'manage_url' => $this->panelAccess->allows() ? SectionListController::URL : '',
+            'manage_url' => $this->panelAccess->allows() ? ArticleListControls::PATH : '',
             'message'    => $this->messages->pull(),
         ]);
     }

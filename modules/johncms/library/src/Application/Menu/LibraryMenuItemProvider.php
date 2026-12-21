@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Menu;
 
 use Johncms\Cache\CacheInterface;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\View\Menu\MenuArea;
@@ -45,7 +46,7 @@ final readonly class LibraryMenuItemProvider implements MenuItemProviderInterfac
         yield new MenuItem(
             area: MenuArea::Admin,
             title: d__('library', 'Library'),
-            url: '/admin/library',
+            url: ArticleListControls::PATH,
             icon: 'book-open',
             permission: LibraryPermissions::MODERATE,
             weight: 50,

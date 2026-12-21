@@ -15,7 +15,7 @@ use Tests\Support\FunctionalUserFactory;
  */
 final class LibraryModerationTest extends FunctionalTestCase
 {
-    private const string QUEUE = '/admin/library/articles?status=awaiting';
+    private const string QUEUE = '/admin/library?status=awaiting';
 
     public function testAnArticleIsPublishedByAForm(): void
     {
@@ -41,7 +41,7 @@ final class LibraryModerationTest extends FunctionalTestCase
 
         $published = $this->postForm(
             '/admin/library/articles/' . $article . '/publish',
-            ['back' => 'https://example.com/admin/library/articles'],
+            ['back' => 'https://example.com/admin/library'],
             FunctionalUserFactory::createSupervisor()
         );
 

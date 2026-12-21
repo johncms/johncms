@@ -8,6 +8,7 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
+use Johncms\Modules\Library\Application\Articles\ArticleListControls;
 use Johncms\Modules\Library\Application\UseCases\UpdateLibrarySettingsUseCase;
 use Johncms\Modules\Library\Application\View\LibraryAdminTabs;
 use Johncms\Modules\Library\Domain\Repository\LibrarySettingsRepositoryInterface;
@@ -51,17 +52,17 @@ final readonly class LibrarySettingsController
     {
         $heading = __('Library');
         $title = __('Settings');
-        $this->navChain->add($heading, SectionListController::URL);
+        $this->navChain->add($heading, ArticleListControls::PATH);
         $this->navChain->add($title);
 
         return new ViewResponse('@library/admin/settings.twig', [
             'title'           => $title . ' — ' . $heading,
             'page_title'      => $heading,
-            'module_menu'     => [SectionListController::URL => true],
+            'module_menu'     => [ArticleListControls::PATH => true],
             'tabs'            => $this->tabs->build(LibraryAdminTabs::SETTINGS),
             'comments'        => $this->settings->commentsEnabled(),
             'form_action'     => self::URL,
-            'list_url'        => SectionListController::URL,
+            'list_url'        => ArticleListControls::PATH,
             'error_message'   => $errorMessage,
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);

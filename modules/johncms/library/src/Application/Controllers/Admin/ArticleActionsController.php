@@ -21,7 +21,7 @@ use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
  */
 final readonly class ArticleActionsController
 {
-    public const string PUBLISH_ALL_URL = ArticleListControls::PATH . '/publish-all';
+    public const string PUBLISH_ALL_URL = ArticleListControls::ARTICLES_PATH . '/publish-all';
 
     public function __construct(
         private LibraryTextRepositoryInterface $articles,
@@ -141,7 +141,7 @@ final readonly class ArticleActionsController
             'title'     => $title,
             'name'      => $this->name($article),
             'warning'   => $warning,
-            'action'    => ArticleListControls::PATH . '/' . $article->getKey() . $path,
+            'action'    => ArticleListControls::ARTICLES_PATH . '/' . $article->getKey() . $path,
             'close_url' => $back,
         ]);
     }

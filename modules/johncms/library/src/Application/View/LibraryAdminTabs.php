@@ -17,8 +17,8 @@ use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
  */
 final readonly class LibraryAdminTabs
 {
-    public const string SECTIONS = 'sections';
     public const string ARTICLES = 'articles';
+    public const string SECTIONS = 'sections';
     public const string SETTINGS = 'settings';
 
     public const string SETTINGS_URL = '/admin/library/settings';
@@ -36,8 +36,8 @@ final readonly class LibraryAdminTabs
     public function build(string $active): array
     {
         $tabs = [
-            self::SECTIONS => [__('Sections'), SectionListController::URL, 0],
             self::ARTICLES => [__('Articles'), ArticleListControls::PATH, $this->articles->countAwaitingModeration()],
+            self::SECTIONS => [__('Sections'), SectionListController::URL, 0],
         ];
         // The settings change the site as a whole, so they are for whoever manages its settings.
         if ($this->access->allows(CorePermissions::ADMIN_SETTINGS_MANAGE)) {

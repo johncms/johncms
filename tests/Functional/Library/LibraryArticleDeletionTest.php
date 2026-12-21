@@ -24,7 +24,7 @@ final class LibraryArticleDeletionTest extends FunctionalTestCase
         Fixture::insert('cms_library_rating', ['st_id' => $article, 'user_id' => $moderator->id, 'point' => 5]);
 
         $url = '/admin/library/articles/' . $article . '/delete';
-        $list = '/admin/library/articles?section=' . $section;
+        $list = '/admin/library?section=' . $section;
 
         $dialog = (string) $this->handleRequest($url . '?' . http_build_query(['back' => $list]), cookies: $this->actingAs($moderator))->getContent();
         self::assertStringContainsString('name="back" value="' . $list . '"', $dialog);
@@ -59,7 +59,7 @@ final class LibraryArticleDeletionTest extends FunctionalTestCase
         $moderator = FunctionalUserFactory::createSupervisor();
         $article = Fixture::insert('library_texts', ['cat_id' => Fixture::insert('library_cats', ['name' => 'A shelf']), 'name' => 'An article', 'text' => 'Body', 'premod' => 1]);
         $url = '/admin/library/articles/' . $article . '/cover/delete';
-        $form = '/admin/library/articles/' . $article . '/edit?back=%2Fadmin%2Flibrary%2Farticles%3Fq%3Dan';
+        $form = '/admin/library/articles/' . $article . '/edit?back=%2Fadmin%2Flibrary%3Fq%3Dan';
 
         self::assertSame(200, $this->handleRequest($url, cookies: $this->actingAs($moderator))->getStatusCode());
 
@@ -69,6 +69,6 @@ final class LibraryArticleDeletionTest extends FunctionalTestCase
         self::assertStringContainsString('data-admin-toast="success"', (string) $this->handleRequest($form, cookies: $this->actingAs($moderator))->getContent());
 
         $fromList = $this->postForm($url, ['back' => 'https://example.com/'], $moderator);
-        self::assertSame('/admin/library/articles', $fromList->headers->get('Location'));
+        self::assertSame('/admin/library', $fromList->headers->get('Location'));
     }
 }

@@ -81,15 +81,13 @@ final readonly class ArticleListController
             return new ViewResponse('@library/admin/articles/live.twig', $data);
         }
 
-        $heading = __('Library');
-        $title = __('Articles');
-        $this->navChain->add($heading, SectionListController::URL);
+        $title = __('Library');
         $this->navChain->add($title);
 
         return new ViewResponse('@library/admin/articles.twig', $data + [
-            'title'           => new PageMeta($title . ' — ' . $heading, $pagination->getCurrentPage())->title,
-            'page_title'      => $heading,
-            'module_menu'     => [SectionListController::URL => true],
+            'title'           => new PageMeta($title, $pagination->getCurrentPage())->title,
+            'page_title'      => $title,
+            'module_menu'     => [ArticleListControls::PATH => true],
             'tabs'            => $this->tabs->build(LibraryAdminTabs::ARTICLES),
             'library_url'     => '/library/',
             'write_url'       => ArticleListControls::newUrl(),

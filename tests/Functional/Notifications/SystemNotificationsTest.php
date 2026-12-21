@@ -51,7 +51,7 @@ final class SystemNotificationsTest extends FunctionalTestCase
 
         $page = $this->notificationsOf(FunctionalUserFactory::createSupervisor());
 
-        self::assertEqualsCanonicalizing(['/admin/users?status=pending', '/admin/library/articles?status=awaiting', '/admin/downloads?status=awaiting'], $this->listed($page));
+        self::assertEqualsCanonicalizing(['/admin/users?status=pending', '/admin/library?status=awaiting', '/admin/downloads?status=awaiting'], $this->listed($page));
         self::assertTrue($this->hasUnread($page));
     }
 
