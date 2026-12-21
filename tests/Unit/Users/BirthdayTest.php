@@ -4,12 +4,20 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Users;
 
+use Gettext\Translator;
+use Gettext\TranslatorFunctions;
 use Johncms\Users\Birthday;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 final class BirthdayTest extends TestCase
 {
+    protected function setUp(): void
+    {
+        // The messages of the errors are translated, and the function comes with the translator.
+        TranslatorFunctions::register(new Translator());
+    }
+
     #[DataProvider('dates')]
     public function testOnlyARealPastDateOrNothingIsTaken(int $day, int $month, int $year, bool $taken): void
     {
