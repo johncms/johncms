@@ -21,11 +21,11 @@ final class LibrarySectionOrderTest extends FunctionalTestCase
         $first = Fixture::insert('library_cats', ['name' => 'First', 'parent' => $parent, 'pos' => 7]);
         $second = Fixture::insert('library_cats', ['name' => 'Second', 'parent' => $parent, 'pos' => 7]);
 
-        self::assertSame(404, $this->handleRequest('/library/section/' . $parent . '/move/down/1', cookies: $this->actingAs($moderator))->getStatusCode());
+        self::assertSame(404, $this->handleRequest('/library/section/' . $second . '/move', cookies: $this->actingAs($moderator))->getStatusCode());
 
-        $moved = $this->postForm('/library/section/' . $second . '/move', ['direction' => 'up'], $moderator);
+        $moved = $this->postForm('/admin/library/sections/' . $second . '/order', ['direction' => 'up'], $moderator);
 
-        self::assertSame('/library/top/', $moved->headers->get('Location'));
+        self::assertSame('/admin/library', $moved->headers->get('Location'));
         self::assertSame([$second, $first], array_map('intval', Capsule::table('library_cats')->where('parent', $parent)->orderBy('pos')->pluck('id')->all()));
     }
 
@@ -33,6 +33,6 @@ final class LibrarySectionOrderTest extends FunctionalTestCase
     {
         $section = Fixture::insert('library_cats', ['name' => 'Only']);
 
-        self::assertSame(403, $this->postForm('/library/section/' . $section . '/move', ['direction' => 'up'], FunctionalUserFactory::create())->getStatusCode());
+        self::assertSame(403, $this->postForm('/admin/library/sections/' . $section . '/order', ['direction' => 'up'], FunctionalUserFactory::create())->getStatusCode());
     }
 }

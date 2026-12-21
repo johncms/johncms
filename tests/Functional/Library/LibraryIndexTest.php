@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Library;
 
+use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -42,21 +43,26 @@ final class LibraryIndexTest extends FunctionalTestCase
         self::assertStringNotContainsString('/library/premod', $member);
     }
 
-    public function testAModeratorManagesTheSections(): void
+    public function testAModeratorIsLedToThePanel(): void
     {
-        Fixture::insert('library_cats', ['name' => 'First']);
-        Fixture::insert('library_cats', ['name' => 'Second']);
-        $this->article(Fixture::insert('library_cats', ['name' => 'Third']), published: false);
+        $section = Fixture::insert('library_cats', ['name' => 'First', 'slug' => 'first']);
+        $this->article($section, published: false);
+        $supervisor = FunctionalUserFactory::createSupervisor();
 
-        $page = (string) $this->handleRequest('/library/', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
-
-        // Every section has both buttons; the first cannot go up and the last cannot go down.
-        self::assertSame(3, substr_count($page, 'name="direction" value="up"'));
-        self::assertSame(3, substr_count($page, 'name="direction" value="down"'));
-        self::assertSame(1, preg_match_all('#value="up">\s*<button[^>]* disabled>#', $page));
-        self::assertSame(1, preg_match_all('#value="down">\s*<button[^>]* disabled>#', $page));
-        self::assertStringContainsString('href="/library/section/create"', $page);
+        $page = (string) $this->handleRequest('/library/', cookies: $this->actingAs($supervisor))->getContent();
+        self::assertStringContainsString('href="/admin/library"', $page);
+        self::assertStringNotContainsString('/library/section/', $page);
         self::assertMatchesRegularExpression('#href="/library/premod">.*?<span class="site-chip__count">1</span>#s', $page);
+
+        $shelf = (string) $this->handleRequest('/library/first/', cookies: $this->actingAs($supervisor))->getContent();
+        self::assertStringContainsString('href="/admin/library/sections/' . $section . '/edit"', $shelf);
+
+        $outsider = FunctionalUserFactory::createWithPermissions([LibraryPermissions::VIEW, LibraryPermissions::MODERATE]);
+        self::assertStringNotContainsString(
+            'href="/admin/library',
+            (string) $this->handleRequest('/library/first/', cookies: $this->actingAs($outsider))->getContent(),
+            'Only those the panel lets in are led there.'
+        );
     }
 
     private function article(int $section, bool $published): void

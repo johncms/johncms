@@ -12,8 +12,10 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionCards;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\View\LibraryArticleCards;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
@@ -38,6 +40,7 @@ final readonly class SectionController
         private LibrarySectionCards $sectionCards,
         private LibraryArticleCards $articleCards,
         private CanonicalUrlBuilder $canonicalUrls,
+        private LibraryPanelAccess $panelAccess,
     ) {
     }
 
@@ -64,16 +67,14 @@ final readonly class SectionController
         $dirNav->processNavPanel();
         $dirNav->printNavPanel();
 
-        $isAdmin = $this->accessChecker->allows(LibraryPermissions::MODERATE);
-
         if ($category->dir) {
-            return $this->renderSectionsList($request, $category, $isAdmin);
+            return $this->renderSectionsList($request, $category);
         }
 
-        return $this->renderBookList($request, $category, $isAdmin);
+        return $this->renderBookList($request, $category);
     }
 
-    private function renderSectionsList(Request $request, LibraryCategory $category, bool $isAdmin): ViewResponse
+    private function renderSectionsList(Request $request, LibraryCategory $category): ViewResponse
     {
         $id = $category->id;
         $tree = $this->sectionTree->read();
@@ -99,15 +100,13 @@ final readonly class SectionController
                 'articles' => $tree->articlesWithin($id),
             ],
             'sections'   => $this->sectionCards->under($tree, $id, $page),
-            'can_manage' => $isAdmin,
-            'id'         => $id,
-            'deletion'   => $isAdmin ? $tree->deletion($id) : null,
+            'manage_url' => $this->manageUrl($id),
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),
         ]);
     }
 
-    private function renderBookList(Request $request, LibraryCategory $category, bool $isAdmin): ViewResponse
+    private function renderBookList(Request $request, LibraryCategory $category): ViewResponse
     {
         $id = $category->id;
         $total = LibraryText::query()->where('cat_id', $id)->where('premod', 1)->count();
@@ -119,6 +118,7 @@ final readonly class SectionController
         }
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
+        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
         $openToMembers = (int) $category->user_add > 0;
         $canonical = $this->canonicalUrls->buildPaginated($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
@@ -139,13 +139,18 @@ final readonly class SectionController
             'total'      => $total,
             'articles'   => $this->articleCards->present($articles),
             'id'         => $id,
-            'can_write'  => $isAdmin || ($openToMembers && $this->libraryAccess->mayWrite()),
+            'can_write'  => $isModerator || ($openToMembers && $this->libraryAccess->mayWrite()),
             // A member is told why they may not write here; a guest is not, since signing in goes without saying.
-            'closed'     => ! $isAdmin && ! $openToMembers && $this->libraryAccess->mayWrite(),
-            'can_manage' => $isAdmin,
-            'deletion'   => $isAdmin ? $this->sectionTree->read()->deletion($id) : null,
+            'closed'     => ! $isModerator && ! $openToMembers && $this->libraryAccess->mayWrite(),
+            'manage_url' => $this->manageUrl($id),
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),
         ]);
+    }
+
+    /** The section in the panel; empty for those who do not manage it there. */
+    private function manageUrl(int $id): string
+    {
+        return $this->panelAccess->allows() ? LibrarySectionRows::BASE_URL . '/' . $id . '/edit' : '';
     }
 }

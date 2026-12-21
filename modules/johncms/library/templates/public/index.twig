@@ -4,7 +4,7 @@
     @var sections   array[]    See LibrarySectionCards::under().
     @var stat       array      sections, articles — what the heading says the library holds.
     @var toolbar    array      See LibraryToolbar.
-    @var can_manage bool       The visitor manages the sections.
+    @var manage_url string     The library in the panel; empty unless the visitor may manage it there.
     @var message    array|null text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
@@ -45,12 +45,11 @@
             } only %}
         {% endif %}
 
-        {% if can_manage %}
+        {% if manage_url %}
             <div class="site-library__manage">
-                <a class="btn btn-primary btn-sm" href="/library/section/create">
-                    {% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %} {{ __('Create Section') }}
+                <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
                 </a>
-                <span class="site-library__hint">{{ __('a new section of the library') }}</span>
             </div>
         {% endif %}
     </div>

@@ -162,16 +162,6 @@ parameters:
 			count: 1
 			path: modules/johncms/contacts/src/Infrastructure/Persistence/Repository/ContactMessageRepository.php
 
-
-
-
-
-
-
-
-
-
-
 		-
 			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\FilePresenter\:\:present\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, Illuminate\\Database\\Eloquent\\Model given\.$#'
 			identifier: argument.type
@@ -231,9 +221,6 @@ parameters:
 			identifier: phpat.testTheDomainAndTheApplicationStayOutOfHttp
 			count: 2
 			path: modules/johncms/downloads/src/Application/Services/DownloadsErrorRenderer.php
-
-
-
 
 		-
 			message: '#^Parameter \#3 \$uploadUser of class Johncms\\Modules\\Downloads\\Application\\DTO\\ViewFileResultDTO constructor expects Johncms\\Users\\User\|null, stdClass\|null given\.$#'
@@ -660,36 +647,6 @@ parameters:
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$description\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$dir\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$parent\.$#'
-			identifier: property.notFound
-			count: 3
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$user_add\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
 
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'

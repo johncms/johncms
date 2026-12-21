@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers\Admin;
 
+use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionRows;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
@@ -21,6 +22,7 @@ final readonly class SectionListController
         private NavChain $navChain,
         private LibrarySectionTreeReader $sections,
         private LibrarySectionRows $rows,
+        private Session $session,
     ) {
     }
 
@@ -30,11 +32,14 @@ final readonly class SectionListController
         $this->navChain->add($title);
 
         return new ViewResponse('@library/admin/sections.twig', [
-            'title'       => $title,
-            'page_title'  => $title,
-            'module_menu' => [self::URL => true],
-            'rows'        => $this->rows->map($this->sections->read()),
-            'library_url' => '/library/',
+            'title'           => $title,
+            'page_title'      => $title,
+            'module_menu'     => [self::URL => true],
+            'rows'            => $this->rows->map($this->sections->read()),
+            'library_url'     => '/library/',
+            'add_url'         => LibrarySectionRows::BASE_URL . '/new',
+            // A section deleted or saved reports here.
+            'success_message' => (string) $this->session->getFlash('success_message'),
         ]);
     }
 }

@@ -11,7 +11,9 @@ use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
+use Johncms\Modules\Library\Domain\Repository\LibrarySectionRepositoryInterface;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
+use Johncms\Modules\Library\Infrastructure\Persistence\Repository\LibrarySectionRepository;
 use Johncms\Modules\Library\Infrastructure\Persistence\Repository\LibraryTextRepository;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 
@@ -25,6 +27,8 @@ return static function (ContainerConfigurator $container): void {
         ->exclude(
             [
                 dirname(__DIR__) . '/src/Application/Services',
+                dirname(__DIR__) . '/src/Application/DTO',
+                dirname(__DIR__) . '/src/Application/Exceptions',
                 // A value read once per page, built by LibrarySectionTreeReader.
                 dirname(__DIR__) . '/src/Application/Sections/LibrarySectionTree.php',
             ]
@@ -57,5 +61,6 @@ return static function (ContainerConfigurator $container): void {
     // asking for it takes the page down; public keeps it in the container.
     $services->set(LibraryCoverStorage::class)->autowire()->public();
 
+    $services->set(LibrarySectionRepositoryInterface::class, LibrarySectionRepository::class)->public();
     $services->set(LibraryTextRepositoryInterface::class, LibraryTextRepository::class)->public();
 };

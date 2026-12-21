@@ -4,28 +4,26 @@ msgstr ""
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:71
-#: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:29
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:150
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionListController.php:31
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:110
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:135
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:67
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:74
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:46
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:60
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:71
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:55
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:32
 #: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:37
-#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:44
-#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:46
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:43
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:45
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:44
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:46
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:41
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:75
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:52
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:62
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:88
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:121
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:55
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:65
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:89
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:120
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:36
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:64
 #: modules/johncms/library/src/Application/Controllers/TopController.php:40
@@ -36,7 +34,50 @@ msgstr ""
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:37
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
+#: modules/johncms/library/src/Application/View/LibraryDialogResponder.php:31
 msgid "Library"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:67
+#, php-format
+msgid "Section \"%s\" has been deleted."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:67
+#, php-format
+msgid "Section \"%s\" has been deleted with all its contents."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:73
+#, php-format
+msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:76
+msgid "Choose where the contents of the section go."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/DeleteSectionController.php:90
+msgid "Delete section"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:49
+#, php-format
+msgid "Section \"%s\" has been created."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:80
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
+msgid "Changes saved successfully."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:110
+#: modules/johncms/library/templates/admin/sections.twig:19
+msgid "Create Section"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:129
+msgid "Edit Section"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
@@ -47,20 +88,19 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:102
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:103
-#: modules/johncms/library/templates/public/articles.twig:58
-#: modules/johncms/library/templates/public/components/section-card.twig:29
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:54
+#: modules/johncms/library/templates/public/articles.twig:57
+#: modules/johncms/library/templates/public/components/section-card.twig:27
 msgid "Write Article"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:90
 msgid "You have not entered the name"
 msgstr ""
 
@@ -95,40 +135,21 @@ msgstr ""
 msgid "Article added"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:96
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:97
-#: modules/johncms/library/templates/public/index.twig:51
-#: modules/johncms/library/templates/public/sections.twig:52
-msgid "Create Section"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
-#, php-format
-msgid "Section \"%s\" has been created."
-msgstr ""
-
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
-#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:41
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:62
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:59
 #: modules/johncms/library/templates/public/article-form.twig:136
 #: modules/johncms/library/templates/public/article.twig:72
 #: modules/johncms/library/templates/public/article.twig:73
-#: modules/johncms/library/templates/public/articles.twig:70
-#: modules/johncms/library/templates/public/components/section-card.twig:48
-#: modules/johncms/library/templates/public/components/section-delete.twig:37
 #: modules/johncms/library/templates/public/premod.twig:57
 #: modules/johncms/library/templates/public/premod.twig:58
-#: modules/johncms/library/templates/public/sections.twig:60
 msgid "Delete"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:41
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:34
-#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:64
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:45
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:105
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
@@ -143,25 +164,6 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
-#, php-format
-msgid "Section \"%s\" has been deleted."
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
-#, php-format
-msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
-#, php-format
-msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
-msgid "Choose where the contents of the section go."
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
@@ -192,27 +194,7 @@ msgid "The changes are saved, but the cover could not be uploaded."
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
-msgid "Changes saved successfully."
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
-msgid "Edit Section"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
-msgid "Choose a section of sections"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
-msgid "Top level of the library"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
@@ -261,7 +243,7 @@ msgstr ""
 msgid "Search results for: %s"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:54
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:57
 msgid "Section does not exist"
 msgstr ""
 
@@ -321,12 +303,42 @@ msgstr ""
 msgid "Library is closed"
 msgstr ""
 
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:51
+#: modules/johncms/library/templates/public/article.twig:64
+#: modules/johncms/library/templates/public/premod.twig:51
+msgid "Edit"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:53
+msgid "Add subsection"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:56
+msgid "Up"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:59
+msgid "Down"
+msgstr ""
+
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
+msgstr ""
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:97
+msgid "Choose a section of sections"
+msgstr ""
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:115
+msgid "This address belongs to a page of the library: choose another one."
+msgstr ""
+
+#: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:119
+msgid "Another section in the same place already has this address."
 msgstr ""
 
 #: modules/johncms/library/src/Install/Installer.php:35
@@ -433,25 +445,150 @@ msgstr ""
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/sections.twig:22
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:31
+msgid "The section is empty. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:34
+msgid "The section holds sections or articles. Deleting them cannot be undone."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:35
+#: modules/johncms/library/templates/public/sections.twig:20
+msgid "%s subsection"
+msgid_plural "%s subsections"
+msgstr[0] ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:36
+#: modules/johncms/library/templates/public/articles.twig:23
+#: modules/johncms/library/templates/public/index.twig:20
+#: modules/johncms/library/templates/public/sections.twig:21
+msgid "%s article"
+msgid_plural "%s articles"
+msgstr[0] ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:41
+msgid "Move the contents to another section"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:43
+#: modules/johncms/library/templates/admin/sections.twig:40
+#: modules/johncms/library/templates/public/article-form.twig:95
+msgid "Section"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:51
+msgid "Delete together with all the contents"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/delete-section-dialog.twig:56
+#: modules/johncms/library/templates/public/article-form.twig:126
+msgid "Cancel"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:35
+msgid "The section is not saved: check the fields marked below."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:46
+#: modules/johncms/library/templates/public/article-form.twig:41
+msgid "Title"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:51
+msgid "Address"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:62
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:66
+msgid "Section description"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:69
+msgid "Shown under the name in the listing and under the heading of the section."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:79
+msgid "Place in the tree"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:82
+msgid "Parent section"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:84
+msgid "Top level of the library"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:90
+msgid "Only a section of sections holds other sections."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:97
+msgid "Section type"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:102
+msgid "The section holds sections."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:102
+msgid "The section holds articles."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:103
+msgid "What a section holds is chosen while it is empty."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:109
+#: modules/johncms/library/templates/admin/section-form.twig:137
+#: modules/johncms/library/templates/admin/sections.twig:41
+#: modules/johncms/library/templates/public/components/section-card.twig:15
+msgid "Articles"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:113
+msgid "Sections"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:120
+msgid "Members write articles here"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:121
+msgid "For a section of articles; a moderator publishes what they write."
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:131
+msgid "About the section"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/section-form.twig:136
+msgid "Subsections"
+msgstr ""
+
+#: modules/johncms/library/templates/admin/sections.twig:32
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/sections.twig:30
-#: modules/johncms/library/templates/public/article-form.twig:95
-#: modules/johncms/library/templates/public/components/section-delete.twig:20
-#: modules/johncms/library/templates/public/section-form.twig:21
-msgid "Section"
+#: modules/johncms/library/templates/admin/sections.twig:33
+msgid "Create a section: the articles of the library go into it."
 msgstr ""
 
-#: modules/johncms/library/templates/admin/sections.twig:31
-#: modules/johncms/library/templates/public/components/section-card.twig:16
-#: modules/johncms/library/templates/public/section-form.twig:55
-msgid "Articles"
+#: modules/johncms/library/templates/admin/sections.twig:42
+#: modules/johncms/library/templates/admin/sections.twig:65
+msgid "Actions"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/sections.twig:43
+#: modules/johncms/library/templates/admin/sections.twig:54
 msgid "Members write"
 msgstr ""
 
@@ -461,11 +598,6 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article-form.twig:41
-#: modules/johncms/library/templates/public/section-form.twig:23
-msgid "Title"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:45
@@ -532,17 +664,11 @@ msgstr ""
 msgid "The section, the publication and the comments of the article are set by the moderators."
 msgstr ""
 
-#: modules/johncms/library/templates/public/article-form.twig:126
-#: modules/johncms/library/templates/public/section-form.twig:74
-msgid "Cancel"
-msgstr ""
-
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article-form.twig:129
-#: modules/johncms/library/templates/public/section-form.twig:77
 msgid "Save"
 msgstr ""
 
@@ -569,14 +695,6 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article.twig:64
-#: modules/johncms/library/templates/public/articles.twig:63
-#: modules/johncms/library/templates/public/components/section-card.twig:43
-#: modules/johncms/library/templates/public/premod.twig:51
-#: modules/johncms/library/templates/public/sections.twig:55
-msgid "Edit"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:70
@@ -616,27 +734,26 @@ msgstr ""
 msgid "Comments"
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:24
-#: modules/johncms/library/templates/public/index.twig:20
-#: modules/johncms/library/templates/public/sections.twig:23
-msgid "%s article"
-msgid_plural "%s articles"
-msgstr[0] ""
-
-#: modules/johncms/library/templates/public/articles.twig:41
+#: modules/johncms/library/templates/public/articles.twig:40
 msgid "Total"
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:48
-#: modules/johncms/library/templates/public/sections.twig:43
+#: modules/johncms/library/templates/public/articles.twig:47
+#: modules/johncms/library/templates/public/sections.twig:41
 msgid "The section is empty"
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:49
+#: modules/johncms/library/templates/public/articles.twig:48
 msgid "Its articles will appear here."
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:77
+#: modules/johncms/library/templates/public/articles.twig:62
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "Manage in the panel"
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:68
 msgid "Only the moderators write articles in this section."
 msgstr ""
 
@@ -673,36 +790,8 @@ msgstr ""
 msgid "click a star from 1 to 5"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/section-card.twig:19
+#: modules/johncms/library/templates/public/components/section-card.twig:18
 msgid "open for writing"
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-card.twig:38
-msgid "Up"
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-card.twig:38
-msgid "Down"
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-delete.twig:18
-msgid "Move the contents to another section"
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-delete.twig:28
-msgid "Delete together with all the contents"
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-delete.twig:35
-msgid "Delete the section “%s”?"
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-delete.twig:36
-msgid "The section is empty. This cannot be undone."
-msgstr ""
-
-#: modules/johncms/library/templates/public/components/section-delete.twig:36
-msgid "The section holds sections or articles. Deleting them cannot be undone."
 msgstr ""
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
@@ -721,10 +810,6 @@ msgstr ""
 msgid "%s section"
 msgid_plural "%s sections"
 msgstr[0] ""
-
-#: modules/johncms/library/templates/public/index.twig:53
-msgid "a new section of the library"
-msgstr ""
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
@@ -799,52 +884,7 @@ msgstr ""
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
 msgstr ""
 
-#: modules/johncms/library/templates/public/section-form.twig:27
-msgid "Section description"
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:28
-msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:33
-msgid "Move to Section"
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:45
-msgid "Section type"
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:48
-msgid "The section holds sections."
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:48
-msgid "The section holds articles."
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:49
-msgid "What a section holds is chosen while it is empty."
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:59
-msgid "Sections"
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:66
-msgid "Members write articles here"
-msgstr ""
-
-#: modules/johncms/library/templates/public/section-form.twig:67
-msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
-
-#: modules/johncms/library/templates/public/sections.twig:22
-msgid "%s subsection"
-msgid_plural "%s subsections"
-msgstr[0] ""
-
-#: modules/johncms/library/templates/public/sections.twig:44
+#: modules/johncms/library/templates/public/sections.twig:42
 msgid "Its subsections will appear here."
 msgstr ""
 

@@ -71,12 +71,12 @@ final readonly class LibrarySectionTree
         return '/library/' . implode('/', $slugs) . '/';
     }
 
-    /** Published articles of the section and of every section under it. */
-    public function articlesWithin(int $id): int
+    /** Articles of the section and of every section under it; those waiting for a moderator only when asked for. */
+    public function articlesWithin(int $id, bool $withUnpublished = false): int
     {
-        $total = $this->articleCount($id);
+        $total = $this->articleCount($id, $withUnpublished);
         foreach ($this->descendants($id) as $descendant) {
-            $total += $this->articleCount($descendant);
+            $total += $this->articleCount($descendant, $withUnpublished);
         }
 
         return $total;
@@ -161,18 +161,30 @@ final readonly class LibrarySectionTree
     }
 
     /**
-     * What the question before deleting the section needs.
+     * The sections that hold sections, where one may be put: neither the section itself nor one
+     * under it, each named by its whole path.
      *
-     * @return array{id: int, name: string, empty: bool, targets: list<array{id: int, name: string}>}
+     * @param int|null $id The section to be put, null for a new one.
+     * @return list<array{id: int, name: string}>
      */
-    public function deletion(int $id): array
+    public function parentsFor(?int $id): array
     {
-        return [
-            'id'      => $id,
-            'name'    => $this->sections[$id]['name'] ?? '',
-            'empty'   => $this->isEmpty($id),
-            'targets' => $this->moveTargets($id),
-        ];
+        $excluded = $id !== null ? [$id, ...$this->descendants($id)] : [];
+        $parents = [];
+        foreach ($this->sections as $section) {
+            if ($section['dir'] && ! in_array($section['id'], $excluded, true)) {
+                $parents[] = ['id' => $section['id'], 'name' => $this->pathName($section['id'])];
+            }
+        }
+        usort($parents, static fn (array $a, array $b): int => strnatcasecmp($a['name'], $b['name']));
+
+        return $parents;
+    }
+
+    /** Whether a section may be put under the parent, 0 for the top of the library. */
+    public function mayHold(int $parent, ?int $id): bool
+    {
+        return $parent === 0 || in_array($parent, array_column($this->parentsFor($id), 'id'), true);
     }
 
     /** The names of the section and of those above it, from the top: "Programming / PHP". */

@@ -1590,7 +1590,9 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/category-form.twig:25
 #: modules/johncms/downloads/templates/admin/file.twig:47
 #: modules/johncms/downloads/templates/admin/files.twig:27
-#: modules/johncms/library/templates/admin/sections.twig:13
+#: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:61
+#: modules/johncms/library/templates/admin/section-form.twig:25
+#: modules/johncms/library/templates/admin/sections.twig:15
 msgid "Open on the site"
 msgstr ""
 

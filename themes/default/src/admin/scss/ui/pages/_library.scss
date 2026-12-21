@@ -82,3 +82,14 @@
   color: var(--fg-muted);
   font-variant-numeric: tabular-nums;
 }
+.admin-library-tree__actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+
+  // An open menu goes over the rows below it, whose menus stand on the same level.
+  &:has(.show) {
+    z-index: 3;
+  }
+}

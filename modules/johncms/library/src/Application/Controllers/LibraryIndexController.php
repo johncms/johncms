@@ -4,22 +4,21 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
-use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
+use Johncms\Modules\Library\Application\Controllers\Admin\SectionListController;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\LegacyRedirectHandler;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionCards;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
-use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\NavChain;
 
 final readonly class LibraryIndexController
 {
     public function __construct(
-        private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
         private LegacyRedirectHandler $legacyRedirectHandler,
         private LibraryMessages $messages,
@@ -27,6 +26,7 @@ final readonly class LibraryIndexController
         private LibrarySectionCards $sectionCards,
         private LibraryToolbar $toolbar,
         private CanonicalUrlBuilder $canonicalUrls,
+        private LibraryPanelAccess $panelAccess,
     ) {
     }
 
@@ -36,7 +36,6 @@ final readonly class LibraryIndexController
 
         $this->navChain->add(__('Library'), '/library/');
 
-        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
         $tree = $this->sectionTree->read();
         $sections = $this->sectionCards->under($tree, 0);
 
@@ -50,7 +49,7 @@ final readonly class LibraryIndexController
                 'articles' => $tree->articlesWithin(0),
             ],
             'toolbar'    => $this->toolbar->data(),
-            'can_manage' => $isModerator,
+            'manage_url' => $this->panelAccess->allows() ? SectionListController::URL : '',
             'message'    => $this->messages->pull(),
         ]);
     }

@@ -886,3 +886,51 @@ msgstr "Здесь появятся читаемые, оценённые и об
 
 msgid "Members write"
 msgstr "Пишут пользователи"
+
+msgid "Delete section"
+msgstr "Удаление раздела"
+
+msgid "Add subsection"
+msgstr "Добавить подраздел"
+
+msgid "This address belongs to a page of the library: choose another one."
+msgstr "Этот адрес занят страницей библиотеки: выберите другой."
+
+msgid "Another section in the same place already has this address."
+msgstr "Такой адрес уже есть у другого раздела на этом же уровне."
+
+msgid "The section is not saved: check the fields marked below."
+msgstr "Раздел не сохранён: проверьте отмеченные ниже поля."
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Его часть адреса на сайте: латинские буквы, цифры и дефисы. Пока поле связано с названием, адрес строится из него."
+
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working."
+msgstr "Его часть адреса на сайте: латинские буквы, цифры и дефисы. Вместе с ним меняются адреса подразделов и статей, а старые ссылки перестают работать."
+
+msgid "Place in the tree"
+msgstr "Место в дереве"
+
+msgid "Parent section"
+msgstr "Родительский раздел"
+
+msgid "Only a section of sections holds other sections."
+msgstr "Другие разделы можно вложить только в раздел с типом «Разделы»."
+
+msgid "About the section"
+msgstr "О разделе"
+
+msgid "Subsections"
+msgstr "Подразделы"
+
+msgid "Create a section: the articles of the library go into it."
+msgstr "Создайте раздел: в нём будут храниться статьи библиотеки."
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Manage in the panel"
+msgstr "Управлять в панели"

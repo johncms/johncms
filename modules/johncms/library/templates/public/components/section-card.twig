@@ -1,7 +1,6 @@
 {#
-    A section in a listing of the library. The title link stretches over the card; the actions at
-    its end stay above that layer. A moderator gets the square buttons of the downloads, a member
-    who may write here the button to write an article.
+    A section in a listing of the library. The title link stretches over the card; the button to
+    write an article, for those who may write here, stays above that layer.
 
     @var section array See LibrarySectionCards::under().
 #}
@@ -22,35 +21,11 @@
             </h2>
             {% if section.description %}<p class="site-lib-section__desc">{{ section.description }}</p>{% endif %}
         </div>
-        {% if section.moderator or section.can_write %}
+        {% if section.can_write %}
             <div class="site-lib-section__actions">
-                {% if section.can_write %}
-                    <a class="btn btn-outline-secondary btn-xs" href="{{ section.write_url }}">
-                        {% include '@theme/components/icon.twig' with {name: 'plus', size: 12} only %} {{ __('Write Article') }}
-                    </a>
-                {% endif %}
-                {% if section.moderator %}
-                    {% for direction in ['up', 'down'] %}
-                        {% set edge = direction == 'up' ? section.is_first : section.is_last %}
-                        <form method="post" action="/library/section/{{ section.id }}/move">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <input type="hidden" name="direction" value="{{ direction }}">
-                            <button type="submit" class="site-icon-button" title="{{ direction == 'up' ? __('Up') : __('Down') }}" aria-label="{{ direction == 'up' ? __('Up') : __('Down') }}"{% if edge %} disabled{% endif %}>
-                                {% include '@theme/components/icon.twig' with {name: 'chevron-' ~ direction, size: 13} only %}
-                            </button>
-                        </form>
-                    {% endfor %}
-                    <a class="site-icon-button" href="{{ section.edit_url }}" title="{{ __('Edit') }}" aria-label="{{ __('Edit') }}">
-                        {% include '@theme/components/icon.twig' with {name: 'pencil', size: 13} only %}
-                    </a>
-                    {% include '@library/public/components/section-delete.twig' with {
-                        section: section.deletion,
-                        label: __('Delete'),
-                        class: 'site-icon-button site-icon-button--danger',
-                        icon: 'trash-2',
-                        icon_only: true,
-                    } only %}
-                {% endif %}
+                <a class="btn btn-outline-secondary btn-xs" href="{{ section.write_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'plus', size: 12} only %} {{ __('Write Article') }}
+                </a>
             </div>
         {% else %}
             <span class="site-lib-section__chev" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14} only %}</span>

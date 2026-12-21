@@ -2,8 +2,10 @@
     The tree of the sections of the library, each under its parent and indented by how deep it
     stands. A section the members write into says so beside its name.
 
-    @var array  rows        Built by LibrarySectionRows.
+    @var array  rows            Built by LibrarySectionRows.
     @var string library_url
+    @var string add_url
+    @var string success_message Empty unless an action has just been performed.
 #}
 {% extends '@admin/layouts/default.twig' %}
 
@@ -12,15 +14,23 @@
         {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
         {{ d__('admin', 'Open on the site') }}
     </a>
+    <a class="btn btn-primary" href="{{ add_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
+        {{ __('Create Section') }}
+    </a>
 {% endblock %}
 
 {% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+
     <div class="card">
         {% if rows is empty %}
             {% include '@admin/components/ui/empty-state.twig' with {
                 icon: 'folder',
                 title: __('The library has no sections yet'),
-                description: '',
+                description: __('Create a section: the articles of the library go into it.'),
             } only %}
         {% else %}
             <div class="table-responsive">
@@ -29,6 +39,7 @@
                         <tr>
                             <th scope="col">{{ __('Section') }}</th>
                             <th scope="col" class="text-end">{{ __('Articles') }}</th>
+                            <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
                         </tr>
                     </thead>
                     <tbody>
@@ -48,7 +59,12 @@
                                         </div>
                                     </div>
                                 </td>
-                                <td class="admin-library-tree__count">{{ row.articles is null ? '' : row.articles|format_number }}</td>
+                                <td class="admin-library-tree__count">{{ row.articles|format_number }}</td>
+                                <td>
+                                    <div class="admin-library-tree__actions">
+                                        {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
+                                    </div>
+                                </td>
                             </tr>
                         {% endfor %}
                     </tbody>

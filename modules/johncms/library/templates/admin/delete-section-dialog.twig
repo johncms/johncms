@@ -1,0 +1,62 @@
+{#
+    Deleting a section of the library. Answered to the modal of the panel as it is, and put into a
+    page (dialog-page.twig) for a plain visit or a deletion that was refused.
+
+    @var string  title
+    @var string  name
+    @var bool    empty     Neither sections nor articles are in it.
+    @var int     sections  Sections under it at every depth.
+    @var int     articles  Articles of all of them, those waiting for a moderator included.
+    @var array[] targets   id, name — the sections its contents may be moved into.
+    @var string  error     Empty unless the deletion was refused.
+    @var string  action
+    @var string  close_url The tree of the sections.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {
+    title: title,
+    action: action,
+    close_url: close_url,
+    name: name,
+    empty: empty,
+    sections: sections,
+    articles: articles,
+    targets: targets,
+    error: error,
+} only %}
+    {% block body %}
+        {% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+        <p class="fw-semibold">{{ name }}</p>
+
+        {% if empty %}
+            <div class="alert alert-danger mb-0">{{ __('The section is empty. This cannot be undone.') }}</div>
+        {% else %}
+            <p>
+                {{ __('The section holds sections or articles. Deleting them cannot be undone.') }}
+                {% if sections %}{{ n__('%s subsection', '%s subsections', sections)|format(sections|format_number) }} · {% endif %}
+                {{ n__('%s article', '%s articles', articles)|format(articles|format_number) }}
+            </p>
+            {% if targets %}
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="mode" value="move" id="library-delete-move" checked>
+                    <label class="form-check-label" for="library-delete-move">{{ __('Move the contents to another section') }}</label>
+                </div>
+                <select class="form-select my-2" name="move" aria-label="{{ __('Section') }}">
+                    {% for target in targets %}
+                        <option value="{{ target.id }}">{{ target.name }}</option>
+                    {% endfor %}
+                </select>
+            {% endif %}
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="mode" value="all" id="library-delete-all"{% if not targets %} checked{% endif %}>
+                <label class="form-check-label" for="library-delete-all">{{ __('Delete together with all the contents') }}</label>
+            </div>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger">
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </button>
+    {% endblock %}
+{% endembed %}

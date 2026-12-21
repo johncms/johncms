@@ -7,8 +7,10 @@ namespace Johncms\Modules\Library\Application\UseCases;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
+use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
+use Johncms\Modules\Library\Domain\Repository\LibrarySectionRepositoryInterface;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 
 /**
@@ -20,6 +22,8 @@ final readonly class DeleteSectionUseCase
     public function __construct(
         private CommentsService $comments,
         private LibraryCoverStorage $covers,
+        private LibrarySectionRepositoryInterface $sections,
+        private LibrarySlugService $slugs,
     ) {
     }
 
@@ -27,7 +31,9 @@ final readonly class DeleteSectionUseCase
     public function moveAndDelete(LibraryCategory $section, int $target): void
     {
         if ($section->getAttribute('dir')) {
-            LibraryCategory::query()->where('parent', $section->getKey())->update(['parent' => $target]);
+            foreach ($this->sections->getChildrenIds((int) $section->getKey()) as $id) {
+                $this->moveSection($id, $target);
+            }
         } else {
             LibraryText::query()->where('cat_id', $section->getKey())->update(['cat_id' => $target]);
         }
@@ -57,5 +63,22 @@ final readonly class DeleteSectionUseCase
         }
 
         LibraryCategory::query()->whereIn('id', $sections)->delete();
+    }
+
+    /** Puts the section after those of the target; an address already taken there gets a number. */
+    private function moveSection(int $id, int $target): void
+    {
+        $section = $this->sections->findById($id);
+        if ($section === null) {
+            return;
+        }
+
+        $fields = ['parent' => $target, 'pos' => $this->sections->nextPosition($target)];
+        $slug = (string) $section->getAttribute('slug');
+        if ($slug !== '' && $this->sections->hasSlug($target, $slug, $id)) {
+            $fields['slug'] = $this->slugs->generateCategorySlug($slug, $target, $id);
+        }
+
+        $this->sections->update($section, $fields);
     }
 }

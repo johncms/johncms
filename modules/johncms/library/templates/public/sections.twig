@@ -1,12 +1,10 @@
 {#
     A section that holds other sections.
 
-    @var id         int
     @var summary    string       Description of the section.
     @var stat       array        sections, articles — what the heading says the section holds.
     @var sections   array[]      Cards of this page, see LibrarySectionCards::under().
-    @var can_manage bool         The visitor manages the sections.
-    @var deletion   array|null   What the question before deleting the section asks, moderators only.
+    @var manage_url string       The library in the panel; empty unless the visitor may manage it there.
     @var pagination \Twig\Markup|null
     @var message    array|null   text, type: result of the last action, shown as a toast.
 #}
@@ -45,22 +43,11 @@
             } only %}
         {% endif %}
 
-        {% if can_manage %}
+        {% if manage_url %}
             <div class="site-library__manage">
-                <div class="site-library__manage-group">
-                    <a class="btn btn-primary btn-sm" href="/library/section/create?id={{ id }}">
-                        {% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %} {{ __('Create Section') }}
-                    </a>
-                    <a class="btn btn-outline-secondary btn-sm" href="/library/section/{{ id }}/edit">
-                        {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Edit') }}
-                    </a>
-                </div>
-                {% include '@library/public/components/section-delete.twig' with {
-                    section: deletion,
-                    label: __('Delete'),
-                    class: 'btn btn-outline-danger btn-sm',
-                    icon: 'trash-2',
-                } only %}
+                <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
+                </a>
             </div>
         {% endif %}
     </div>

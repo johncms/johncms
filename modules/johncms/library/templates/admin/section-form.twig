@@ -1,0 +1,147 @@
+{#
+    A section of the library, new or saved: its title, address and description on the left; where it
+    stands, what it holds and the facts on the right.
+
+    @var string  form_action
+    @var bool    is_new
+    @var bool    kind_fixed      The section holds something, so what it holds stays.
+    @var bool    holds_sections  Whether it holds sections, not articles.
+    @var array   fields          parent, title, description, user_add, slug, slug_linked.
+    @var array   limits          title, description, slug — the longest of each.
+    @var array   errors          Field => messages, from the last attempt.
+    @var array[] parents         id, name — the sections it may be put into, besides the top level.
+    @var array   facts           id, sections, articles; null for a new one.
+    @var string  site_url        The section on the site; empty for a new one.
+    @var string  list_url        The tree of the sections.
+    @var string  slug_url        Makes the address of a title while it is typed.
+    @var string  success_message Empty unless a save has just succeeded.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    {% if site_url %}
+        <a class="btn btn-secondary" href="{{ site_url }}" target="_blank" rel="noopener">
+            {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+            {{ d__('admin', 'Open on the site') }}
+        </a>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+    {% if errors is not empty %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: __('The section is not saved: check the fields marked below.')} only %}
+    {% endif %}
+
+    <form method="post" action="{{ form_action }}" id="section-form">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+        <div class="row g-3">
+            <div class="col-xl-8 d-flex flex-column gap-3">
+                <div class="card">
+                    <div class="card-body d-flex flex-column gap-3">
+                        <div>
+                            <label class="form-label" for="section-title">{{ __('Title') }}</label>
+                            <input type="text" class="form-control form-control-lg{{ errors.title is defined ? ' is-invalid' }}" id="section-title" name="title" value="{{ fields.title }}" maxlength="{{ limits.title }}" required>
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.title|default([])} only %}
+                        </div>
+                        {% include '@admin/components/ui/slug-field.twig' with {
+                            label: __('Address'),
+                            source: 'title',
+                            field_name: 'slug',
+                            id: 'section-slug',
+                            value: fields.slug,
+                            linked: fields.slug_linked,
+                            slug_url: slug_url,
+                            maxlength: limits.slug,
+                            pattern: '[A-Za-z0-9\\-]*',
+                            errors: errors.slug|default([]),
+                            hint: is_new
+                                ? __('Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it.')
+                                : __('Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the articles change with it, and the old links stop working.'),
+                        } only %}
+                        <div>
+                            <label class="form-label" for="section-description">{{ __('Section description') }}</label>
+                            <textarea class="form-control{{ errors.description is defined ? ' is-invalid' }}" id="section-description" name="description" rows="4" maxlength="{{ limits.description }}" aria-describedby="section-description-help">{{ fields.description }}</textarea>
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.description|default([])} only %}
+                            <div class="form-text" id="section-description-help">{{ __('Shown under the name in the listing and under the heading of the section.') }}</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 d-flex flex-column gap-3">
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Place in the tree') }}
+                    </div>
+                    <div class="card-body">
+                        <label class="form-label" for="section-parent">{{ __('Parent section') }}</label>
+                        <select class="form-select{{ errors.parent is defined ? ' is-invalid' }}" id="section-parent" name="parent">
+                            <option value="0">{{ __('Top level of the library') }}</option>
+                            {% for parent in parents %}
+                                <option value="{{ parent.id }}"{% if parent.id == fields.parent %} selected{% endif %}>{{ parent.name }}</option>
+                            {% endfor %}
+                        </select>
+                        {% include '@theme/components/field-errors.twig' with {errors: errors.parent|default([])} only %}
+                        <div class="form-text">{{ __('Only a section of sections holds other sections.') }}</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'book-open', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Section type') }}
+                    </div>
+                    <div class="card-body d-flex flex-column gap-3">
+                        {% if kind_fixed %}
+                            <div>
+                                {{ holds_sections ? __('The section holds sections.') : __('The section holds articles.') }}
+                                <div class="form-text">{{ __('What a section holds is chosen while it is empty.') }}</div>
+                            </div>
+                        {% else %}
+                            <div>
+                                <div class="form-check">
+                                    <input type="radio" class="form-check-input" name="dir" value="0" id="section-dir-articles"{% if not holds_sections %} checked{% endif %}>
+                                    <label class="form-check-label" for="section-dir-articles">{{ __('Articles') }}</label>
+                                </div>
+                                <div class="form-check">
+                                    <input type="radio" class="form-check-input" name="dir" value="1" id="section-dir-sections"{% if holds_sections %} checked{% endif %}>
+                                    <label class="form-check-label" for="section-dir-sections">{{ __('Sections') }}</label>
+                                </div>
+                            </div>
+                        {% endif %}
+                        {% if not (kind_fixed and holds_sections) %}
+                            <div class="form-check form-switch">
+                                <input type="checkbox" class="form-check-input" role="switch" name="user_add" value="1" id="section-user-add"{% if fields.user_add %} checked{% endif %} aria-describedby="section-user-add-help">
+                                <label class="form-check-label" for="section-user-add">{{ __('Members write articles here') }}</label>
+                                <div class="form-text" id="section-user-add-help">{{ __('For a section of articles; a moderator publishes what they write.') }}</div>
+                            </div>
+                        {% endif %}
+                    </div>
+                </div>
+
+                {% if facts %}
+                    <div class="card">
+                        <div class="card-header">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'info', size: 15, class: 'text-body-tertiary'} only %}
+                            {{ __('About the section') }}
+                        </div>
+                        <div class="card-body">
+                            {% include '@admin/components/ui/facts.twig' with {items: [
+                                {label: 'ID', value: '#' ~ facts.id},
+                                {label: __('Subsections'), value: facts.sections|format_number},
+                                {label: __('Articles'), value: facts.articles|format_number},
+                            ]} only %}
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+
+        {% include '@admin/components/ui/form-footer.twig' with {form: 'section-form', cancel_url: list_url, close: true, sticky: true} only %}
+    </form>
+{% endblock %}
