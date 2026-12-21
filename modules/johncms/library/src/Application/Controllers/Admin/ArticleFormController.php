@@ -120,7 +120,6 @@ final readonly class ArticleFormController
 
     private function fromRequest(Request $request, bool $textEditable, bool $linkedByDefault): ArticleFormDTO
     {
-        $textFile = $request->files->get('textfile');
         $cover = $request->files->get('image');
 
         return new ArticleFormDTO(
@@ -134,8 +133,6 @@ final readonly class ArticleFormController
             views: max(0, $request->bodyInt('views')),
             slug: $request->body('slug'),
             slugLinked: $request->hasBody('slug_binding_present') ? $request->hasBody('slug_linked') : $linkedByDefault,
-            textFilePath: $textFile instanceof UploadedFile ? $textFile->getPathname() : null,
-            textFileName: $textFile instanceof UploadedFile ? $textFile->getClientOriginalName() : '',
             coverPath: $cover instanceof UploadedFile ? $cover->getPathname() : null,
         );
     }

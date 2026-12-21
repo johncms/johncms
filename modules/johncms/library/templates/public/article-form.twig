@@ -1,13 +1,13 @@
 {#
     A member writes an article or changes one of their own; the moderators have a form in the panel. A form sent back keeps its fields and says what was wrong
-    beside them; only the files have to be chosen again, as no browser keeps them.
+    beside them; only the cover has to be chosen again, as no browser keeps a file.
 
     @var creating      bool
     @var action_url    string
     @var cancel_url    string
     @var section       array|null   name, url — the section a new article goes into.
     @var values        ArticleFormDTO name, announce, text, tags, comments.
-    @var errors        array        Validation messages by field: name, text, textfile; _form for the form as a whole.
+    @var errors        array        Validation messages by field: name, text; _form for the form as a whole.
     @var text_editable bool         Very long texts are not offered to the editor.
     @var cover         string       The address of the cover the article has; empty for none.
     @var message       array|null   text, type: result of the last action, shown as a toast.
@@ -52,16 +52,6 @@
                     <div class="alert alert-info mb-0">{{ __('The text of the Article can not be edited, a large amount of data !!!') }}</div>
                 {% endif %}
             </div>
-            {% if creating %}
-                {% set file_errors = errors.textfile|default([]) %}
-                <div class="site-lib-form__field">
-                    <label class="form-label" for="article-textfile">{{ __('Select the text file') }}</label>
-                    <input type="file" class="form-control{{ file_errors ? ' is-invalid' }}" id="article-textfile" name="textfile" accept=".txt,text/plain"
-                        aria-describedby="article-textfile-hint{{ file_errors ? ' article-textfile-errors' }}">
-                    <div class="form-text" id="article-textfile-hint">{{ __('A .txt file takes the place of the text above.') }}</div>
-                    {% if file_errors %}<div class="invalid-feedback d-block" id="article-textfile-errors">{{ file_errors|join(' ') }}</div>{% endif %}
-                </div>
-            {% endif %}
             {% include '@library/public/components/field.twig' with {
                 name: 'tags', id: 'article-tags', label: __('Tags'), value: values.tags, hint: __('Separated by commas.'),
             } only %}

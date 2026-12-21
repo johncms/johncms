@@ -16,7 +16,7 @@ msgid "Any"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:154
-#: modules/johncms/library/templates/admin/article-form.twig:116
+#: modules/johncms/library/templates/admin/article-form.twig:108
 #: modules/johncms/library/templates/admin/articles/results.twig:61
 #: modules/johncms/library/templates/admin/delete-section-dialog.twig:43
 #: modules/johncms/library/templates/admin/sections.twig:42
@@ -24,7 +24,7 @@ msgid "Section"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Articles/ArticleListControls.php:165
-#: modules/johncms/library/templates/admin/article-form.twig:129
+#: modules/johncms/library/templates/admin/article-form.twig:121
 msgid "Published"
 msgstr ""
 
@@ -49,7 +49,7 @@ msgid "Unpublish"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:59
-#: modules/johncms/library/templates/admin/article-form.twig:153
+#: modules/johncms/library/templates/admin/article-form.twig:145
 msgid "Delete Cover Image"
 msgstr ""
 
@@ -62,26 +62,13 @@ msgid "Delete"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:76
-#: modules/johncms/library/templates/public/article-form.twig:98
+#: modules/johncms/library/templates/public/article-form.twig:88
 msgid "Publish"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Articles/ArticleTextFile.php:22
-msgid "Invalid file format allowed * .txt"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Articles/ArticleTextFile.php:29
-msgid "The file is invalid encoding, preferably UTF-8"
-msgstr ""
-
-#: modules/johncms/library/src/Application/Articles/ArticleTextFile.php:42
-#: modules/johncms/library/src/Application/UseCases/SaveArticleUseCase.php:114
-msgid "You have not entered text"
 msgstr ""
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:74
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:192
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:189
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:84
 #: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:52
 #: modules/johncms/library/src/Application/Controllers/Admin/SectionFormController.php:150
@@ -89,7 +76,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:109
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:132
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:60
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:101
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:98
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:76
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:32
 #: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:37
@@ -174,24 +161,24 @@ msgid "Changes saved successfully."
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:108
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:92
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:89
 msgid "The article is saved, but its cover could not be uploaded."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:146
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:143
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:56
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:102
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:105
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:108
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:109
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:106
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:56
 #: modules/johncms/library/templates/admin/articles.twig:28
 #: modules/johncms/library/templates/admin/articles/results.twig:37
-#: modules/johncms/library/templates/public/articles.twig:57
+#: modules/johncms/library/templates/public/articles.twig:63
 #: modules/johncms/library/templates/public/components/section-card.twig:27
 msgid "Write Article"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:166
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:163
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:55
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:81
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:84
@@ -199,7 +186,7 @@ msgstr ""
 msgid "Edit Article"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:193
+#: modules/johncms/library/src/Application/Controllers/Admin/ArticleFormController.php:190
 #: modules/johncms/library/src/Application/Controllers/Admin/ArticleListController.php:85
 #: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:40
 #: modules/johncms/library/templates/admin/section-form.twig:109
@@ -242,8 +229,8 @@ msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/Admin/LibrarySettingsController.php:53
 #: modules/johncms/library/src/Application/View/LibraryAdminTabs.php:44
-#: modules/johncms/library/templates/admin/article-form.twig:112
-#: modules/johncms/library/templates/public/article-form.twig:82
+#: modules/johncms/library/templates/admin/article-form.twig:104
+#: modules/johncms/library/templates/public/article-form.twig:72
 msgid "Settings"
 msgstr ""
 
@@ -269,11 +256,11 @@ msgstr ""
 msgid "Access denied"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:90
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:87
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:127
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
 msgstr ""
@@ -287,7 +274,7 @@ msgid "Author last name"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
-#: modules/johncms/library/templates/admin/article-form.twig:179
+#: modules/johncms/library/templates/admin/article-form.twig:171
 #: modules/johncms/library/templates/admin/articles/results.twig:64
 msgid "Date"
 msgstr ""
@@ -334,8 +321,8 @@ msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
-#: modules/johncms/library/templates/admin/article-form.twig:100
-#: modules/johncms/library/templates/public/article-form.twig:66
+#: modules/johncms/library/templates/admin/article-form.twig:92
+#: modules/johncms/library/templates/public/article-form.twig:56
 #: modules/johncms/library/templates/public/article.twig:94
 msgid "Tags"
 msgstr ""
@@ -409,13 +396,17 @@ msgstr ""
 msgid "Manage the sections and the articles"
 msgstr ""
 
-#: modules/johncms/library/src/Application/UseCases/SaveArticleUseCase.php:111
+#: modules/johncms/library/src/Application/UseCases/SaveArticleUseCase.php:108
 #: modules/johncms/library/src/Application/UseCases/SaveSectionUseCase.php:90
 msgid "You have not entered the name"
 msgstr ""
 
-#: modules/johncms/library/src/Application/UseCases/SaveArticleUseCase.php:121
-#: modules/johncms/library/templates/admin/article-form.twig:119
+#: modules/johncms/library/src/Application/UseCases/SaveArticleUseCase.php:111
+msgid "You have not entered text"
+msgstr ""
+
+#: modules/johncms/library/src/Application/UseCases/SaveArticleUseCase.php:118
+#: modules/johncms/library/templates/admin/article-form.twig:111
 msgid "Choose a section of articles"
 msgstr ""
 
@@ -579,60 +570,50 @@ msgstr ""
 msgid "The text of the Article can not be edited, a large amount of data !!!"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:93
-#: modules/johncms/library/templates/public/article-form.twig:58
-msgid "Select the text file"
-msgstr ""
-
-#: modules/johncms/library/templates/admin/article-form.twig:96
-#: modules/johncms/library/templates/public/article-form.twig:61
-msgid "A .txt file takes the place of the text above."
-msgstr ""
-
-#: modules/johncms/library/templates/admin/article-form.twig:102
-#: modules/johncms/library/templates/public/article-form.twig:66
+#: modules/johncms/library/templates/admin/article-form.twig:94
+#: modules/johncms/library/templates/public/article-form.twig:56
 msgid "Separated by commas."
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:130
+#: modules/johncms/library/templates/admin/article-form.twig:122
 msgid "Turned off, the article waits for moderation and only the moderators see it."
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:134
-#: modules/johncms/library/templates/public/article-form.twig:86
+#: modules/johncms/library/templates/admin/article-form.twig:126
+#: modules/johncms/library/templates/public/article-form.twig:76
 msgid "Commenting on the Article"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:137
+#: modules/johncms/library/templates/admin/article-form.twig:129
 msgid "Number of readings"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:146
-#: modules/johncms/library/templates/public/article-form.twig:71
+#: modules/johncms/library/templates/admin/article-form.twig:138
+#: modules/johncms/library/templates/public/article-form.twig:61
 msgid "Cover"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:160
-#: modules/johncms/library/templates/public/article-form.twig:76
+#: modules/johncms/library/templates/admin/article-form.twig:152
+#: modules/johncms/library/templates/public/article-form.twig:66
 msgid "Replace the cover"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:160
-#: modules/johncms/library/templates/public/article-form.twig:76
+#: modules/johncms/library/templates/admin/article-form.twig:152
+#: modules/johncms/library/templates/public/article-form.twig:66
 msgid "To upload a photo"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:173
+#: modules/johncms/library/templates/admin/article-form.twig:165
 #: modules/johncms/library/templates/public/article.twig:72
 msgid "About the article"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:178
+#: modules/johncms/library/templates/admin/article-form.twig:170
 #: modules/johncms/library/templates/admin/articles/results.twig:62
 msgid "Author"
 msgstr ""
 
-#: modules/johncms/library/templates/admin/article-form.twig:180
+#: modules/johncms/library/templates/admin/article-form.twig:172
 #: modules/johncms/library/templates/admin/settings.twig:25
 #: modules/johncms/library/templates/public/article.twig:90
 #: modules/johncms/library/templates/public/components/article-card.twig:28
@@ -690,7 +671,7 @@ msgstr[0] ""
 #: modules/johncms/library/templates/admin/delete-article-dialog.twig:18
 #: modules/johncms/library/templates/admin/delete-section-dialog.twig:56
 #: modules/johncms/library/templates/admin/publish-all-dialog.twig:15
-#: modules/johncms/library/templates/public/article-form.twig:95
+#: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Cancel"
 msgstr ""
 
@@ -703,15 +684,15 @@ msgid "The section holds sections or articles. Deleting them cannot be undone."
 msgstr ""
 
 #: modules/johncms/library/templates/admin/delete-section-dialog.twig:35
-#: modules/johncms/library/templates/public/sections.twig:20
+#: modules/johncms/library/templates/public/sections.twig:28
 msgid "%s subsection"
 msgid_plural "%s subsections"
 msgstr[0] ""
 
 #: modules/johncms/library/templates/admin/delete-section-dialog.twig:36
-#: modules/johncms/library/templates/public/articles.twig:23
-#: modules/johncms/library/templates/public/index.twig:20
-#: modules/johncms/library/templates/public/sections.twig:21
+#: modules/johncms/library/templates/public/articles.twig:31
+#: modules/johncms/library/templates/public/index.twig:28
+#: modules/johncms/library/templates/public/sections.twig:29
 msgid "%s article"
 msgid_plural "%s articles"
 msgstr[0] ""
@@ -798,7 +779,7 @@ msgid "Subsections"
 msgstr ""
 
 #: modules/johncms/library/templates/admin/sections.twig:34
-#: modules/johncms/library/templates/public/index.twig:43
+#: modules/johncms/library/templates/public/index.twig:51
 msgid "The library has no sections yet"
 msgstr ""
 
@@ -822,11 +803,11 @@ msgstr ""
 msgid "In the section"
 msgstr ""
 
-#: modules/johncms/library/templates/public/article-form.twig:89
+#: modules/johncms/library/templates/public/article-form.twig:79
 msgid "The section, the publication and the comments of the article are set by the moderators."
 msgstr ""
 
-#: modules/johncms/library/templates/public/article-form.twig:98
+#: modules/johncms/library/templates/public/article-form.twig:88
 msgid "Save"
 msgstr ""
 
@@ -864,26 +845,26 @@ msgstr[0] ""
 msgid "Read"
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:40
-msgid "Total"
-msgstr ""
-
-#: modules/johncms/library/templates/public/articles.twig:47
-#: modules/johncms/library/templates/public/sections.twig:41
-msgid "The section is empty"
-msgstr ""
-
-#: modules/johncms/library/templates/public/articles.twig:48
-msgid "Its articles will appear here."
-msgstr ""
-
-#: modules/johncms/library/templates/public/articles.twig:62
-#: modules/johncms/library/templates/public/index.twig:51
-#: modules/johncms/library/templates/public/sections.twig:49
+#: modules/johncms/library/templates/public/articles.twig:21
+#: modules/johncms/library/templates/public/index.twig:17
+#: modules/johncms/library/templates/public/sections.twig:18
 msgid "Manage in the panel"
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:68
+#: modules/johncms/library/templates/public/articles.twig:48
+msgid "Total"
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:55
+#: modules/johncms/library/templates/public/sections.twig:49
+msgid "The section is empty"
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:56
+msgid "Its articles will appear here."
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:67
 msgid "Only the moderators write articles in this section."
 msgstr ""
 
@@ -928,11 +909,11 @@ msgstr ""
 msgid "Collections"
 msgstr ""
 
-#: modules/johncms/library/templates/public/index.twig:16
+#: modules/johncms/library/templates/public/index.twig:24
 msgid "Sections with the articles of the community"
 msgstr ""
 
-#: modules/johncms/library/templates/public/index.twig:19
+#: modules/johncms/library/templates/public/index.twig:27
 msgid "%s section"
 msgid_plural "%s sections"
 msgstr[0] ""
@@ -985,7 +966,7 @@ msgstr ""
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
 msgstr ""
 
-#: modules/johncms/library/templates/public/sections.twig:42
+#: modules/johncms/library/templates/public/sections.twig:50
 msgid "Its subsections will appear here."
 msgstr ""
 

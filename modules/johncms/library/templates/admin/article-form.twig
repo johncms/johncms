@@ -88,14 +88,6 @@
                         {% else %}
                             <div class="alert alert-info mb-0">{{ __('The text of the Article can not be edited, a large amount of data !!!') }}</div>
                         {% endif %}
-                        {% if is_new %}
-                            <div>
-                                <label class="form-label" for="article-textfile">{{ __('Select the text file') }}</label>
-                                <input type="file" class="form-control{{ errors.textfile is defined ? ' is-invalid' }}" id="article-textfile" name="textfile" accept=".txt,text/plain" aria-describedby="article-textfile-help">
-                                {% include '@theme/components/field-errors.twig' with {errors: errors.textfile|default([])} only %}
-                                <div class="form-text" id="article-textfile-help">{{ __('A .txt file takes the place of the text above.') }}</div>
-                            </div>
-                        {% endif %}
                         <div>
                             <label class="form-label" for="article-tags">{{ __('Tags') }}</label>
                             <input type="text" class="form-control" id="article-tags" name="tags" value="{{ fields.tags }}" aria-describedby="article-tags-help">

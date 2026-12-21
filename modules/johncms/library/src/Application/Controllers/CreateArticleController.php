@@ -65,7 +65,6 @@ final readonly class CreateArticleController
 
         $sectionId = (int) $section->getKey();
         $sectionUrl = $this->categoryPathService->getCategoryUrl($section);
-        $textFile = $request->files->get('textfile');
         $cover = $request->files->get('image');
         $form = new ArticleFormDTO(
             sectionId: $sectionId,
@@ -74,8 +73,6 @@ final readonly class CreateArticleController
             text: $request->body('text'),
             tags: $request->body('tags'),
             comments: ! $request->isPost() || $request->hasBody('comments'),
-            textFilePath: $textFile instanceof UploadedFile ? $textFile->getPathname() : null,
-            textFileName: $textFile instanceof UploadedFile ? $textFile->getClientOriginalName() : '',
             coverPath: $cover instanceof UploadedFile ? $cover->getPathname() : null,
         );
         $errors = [];

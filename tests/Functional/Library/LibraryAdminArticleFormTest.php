@@ -96,14 +96,12 @@ final class LibraryAdminArticleFormTest extends FunctionalTestCase
         self::assertSame('Saved all the same', Capsule::table('library_texts')->where('id', $article)->value('name'));
     }
 
-    public function testTheTextAndTheCoverAreTakenFromFiles(): void
+    public function testTheCoverIsTakenFromAFile(): void
     {
         $moderator = FunctionalUserFactory::createSupervisor();
         $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
         // The covers are kept in the upload directory of the site: a number far from its own articles.
         Fixture::insert('library_texts', ['id' => 900000000, 'name' => 'Far away', 'text' => 'Body']);
-        $text = (string) tempnam(sys_get_temp_dir(), 'text');
-        file_put_contents($text, "First <line>\n\nSecond line");
         $picture = (string) tempnam(sys_get_temp_dir(), 'cover');
         imagepng(imagecreatetruecolor(300, 150), $picture);
         $covers = di(LibraryCoverStorage::class);
@@ -113,18 +111,14 @@ final class LibraryAdminArticleFormTest extends FunctionalTestCase
             $this->handleRequest(
                 '/admin/library/articles/new',
                 'POST',
-                $this->withCsrfToken($this->fields($section, ['name' => 'From files', 'text' => ''])),
+                $this->withCsrfToken($this->fields($section, ['name' => 'With a cover'])),
                 cookies: $this->actingAs($moderator),
-                files: [
-                    'textfile' => new UploadedFile($text, 'article.txt', 'text/plain', null, true),
-                    'image'    => new UploadedFile($picture, 'cover.png', 'image/png', null, true),
-                ],
+                files: ['image' => new UploadedFile($picture, 'cover.png', 'image/png', null, true)],
             );
 
-            $article = Capsule::table('library_texts')->where('name', 'From files')->first();
+            $article = Capsule::table('library_texts')->where('name', 'With a cover')->first();
             self::assertNotNull($article);
             $id = (int) $article->id;
-            self::assertSame('<p>First &lt;line&gt;</p><p>Second line</p>', $article->text);
             self::assertSame([240, 120], array_slice((array) getimagesizefromstring($covers->read($id, LibraryCoverSize::Big)), 0, 2));
             self::assertTrue($covers->exists($id, LibraryCoverSize::Original));
             self::assertTrue($covers->exists($id, LibraryCoverSize::Small));
@@ -132,7 +126,6 @@ final class LibraryAdminArticleFormTest extends FunctionalTestCase
             if ($id > 0) {
                 $covers->delete($id);
             }
-            @unlink($text);
             @unlink($picture);
         }
     }

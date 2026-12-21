@@ -4,11 +4,9 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\UseCases;
 
-use Johncms\Modules\Library\Application\Articles\ArticleTextFile;
 use Johncms\Modules\Library\Application\DTO\ArticleFormDTO;
 use Johncms\Modules\Library\Application\DTO\SavedArticleDTO;
 use Johncms\Modules\Library\Application\Exceptions\ArticleFormException;
-use Johncms\Modules\Library\Application\Exceptions\ArticleTextFileException;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
@@ -36,7 +34,6 @@ final readonly class SaveArticleUseCase
         private LibraryTextRepositoryInterface $articles,
         private LibrarySectionTreeReader $sectionTree,
         private LibrarySlugService $slugs,
-        private ArticleTextFile $textFile,
         private ArticleCoversInterface $covers,
         private ValidatorInterface $validator,
     ) {
@@ -109,7 +106,7 @@ final readonly class SaveArticleUseCase
         $text = $form->text !== null ? trim($form->text) : null;
         $data = ['name' => trim($form->name)];
         $rules = ['name' => [new NotEmpty(__('You have not entered the name'))]];
-        if ($text !== null && $form->textFilePath === null) {
+        if ($text !== null) {
             $data['text'] = $text;
             $rules['text'] = [new NotEmpty(__('You have not entered text'))];
         }
@@ -119,14 +116,6 @@ final readonly class SaveArticleUseCase
         $moved = $article === null || $form->sectionId !== (int) $article->getAttribute('cat_id');
         if ($moved && ! $this->sectionTree->read()->holdsArticles($form->sectionId)) {
             $result = $result->withError('section', __('Choose a section of articles'));
-        }
-
-        if ($form->textFilePath !== null) {
-            try {
-                $text = $this->textFile->read($form->textFilePath, $form->textFileName);
-            } catch (ArticleTextFileException $e) {
-                $result = $result->withError('textfile', $e->getMessage());
-            }
         }
 
         $result->throwIfInvalid(static fn (array $errors): ArticleFormException => new ArticleFormException($errors));
