@@ -134,9 +134,11 @@
   width: 2.5rem;
   height: 2.5rem;
   overflow: hidden;
+  border: 1px solid var(--border);
   border-radius: var(--bs-border-radius);
-  background: var(--bg-elev-2);
-  color: var(--fg-dim);
+  background: var(--bg-inset);
+  color: var(--fg-muted);
+  transition: color 0.12s, border-color 0.12s;
 
   img {
     width: 100%;
@@ -144,7 +146,15 @@
     object-fit: cover;
   }
 }
+// Under the cursor only the icon and the frame light up, as on the site: the shade of the square
+// stays, and is seen on the row with and without its highlight.
+.admin-downloads-files tbody tr:hover .admin-downloads-files__thumb {
+  border-color: color-mix(in oklab, var(--accent) 35%, var(--border));
+  color: var(--accent);
+}
+// A lone line stands in the middle of the square; a taller text leaves the square at its top.
 .admin-downloads-files__text {
+  align-self: center;
   min-width: 0;
 }
 .admin-downloads-files__author {
