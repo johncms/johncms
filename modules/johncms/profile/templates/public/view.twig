@@ -155,7 +155,7 @@
                     {% endif %}
                 </dl>
 
-                {% if user.mibile or email_visible or user.skype or user.website %}
+                {% if user.mibile or email_visible or user.telegram_link or user.whatsapp_link or user.website %}
                     <h3 class="site-profile__block-title">{{ __('Contacts') }}</h3>
                     <dl class="site-profile__facts-list">
                         {% if user.mibile %}
@@ -166,8 +166,11 @@
                                 icon: 'mail', label: __('E-mail'), value: user.mail, note: user.mailvis ? '' : __('hidden')
                             } only %}
                         {% endif %}
-                        {% if user.skype %}
-                            {% include '@profile/public/components/profile-fact.twig' with {icon: 'message-square', label: __('Skype'), value: user.skype} only %}
+                        {% if user.telegram_link %}
+                            {% include '@profile/public/components/profile-fact.twig' with {icon: 'send', label: 'Telegram', value: user.telegram_link} only %}
+                        {% endif %}
+                        {% if user.whatsapp_link %}
+                            {% include '@profile/public/components/profile-fact.twig' with {icon: 'message-square', label: 'WhatsApp', value: user.whatsapp_link} only %}
                         {% endif %}
                         {% if user.website %}
                             {% include '@profile/public/components/profile-fact.twig' with {icon: 'external-link', label: __('Site'), value: user.website} only %}

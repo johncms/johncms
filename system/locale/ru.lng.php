@@ -556,10 +556,21 @@ The number is shown so that support for the old scheme is not removed while it i
       'Tables' => 'Таблицы',
       'Pagination' => 'Пагинация',
       'Dropdown menus' => 'Выпадающие меню',
+      'Fill in the day, the month and the year, or leave all three empty' => 'Укажите день, месяц и год или оставьте все три поля пустыми',
+      'There is no such date of birth' => 'Такой даты рождения не бывает',
+      'Enter a Telegram username, for example @username' => 'Укажите имя пользователя в Telegram, например @username',
+      'Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123' => 'Укажите имя в WhatsApp, например @username, или номер с кодом страны, например +79991234567',
+      'Birthday' => 'День рождения',
     ),
     'place' => 
     array (
       'Login' => 'Входит',
+    ),
+    'birthday' => 
+    array (
+      'Day' => 'День',
+      'Month' => 'Месяц',
+      'Year' => 'Год',
     ),
   ),
 );

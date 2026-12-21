@@ -52,15 +52,14 @@
                 <div class="col-md-6">{{ edit.field('imname', __('Name'), form, errors) }}</div>
                 <div class="col-md-6">{{ edit.field('live', __('City, Country'), form, errors) }}</div>
                 <div class="col-md-6">
-                    <span class="form-label d-block">{{ __('Birthday') }}</span>
-                    <div class="admin-user-form__birthday">
-                        <input type="number" class="form-control{{ errors.dayb is defined ? ' is-invalid' }}" name="dayb" value="{{ form.dayb ?: '' }}" min="1" max="31" placeholder="{{ p__('birthday', 'Day') }}" aria-label="{{ p__('birthday', 'Day') }}">
-                        <input type="number" class="form-control{{ errors.monthb is defined ? ' is-invalid' }}" name="monthb" value="{{ form.monthb ?: '' }}" min="1" max="12" placeholder="{{ __('Month') }}" aria-label="{{ __('Month') }}">
-                        <input type="number" class="form-control{{ errors.yearofbirth is defined ? ' is-invalid' }}" name="yearofbirth" value="{{ form.yearofbirth ?: '' }}" min="1900" placeholder="{{ __('Year') }}" aria-label="{{ __('Year') }}">
-                    </div>
-                    {% if errors.dayb is defined or errors.monthb is defined or errors.yearofbirth is defined %}
-                        <div class="invalid-feedback d-block">{{ __('A birthday needs the day, the month and the year') }}</div>
-                    {% endif %}
+                    {% include '@theme/components/birthday-field.twig' with {
+                        label: __('Birthday'),
+                        day: form.dayb,
+                        month: form.monthb,
+                        year: form.yearofbirth,
+                        errors: errors.birthday|default([]),
+                        id: 'user-birthday',
+                    } only %}
                 </div>
                 <div class="col-md-6">{{ edit.field('status', __('Status'), form, errors) }}</div>
                 <div class="col-12">
@@ -76,8 +75,8 @@
             <div class="card-body row g-3">
                 <div class="col-md-6">{{ edit.field('mibile', __('Phone number'), form, errors) }}</div>
                 <div class="col-md-6">{{ edit.field('www', __('Site'), form, errors) }}</div>
-                <div class="col-md-6">{{ edit.field('skype', 'Skype', form, errors) }}</div>
-                <div class="col-md-6">{{ edit.field('jabber', 'Jabber', form, errors) }}</div>
+                <div class="col-md-6">{{ edit.field('telegram', 'Telegram', form, errors) }}</div>
+                <div class="col-md-6">{{ edit.field('whatsapp', 'WhatsApp', form, errors) }}</div>
             </div>
         </div>
 

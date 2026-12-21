@@ -31,8 +31,8 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:95
 #: modules/johncms/forum/src/Application/Controllers/PinTopicController.php:33
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:52
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:75
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:102
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:79
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:106
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:49
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:36
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:37
@@ -120,7 +120,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:179
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:62
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:176
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:184
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:39
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:55
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:54
@@ -336,14 +336,14 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:124
 msgid "The form was already sent or is out of date. Send it again if needed."
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:151
 msgid "The files could not be saved. Try again."
 msgstr ""
 
@@ -430,25 +430,25 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:188
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:193
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:194
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:76
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:102
 msgid "New message"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:77
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:94
 msgid "You cannot write in a closed topic"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:156
 msgid "Your message is published"
 msgstr ""
 
@@ -476,13 +476,13 @@ msgstr ""
 msgid "No one has voted in this poll yet"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:96
 msgid "You can not reply to your own message"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:194
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:195
 msgid "Reply to message"
 msgstr ""
 

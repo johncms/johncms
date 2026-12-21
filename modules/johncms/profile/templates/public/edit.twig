@@ -134,26 +134,13 @@
                 </div>
 
                 <div class="mb-3">
-                    <label for="day">{{ __('Date of birth (d.m.y)') }}</label>
-                    <div class="row g-2 align-items-center">
-                        <div class="col">
-                            <input type="text" id="day" value="{{ form_data.dayb }}" size="2" placeholder="{{ __('Day') }}"
-                                   maxlength="2" name="dayb" class="form-control {{ errors.dayb is defined ? 'is-invalid' }}">
-                            {% include '@theme/components/field-errors.twig' with {errors: errors.dayb|default([])} only %}
-                        </div>
-                        <div class="col flex-grow-0">-</div>
-                        <div class="col">
-                            <input type="text" value="{{ form_data.monthb }}" size="2" maxlength="2" name="monthb" placeholder="{{ __('Month') }}"
-                                   class="form-control {{ errors.monthb is defined ? 'is-invalid' }}">
-                            {% include '@theme/components/field-errors.twig' with {errors: errors.monthb|default([])} only %}
-                        </div>
-                        <div class="col flex-grow-0">-</div>
-                        <div class="col">
-                            <input type="text" value="{{ form_data.yearofbirth }}" size="4" maxlength="4" name="yearofbirth" placeholder="{{ __('Year') }}"
-                                   class="form-control {{ errors.yearofbirth is defined ? 'is-invalid' }}">
-                            {% include '@theme/components/field-errors.twig' with {errors: errors.yearofbirth|default([])} only %}
-                        </div>
-                    </div>
+                    {% include '@theme/components/birthday-field.twig' with {
+                        label: __('Birthday'),
+                        day: form_data.dayb,
+                        month: form_data.monthb,
+                        year: form_data.yearofbirth,
+                        errors: errors.birthday|default([]),
+                    } only %}
                 </div>
 
                 <div class="mb-3">
@@ -169,7 +156,8 @@
                 </div>
                 <div class="mb-3">
                     <label for="about">{{ __('About myself') }}</label>
-                    <textarea id="about" rows="{{ field_height }}" class="form-control" name="about">{{ form_data.about }}</textarea>
+                    <textarea id="about" rows="{{ field_height }}" class="form-control{{ errors.about is defined ? ' is-invalid' }}" name="about">{{ form_data.about }}</textarea>
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.about|default([])} only %}
                 </div>
 
                 <h3>{{ __('Contacts') }}</h3>
@@ -209,15 +197,26 @@
                 <div class="small text-muted">{{ __('Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account.') }}</div>
 
                 <div class="mb-3 mt-2">
-                    <label for="skype">{{ __('Skype') }}</label>
+                    <label for="telegram">Telegram</label>
                     <input type="text"
-                           class="form-control {{ errors.skype is defined ? 'is-invalid' }}"
-                           name="skype"
-                           id="skype"
-                           value="{{ form_data.skype }}"
-                           placeholder="{{ __('Skype') }}"
+                           class="form-control {{ errors.telegram is defined ? 'is-invalid' }}"
+                           name="telegram"
+                           id="telegram"
+                           value="{{ form_data.telegram }}"
+                           placeholder="@username"
                     >
-                    {% include '@theme/components/field-errors.twig' with {errors: errors.skype|default([])} only %}
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.telegram|default([])} only %}
+                </div>
+                <div class="mb-3">
+                    <label for="whatsapp">WhatsApp</label>
+                    <input type="text"
+                           class="form-control {{ errors.whatsapp is defined ? 'is-invalid' }}"
+                           name="whatsapp"
+                           id="whatsapp"
+                           value="{{ form_data.whatsapp }}"
+                           placeholder="@username / +12025550123"
+                    >
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.whatsapp|default([])} only %}
                 </div>
 
                 <div class="mb-3">
@@ -235,10 +234,12 @@
                 {% if can_edit_admin_fields %}
                     <h3>{{ __('Administrative Functions') }}</h3>
 
-                    <div class="mb-3">
-                        <label for="admin_notes">{{ __('Admin notes') }}</label>
-                        <textarea id="admin_notes" rows="{{ field_height }}" class="form-control" name="admin_notes">{{ form_data.admin_notes }}</textarea>
-                    </div>
+                    {% if can_read_notes %}
+                        <div class="mb-3">
+                            <label for="admin_notes">{{ __('Admin notes') }}</label>
+                            <textarea id="admin_notes" rows="{{ field_height }}" class="form-control" name="admin_notes">{{ form_data.admin_notes }}</textarea>
+                        </div>
+                    {% endif %}
 
                     <div class="form-check mb-2">
                         <input type="hidden" name="karma_off" value="0">

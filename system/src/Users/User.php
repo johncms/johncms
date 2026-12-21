@@ -40,6 +40,8 @@ use Johncms\System\Users\UserConfig;
  * @property int $icq
  * @property string $skype
  * @property string $jabber
+ * @property string $telegram The username, without the @.
+ * @property string $whatsapp The username without the @, or the number with the country code, digits alone.
  * @property string $www
  * @property string $about
  * @property string $live
@@ -89,6 +91,8 @@ use Johncms\System\Users\UserConfig;
  * @property Markup $display_place - местоположение
  * @property string $formatted_about - О себе в подготовленном для отображения виде
  * @property string $website - Сайт
+ * @property Markup|null $telegram_link - Ссылка на Telegram
+ * @property Markup|null $whatsapp_link - Ссылка на WhatsApp
  * @property string $last_visit - Последний визит
  * @property array $photo - Фотография пользователя
  * @property UserConfig $config - Настройки пользователя
@@ -147,6 +151,8 @@ class User extends Model
         'icq',
         'skype',
         'jabber',
+        'telegram',
+        'whatsapp',
         'www',
         'about',
         'live',

@@ -7,10 +7,11 @@ namespace Johncms\Modules\Admin\Application\UseCases;
 use Johncms\Modules\Admin\Application\DTO\UpdateUserCommand;
 use Johncms\Modules\Admin\Application\Exceptions\UserEditException;
 use Johncms\Modules\Admin\Domain\Repository\UserEditRepositoryInterface;
+use Johncms\Users\Birthday;
 use Johncms\Users\Gender;
 use Johncms\Users\LoginName;
+use Johncms\Users\Messenger;
 use Johncms\Users\User;
-use Johncms\Validator\Rules\Between;
 use Johncms\Validator\Rules\EmailAddress;
 use Johncms\Validator\Rules\InArray;
 use Johncms\Validator\Rules\ModelNotExists;
@@ -35,7 +36,6 @@ final readonly class UpdateUserUseCase
     public function execute(User $user, UpdateUserCommand $command): void
     {
         $others = static fn ($query) => $query->where('id', '!=', $user->id);
-        $hasBirthday = $command->birthDay > 0 || $command->birthMonth > 0 || $command->birthYear > 0;
 
         $fields = [
             'mail'        => $command->mail,
@@ -43,15 +43,13 @@ final readonly class UpdateUserUseCase
             'live'        => $command->city,
             'about'       => $command->about,
             'mibile'      => $command->phone,
-            'skype'       => $command->skype,
-            'jabber'      => $command->jabber,
+            'telegram'    => $command->telegram,
+            'whatsapp'    => $command->whatsapp,
             'www'         => $command->site,
             'status'      => $command->status,
-            // No birthday reads as no value, which the range rules let through; a part left out of
-            // one is a zero, which they do not.
-            'dayb'        => $hasBirthday ? $command->birthDay : null,
-            'monthb'      => $hasBirthday ? $command->birthMonth : null,
-            'yearofbirth' => $hasBirthday ? $command->birthYear : null,
+            'dayb'        => $command->birthDay,
+            'monthb'      => $command->birthMonth,
+            'yearofbirth' => $command->birthYear,
         ];
 
         $rules = [
@@ -63,14 +61,8 @@ final readonly class UpdateUserUseCase
             'live'        => [new StringLength(max: 100, allowEmpty: true)],
             'about'       => [new StringLength(max: 5000, allowEmpty: true)],
             'mibile'      => [new StringLength(max: 50, allowEmpty: true)],
-            'skype'       => [new StringLength(max: 50, allowEmpty: true)],
-            'jabber'      => [new StringLength(max: 50, allowEmpty: true)],
             'www'         => [new StringLength(max: 50, allowEmpty: true)],
             'status'      => [new StringLength(max: 50, allowEmpty: true)],
-            // A birthday is all three parts or none of them.
-            'dayb'        => [new Between(min: 1, max: 31, allowEmpty: ! $hasBirthday)],
-            'monthb'      => [new Between(min: 1, max: 12, allowEmpty: ! $hasBirthday)],
-            'yearofbirth' => [new Between(min: 1900, max: (int) date('Y'), allowEmpty: ! $hasBirthday)],
         ];
 
         if ($command->name !== null) {
@@ -91,13 +83,22 @@ final readonly class UpdateUserUseCase
         }
 
         $result = LoginName::errorsAtNickname($this->validator->validate($fields, $rules));
+        $birthdayError = (new Birthday($command->birthDay, $command->birthMonth, $command->birthYear))->error();
+        if ($birthdayError !== null) {
+            $result = $result->withError('birthday', $birthdayError);
+        }
+        foreach (Messenger::cases() as $messenger) {
+            $contact = $messenger->normalize($fields[$messenger->value]);
+            if ($contact === null) {
+                $result = $result->withError($messenger->value, $messenger->error());
+                continue;
+            }
+            $fields[$messenger->value] = $contact;
+        }
 
         $result->throwIfInvalid(static fn (array $errors): UserEditException => new UserEditException($errors));
 
         $fields['mailvis'] = $command->mailVisible;
-        foreach (['dayb', 'monthb', 'yearofbirth'] as $part) {
-            $fields[$part] = (int) $fields[$part];
-        }
 
         if ($command->karmaOff !== null) {
             $fields['karma_off'] = $command->karmaOff;

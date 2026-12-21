@@ -33,6 +33,8 @@ final readonly class GetProfileViewUseCase
         'display_place',
         'formatted_about',
         'website',
+        'telegram_link',
+        'whatsapp_link',
         'photo',
         'last_visit',
     ];

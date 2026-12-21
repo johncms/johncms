@@ -860,18 +860,18 @@ msgstr ""
 msgid "The owner has added you to the ignore list."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:286
+#: system/src/Comments/Application/CommentsService.php:296
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:293
+#: system/src/Comments/Application/CommentsService.php:303
 msgid "Message already exists"
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:463
+#: system/src/Comments/Application/CommentsService.php:473
 #, php-format
 msgid "The comment is too long: at most %d characters."
 msgstr ""
@@ -1365,6 +1365,14 @@ msgstr ""
 msgid "Ban not active"
 msgstr ""
 
+#: system/src/Users/Birthday.php:25
+msgid "Fill in the day, the month and the year, or leave all three empty"
+msgstr ""
+
+#: system/src/Users/Birthday.php:32
+msgid "There is no such date of birth"
+msgstr ""
+
 #: system/src/Users/Gender.php:27
 msgid "Man"
 msgstr ""
@@ -1375,6 +1383,14 @@ msgstr ""
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
+msgstr ""
+
+#: system/src/Users/Messenger.php:41
+msgid "Enter a Telegram username, for example @username"
+msgstr ""
+
+#: system/src/Users/Messenger.php:42
+msgid "Enter a WhatsApp username, for example @username, or a number with the country code, for example +12025550123"
 msgstr ""
 
 #: system/src/Users/UserPlaceFormatter.php:80
@@ -1540,6 +1556,22 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
+#: themes/default/templates/components/birthday-field.twig:19
+msgctxt "birthday"
+msgid "Day"
+msgstr ""
+
+#: themes/default/templates/components/birthday-field.twig:22
+#: themes/default/templates/components/birthday-field.twig:23
+msgctxt "birthday"
+msgid "Month"
+msgstr ""
+
+#: themes/default/templates/components/birthday-field.twig:31
+msgctxt "birthday"
+msgid "Year"
+msgstr ""
+
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
 msgid "Verification code"
@@ -1691,7 +1723,7 @@ msgid "Could not copy the link."
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta-list.twig:19
-#: modules/johncms/profile/templates/public/view.twig:300
+#: modules/johncms/profile/templates/public/view.twig:303
 msgid "Through a proxy"
 msgstr ""
 
@@ -1706,13 +1738,13 @@ msgstr ""
 
 #: themes/default/templates/components/moderator-meta-list.twig:35
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
-#: modules/johncms/profile/templates/public/view.twig:295
-#: modules/johncms/profile/templates/public/view.twig:303
+#: modules/johncms/profile/templates/public/view.twig:298
+#: modules/johncms/profile/templates/public/view.twig:306
 msgid "IP Whois"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:16
-#: modules/johncms/profile/templates/public/view.twig:283
+#: modules/johncms/profile/templates/public/view.twig:286
 msgid "Technical data"
 msgstr ""
 
@@ -1860,10 +1892,14 @@ msgstr ""
 msgid "Warning"
 msgstr ""
 
+#: themes/default/templates/components/style-guide/examples/birthday-field.twig:2
+msgid "Birthday"
+msgstr ""
+
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 #: themes/default/templates/pages/style-guide.twig:17
-#: themes/default/templates/pages/style-guide.twig:55
+#: themes/default/templates/pages/style-guide.twig:56
 msgid "Cards"
 msgstr ""
 
@@ -2258,26 +2294,26 @@ msgid "Forms"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:15
-#: themes/default/templates/pages/style-guide.twig:45
+#: themes/default/templates/pages/style-guide.twig:46
 msgid "Messages"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:16
-#: themes/default/templates/pages/style-guide.twig:51
+#: themes/default/templates/pages/style-guide.twig:52
 msgid "Badges"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:18
-#: themes/default/templates/pages/style-guide.twig:64
+#: themes/default/templates/pages/style-guide.twig:65
 msgid "Tables"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:19
-#: themes/default/templates/pages/style-guide.twig:68
+#: themes/default/templates/pages/style-guide.twig:69
 msgid "Pagination"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:20
-#: themes/default/templates/pages/style-guide.twig:72
+#: themes/default/templates/pages/style-guide.twig:73
 msgid "Dropdown menus"
 msgstr ""

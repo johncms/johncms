@@ -1,0 +1,35 @@
+{#
+    The birthday of an account: the day, the month by its name and the year. It may be left empty;
+    Johncms\Users\Birthday checks what is sent.
+
+    @param string       label
+    @param int          day    Zero when it is not named; so are the other two.
+    @param int          month
+    @param int          year
+    @param list<string> errors
+    @param string       id     Prefix of the ids of the fields; "birthday" by default.
+#}
+{% set id = id|default('birthday') %}
+{% set field_class = errors|default([]) ? ' is-invalid' : '' %}
+<div role="group" aria-labelledby="{{ id }}-label">
+    <div class="form-label" id="{{ id }}-label">{{ label }}</div>
+    <div class="row g-2">
+        <div class="col-3">
+            <input type="number" class="form-control{{ field_class }}" id="{{ id }}-day" name="dayb" value="{{ day ?: '' }}" min="1" max="31"
+                   inputmode="numeric" autocomplete="bday-day" placeholder="{{ dp__('system', 'birthday', 'Day') }}" aria-label="{{ dp__('system', 'birthday', 'Day') }}">
+        </div>
+        <div class="col-5">
+            <select class="form-select{{ field_class }}" id="{{ id }}-month" name="monthb" autocomplete="bday-month" aria-label="{{ dp__('system', 'birthday', 'Month') }}">
+                <option value="">{{ dp__('system', 'birthday', 'Month') }}</option>
+                {% for number, name in month_names() %}
+                    <option value="{{ number }}"{% if number == month %} selected{% endif %}>{{ name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="col-4">
+            <input type="number" class="form-control{{ field_class }}" id="{{ id }}-year" name="yearofbirth" value="{{ year ?: '' }}" min="1900" max="{{ 'now'|date('Y') }}"
+                   inputmode="numeric" autocomplete="bday-year" placeholder="{{ dp__('system', 'birthday', 'Year') }}" aria-label="{{ dp__('system', 'birthday', 'Year') }}">
+        </div>
+    </div>
+    {% if errors|default([]) %}<div class="invalid-feedback d-block">{{ errors|join(' ') }}</div>{% endif %}
+</div>

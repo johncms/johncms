@@ -207,6 +207,33 @@ trait UserMutators
         return new Markup('<a href="' . $escaped . '" rel="nofollow noopener">' . $escaped . '</a>', 'UTF-8');
     }
 
+    public function getTelegramLinkAttribute(): ?Markup
+    {
+        return $this->messengerLink(Messenger::Telegram, (string) $this->telegram);
+    }
+
+    public function getWhatsappLinkAttribute(): ?Markup
+    {
+        return $this->messengerLink(Messenger::WhatsApp, (string) $this->whatsapp);
+    }
+
+    /** The contact as a link that opens the messenger: markup by contract, null when none is given. */
+    private function messengerLink(Messenger $messenger, string $stored): ?Markup
+    {
+        if ($stored === '') {
+            return null;
+        }
+
+        return new Markup(
+            sprintf(
+                '<a href="%s" rel="nofollow noopener">%s</a>',
+                htmlspecialchars($messenger->url($stored), ENT_QUOTES, 'UTF-8'),
+                htmlspecialchars($messenger->display($stored), ENT_QUOTES, 'UTF-8')
+            ),
+            'UTF-8'
+        );
+    }
+
     /**
      * Whether the address is an http(s) URL. parse_url is asked for the scheme rather than
      * filter_var for a verdict, because the scheme is the whole question here.

@@ -13,10 +13,11 @@ use Johncms\Modules\Profile\Application\DTO\UpdateProfileCommand;
 use Johncms\Modules\Profile\Application\Exceptions\EditProfileException;
 use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
 use Johncms\System\i18n\Translator;
+use Johncms\Users\Birthday;
 use Johncms\Users\Gender;
 use Johncms\Users\LoginName;
+use Johncms\Users\Messenger;
 use Johncms\Users\User;
-use Johncms\Validator\Rules\Between;
 use Johncms\Validator\Rules\EmailAddress;
 use Johncms\Validator\Rules\InArray;
 use Johncms\Validator\Rules\ModelNotExists;
@@ -51,14 +52,11 @@ final readonly class UpdateProfileUseCase
         // Everything a visitor may leave blank says so explicitly: under the new null policy a
         // field carrying a rule is required unless the rule allows an empty value.
         $validationRules = [
-            'imname'      => [new StringLength(max: 100)],
+            'imname'      => [new StringLength(max: 100, allowEmpty: true)],
             'live'        => [new StringLength(max: 100, allowEmpty: true)],
-            'dayb'        => [new Between(min: 1, max: 31)],
-            'monthb'      => [new Between(min: 1, max: 12)],
-            'yearofbirth' => [new Between(min: 1900, max: 3000)],
+            'about'       => [new StringLength(max: 5000, allowEmpty: true)],
+            'status'      => [new StringLength(max: 50, allowEmpty: true)],
             'mibile'      => [new StringLength(max: 50, allowEmpty: true)],
-            'skype'       => [new StringLength(max: 50, allowEmpty: true)],
-            'jabber'      => [new StringLength(max: 50, allowEmpty: true)],
             'www'         => [new StringLength(max: 50, allowEmpty: true)],
             'mail'        => [
                 new ModelNotExists(
@@ -86,13 +84,31 @@ final readonly class UpdateProfileUseCase
             $validationRules = LoginName::rules($profileUser->id, 25) + $validationRules;
         }
 
-        LoginName::errorsAtNickname($this->validator->validate($formData, $validationRules))->throwIfInvalid(
+        $result = LoginName::errorsAtNickname($this->validator->validate($formData, $validationRules));
+        $birthdayError = (new Birthday($command->dayb, $command->monthb, $command->yearofbirth))->error();
+        if ($birthdayError !== null) {
+            $result = $result->withError('birthday', $birthdayError);
+        }
+        foreach (Messenger::cases() as $messenger) {
+            $contact = $messenger->normalize($formData[$messenger->value]);
+            if ($contact === null) {
+                $result = $result->withError($messenger->value, $messenger->error());
+                continue;
+            }
+            $formData[$messenger->value] = $contact;
+        }
+
+        $result->throwIfInvalid(
             static fn (array $errors): EditProfileException => new EditProfileException($errors)
         );
 
         // Regular users cannot change administrative fields
         if (! $isAdmin) {
-            unset($formData['name'], $formData['name_lat'], $formData['karma_off'], $formData['sex'], $formData['admin_notes']);
+            unset($formData['name'], $formData['name_lat'], $formData['karma_off'], $formData['sex']);
+        }
+        // The notes have a permission of their own: whoever may not read them does not overwrite them
+        if (! $isAdmin || ! $this->accessChecker->allows(CorePermissions::USERS_NOTES_VIEW)) {
+            unset($formData['admin_notes']);
         }
 
         // For regular users changing their email, defer the change until it is confirmed by email

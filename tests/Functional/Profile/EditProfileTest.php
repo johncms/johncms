@@ -6,6 +6,7 @@ namespace Tests\Functional\Profile;
 
 use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Database\ConnectionInterface;
 use Johncms\Database\Schema\SchemaInterface;
 use Johncms\Users\User;
@@ -133,5 +134,67 @@ final class EditProfileTest extends FunctionalTestCase
         self::assertSame(['status' => '¯\\_(o)_/¯', 'live' => "A 'B'", 'imname' => 'Merry'], (array) $row);
         $row = Capsule::table('users')->where('id', $plain->id)->first(['status', 'www']);
         self::assertSame(['status' => 'Salt & pepper; both', 'www' => 'https://example.com/?a=1&copy=2'], (array) $row);
+    }
+
+    public function testOnlyTheStatusIsEnoughAndTheContactsBecomeLinks(): void
+    {
+        $owner = FunctionalUserFactory::create(['name' => 'Rosie', 'sex' => 'f', 'jabber' => 'rosie@example.com']);
+
+        $response = $this->save($owner, ['status' => 'Hi', 'telegram' => 'https://t.me/rosie_cotton', 'whatsapp' => '+7 (999) 123-45-67']);
+
+        self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
+        $stored = User::query()->findOrFail($owner->id);
+        self::assertSame(['Hi', 'rosie_cotton', '79991234567', 'rosie@example.com'], [$stored->status, $stored->telegram, $stored->whatsapp, $stored->jabber]);
+        self::assertSame(0, (int) $stored->dayb);
+
+        $profile = (string) $this->handleRequest('/profile/' . $owner->id, cookies: $this->actingAs($owner))->getContent();
+        self::assertStringContainsString('<a href="https://t.me/rosie_cotton" rel="nofollow noopener">@rosie_cotton</a>', $profile);
+        self::assertStringContainsString('<a href="https://wa.me/79991234567" rel="nofollow noopener">+79991234567</a>', $profile);
+        $form = (string) $this->handleRequest('/profile/' . $owner->id . '/edit', cookies: $this->actingAs($owner))->getContent();
+        self::assertStringContainsString('value="@rosie_cotton"', $form);
+        self::assertStringContainsString('value="+79991234567"', $form);
+    }
+
+    public function testAnImpossibleBirthdayAndAWrongContactAreRefusedAndKeptInTheForm(): void
+    {
+        $owner = FunctionalUserFactory::create(['name' => 'Fatty', 'sex' => 'm']);
+
+        $response = $this->save($owner, ['dayb' => '31', 'monthb' => '2', 'yearofbirth' => '1990', 'whatsapp' => '8 999 123-45-67', 'status' => str_repeat('a', 51)]);
+
+        self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        self::assertSame('31', $page->querySelector('#birthday-day.is-invalid')?->getAttribute('value'));
+        self::assertSame('2', $page->querySelector('#birthday-month option[selected]')?->getAttribute('value'));
+        self::assertSame('8 999 123-45-67', $page->querySelector('#whatsapp.is-invalid')?->getAttribute('value'));
+        self::assertNotNull($page->querySelector('#status.is-invalid'));
+        self::assertSame(0, (int) User::query()->findOrFail($owner->id)->dayb);
+    }
+
+    public function testTheNotesAreSeenAndChangedOnlyByWhoeverMayReadThem(): void
+    {
+        $member = FunctionalUserFactory::create(['name' => 'Ted', 'sex' => 'm', 'admin_notes' => 'Keeps arguing']);
+        $editor = FunctionalUserFactory::createWithPermissions([CorePermissions::USERS_PROFILE_EDIT], level: 20);
+        $uri = '/profile/' . $member->id . '/edit';
+
+        $form = (string) $this->handleRequest($uri, cookies: $this->actingAs($editor))->getContent();
+        self::assertStringNotContainsString('Keeps arguing', $form);
+        self::assertStringNotContainsString('name="admin_notes"', $form);
+        $this->save($member, ['name' => 'Ted', 'status' => 'Saved', 'admin_notes' => 'Gone'], $editor);
+        $stored = User::query()->findOrFail($member->id);
+        self::assertSame(['Saved', 'Keeps arguing'], [$stored->status, $stored->admin_notes]);
+
+        $reader = FunctionalUserFactory::createWithPermissions([CorePermissions::USERS_PROFILE_EDIT, CorePermissions::USERS_NOTES_VIEW], level: 20);
+        self::assertStringContainsString('Keeps arguing', (string) $this->handleRequest($uri, cookies: $this->actingAs($reader))->getContent());
+        $this->save($member, ['name' => 'Ted', 'admin_notes' => 'Changed'], $reader);
+        self::assertSame('Changed', User::query()->findOrFail($member->id)->admin_notes);
+    }
+
+    /** @param array<string, string> $fields */
+    private function save(User $member, array $fields, ?User $editor = null): Response
+    {
+        return $this->withConfig(
+            ['johncms' => ['user_email_confirmation' => 0]],
+            fn (): Response => $this->postForm('/profile/' . $member->id . '/edit', $fields, $editor ?? $member)
+        );
     }
 }

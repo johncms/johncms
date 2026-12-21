@@ -147,7 +147,7 @@ final readonly class UserCardMapper
     }
 
     /**
-     * What the account tells about itself. The about and the site are markup the model has
+     * What the account tells about itself. The about, the site and the messengers are markup the model has
      * sanitized; the rest is text.
      *
      * @return array<string, mixed>
@@ -162,8 +162,8 @@ final readonly class UserCardMapper
             'about'     => $user->formatted_about,
             'site'      => $user->website,
             'phone'     => (string) $user->mibile,
-            'skype'     => (string) $user->skype,
-            'jabber'    => (string) $user->jabber,
+            'telegram'  => $user->telegram_link,
+            'whatsapp'  => $user->whatsapp_link,
         ];
     }
 

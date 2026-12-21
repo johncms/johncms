@@ -19,6 +19,7 @@ use Johncms\Modules\Admin\Application\UseCases\ResetUserSettingsUseCase;
 use Johncms\Modules\Admin\Application\UseCases\UpdateUserUseCase;
 use Johncms\NavChain;
 use Johncms\Users\Gender;
+use Johncms\Users\Messenger;
 use Johncms\Users\User;
 
 /**
@@ -221,8 +222,8 @@ final readonly class UserEditController
             birthYear: $request->bodyInt('yearofbirth'),
             about: $request->body('about'),
             phone: $request->body('mibile'),
-            skype: $request->body('skype'),
-            jabber: $request->body('jabber'),
+            telegram: $request->body('telegram'),
+            whatsapp: $request->body('whatsapp'),
             site: $request->body('www'),
             status: $request->body('status'),
             name: $staff ? $request->body('name') : null,
@@ -251,8 +252,8 @@ final readonly class UserEditController
             'yearofbirth' => (int) $user->yearofbirth,
             'about'       => (string) $user->about,
             'mibile'      => (string) $user->mibile,
-            'skype'       => (string) $user->skype,
-            'jabber'      => (string) $user->jabber,
+            'telegram'    => Messenger::Telegram->display((string) $user->telegram),
+            'whatsapp'    => Messenger::WhatsApp->display((string) $user->whatsapp),
             'www'         => (string) $user->www,
             'status'      => (string) $user->status,
             'karma_off'   => (bool) $user->karma_off,
@@ -279,8 +280,8 @@ final readonly class UserEditController
             'yearofbirth' => $command->birthYear,
             'about'       => $command->about,
             'mibile'      => $command->phone,
-            'skype'       => $command->skype,
-            'jabber'      => $command->jabber,
+            'telegram'    => $command->telegram,
+            'whatsapp'    => $command->whatsapp,
             'www'         => $command->site,
             'status'      => $command->status,
             'karma_off'   => (bool) $command->karmaOff,

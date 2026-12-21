@@ -1,5 +1,5 @@
 ---
-source: 69d6f60c97
+source: f4d18b1631
 ---
 
 # User fields (properties)
@@ -29,8 +29,10 @@ The main user properties in the `users` table:
 | `lastdate` | Date of last visit (timestamp) |
 | `mail` | Email address |
 | `icq` | ICQ (obsolete) |
-| `skype` | Skype |
+| `skype` | Skype (obsolete) |
 | `jabber` | Jabber (obsolete) |
+| `telegram` | Telegram username, without the @ |
+| `whatsapp` | WhatsApp username without the @, or the number with the country code, digits only |
 | `www` | User website |
 | `about` | About the user |
 | `live` | City and country of residence |

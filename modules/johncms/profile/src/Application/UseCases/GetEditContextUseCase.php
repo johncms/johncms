@@ -54,6 +54,7 @@ final readonly class GetEditContextUseCase
             profileUser: $profileUser,
             isSelf: $isSelf,
             canEditAdminFields: $mayEditOthers,
+            canReadNotes: $mayEditOthers && $this->accessChecker->allows(CorePermissions::USERS_NOTES_VIEW),
             canResetSettings: $this->accessChecker->allows(CorePermissions::USERS_SETTINGS_RESET) && $targetLevel < $ownLevel,
         );
     }

@@ -20,6 +20,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Users\Gender;
+use Johncms\Users\Messenger;
 use Johncms\Users\User;
 use Johncms\Users\UserImages;
 use Symfony\Component\HttpFoundation\Response;
@@ -113,15 +114,15 @@ final readonly class EditProfileController
         return new UpdateProfileCommand(
             imname: $request->body('imname', ''),
             live: $request->body('live', ''),
-            dayb: $request->body('dayb', ''),
-            monthb: $request->body('monthb', ''),
-            yearofbirth: $request->body('yearofbirth', ''),
+            dayb: $request->bodyInt('dayb'),
+            monthb: $request->bodyInt('monthb'),
+            yearofbirth: $request->bodyInt('yearofbirth'),
             about: $request->body('about', ''),
             mibile: $request->body('mibile', ''),
             mail: $request->body('mail', ''),
             mailvis: $request->bodyInt('mailvis'),
-            skype: $request->body('skype', ''),
-            jabber: $request->body('jabber', ''),
+            telegram: $request->body('telegram', ''),
+            whatsapp: $request->body('whatsapp', ''),
             www: $request->body('www', ''),
             status: $request->body('status', ''),
             // The nickname as typed: the account signs in under what LoginName makes of it.
@@ -147,8 +148,8 @@ final readonly class EditProfileController
             'mibile'      => $user->mibile,
             'mail'        => $user->mail,
             'mailvis'     => $user->mailvis,
-            'skype'       => $user->skype,
-            'jabber'      => $user->jabber,
+            'telegram'    => Messenger::Telegram->display((string) $user->telegram),
+            'whatsapp'    => Messenger::WhatsApp->display((string) $user->whatsapp),
             'www'         => $user->www,
             'status'      => $user->status,
             'name'        => $user->name,
@@ -189,6 +190,7 @@ final readonly class EditProfileController
                 'form_data'       => $formData,
                 'genders'         => Gender::cases(),
                 'can_edit_admin_fields' => $context->canEditAdminFields,
+                'can_read_notes'        => $context->canReadNotes,
                 'can_reset_settings'    => $context->canResetSettings,
             ]
         );

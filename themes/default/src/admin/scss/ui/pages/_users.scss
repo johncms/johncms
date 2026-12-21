@@ -120,12 +120,6 @@
   max-width: 56rem;
 }
 
-.admin-user-form__birthday {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1.4fr;
-  gap: 0.5rem;
-}
-
 // The bans of an account (admin::user/bans, user/ban-dialog).
 
 .admin-bans__reason {
