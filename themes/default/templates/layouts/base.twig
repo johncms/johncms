@@ -9,6 +9,7 @@
                               of a link preview too: a page without one is not meant to be shared.
     @param string og_type     Open Graph type: "website" when left out, "article" for a text.
     @param string og_image    The picture of the preview; the picture of the site when left out.
+    @param string twitter_card The size of the preview; a large picture when there is one, unless told "summary".
 #}
 {#
     Everything the layout keeps for itself is prefixed: a {% set %} here stays in the context the
@@ -59,7 +60,7 @@
             {% endif %}
         {% endfor %}
         {# A picture of the page or one the site set for previews is wide; the logo and the icon are square. #}
-        <meta name="twitter:card" content="{{ layout_og_image ? 'summary_large_image' : 'summary' }}">
+        <meta name="twitter:card" content="{{ twitter_card|default('') ?: (layout_og_image ? 'summary_large_image' : 'summary') }}">
         <meta property="og:image" content="{{ absolute_url(layout_og_image ?: config('johncms.site_logo_url', '') ?: asset('images/apple-touch-icon.png')) }}">
     {% endif %}
     {{ structured_data(canonical|default('')) }}

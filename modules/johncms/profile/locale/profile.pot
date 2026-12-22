@@ -19,7 +19,7 @@ msgid "Public profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
-#: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
+#: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:51
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:113
 msgid "My Profile"
 msgstr ""
@@ -258,20 +258,14 @@ msgstr ""
 msgid "Upload Photo"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:46
-#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:99
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:48
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:113
 msgid "User Profile"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:86
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:87
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:29
 msgid "For registered users only"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:98
-#, php-format
-msgid "%s: member profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
@@ -326,6 +320,21 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#, php-format
+msgid "On the site since %s"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39

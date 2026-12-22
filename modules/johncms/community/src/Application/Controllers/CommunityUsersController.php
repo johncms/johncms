@@ -28,7 +28,7 @@ final readonly class CommunityUsersController
 
     public function __invoke(Request $request): ViewResponse
     {
-        $communityTitle = __('Community');
+        $communityTitle = __('Users');
         $this->navChain->add($communityTitle, '/community/');
 
 

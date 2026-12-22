@@ -33,7 +33,7 @@ final class GuestAccessTest extends FunctionalTestCase
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
         $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
-        self::assertSame('Симба', $page->querySelector('.site-profile__identity h2')?->textContent);
+        self::assertSame('Симба', $page->querySelector('.site-profile__identity h1')?->textContent);
         self::assertSame('@simba · ID ' . $owner->id, trim($page->querySelector('.site-profile__handle')->textContent ?? ''));
     }
 

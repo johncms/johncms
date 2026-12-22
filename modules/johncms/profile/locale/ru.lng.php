@@ -365,13 +365,15 @@
       'Zoom' => 'Масштаб',
       'Rotate' => 'Повернуть',
       'This is how the avatar will look on the site' => 'Так аватар будет выглядеть на сайте',
-      '%s: member profile' => '%s: профиль участника',
+      '%s — member profile' => '%s — профиль участника',
       'Sign in to see the whole profile' => 'Войдите, чтобы увидеть профиль целиком',
       'Privacy' => 'Приватность',
       'Guests can see my profile' => 'Гости видят мой профиль',
       'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Гости и поисковики видят ник, аватар, статус, должность, дату регистрации, карму и то, что вы написали в открытых разделах. Имя, контакты и день рождения видны только участникам.',
       'Also show guests my city, gender, last visit and what I wrote about myself' => 'Показывать гостям ещё и город, пол, последний визит и «О себе»',
       'Reactions received' => 'Получено реакций',
+      '%s — profile and publications' => '%s — профиль и публикации',
+      'On the site since %s' => 'На сайте с %s',
     ),
     'device' => 
     array (

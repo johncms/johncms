@@ -290,6 +290,7 @@ service compiles fine and is never asked anything.
 | `HomepageBlockProviderInterface` | a block of the home page: a template of its own and the data for it |
 | `ProfileSectionProviderInterface` | a link and optional count and preview in another user’s profile |
 | `PublicProfileProviderInterface` | what a member wrote in the module, in the card guests and search engines see: figures and lists of links; only what a guest may read |
+| `MemberListProviderInterface` | the list of the members as the step above a profile in its breadcrumbs |
 | `AccountRowProviderInterface` | a link and count for the signed-in account in its own cabinet |
 | `DashboardAttentionProviderInterface` | a line in "Needs attention" on the dashboard of the panel: a queue of its staff or a problem, with a number and a link to where it is dealt with |
 | `SystemCheckInterface` | a diagnostic check on `/admin/system_check`; see `system-checks.md` for metadata, profiles and tests |

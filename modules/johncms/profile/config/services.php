@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\Modules\Profile\Application\UseCases\GetAccountUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetProfileSectionsUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetPublicProfileUseCase;
@@ -49,6 +50,8 @@ return static function (ContainerConfigurator $container): void {
         ->arg('$sectionProviders', tagged_iterator('johncms.profile.section_provider'));
     $services->set(GetPublicProfileUseCase::class)->autowire()->public()
         ->arg('$providers', tagged_iterator('johncms.profile.public_provider'));
+    $services->set(ProfileBreadcrumb::class)->autowire()->public()
+        ->arg('$memberLists', tagged_iterator('johncms.profile.member_list_provider'));
 
     $services->set(ProfileUserRepositoryInterface::class, ProfileUserRepository::class)->public();
     $services->set(GuestbookReadRepositoryInterface::class, EloquentGuestbookReadRepository::class)->public();

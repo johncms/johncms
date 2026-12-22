@@ -4,11 +4,16 @@ msgstr ""
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:31
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:31
+#: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:26
 #: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:31
 #: modules/johncms/community/src/Application/Controllers/CommunityTopController.php:26
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:31
-#: modules/johncms/community/src/Application/Services/CommunityPermissions.php:28
-msgid "Community"
+#: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
+#: modules/johncms/community/src/Application/Profile/CommunityMemberListProvider.php:20
+#: modules/johncms/community/src/Application/UseCases/ViewIndexUseCase.php:21
+#: modules/johncms/community/templates/public/index.twig:14
+#: modules/johncms/community/templates/public/index.twig:24
+msgid "Users"
 msgstr ""
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:35
@@ -19,14 +24,6 @@ msgstr ""
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:35
 #: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
-msgstr ""
-
-#: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:26
-#: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
-#: modules/johncms/community/src/Application/UseCases/ViewIndexUseCase.php:21
-#: modules/johncms/community/templates/public/index.twig:14
-#: modules/johncms/community/templates/public/index.twig:24
-msgid "Users"
 msgstr ""
 
 #: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:35
@@ -41,6 +38,10 @@ msgstr ""
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
+msgstr ""
+
+#: modules/johncms/community/src/Application/Services/CommunityPermissions.php:28
+msgid "Community"
 msgstr ""
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25

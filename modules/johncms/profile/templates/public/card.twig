@@ -21,7 +21,7 @@
                 <div class="site-profile__avatar{% if karma_votes %} site-profile__avatar--karma{% endif %}"{% if karma_votes %} style="--karma-positive: {{ positive_share }}%"{% endif %}>
                     <img src="{{ avatar(profile.id) }}" alt="" width="128" height="128">
                 </div>
-                <h2>{{ profile.name }}</h2>
+                <h1>{{ profile.name }}</h1>
                 {% if profile.rightsName %}
                     <div class="mt-2"><span class="badge counter-badge rounded-pill">{{ profile.rightsName }}</span></div>
                 {% endif %}
@@ -55,7 +55,7 @@
                         <span>{{ profile.status }}</span>
                     </p>
                 {% endif %}
-                <h3 class="site-profile__block-title">{{ __('Information') }}</h3>
+                <h2 class="site-profile__block-title">{{ __('Information') }}</h2>
                 <dl class="site-profile__facts-list">
                     {% include '@profile/public/components/profile-fact.twig' with {icon: 'calendar', label: __('Registered'), value: profile.registered} only %}
                     {% if profile.details.lastVisit|default('') %}
@@ -75,7 +75,7 @@
                     {% endif %}
                 </dl>
                 {% if profile.details.about|default('') %}
-                    <h3 class="site-profile__block-title">{{ __('About myself') }}</h3>
+                    <h2 class="site-profile__block-title">{{ __('About myself') }}</h2>
                     <div class="site-profile__about" data-profile-about data-expand-label="{{ __('Expand') }}" data-collapse-label="{{ __('Collapse') }}">
                         <div class="site-profile__about-body">{{ profile.details.about }}</div>
                     </div>

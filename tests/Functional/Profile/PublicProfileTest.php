@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Profile;
 
+use Dom\Element;
 use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Comments\Application\CommentsService;
@@ -58,7 +59,12 @@ final class PublicProfileTest extends FunctionalTestCase
         $html = (string) $this->open('/profile/' . $member->id . '/')->getContent();
         $page = HTMLDocument::createFromString($html, LIBXML_NOERROR);
 
-        self::assertSame('Frodo', $page->querySelector('.site-profile__identity h2')?->textContent);
+        self::assertSame(['Frodo'], array_map(static fn (Element $heading): string => (string) $heading->textContent, iterator_to_array($page->querySelectorAll('h1'))));
+        self::assertStringStartsWith('Frodo — ', (string) $page->title);
+        $description = (string) $page->querySelector('meta[name="description"]')?->getAttribute('content');
+        self::assertStringStartsWith('Frodo. ', $description);
+        self::assertStringContainsString('1 ' . dn__('forum', 'forum post', 'forum posts', 1), $description);
+        self::assertSame('summary', $page->querySelector('meta[name="twitter:card"]')?->getAttribute('content'));
         $post = Capsule::table('forum_messages')->where('topic_id', $topic)->value('id');
         self::assertNotNull($page->querySelector('a[href="/forum/post/' . $post . '/"]'));
         self::assertStringNotContainsString('Hidden topic', $html);
@@ -74,6 +80,25 @@ final class PublicProfileTest extends FunctionalTestCase
         self::assertSame('Frodo', $node['mainEntity']['name']);
         self::assertSame(1, $node['mainEntity']['agentInteractionStatistic']['userInteractionCount'], 'A post of a deleted topic is not counted.');
         self::assertArrayNotHasKey('image', $node['mainEntity'], 'No placeholder in place of an avatar.');
+    }
+
+    public function testTheWayToAProfileGoesThroughTheListOfMembers(): void
+    {
+        $member = FunctionalUserFactory::create(['name' => 'Frodo']);
+        $uri = '/profile/' . $member->id . '/';
+        $chain = static function (Response $response): array {
+            $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+
+            return array_map(
+                static fn (Element $item): string => ($item->querySelector('a')?->getAttribute('href') ?? '') . '|' . trim((string) $item->textContent),
+                array_slice(iterator_to_array($page->querySelectorAll('.breadcrumb-item')), 1)
+            );
+        };
+        $list = '/community/|' . d__('community', 'Users');
+
+        self::assertSame([$list, '|Frodo'], $chain($this->open($uri)));
+        self::assertSame([$list, '|Frodo'], $chain($this->handleRequest('/profile/' . $member->id, cookies: $this->actingAs(FunctionalUserFactory::create()))));
+        self::assertCount(1, $chain($this->handleRequest('/profile/' . $member->id, cookies: $this->actingAs($member))), 'The own profile is not looked for in the list.');
     }
 
     public function testTheDetailsAreTheChoiceOfTheMember(): void

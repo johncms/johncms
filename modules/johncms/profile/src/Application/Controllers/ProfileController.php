@@ -11,20 +11,22 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
+use Johncms\Modules\Profile\Application\Services\PublicProfileMeta;
 use Johncms\Modules\Profile\Application\Services\PublicProfileStructuredData;
 use Johncms\Modules\Profile\Application\UseCases\GetProfileViewUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetPublicProfileUseCase;
-use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class ProfileController
 {
     public function __construct(
-        private NavChain $navChain,
+        private ProfileBreadcrumb $breadcrumb,
         private Session $session,
         private GetProfileViewUseCase $getProfileViewUseCase,
         private GetPublicProfileUseCase $getPublicProfileUseCase,
         private PublicProfileStructuredData $structuredData,
+        private PublicProfileMeta $meta,
         private CanonicalUrlBuilder $canonicalUrls,
         private CurrentUser $currentUser,
         private ExceptionResponseFactory $exceptionResponses,
@@ -50,13 +52,12 @@ final readonly class ProfileController
             );
         }
 
-        $this->navChain->add($profile->title, '/profile/' . $id);
+        $this->breadcrumb->add($id, $profile->user['name']);
 
         return new ViewResponse(
             '@profile/public/view.twig',
             [
                 'title'             => $profile->title,
-                'page_title'        => $profile->title,
                 'user'              => $profile->user,
                 'show_ip'           => $profile->showIp,
                 'can_write'         => $profile->canWrite,
@@ -89,19 +90,21 @@ final readonly class ProfileController
         $path = '/profile/' . $id . '/';
         $canonical = $this->canonicalUrls->build($request, $path);
         $avatar = $profile->avatarUrl === '' ? '' : $this->canonicalUrls->absolute($request, $profile->avatarUrl);
-        $this->navChain->add($profile->name, $path);
+        $this->breadcrumb->add($id, $profile->name, $path);
         $this->structuredData->describe($profile, $canonical, $avatar);
 
         return new ViewResponse(
             '@profile/public/card.twig',
             [
-                'title'      => sprintf(__('%s: member profile'), $profile->name),
-                'page_title' => __('User Profile'),
-                'canonical'  => $canonical,
-                'og_type'    => 'profile',
-                'profile'    => $profile,
+                'title'        => $this->meta->title($profile),
+                'description'  => $this->meta->description($profile),
+                'canonical'    => $canonical,
+                'og_type'      => 'profile',
+                'og_image'     => $avatar,
+                'twitter_card' => 'summary',
+                'profile'      => $profile,
                 // A card nobody wrote anything for says nothing in a search result.
-                'noindex'    => $profile->blocks === [],
+                'noindex'      => $profile->blocks === [],
             ]
         );
     }

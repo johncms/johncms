@@ -1280,8 +1280,8 @@ msgid "This is how the avatar will look on the site"
 msgstr "Так аватар будет выглядеть на сайте"
 
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php
-msgid "%s: member profile"
-msgstr "%s: профиль участника"
+msgid "%s — member profile"
+msgstr "%s — профиль участника"
 
 #: modules/johncms/profile/templates/public/card.twig
 msgid "Sign in to see the whole profile"
@@ -1306,3 +1306,11 @@ msgstr "Показывать гостям ещё и город, пол, посл
 #: modules/johncms/profile/templates/public/card.twig
 msgid "Reactions received"
 msgstr "Получено реакций"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php
+msgid "%s — profile and publications"
+msgstr "%s — профиль и публикации"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php
+msgid "On the site since %s"
+msgstr "На сайте с %s"

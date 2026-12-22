@@ -11,7 +11,7 @@
   &__identity, &__facts { align-self: stretch; min-inline-size: 0; }
   &__identity { grid-area: identity; text-align: center; }
   &__identity .card-body { padding: 1.75rem 1.25rem 1.25rem; }
-  &__identity h2 { margin: 1rem 0 .25rem; font-size: 1.625rem; font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; }
+  &__identity h1 { margin: 1rem 0 .25rem; font-size: 1.625rem; font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; }
   &__handle { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .75rem; overflow-wrap: anywhere; }
 
   // The avatar sits inside a ring: the share of positive karma when there are votes, a quiet
