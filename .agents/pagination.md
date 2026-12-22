@@ -170,7 +170,8 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
   one `@graph`. Do not write `<script type="application/ld+json">` in a template: the runtime
   encodes the graph so that the text of a user cannot close the script.
 * Put in a node only what the page shows, and the text of a user only as plain text through
-  `DescriptionExcerpt`. Use absolute URLs (`CanonicalUrlBuilder`).
+  `DescriptionExcerpt`, or `Johncms\Content\RenderedText` where the whole text is asked for (the
+  posts of a topic): it takes the markup already rendered. Use absolute URLs (`CanonicalUrlBuilder`).
 * The breadcrumbs are added to the graph by the layout itself, from `NavChain`, on every page with
   a canonical: a `BreadcrumbList` in JSON-LD, the only form Yandex builds them from. Do not add one
   in a controller, and do not put RDFa or microdata of it back into `components/breadcrumbs.twig`.

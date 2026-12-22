@@ -373,6 +373,9 @@ Detailed change can see in the [repository log](https://github.com/johncms/johnc
   сообщениях форума их переписывает миграция, в остальных текстах — вывод. Все ответы CMS отдают
   `Referrer-Policy: strict-origin-when-cross-origin`.
 
+- Разметка темы форума для поисковиков (`DiscussionForumPosting`) содержит ответы открытой страницы
+  (`comment`) и полный текст сообщений вместо первых 500 символов.
+
 - В профиле вместо Skype и Jabber указывают Telegram и WhatsApp: из них получаются ссылки. Появились поля
   `users.telegram` и `users.whatsapp`; прежние данные Skype и Jabber остаются в базе, но больше не показываются.
   Имя и дата рождения в профиле необязательны, а несуществующая дата не принимается.

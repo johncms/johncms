@@ -106,7 +106,13 @@ final readonly class ForumTopicController
 
         $meta = new PageMeta($result->title, $page, $this->metaDescription->of($topic, $result->firstPost));
         if (! $request->isXmlHttpRequest()) {
-            $this->structuredData->describe($topic, $result->firstPost, $result->firstPageUrl);
+            $this->structuredData->describe(
+                topic:     $topic,
+                firstPost: $result->firstPost,
+                url:       $result->firstPageUrl,
+                pageUrl:   $result->canonical,
+                posts:     $result->viewData['messages'],
+            );
         }
         $filterSuffix = $page > 1 ? '?page=' . $page : '';
         $canModerate = $this->accessChecker->allows(ForumPermissions::TOPIC_MODERATE);

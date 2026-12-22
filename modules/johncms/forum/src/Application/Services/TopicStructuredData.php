@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\Services;
 
 use Johncms\Content\DescriptionExcerpt;
+use Johncms\Content\RenderedText;
+use Johncms\Modules\Forum\Application\DTO\ForumPostDTO;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
 use Johncms\Modules\Forum\Domain\Models\ForumTopic;
 use Johncms\Seo\StructuredData;
@@ -15,10 +17,13 @@ use Johncms\Seo\StructuredData;
  *
  * It is the topic as a guest sees it, on whatever page is open: the first post that is not
  * deleted, the number of the answers a guest counts, the address of the topic without a page.
- * A deleted topic and one whose first post holds no words (only code, quotes or video) are not
+ * A deleted topic and one whose first post holds no text (only quotes or video) are not
  * described: a posting needs a text, and a guess would be a lie in the markup.
  *
- * The author is named without a link: the profiles are closed to guests.
+ * The answers are those of the open page, in its order and with their whole text. The first post
+ * is given whole on the page that shows it; the other pages carry the start of it.
+ *
+ * The authors are named without a link: the profiles are closed to guests.
  */
 final readonly class TopicStructuredData
 {
@@ -27,16 +32,22 @@ final readonly class TopicStructuredData
     public function __construct(
         private StructuredData $structuredData,
         private DescriptionExcerpt $excerpt,
+        private RenderedText $renderedText,
     ) {
     }
 
-    public function describe(ForumTopic $topic, ?ForumMessage $firstPost, string $url): void
+    /**
+     * @param string             $url     The absolute address of the topic without a page.
+     * @param string             $pageUrl The absolute address of the open page.
+     * @param list<ForumPostDTO> $posts   The posts of the open page, as shown.
+     */
+    public function describe(ForumTopic $topic, ?ForumMessage $firstPost, string $url, string $pageUrl, array $posts): void
     {
         if ($firstPost === null || $topic->deleted) {
             return;
         }
 
-        $text = $this->excerpt->of((string) $firstPost->text, self::TEXT_LENGTH);
+        $text = $this->textOf($firstPost, $posts);
         if ($text === '') {
             return;
         }
@@ -59,12 +70,64 @@ final readonly class TopicStructuredData
             $posting['dateModified'] = date(DATE_ATOM, $lastPost);
         }
 
+        $answers = max(0, (int) $topic->post_count - 1);
+        $posting['commentCount'] = $answers;
         $posting['interactionStatistic'] = [
             '@type'                => 'InteractionCounter',
             'interactionType'      => 'https://schema.org/CommentAction',
-            'userInteractionCount' => max(0, (int) $topic->post_count - 1),
+            'userInteractionCount' => $answers,
         ];
 
+        $comments = $this->comments($firstPost->id, $pageUrl, $posts);
+        if ($comments !== []) {
+            $posting['comment'] = $comments;
+        }
+
         $this->structuredData->add($posting);
+    }
+
+    /** @param list<ForumPostDTO> $posts */
+    private function textOf(ForumMessage $firstPost, array $posts): string
+    {
+        foreach ($posts as $post) {
+            if ($post->id === $firstPost->id) {
+                return $this->renderedText->of($post->body);
+            }
+        }
+
+        return $this->excerpt->of((string) $firstPost->text, self::TEXT_LENGTH);
+    }
+
+    /**
+     * The answers a guest sees. One without a text or an author is left out: a comment needs both.
+     *
+     * @param list<ForumPostDTO> $posts
+     * @return list<array<string, mixed>>
+     */
+    private function comments(int $firstPostId, string $pageUrl, array $posts): array
+    {
+        $comments = [];
+        foreach ($posts as $post) {
+            $author = trim($post->author->name);
+            if ($post->id === $firstPostId || $post->isDeleted || $author === '') {
+                continue;
+            }
+
+            $text = $this->renderedText->of($post->body);
+            if ($text === '') {
+                continue;
+            }
+
+            $comments[] = [
+                '@type'         => 'Comment',
+                // The place on the page rather than /forum/post/: that one only redirects here.
+                'url'           => $pageUrl . '#post-' . $post->id,
+                'text'          => $text,
+                'datePublished' => $post->createdAtIso,
+                'author'        => ['@type' => 'Person', 'name' => $author],
+            ];
+        }
+
+        return $comments;
     }
 }
