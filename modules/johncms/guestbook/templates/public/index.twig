@@ -12,8 +12,13 @@
     @param ?\Johncms\Captcha\CaptchaChallenge captcha The verification, or null when none is asked for.
     @param string                  message    Flash message about the last action.
     @param ?GuestbookEntryReplyDTO answered   The entry the text in the form answers.
+    @param bool                    noindex    A page past the first or an empty feed, which stays out of the index.
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block meta %}
+    {% if noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+{% endblock %}
 
 {% block content_class %}site-content--contained{% endblock %}
 

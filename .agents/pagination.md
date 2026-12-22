@@ -78,6 +78,11 @@ Rules:
   a condition — on a closed page it does no harm. A page
   of search results gets `<meta name="robots" content="noindex,follow">` in its `meta` block and a
   canonical with the search query; the empty form points to the path without parameters.
+* **A feed with the newest first and no stable pages** (the guestbook) keeps only its first page in
+  the index: every new entry moves the older ones on, so what a search engine found on `?page=7` is
+  soon on another page. The later pages get `noindex,follow` and keep a canonical of their own — not
+  one to page 1, which they are no copies of. Do not close them in `robots.txt` as well: a page that
+  is not crawled never shows its `noindex`.
 * An error page (404, access denied) gets no canonical.
 
 ## Pagination

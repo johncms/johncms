@@ -124,6 +124,9 @@ final readonly class GuestbookController
                 'page_title'      => $pageTitle,
                 'description'     => $meta->description,
                 'canonical'       => $canonical,
+                // A new entry moves the older ones to other pages, so a later page never keeps the
+                // text a search engine found on it; an empty feed has nothing to index.
+                'noindex'         => $pagination->getCurrentPage() > 1 || $pagination->getTotal() === 0,
                 'posts'           => $posts,
                 'messages_total'  => $pagination->getTotal(),
                 'summary'         => $adminClub
