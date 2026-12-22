@@ -47,7 +47,7 @@ final readonly class GetNotificationListUseCase
             if (! empty($counters['reg_total'])) {
                 $notifications[] = [
                     'name'    => __('Users on registration'),
-                    'url'     => '/admin/reg/',
+                    'url'     => '/admin/registrations',
                     'counter' => $counters['reg_total'],
                     'type'    => 'info',
                 ];
