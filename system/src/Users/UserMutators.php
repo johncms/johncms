@@ -14,8 +14,7 @@ namespace Johncms\Users;
 
 use Carbon\Carbon;
 use Johncms\Auth\Authorization\StaffTitles;
-use Johncms\Security\HtmlSanitizerInterface;
-use Johncms\Smilies\SmiliesRendererInterface;
+use Johncms\Content\ContentRendererInterface;
 use Johncms\System\i18n\Translator;
 use Johncms\System\Users\UserConfig;
 use Twig\Markup;
@@ -178,10 +177,8 @@ trait UserMutators
      */
     public function getFormattedAboutAttribute(): ?Markup
     {
-        $sanitizer = di(HtmlSanitizerInterface::class);
-        $about = di(SmiliesRendererInterface::class)->render($sanitizer->sanitize(htmlspecialchars((string) $this->about, ENT_QUOTES, 'UTF-8')));
-
-        return $about === '' ? null : new Markup($about, 'UTF-8');
+        // Plain text. The renderer makes links of the addresses in it, and marks them as left by a visitor.
+        return di(ContentRendererInterface::class)->renderOrNull(htmlspecialchars((string) $this->about, ENT_QUOTES, 'UTF-8'));
     }
 
     /**

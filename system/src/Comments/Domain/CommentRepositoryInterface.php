@@ -47,8 +47,9 @@ interface CommentRepositoryInterface
 
     /**
      * @param list<int> $excludedSubjectIds
+     * @param int|null  $userId Counts only what this user wrote.
      */
-    public function countOfType(string $subjectType, array $excludedSubjectIds = []): int;
+    public function countOfType(string $subjectType, array $excludedSubjectIds = [], ?int $userId = null): int;
 
     /**
      * How many comments each of the authors left under the subject.

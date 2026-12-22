@@ -294,6 +294,8 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/View/Homepage/HomepageBlock.php',
                 ROOT_PATH . 'system/src/View/Profile/AccountRow.php',
                 ROOT_PATH . 'system/src/View/Profile/ProfileSection.php',
+                ROOT_PATH . 'system/src/View/Profile/PublicProfileBlock.php',
+                ROOT_PATH . 'system/src/View/Profile/PublicProfileList.php',
                 // And one line or one number a module puts on the dashboard of the panel, with the
                 // level of the line and the days the number is counted over.
                 ROOT_PATH . 'system/src/View/Dashboard/AttentionItem.php',

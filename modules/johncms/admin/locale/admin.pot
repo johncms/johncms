@@ -144,7 +144,7 @@ msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
-#: modules/johncms/admin/templates/settings.twig:151
+#: modules/johncms/admin/templates/settings.twig:158
 #: modules/johncms/admin/templates/user/view.twig:55
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 #: modules/johncms/admin/templates/users/delete-dialog.twig:41
@@ -243,8 +243,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:75
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:130
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:123
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
 msgstr ""
@@ -958,7 +958,7 @@ msgstr ""
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:121
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
 msgstr ""
 
@@ -2045,7 +2045,7 @@ msgid "Change the search or reset the filters."
 msgstr ""
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
-#: modules/johncms/admin/templates/settings.twig:159
+#: modules/johncms/admin/templates/settings.twig:166
 msgid "Time"
 msgstr ""
 
@@ -2435,7 +2435,7 @@ msgid "Max. picture size"
 msgstr ""
 
 #: modules/johncms/admin/templates/editor-images.twig:41
-#: modules/johncms/admin/templates/settings.twig:178
+#: modules/johncms/admin/templates/settings.twig:185
 msgid "KB"
 msgstr ""
 
@@ -3296,35 +3296,47 @@ msgstr ""
 msgid "An administrator lets every new account in by hand."
 msgstr ""
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr ""
+
 #: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:160
 msgid "Comments in the albums"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:154
+#: modules/johncms/admin/templates/settings.twig:161
 msgid "Who may open a module and write in it is set by the permissions of the roles."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:161
+#: modules/johncms/admin/templates/settings.twig:168
 msgid "Time of the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:167
+#: modules/johncms/admin/templates/settings.twig:174
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:172
+#: modules/johncms/admin/templates/settings.twig:179
 msgid "Files"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:175
+#: modules/johncms/admin/templates/settings.twig:182
 msgid "Max. file size"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:181
+#: modules/johncms/admin/templates/settings.twig:188
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:183
+#: modules/johncms/admin/templates/settings.twig:190
 msgid "The server accepts files up to %s: a larger limit here does not help."
 msgstr ""
 

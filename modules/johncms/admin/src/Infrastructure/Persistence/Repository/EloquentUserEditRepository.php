@@ -27,7 +27,8 @@ final class EloquentUserEditRepository implements UserEditRepositoryInterface
 
     public function resetSettings(int $id): void
     {
-        // Through a loaded model, so set_user and set_forum serialize the empty values.
-        User::query()->find($id)?->update(['set_user' => [], 'set_forum' => []]);
+        // Through a loaded model, so set_user and set_forum serialize the values.
+        $user = User::query()->find($id);
+        $user?->update(['set_user' => $user->set_user->privacy(), 'set_forum' => []]);
     }
 }

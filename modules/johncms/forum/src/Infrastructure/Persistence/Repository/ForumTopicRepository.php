@@ -354,4 +354,45 @@ final class ForumTopicRepository implements ForumTopicRepositoryInterface
             ->orderBy('id')
             ->cursor();
     }
+
+    public function getLatestVisibleByAuthor(int $userId, int $limit): iterable
+    {
+        $topics = $this->visibleQuery();
+        $topics->with('section.parentSection')->where('user_id', $userId)->orderByDesc('id')->limit($limit);
+
+        return $topics->get();
+    }
+
+    public function countVisibleByAuthor(int $userId): int
+    {
+        return $this->visibleQuery()->where('user_id', $userId)->count();
+    }
+
+    public function getLatestVisibleByCurator(int $userId, int $limit): iterable
+    {
+        // The curators are stored serialized, id => name. A name may look like an entry of the
+        // list, so what the query finds is checked once more.
+        $topics = $this->visibleQuery();
+        $topics->with('section.parentSection')
+            ->where('user_id', '!=', $userId)
+            ->where('curators', 'like', '%i:' . $userId . ';s:%')
+            ->orderByDesc('id')
+            ->limit($limit);
+
+        return $topics->get()->filter(static fn (ForumTopic $topic): bool => array_key_exists($userId, $topic->curators));
+    }
+
+    /**
+     * The topics a guest may open, whoever is looking.
+     *
+     * @return Builder<ForumTopic>
+     */
+    private function visibleQuery(): Builder
+    {
+        $query = ForumTopic::query()->withoutGlobalScope('access');
+        $query->where(static fn (Builder $topic) => $topic->whereNull('deleted')->orWhere('deleted', '!=', 1))
+            ->whereHas('section');
+
+        return $query;
+    }
 }

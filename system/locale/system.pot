@@ -461,7 +461,7 @@ msgstr ""
 msgid "The service did not return an account identifier"
 msgstr ""
 
-#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
+#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:128
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
@@ -860,18 +860,18 @@ msgstr ""
 msgid "The owner has added you to the ignore list."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:296
+#: system/src/Comments/Application/CommentsService.php:300
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:303
+#: system/src/Comments/Application/CommentsService.php:307
 msgid "Message already exists"
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:473
+#: system/src/Comments/Application/CommentsService.php:491
 #, php-format
 msgid "The comment is too long: at most %d characters."
 msgstr ""
@@ -936,7 +936,7 @@ msgid "Enter the comment text"
 msgstr ""
 
 #: system/src/Comments/Controllers/CommentsController.php:157
-#: themes/default/templates/components/comments/comment.twig:75
+#: themes/default/templates/components/comments/comment.twig:76
 #: themes/default/templates/components/style-guide/examples/button-states.twig:11
 #: themes/default/templates/components/style-guide/examples/button-states.twig:13
 #: themes/default/templates/components/style-guide/examples/confirm.twig:23
@@ -1240,7 +1240,7 @@ msgstr ""
 msgid "Too many reactions in a short time. Try again in a minute."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:222
+#: system/src/Reactions/Application/ReactionsService.php:223
 msgid "There are too many different reactions here already: join one of them."
 msgstr ""
 
@@ -1586,7 +1586,7 @@ msgid "If you cannot see the image code, enable graphics in your browser and ref
 msgstr ""
 
 #: themes/default/templates/components/comments/comment.twig:11
-#: themes/default/templates/components/comments/comment.twig:37
+#: themes/default/templates/components/comments/comment.twig:38
 #: themes/default/templates/components/comments/discussion.twig:49
 msgid "Unknown author"
 msgstr ""
@@ -1599,39 +1599,39 @@ msgstr ""
 msgid "Online"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:28
+#: themes/default/templates/components/comments/comment.twig:29
 msgid "Edited by %s, %s"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:28
+#: themes/default/templates/components/comments/comment.twig:29
 msgid "Edited"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:36
+#: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:48
 #: modules/johncms/forum/templates/public/components/message.twig:52
 #: modules/johncms/forum/templates/public/components/message.twig:59
 #: modules/johncms/forum/templates/public/reply-message.twig:38
 #: modules/johncms/forum/templates/public/topic.twig:294
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
-#: modules/johncms/guestbook/templates/public/index.twig:37
+#: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "In answer to:"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:53
+#: themes/default/templates/components/comments/comment.twig:54
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:4
 msgid "Reply"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:59
+#: themes/default/templates/components/comments/comment.twig:60
 #: modules/johncms/guestbook/templates/public/components/entry.twig:58
 msgid "Quote"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:80
-#: themes/default/templates/components/comments/comment.twig:85
-#: themes/default/templates/components/comments/comment.twig:91
+#: themes/default/templates/components/comments/comment.twig:81
+#: themes/default/templates/components/comments/comment.twig:86
+#: themes/default/templates/components/comments/comment.twig:92
 #: themes/default/templates/components/style-guide/examples/button-states.twig:22
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 #: themes/default/templates/components/style-guide/examples/confirm.twig:4
@@ -1640,7 +1640,7 @@ msgstr ""
 msgid "Delete"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:96
+#: themes/default/templates/components/comments/comment.twig:97
 msgid "All of the author"
 msgstr ""
 

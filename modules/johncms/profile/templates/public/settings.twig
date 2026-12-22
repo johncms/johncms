@@ -9,6 +9,7 @@
     @param string user_lng
     @param string site_lng
     @param object user_config
+    @param bool   public_profiles Whether the site shows the profiles to guests at all.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
@@ -55,6 +56,19 @@
             <label class="form-check-label" for="mentions">{{ __('Others can mention me') }}</label>
         </div>
         <p class="form-text mb-3" id="mentions-hint">{{ __('When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.')|format(app.user.name_lat) }}</p>
+
+        {% if public_profiles %}
+            <h3>{{ __('Privacy') }}</h3>
+            <div class="form-check mb-1">
+                <input type="checkbox" class="form-check-input" name="publicProfile" value="1" id="publicProfile"{% if user_config.publicProfile %} checked{% endif %} aria-describedby="public-profile-hint">
+                <label class="form-check-label" for="publicProfile">{{ __('Guests can see my profile') }}</label>
+            </div>
+            <p class="form-text mb-3" id="public-profile-hint">{{ __('Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.') }}</p>
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" name="publicDetails" value="1" id="publicDetails"{% if user_config.publicDetails %} checked{% endif %}>
+                <label class="form-check-label" for="publicDetails">{{ __('Also show guests my city, gender, last visit and what I wrote about myself') }}</label>
+            </div>
+        {% endif %}
 
         <h3>{{ __('Text entering') }}</h3>
         <div class="mb-3">

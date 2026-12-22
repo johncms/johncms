@@ -11,7 +11,8 @@ use Symfony\Component\HttpFoundation\Response;
 use Johncms\Http\Request;
 
 /**
- * The profiles are open to members only. A visitor who is not one is told so with a 403 rather than
+ * The pages of the profiles are open to members only; the card guests may see is a page of its own
+ * (ProfileController). A visitor who is not one is told so with a 403 rather than
  * a 404: the profile exists, and signing in is what opens it.
  */
 final readonly class AuthorizedUserMiddleware implements MiddlewareInterface

@@ -146,6 +146,31 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
         return $message instanceof ForumMessage ? $message : null;
     }
 
+    public function countVisibleByAuthor(int $userId): int
+    {
+        return $this->visibleQuery()->where('user_id', $userId)->count();
+    }
+
+    public function getVisibleAuthorIds(): array
+    {
+        return array_map(intval(...), $this->visibleQuery()->where('user_id', '>', 0)->distinct()->pluck('user_id')->all());
+    }
+
+    /**
+     * The posts a guest may read, whoever is looking.
+     *
+     * @return Builder<ForumMessage>
+     */
+    private function visibleQuery(): Builder
+    {
+        $notDeleted = static fn (Builder $query) => $query->whereNull('deleted')->orWhere('deleted', '!=', 1);
+
+        return ForumMessage::query()
+            ->withoutGlobalScope('access')
+            ->where($notDeleted)
+            ->whereHas('topic', static fn (Builder $topic) => $topic->withoutGlobalScope('access')->where($notDeleted));
+    }
+
     public function countAllByTopicId(int $topicId, array $filterUserIds = []): int
     {
         $query = ForumMessage::query()->where('topic_id', $topicId);

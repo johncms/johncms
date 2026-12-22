@@ -62,6 +62,7 @@ final readonly class ListGuestbookEntriesUseCase
             ->values()
             ->all();
         $authorLevels = $this->roleLevels->highestGrantedToMany($authorIds);
+        $this->profileLinks->preload($authorIds);
         $answered = $this->repository->getByIds(array_values(array_unique(array_filter(
             $entries->map(static fn (GuestbookEntry $entry): ?int => $entry->reply_to_id)->all()
         ))));

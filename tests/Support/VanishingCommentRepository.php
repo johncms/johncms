@@ -67,9 +67,9 @@ final readonly class VanishingCommentRepository implements CommentRepositoryInte
         return $this->inner->getLatest($subjectType, $excludedSubjectIds, $limit, $offset);
     }
 
-    public function countOfType(string $subjectType, array $excludedSubjectIds = []): int
+    public function countOfType(string $subjectType, array $excludedSubjectIds = [], ?int $userId = null): int
     {
-        return $this->inner->countOfType($subjectType, $excludedSubjectIds);
+        return $this->inner->countOfType($subjectType, $excludedSubjectIds, $userId);
     }
 
     public function countByAuthors(string $subjectType, int $subjectId, array $userIds): array

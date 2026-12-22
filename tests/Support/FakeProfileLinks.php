@@ -24,4 +24,13 @@ final readonly class FakeProfileLinks implements ProfileLinksInterface
     {
         return $this->canView($userId) ? '/profile/' . $userId : null;
     }
+
+    public function publicUrlOf(int $userId): ?string
+    {
+        return null;
+    }
+
+    public function preload(array $userIds): void
+    {
+    }
 }

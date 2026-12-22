@@ -16,6 +16,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\System\i18n\LocaleResolver;
+use Johncms\Users\PublicProfiles;
 
 final readonly class SettingsController
 {
@@ -27,6 +28,7 @@ final readonly class SettingsController
         private MailSettingsUseCase $mailSettingsUseCase,
         private Session $session,
         private LocaleResolver $localeResolver,
+        private PublicProfiles $publicProfiles,
     ) {
     }
 
@@ -43,6 +45,7 @@ final readonly class SettingsController
             'form_action'     => '/profile/settings',
             'system_time'     => date('H:i', time() + ($config['timeshift'] + $this->currentUser->user()->set_user->timeshift) * 3600),
             'success_message' => $this->pullFlash(),
+            'public_profiles' => $this->publicProfiles->enabled(),
         ];
 
         if (count($config['lng_list']) > 1) {
@@ -60,6 +63,8 @@ final readonly class SettingsController
             directUrl: $request->hasBody('directUrl'),
             youtube: $request->hasBody('youtube'),
             mentions: $request->hasBody('mentions'),
+            publicProfile: $this->publicProfiles->enabled() ? $request->hasBody('publicProfile') : null,
+            publicDetails: $this->publicProfiles->enabled() ? $request->hasBody('publicDetails') : null,
             fieldHeight: $request->bodyInt('fieldHeight', 3),
             kmess: $request->bodyInt('kmess', 10),
             lng: trim($request->body('iso', '')),

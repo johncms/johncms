@@ -100,8 +100,13 @@ final readonly class ProfileGuestbookCommentSubject implements CommentSubjectInt
             && ($owner->preg || $this->access->allowsFor($identity, CorePermissions::USERS_UNCONFIRMED_VIEW));
     }
 
-    public function hiddenIds(): array
+    public function hiddenIds(): ?array
     {
+        // The guestbooks are read by members only.
+        if (! $this->currentUser->isValid()) {
+            return null;
+        }
+
         return $this->access->allows(CorePermissions::USERS_UNCONFIRMED_VIEW) ? [] : $this->users->getUnconfirmedIds();
     }
 

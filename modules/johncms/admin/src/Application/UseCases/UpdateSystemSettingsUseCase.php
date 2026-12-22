@@ -40,6 +40,7 @@ final readonly class UpdateSystemSettingsUseCase
         $config['cookie_policy_url'] = $dto->cookiePolicyUrl;
         $config['mod_album_comm'] = $dto->albumComments;
         $config['registration_moderation'] = $dto->registrationModeration;
+        $config['public_profiles'] = $dto->publicProfiles;
 
         $this->configRepository->saveJohncms($config);
     }

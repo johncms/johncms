@@ -19,6 +19,7 @@ use Johncms\Auth\SecureToken;
 use Johncms\Mail\Queue\MailQueueInterface;
 use Johncms\Mail\Queue\QueuedEmailDTO;
 use Johncms\Security\ClientInfoDTO;
+use Johncms\System\Users\UserConfig;
 use Johncms\System\i18n\Translator;
 use Johncms\Users\LoginName;
 use Johncms\Users\RegistrationSource;
@@ -77,7 +78,7 @@ final readonly class RegisterViaExternalProviderUseCase
                 'lastdate'        => $now,
                 'sestime'         => $now,
                 'preg'            => $moderationEnabled ? 0 : 1,
-                'set_user'        => [],
+                'set_user'        => UserConfig::NEW_ACCOUNT,
                 'set_forum'       => [],
                 'set_mail'        => [],
                 'smileys'           => [],

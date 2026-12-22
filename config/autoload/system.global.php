@@ -87,5 +87,7 @@ return [
         'meta_title'              => 'JohnCMS',
         'user_email_required'     => 1,
         'user_email_confirmation' => 1,
+        // Whether guests may open a short card of a member; the whole profile stays for members.
+        'public_profiles'         => 0,
     ],
 ];

@@ -9,6 +9,7 @@ use Johncms\Content\RenderedText;
 use Johncms\Modules\Forum\Application\DTO\ForumPostDTO;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
 use Johncms\Modules\Forum\Domain\Models\ForumTopic;
+use Johncms\Seo\PersonSchema;
 use Johncms\Seo\StructuredData;
 
 /**
@@ -23,7 +24,7 @@ use Johncms\Seo\StructuredData;
  * The answers are those of the open page, in its order and with their whole text. The first post
  * is given whole on the page that shows it; the other pages carry the start of it.
  *
- * The authors are named without a link: the profiles are closed to guests.
+ * The authors are linked when their profiles are open to guests (PersonSchema).
  */
 final readonly class TopicStructuredData
 {
@@ -33,6 +34,7 @@ final readonly class TopicStructuredData
         private StructuredData $structuredData,
         private DescriptionExcerpt $excerpt,
         private RenderedText $renderedText,
+        private PersonSchema $persons,
     ) {
     }
 
@@ -62,7 +64,7 @@ final readonly class TopicStructuredData
 
         $author = trim((string) $firstPost->user_name);
         if ($author !== '') {
-            $posting['author'] = ['@type' => 'Person', 'name' => $author];
+            $posting['author'] = $this->persons->of($author, (int) $firstPost->user_id);
         }
 
         $lastPost = (int) $topic->last_post_date;
@@ -124,7 +126,7 @@ final readonly class TopicStructuredData
                 'url'           => $pageUrl . '#post-' . $post->id,
                 'text'          => $text,
                 'datePublished' => $post->createdAtIso,
-                'author'        => ['@type' => 'Person', 'name' => $author],
+                'author'        => $this->persons->of($author, $post->author->id),
             ];
         }
 

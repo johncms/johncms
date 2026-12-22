@@ -90,6 +90,16 @@ final class SystemSettingsPageTest extends FunctionalTestCase
         self::assertStringNotContainsString('admin-sidebar__brand-mark', $content);
     }
 
+    public function testTheCardsOfTheMembersAreSwitchedHere(): void
+    {
+        foreach ([1 => true, 0 => false] as $setting => $checked) {
+            $content = $this->withConfig(['johncms' => ['public_profiles' => $setting]], fn (): string => $this->page());
+
+            self::assertSame(1, preg_match('#<input[^>]*name="public_profiles"[^>]*>#', $content, $input));
+            self::assertSame($checked, str_contains($input[0], 'checked'));
+        }
+    }
+
     private function page(): string
     {
         $response = $this->handleRequest('/admin/settings', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));

@@ -1278,3 +1278,31 @@ msgstr "Повернуть"
 #: modules/johncms/profile/templates/public/components/avatar-cropper.twig:36
 msgid "This is how the avatar will look on the site"
 msgstr "Так аватар будет выглядеть на сайте"
+
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php
+msgid "%s: member profile"
+msgstr "%s: профиль участника"
+
+#: modules/johncms/profile/templates/public/card.twig
+msgid "Sign in to see the whole profile"
+msgstr "Войдите, чтобы увидеть профиль целиком"
+
+#: modules/johncms/profile/templates/public/settings.twig
+msgid "Privacy"
+msgstr "Приватность"
+
+#: modules/johncms/profile/templates/public/settings.twig
+msgid "Guests can see my profile"
+msgstr "Гости видят мой профиль"
+
+#: modules/johncms/profile/templates/public/settings.twig
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "Гости и поисковики видят ник, аватар, статус, должность, дату регистрации, карму и то, что вы написали в открытых разделах. Имя, контакты и день рождения видны только участникам."
+
+#: modules/johncms/profile/templates/public/settings.twig
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "Показывать гостям ещё и город, пол, последний визит и «О себе»"
+
+#: modules/johncms/profile/templates/public/card.twig
+msgid "Reactions received"
+msgstr "Получено реакций"

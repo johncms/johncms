@@ -76,11 +76,13 @@ return static function (RouteCollection $router): void {
             ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->post('/profile/{id:number}/bans/{banId:number}/delete', [BanController::class, 'delete'])->name('profile.bans.delete.confirm')
             ->addMiddleware(RequireConfirmationMiddleware::class);
-        $r->get('/profile/{id:number}', ProfileController::class)->name('profile.view');
         // The link of a mention: the login as written in the text.
         $r->get('/profile/@{login:slug}', MentionProfileController::class)->name('profile.mention');
         // What the editor suggests after "@".
         $r->get('/profile/mentions', MentionSuggestionsController::class)->name('profile.mention-suggestions');
     });
     $profileGroup->addMiddleware(AuthorizedUserMiddleware::class);
+
+    // Open to guests as well: the controller gives them the card, where the site and the member allow it.
+    $router->get('/profile/{id:number}', ProfileController::class)->name('profile.view');
 };

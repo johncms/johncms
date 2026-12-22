@@ -4,11 +4,18 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\Controllers;
 
+use Johncms\Auth\CurrentUser;
+use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\ExceptionResponseFactory;
+use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
+use Johncms\Modules\Profile\Application\Services\PublicProfileStructuredData;
 use Johncms\Modules\Profile\Application\UseCases\GetProfileViewUseCase;
+use Johncms\Modules\Profile\Application\UseCases\GetPublicProfileUseCase;
 use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class ProfileController
 {
@@ -16,11 +23,20 @@ final readonly class ProfileController
         private NavChain $navChain,
         private Session $session,
         private GetProfileViewUseCase $getProfileViewUseCase,
+        private GetPublicProfileUseCase $getPublicProfileUseCase,
+        private PublicProfileStructuredData $structuredData,
+        private CanonicalUrlBuilder $canonicalUrls,
+        private CurrentUser $currentUser,
+        private ExceptionResponseFactory $exceptionResponses,
     ) {
     }
 
-    public function __invoke(int $id): ViewResponse
+    public function __invoke(Request $request, int $id): Response|ViewResponse
     {
+        if (! $this->currentUser->isValid()) {
+            return $this->card($request, $id);
+        }
+
         try {
             $profile = $this->getProfileViewUseCase->execute($id);
         } catch (ProfileNotFoundException $e) {
@@ -54,6 +70,38 @@ final readonly class ProfileController
                 'activity'          => $profile->activity,
                 'sections'          => $profile->sections,
                 'karma_enabled'     => (bool) config('johncms.karma.on'),
+            ]
+        );
+    }
+
+    /**
+     * What a guest sees of the member. A closed profile and a missing one are refused alike:
+     * signing in is what tells them apart.
+     */
+    private function card(Request $request, int $id): Response|ViewResponse
+    {
+        try {
+            $profile = $this->getPublicProfileUseCase->execute($id);
+        } catch (ProfileNotFoundException) {
+            return $this->exceptionResponses->forbidden(message: d__('profile', 'For registered users only'));
+        }
+
+        $path = '/profile/' . $id . '/';
+        $canonical = $this->canonicalUrls->build($request, $path);
+        $avatar = $profile->avatarUrl === '' ? '' : $this->canonicalUrls->absolute($request, $profile->avatarUrl);
+        $this->navChain->add($profile->name, $path);
+        $this->structuredData->describe($profile, $canonical, $avatar);
+
+        return new ViewResponse(
+            '@profile/public/card.twig',
+            [
+                'title'      => sprintf(__('%s: member profile'), $profile->name),
+                'page_title' => __('User Profile'),
+                'canonical'  => $canonical,
+                'og_type'    => 'profile',
+                'profile'    => $profile,
+                // A card nobody wrote anything for says nothing in a search result.
+                'noindex'    => $profile->blocks === [],
             ]
         );
     }

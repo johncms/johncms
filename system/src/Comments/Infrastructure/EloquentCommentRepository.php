@@ -106,9 +106,14 @@ final readonly class EloquentCommentRepository implements CommentRepositoryInter
         return $comments;
     }
 
-    public function countOfType(string $subjectType, array $excludedSubjectIds = []): int
+    public function countOfType(string $subjectType, array $excludedSubjectIds = [], ?int $userId = null): int
     {
-        return $this->ofType($subjectType, $excludedSubjectIds)->count();
+        $query = $this->ofType($subjectType, $excludedSubjectIds);
+        if ($userId !== null) {
+            $query->where('user_id', $userId);
+        }
+
+        return $query->count();
     }
 
     /**

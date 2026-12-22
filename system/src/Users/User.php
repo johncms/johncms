@@ -89,7 +89,7 @@ use Johncms\System\Users\UserConfig;
  * @property Gender|null $gender - пол, если пользователь его указал
  * @property string $birthday_date - дата рождения пользователя
  * @property Markup $display_place - местоположение
- * @property string $formatted_about - О себе в подготовленном для отображения виде
+ * @property Markup|null $formatted_about - О себе в подготовленном для отображения виде
  * @property string $website - Сайт
  * @property Markup|null $telegram_link - Ссылка на Telegram
  * @property Markup|null $whatsapp_link - Ссылка на WhatsApp

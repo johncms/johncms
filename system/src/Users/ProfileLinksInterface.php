@@ -28,4 +28,17 @@ interface ProfileLinksInterface
      * may not see it or the site has no profiles.
      */
     public function urlOf(int $userId): ?string;
+
+    /**
+     * The address a guest may open, whoever is looking now: what is told to search engines. Null
+     * when the profile is closed to guests.
+     */
+    public function publicUrlOf(int $userId): ?string;
+
+    /**
+     * Asks about the authors of a whole list at once, so that the rows cost no query each.
+     *
+     * @param array<int> $userIds
+     */
+    public function preload(array $userIds): void;
 }

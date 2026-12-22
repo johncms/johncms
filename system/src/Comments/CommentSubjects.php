@@ -25,6 +25,12 @@ final class CommentSubjects
     /** Null when no module that is switched on declares the kind. */
     public function get(string $type): ?CommentSubjectInterface
     {
+        return $this->all()[$type] ?? null;
+    }
+
+    /** @return array<string, CommentSubjectInterface> By the key of the kind. */
+    public function all(): array
+    {
         if ($this->subjects === null) {
             $this->subjects = [];
             foreach ($this->tagged as $subject) {
@@ -32,6 +38,6 @@ final class CommentSubjects
             }
         }
 
-        return $this->subjects[$type] ?? null;
+        return $this->subjects;
     }
 }

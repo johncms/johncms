@@ -169,6 +169,8 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
   the controller adds schema.org nodes as arrays without `@context`, and the layout prints them as
   one `@graph`. Do not write `<script type="application/ld+json">` in a template: the runtime
   encodes the graph so that the text of a user cannot close the script.
+* **An author is `Johncms\Seo\PersonSchema::of($name, $userId)`**: it adds the address of the profile
+  when a guest may open it (`johncms.public_profiles`, the choice of the member) and only then.
 * Put in a node only what the page shows, and the text of a user only as plain text through
   `DescriptionExcerpt`, or `Johncms\Content\RenderedText` where the whole text is asked for (the
   posts of a topic): it takes the markup already rendered. Use absolute URLs (`CanonicalUrlBuilder`).

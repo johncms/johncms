@@ -11,6 +11,7 @@ use Johncms\Mail\Queue\MailQueueInterface;
 use Johncms\Mail\Queue\QueuedEmailDTO;
 use Johncms\Modules\Auth\Application\DTO\RegistrationFormDTO;
 use Johncms\Security\ClientInfoDTO;
+use Johncms\System\Users\UserConfig;
 use Johncms\System\i18n\Translator;
 use Johncms\Users\RegistrationSource;
 use Johncms\Users\User;
@@ -45,7 +46,7 @@ final readonly class RegisterUserUseCase
                 'lastdate'          => time(),
                 'sestime'           => time(),
                 'preg'              => $this->settings->moderationEnabled() ? 0 : 1,
-                'set_user'          => [],
+                'set_user'          => UserConfig::NEW_ACCOUNT,
                 'set_forum'         => [],
                 'set_mail'          => [],
                 'smileys'           => [],

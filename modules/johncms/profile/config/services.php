@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Profile\Application\Sitemap\PublicProfileUrlsProvider;
 use Johncms\Modules\Profile\Application\UseCases\GetAccountUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetProfileSectionsUseCase;
+use Johncms\Modules\Profile\Application\UseCases\GetPublicProfileUseCase;
 use Johncms\Modules\Profile\Domain\Repository\IpHistoryRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\KarmaRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\ProfileActivityRepositoryInterface;
@@ -46,6 +48,10 @@ return static function (ContainerConfigurator $container): void {
         ->arg('$accountRowProviders', tagged_iterator('johncms.profile.account_row_provider'));
     $services->set(GetProfileSectionsUseCase::class)->autowire()->public()
         ->arg('$sectionProviders', tagged_iterator('johncms.profile.section_provider'));
+    $services->set(GetPublicProfileUseCase::class)->autowire()->public()
+        ->arg('$providers', tagged_iterator('johncms.profile.public_provider'));
+    $services->set(PublicProfileUrlsProvider::class)->autowire()->autoconfigure()->public()
+        ->arg('$providers', tagged_iterator('johncms.profile.public_provider'));
 
     $services->set(ProfileUserRepositoryInterface::class, ProfileUserRepository::class)->public();
     $services->set(GuestbookReadRepositoryInterface::class, EloquentGuestbookReadRepository::class)->public();

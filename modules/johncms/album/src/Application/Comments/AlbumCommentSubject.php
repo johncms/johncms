@@ -108,8 +108,12 @@ final readonly class AlbumCommentSubject implements CommentSubjectInterface, Com
             || AlbumAccess::fromStored($album->access)->isPublic();
     }
 
-    public function hiddenIds(): array
+    public function hiddenIds(): ?array
     {
+        if (! $this->discussion->allowsReading()) {
+            return null;
+        }
+
         return $this->access->allows(AlbumPermissions::MODERATE) ? [] : $this->photos->getIdsClosedTo($this->currentUser->id());
     }
 

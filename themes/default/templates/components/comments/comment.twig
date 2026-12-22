@@ -16,8 +16,9 @@
     </div>
     <div class="site-comment__main">
         <header class="site-comment__header">
-            {% if author %}
-                <a class="site-comment__name" href="{{ profile_url(author.id) }}" data-comment-author>{{ name }}</a>
+            {% set author_url = author ? profile_url(author.id) : null %}
+            {% if author_url %}
+                <a class="site-comment__name" href="{{ author_url }}" data-comment-author>{{ name }}</a>
             {% else %}
                 <span class="site-comment__name" data-comment-author>{{ name }}</span>
             {% endif %}

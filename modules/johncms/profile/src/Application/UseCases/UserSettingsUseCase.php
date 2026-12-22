@@ -29,6 +29,12 @@ final readonly class UserSettingsUseCase
         $settings['directUrl'] = $command->directUrl;
         $settings['youtube'] = $command->youtube;
         $settings['mentions'] = $command->mentions;
+        if ($command->publicProfile !== null) {
+            $settings['publicProfile'] = $command->publicProfile;
+        }
+        if ($command->publicDetails !== null) {
+            $settings['publicDetails'] = $command->publicDetails;
+        }
         $settings['fieldHeight'] = $this->clamp(abs($command->fieldHeight), 1, 9);
         $settings['kmess'] = $this->clamp(abs($command->kmess), 5, 99);
 
@@ -46,7 +52,7 @@ final readonly class UserSettingsUseCase
 
     public function reset(User $user): void
     {
-        $this->profileUserRepository->saveUserSettings($user->id, []);
+        $this->profileUserRepository->saveUserSettings($user->id, $user->set_user->privacy());
     }
 
     private function clamp(int $value, int $min, int $max): int

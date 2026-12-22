@@ -51,6 +51,16 @@ interface ForumMessageRepositoryInterface
      */
     public function findFirstVisibleByTopicId(int $topicId): ?ForumMessage;
 
+    /** The posts of an account a guest may read: neither they nor their topics are deleted. */
+    public function countVisibleByAuthor(int $userId): int;
+
+    /**
+     * The accounts with a post a guest may read.
+     *
+     * @return list<int>
+     */
+    public function getVisibleAuthorIds(): array;
+
     /**
      * Count all messages of a topic (including deleted), optionally filtered by author.
      *

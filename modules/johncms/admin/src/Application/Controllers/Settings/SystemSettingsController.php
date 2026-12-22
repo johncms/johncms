@@ -113,6 +113,7 @@ final readonly class SystemSettingsController
             cookiePolicyUrl: trim($request->body('cookie_policy_url', '')),
             albumComments: (bool) $request->bodyInt('mod_album_comm'),
             registrationModeration: (bool) $request->bodyInt('registration_moderation'),
+            publicProfiles: (bool) $request->bodyInt('public_profiles'),
         );
     }
 
@@ -188,6 +189,7 @@ final readonly class SystemSettingsController
             'skindef'                 => (string) config('johncms.skindef', 'default'),
             'mod_album_comm'          => (bool) config('johncms.mod_album_comm', false),
             'registration_moderation' => $this->registrationSettings->moderationEnabled(),
+            'public_profiles'         => (bool) config('johncms.public_profiles', false),
             'site_logo_url'           => (string) config('johncms.site_logo_url', ''),
         ];
     }

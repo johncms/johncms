@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Services;
 
 use Johncms\Modules\Library\Domain\Models\LibraryText;
+use Johncms\Seo\PersonSchema;
 use Johncms\Seo\StructuredData;
 
 /**
@@ -12,12 +13,13 @@ use Johncms\Seo\StructuredData;
  * for moderation is seen by the moderators alone and is not described.
  *
  * The address is the one of the first part of the article, whatever part is open. The author is
- * named without a link: the profiles are closed to guests.
+ * linked when their profile is open to guests (PersonSchema).
  */
 final readonly class ArticleStructuredData
 {
     public function __construct(
         private StructuredData $structuredData,
+        private PersonSchema $persons,
     ) {
     }
 
@@ -45,7 +47,7 @@ final readonly class ArticleStructuredData
 
         $author = trim((string) $article->getAttribute('uploader'));
         if ($author !== '') {
-            $node['author'] = ['@type' => 'Person', 'name' => $author];
+            $node['author'] = $this->persons->of($author, (int) $article->getAttribute('uploader_id'));
         }
 
         if ($cover !== '') {

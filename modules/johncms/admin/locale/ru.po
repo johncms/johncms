@@ -4140,3 +4140,14 @@ msgstr[3] "%d сообщений"
 msgid "Confirm all"
 msgstr "Подтвердить всех"
 
+#: modules/johncms/admin/templates/settings.twig
+msgid "Member profiles"
+msgstr "Профили участников"
+
+#: modules/johncms/admin/templates/settings.twig
+msgid "Show guests a short card of a member"
+msgstr "Показывать гостям карточку участника"
+
+#: modules/johncms/admin/templates/settings.twig
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Гости и поисковики видят ник, аватар, статус, должность, дату регистрации, карму и то, что участник написал. Добавить город и другие сведения или скрыть карточку участник решает в личных настройках."

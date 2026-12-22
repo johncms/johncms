@@ -16,7 +16,8 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Modules\ModuleRegistry;
 
 /**
- * The profiles are open to members only, and the profile is a module that may be switched off.
+ * Members open every profile, guests only the cards left open to them (PublicProfiles), and the
+ * profile is a module that may be switched off.
  */
 final readonly class ProfileLinks implements ProfileLinksInterface
 {
@@ -25,20 +26,36 @@ final readonly class ProfileLinks implements ProfileLinksInterface
     public function __construct(
         private CurrentUser $currentUser,
         private ModuleRegistry $modules,
+        private PublicProfiles $publicProfiles,
     ) {
     }
 
     public function canView(int $userId): bool
     {
-        return $userId > 0 && $this->currentUser->isValid();
+        return $userId > 0 && ($this->currentUser->isValid() || $this->publicProfiles->isOpen($userId));
     }
 
     public function urlOf(int $userId): ?string
     {
-        if (! $this->canView($userId) || ! isset($this->modules->enabled()[self::MODULE])) {
-            return null;
+        if (! $this->currentUser->isValid()) {
+            return $this->publicUrlOf($userId);
         }
 
-        return '/profile/' . $userId;
+        return $userId > 0 && $this->moduleEnabled() ? '/profile/' . $userId : null;
+    }
+
+    public function publicUrlOf(int $userId): ?string
+    {
+        return $this->moduleEnabled() && $this->publicProfiles->isOpen($userId) ? '/profile/' . $userId . '/' : null;
+    }
+
+    public function preload(array $userIds): void
+    {
+        $this->publicProfiles->preload($userIds);
+    }
+
+    private function moduleEnabled(): bool
+    {
+        return isset($this->modules->enabled()[self::MODULE]);
     }
 }

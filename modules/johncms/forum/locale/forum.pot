@@ -624,6 +624,24 @@ msgstr ""
 msgid "Message already exists"
 msgstr ""
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:44
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] ""
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:46
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] ""
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:53
+msgid "Latest topics on the forum"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "Curator of the topics"
+msgstr ""
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

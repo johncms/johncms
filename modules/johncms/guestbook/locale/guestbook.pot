@@ -62,11 +62,11 @@ msgstr ""
 msgid "Your message was added successfully"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:133
 msgid "Project team chat. Discuss work-related matters here."
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:134
 msgid "Public project chat. Be kind to each other and avoid flooding."
 msgstr ""
 
@@ -166,8 +166,8 @@ msgstr[0] ""
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
 #: modules/johncms/guestbook/templates/public/edit.twig:27
-#: modules/johncms/guestbook/templates/public/index.twig:64
-#: modules/johncms/guestbook/templates/public/index.twig:66
+#: modules/johncms/guestbook/templates/public/index.twig:69
+#: modules/johncms/guestbook/templates/public/index.twig:71
 msgid "Message"
 msgstr ""
 
@@ -179,40 +179,40 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:42
+#: modules/johncms/guestbook/templates/public/index.twig:47
 msgid "Do not answer this entry"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:48
-#: modules/johncms/guestbook/templates/public/index.twig:56
+#: modules/johncms/guestbook/templates/public/index.twig:53
+#: modules/johncms/guestbook/templates/public/index.twig:61
 msgid "Name"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:74
+#: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "Write"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:79
+#: modules/johncms/guestbook/templates/public/index.twig:84
 msgid "For registered users only"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:87
+#: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear guestbook"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:87
-#: modules/johncms/guestbook/templates/public/index.twig:89
+#: modules/johncms/guestbook/templates/public/index.twig:92
+#: modules/johncms/guestbook/templates/public/index.twig:94
 msgid "Clear"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:92
+#: modules/johncms/guestbook/templates/public/index.twig:97
 msgid "Older than 1 week"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:92
+#: modules/johncms/guestbook/templates/public/index.twig:97
 msgid "Older than 1 day"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:92
+#: modules/johncms/guestbook/templates/public/index.twig:97
 msgid "Clear all"
 msgstr ""

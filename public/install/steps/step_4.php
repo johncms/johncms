@@ -23,6 +23,7 @@ use Johncms\Console\Commands\ModuleSyncCommand;
 use Johncms\Modules\Installer;
 use Johncms\Modules\ModuleRegistryFactory;
 use Johncms\Http\Request;
+use Johncms\System\Users\UserConfig;
 use Johncms\Users\Gender;
 use Johncms\Users\LoginName;
 use Johncms\Users\RegistrationSource;
@@ -108,7 +109,7 @@ if ($request->getMethod() === 'POST') {
                     'email_confirmed' => 1,
                     'sex'             => Gender::Male->value,
                     'about'           => '',
-                    'set_user'        => [],
+                    'set_user'        => UserConfig::NEW_ACCOUNT,
                     'set_forum'       => [],
                     'set_mail'        => [],
                     'smileys'         => [],
@@ -166,7 +167,7 @@ if ($request->getMethod() === 'POST') {
                             'email_confirmed' => 1,
                             'sex'             => $demoUser['sex'],
                             'about'           => '',
-                            'set_user'        => [],
+                            'set_user'        => UserConfig::NEW_ACCOUNT,
                             'set_forum'       => [],
                             'set_mail'        => [],
                             'smileys'         => [],

@@ -27,6 +27,7 @@ final readonly class SystemSettingsDTO
         public bool $albumComments,
         public bool $registrationModeration,
         public string $homepageWelcome = '',
+        public bool $publicProfiles = false,
     ) {
     }
 }

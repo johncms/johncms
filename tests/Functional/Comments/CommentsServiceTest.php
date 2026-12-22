@@ -42,6 +42,7 @@ use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\HtmlSanitizerInterface;
 use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\System\Utility\EditorContentNormalizer;
+use Johncms\Users\ProfileLinksInterface;
 use Johncms\Users\IgnoreListCheckerInterface;
 use Johncms\Users\Repository\UserRepositoryInterface;
 use Johncms\Users\User;
@@ -441,6 +442,7 @@ final class CommentsServiceTest extends FunctionalTestCase
             mentionGuard: $container->get(MentionGuard::class),
             mentions: $container->get(CommentMentions::class),
             reactions: $container->get(ReactionsService::class),
+            profileLinks: $container->get(ProfileLinksInterface::class),
         );
     }
 

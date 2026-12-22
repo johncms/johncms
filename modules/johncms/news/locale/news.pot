@@ -12,7 +12,7 @@ msgstr ""
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
-#: modules/johncms/news/src/Application/Collections/NewsViewMapper.php:130
+#: modules/johncms/news/src/Application/Collections/NewsViewMapper.php:131
 #: modules/johncms/news/src/Application/CommentFeed/NewsCommentFeedSource.php:50
 #: modules/johncms/news/src/Application/Comments/NewsCommentSubject.php:62
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:79

@@ -33,12 +33,14 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
             albumComments: true,
             registrationModeration: false,
             homepageWelcome: '<b>Welcome</b>',
+            publicProfiles: true,
         );
 
         (new UpdateSystemSettingsUseCase($repository))->execute($dto);
 
         self::assertSame('<b>Welcome</b>', $repository->saved['homepage_welcome']);
         self::assertSame('Search description', $repository->saved['meta_desc']);
+        self::assertTrue($repository->saved['public_profiles']);
         self::assertSame('keep', $repository->saved['custom_module_setting']);
     }
 }

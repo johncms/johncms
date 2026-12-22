@@ -34,6 +34,7 @@ use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\HtmlSanitizerInterface;
 use Johncms\System\Utility\EditorContentNormalizer;
+use Johncms\Users\ProfileLinksInterface;
 use Johncms\Users\Repository\UserRepositoryInterface;
 use Johncms\Utils\DateFormatterInterface;
 
@@ -72,6 +73,7 @@ final readonly class CommentsService
         private MentionGuard $mentionGuard,
         private CommentMentions $mentions,
         private ReactionsService $reactions,
+        private ProfileLinksInterface $profileLinks,
     ) {
     }
 
@@ -178,6 +180,8 @@ final readonly class CommentsService
         ))));
         $users = $this->users->findMany($this->authorIds([...$rows, ...array_values($answered)]));
         $this->staff->preload($this->authorIds($rows));
+        // The template links the authors.
+        $this->profileLinks->preload($this->authorIds($rows));
         $canSeeOrigin = $this->access->canSeeOrigin();
 
         $views = [];
@@ -448,6 +452,20 @@ final readonly class CommentsService
                 $this->subjects->get($subject['type'])?->commentsChanged($subject['id'], -$subject['count']);
             }
         });
+    }
+
+    /** How many comments of the user stand under objects the current visitor may see. */
+    public function countVisibleOf(int $userId): int
+    {
+        $count = 0;
+        foreach ($this->subjects->all() as $type => $kind) {
+            $hidden = $kind->hiddenIds();
+            if ($hidden !== null) {
+                $count += $this->comments->countOfType($type, $hidden, $userId);
+            }
+        }
+
+        return $count;
     }
 
     public function countForUser(int $userId): int

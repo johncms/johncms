@@ -1893,3 +1893,26 @@ msgstr "Пользователи"
 msgid "Guests"
 msgstr "Гости"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php
+msgid "Latest topics on the forum"
+msgstr "Последние темы на форуме"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "пост на форуме"
+msgstr[1] "поста на форуме"
+msgstr[2] "постов на форуме"
+msgstr[3] "постов на форуме"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "тема на форуме"
+msgstr[1] "темы на форуме"
+msgstr[2] "тем на форуме"
+msgstr[3] "тем на форуме"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php
+msgid "Curator of the topics"
+msgstr "Курирует темы"

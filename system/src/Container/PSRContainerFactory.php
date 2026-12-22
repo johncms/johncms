@@ -27,6 +27,7 @@ use Johncms\View\Homepage\HomepageBlockProviderInterface;
 use Johncms\View\Homepage\HomepageMetaProviderInterface;
 use Johncms\View\Profile\AccountRowProviderInterface;
 use Johncms\View\Profile\ProfileSectionProviderInterface;
+use Johncms\View\Profile\PublicProfileProviderInterface;
 use Johncms\View\Menu\MenuItemProviderInterface;
 use Johncms\Security\HtmlPolicyProviderInterface;
 use Psr\Container\ContainerInterface as PsrContainerInterface;
@@ -136,6 +137,7 @@ class PSRContainerFactory
             SystemNotificationProviderInterface::class => 'johncms.system_notification_provider',
             AccountRowProviderInterface::class          => 'johncms.profile.account_row_provider',
             ProfileSectionProviderInterface::class     => 'johncms.profile.section_provider',
+            PublicProfileProviderInterface::class      => 'johncms.profile.public_provider',
             HomepageBlockProviderInterface::class      => 'johncms.homepage_block_provider',
             HomepageMetaProviderInterface::class       => 'johncms.homepage_meta_provider',
             DashboardAttentionProviderInterface::class => 'johncms.dashboard_attention_provider',

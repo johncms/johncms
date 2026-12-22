@@ -385,7 +385,8 @@
     text-decoration: none;
     &::before { content: ""; align-self: center; inline-size: .5rem; block-size: .5rem; border-radius: 2px; background: var(--accent); }
     strong { color: var(--fg); font-variant-numeric: tabular-nums; }
-    &:hover, &:focus-visible { color: var(--fg); text-decoration: underline; }
+    // The card guests see tells the votes without a link to them.
+    &[href]:hover, &[href]:focus-visible { color: var(--fg); text-decoration: underline; }
   }
   &__vote--minus::before { background: var(--danger); }
   &__meta {

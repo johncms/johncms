@@ -79,6 +79,8 @@ final readonly class ForumPostRows
             [...$messages, ...array_values($answered)]
         ));
 
+        $this->profileLinks->preload(array_map(static fn (ForumMessage $message): int => (int) $message->user_id, $messages));
+
         $open = [];
         foreach ($messages as $message) {
             $open[$message->id] = ForumPostReactionSubject::takesReactions($message, $topic);

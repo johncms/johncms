@@ -156,6 +156,7 @@ final readonly class ReactionsService implements ReactionBarsInterface
             ($page - 1) * self::REACTORS_PER_PAGE,
         );
 
+        $this->profileLinks->preload(array_column($rows, 'user_id'));
         $reactors = [];
         foreach ($rows as $row) {
             $reactors[] = new ReactorDTO(

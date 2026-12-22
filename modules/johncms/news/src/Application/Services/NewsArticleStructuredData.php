@@ -5,18 +5,20 @@ declare(strict_types=1);
 namespace Johncms\Modules\News\Application\Services;
 
 use Johncms\Modules\News\Application\DTO\NewsArticleViewDTO;
+use Johncms\Seo\PersonSchema;
 use Johncms\Seo\StructuredData;
 
 /**
  * A news article as a NewsArticle of schema.org: what a search engine shows of a story.
  *
- * The address is the one of the article without a page of its discussion. The author is named
- * without a link: the profiles are closed to guests.
+ * The address is the one of the article without a page of its discussion. The author is
+ * linked when their profile is open to guests (PersonSchema).
  */
 final readonly class NewsArticleStructuredData
 {
     public function __construct(
         private StructuredData $structuredData,
+        private PersonSchema $persons,
     ) {
     }
 
@@ -48,7 +50,7 @@ final readonly class NewsArticleStructuredData
 
         $author = trim($article->author->name ?? '');
         if ($author !== '') {
-            $node['author'] = ['@type' => 'Person', 'name' => $author];
+            $node['author'] = $this->persons->of($author, $article->author->id ?? null);
         }
 
         $this->structuredData->add($node);

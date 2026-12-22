@@ -9,7 +9,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:67
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:35
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:164
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:169
 msgid "My Account"
 msgstr ""
 
@@ -110,7 +110,7 @@ msgid "Activity: %s"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:199
 #: modules/johncms/profile/templates/public/account.twig:23
 msgid "Messages"
 msgstr ""
@@ -210,6 +210,8 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:190
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:212
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:226
+#: modules/johncms/profile/templates/public/card.twig:89
+#: modules/johncms/profile/templates/public/card.twig:93
 #: modules/johncms/profile/templates/public/karma.twig:21
 #: modules/johncms/profile/templates/public/view.twig:193
 #: modules/johncms/profile/templates/public/view.twig:197
@@ -256,9 +258,20 @@ msgstr ""
 msgid "Upload Photo"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:46
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:99
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:113
 msgid "User Profile"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:86
+#: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:29
+msgid "For registered users only"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:98
+#, php-format
+msgid "%s: member profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
@@ -276,38 +289,34 @@ msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
 msgstr[0] ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:203
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:101
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:124
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:208
 msgid "Settings saved successfully"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:108
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:212
 msgid "Default settings are set"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:168
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 msgid "General"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
 #: modules/johncms/profile/templates/public/ban.twig:41
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:16
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
-msgid "For registered users only"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
@@ -356,6 +365,7 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
+#: modules/johncms/profile/templates/public/card.twig:71
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
 msgid "Comments"
 msgstr ""
@@ -500,6 +510,7 @@ msgid "Account and security"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/account.twig:58
+#: modules/johncms/profile/templates/public/card.twig:60
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
 msgstr ""
@@ -594,9 +605,82 @@ msgstr ""
 #: modules/johncms/profile/templates/public/karma-vote.twig:36
 #: modules/johncms/profile/templates/public/mail-settings.twig:35
 #: modules/johncms/profile/templates/public/password.twig:53
-#: modules/johncms/profile/templates/public/settings.twig:99
+#: modules/johncms/profile/templates/public/settings.twig:113
 msgid "Cancel"
 msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:31
+#: modules/johncms/profile/templates/public/view.twig:66
+msgid "year on the site"
+msgid_plural "years on the site"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/card.twig:34
+#: modules/johncms/profile/templates/public/view.twig:69
+msgid "day on the site"
+msgid_plural "days on the site"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/card.twig:50
+#: modules/johncms/profile/templates/public/card.twig:58
+#: modules/johncms/profile/templates/public/view.twig:119
+#: modules/johncms/profile/templates/public/view.twig:133
+msgid "Information"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:62
+#: modules/johncms/profile/templates/public/view.twig:52
+#: modules/johncms/profile/templates/public/view.twig:290
+msgid "Last visit"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:65
+#: modules/johncms/profile/templates/public/edit.twig:129
+#: modules/johncms/profile/templates/public/view.twig:152
+msgid "Gender"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:68
+#: modules/johncms/profile/templates/public/edit.twig:118
+#: modules/johncms/profile/templates/public/view.twig:154
+msgid "City, Country"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:74
+msgid "Reactions received"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:78
+#: modules/johncms/profile/templates/public/edit.twig:139
+#: modules/johncms/profile/templates/public/view.twig:182
+msgid "About myself"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:79
+#: modules/johncms/profile/templates/public/view.twig:183
+msgid "Expand"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:79
+#: modules/johncms/profile/templates/public/view.twig:183
+msgid "Collapse"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:83
+msgid "Sign in to see the whole profile"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/card.twig:98
+#: modules/johncms/profile/templates/public/view.twig:203
+msgid "positive rating"
+msgid_plural "positive ratings"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/card.twig:99
+#: modules/johncms/profile/templates/public/view.twig:204
+msgid "negative rating"
+msgid_plural "negative ratings"
+msgstr[0] ""
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -646,7 +730,7 @@ msgstr ""
 #: modules/johncms/profile/templates/public/images.twig:25
 #: modules/johncms/profile/templates/public/mail-settings.twig:34
 #: modules/johncms/profile/templates/public/password.twig:52
-#: modules/johncms/profile/templates/public/settings.twig:98
+#: modules/johncms/profile/templates/public/settings.twig:112
 msgid "Save"
 msgstr ""
 
@@ -703,29 +787,14 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:118
-#: modules/johncms/profile/templates/public/view.twig:154
-msgid "City, Country"
-msgstr ""
-
 #: modules/johncms/profile/templates/public/edit.twig:121
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:129
-#: modules/johncms/profile/templates/public/view.twig:152
-msgid "Gender"
-msgstr ""
-
 #: modules/johncms/profile/templates/public/edit.twig:131
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/edit.twig:139
-#: modules/johncms/profile/templates/public/view.twig:182
-msgid "About myself"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:149
@@ -781,7 +850,7 @@ msgid "Inverse sorting"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
-#: modules/johncms/profile/templates/public/settings.twig:102
+#: modules/johncms/profile/templates/public/settings.twig:116
 msgid "Reset Settings"
 msgstr ""
 
@@ -915,67 +984,83 @@ msgctxt "device"
 msgid "Sign out"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:25
+#: modules/johncms/profile/templates/public/settings.twig:26
 msgid "Time settings"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:27
-#: modules/johncms/profile/templates/public/settings.twig:35
+#: modules/johncms/profile/templates/public/settings.twig:28
+#: modules/johncms/profile/templates/public/settings.twig:36
 msgid "Shift of time"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:38
+#: modules/johncms/profile/templates/public/settings.twig:39
 msgid "System time"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:42
+#: modules/johncms/profile/templates/public/settings.twig:43
 msgid "System Functions"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:45
+#: modules/johncms/profile/templates/public/settings.twig:46
 msgid "Direct URL"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:49
+#: modules/johncms/profile/templates/public/settings.twig:50
 msgid "Youtube Player"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:52
+#: modules/johncms/profile/templates/public/settings.twig:53
 msgid "Mentions"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:55
+#: modules/johncms/profile/templates/public/settings.twig:56
 msgid "Others can mention me"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:57
+#: modules/johncms/profile/templates/public/settings.twig:58
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:59
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:73
 msgid "Text entering"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:61
-#: modules/johncms/profile/templates/public/settings.twig:68
+#: modules/johncms/profile/templates/public/settings.twig:75
+#: modules/johncms/profile/templates/public/settings.twig:82
 msgid "Height of field"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:72
+#: modules/johncms/profile/templates/public/settings.twig:86
 msgid "Appearance"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:74
-#: modules/johncms/profile/templates/public/settings.twig:81
+#: modules/johncms/profile/templates/public/settings.twig:88
+#: modules/johncms/profile/templates/public/settings.twig:95
 msgid "Size of Lists"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:86
-#: modules/johncms/profile/templates/public/settings.twig:88
+#: modules/johncms/profile/templates/public/settings.twig:100
+#: modules/johncms/profile/templates/public/settings.twig:102
 msgid "Select Language"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:91
+#: modules/johncms/profile/templates/public/settings.twig:105
 msgid "Site Default"
 msgstr ""
 
@@ -992,11 +1077,6 @@ msgstr ""
 msgid "Online now"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:52
-#: modules/johncms/profile/templates/public/view.twig:290
-msgid "Last visit"
-msgstr ""
-
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
 msgstr ""
@@ -1008,16 +1088,6 @@ msgstr ""
 #: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"
 msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:66
-msgid "year on the site"
-msgid_plural "years on the site"
-msgstr[0] ""
-
-#: modules/johncms/profile/templates/public/view.twig:69
-msgid "day on the site"
-msgid_plural "days on the site"
-msgstr[0] ""
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
@@ -1041,11 +1111,6 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:119
-#: modules/johncms/profile/templates/public/view.twig:133
-msgid "Information"
-msgstr ""
-
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
 msgstr ""
@@ -1062,24 +1127,6 @@ msgstr[0] ""
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "hidden"
 msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:183
-msgid "Expand"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:183
-msgid "Collapse"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:203
-msgid "positive rating"
-msgid_plural "positive ratings"
-msgstr[0] ""
-
-#: modules/johncms/profile/templates/public/view.twig:204
-msgid "negative rating"
-msgid_plural "negative ratings"
-msgstr[0] ""
 
 #: modules/johncms/profile/templates/public/view.twig:207
 msgid "Nobody has rated this member yet."
