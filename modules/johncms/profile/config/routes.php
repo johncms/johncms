@@ -10,6 +10,7 @@ use Johncms\Modules\Profile\Application\Controllers\ChangePasswordController;
 use Johncms\Modules\Profile\Application\Controllers\EditProfileController;
 use Johncms\Modules\Profile\Application\Controllers\IpHistoryController;
 use Johncms\Modules\Profile\Application\Controllers\KarmaController;
+use Johncms\Modules\Profile\Application\Controllers\LegacyProfileController;
 use Johncms\Modules\Profile\Application\Controllers\MentionProfileController;
 use Johncms\Modules\Profile\Application\Controllers\MentionSuggestionsController;
 use Johncms\Modules\Profile\Application\Controllers\PhotoController;
@@ -20,6 +21,7 @@ use Johncms\Modules\Profile\Application\Controllers\SettingsController;
 use Johncms\Modules\Profile\Application\Middlewares\AuthorizedUserMiddleware;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Router\RouteCollection;
+use Johncms\Users\LegacyProfileUrl;
 use Johncms\Comments\CommentRoutes;
 use Johncms\Modules\Profile\Application\Comments\ProfileGuestbookCommentSubject;
 
@@ -82,6 +84,11 @@ return static function (RouteCollection $router): void {
         $r->get('/profile/mentions', MentionSuggestionsController::class)->name('profile.mention-suggestions');
     });
     $profileGroup->addMiddleware(AuthorizedUserMiddleware::class);
+
+    // The addresses of JohnCMS 9 and older: /profile/?user=5, /users/profile.php?user=5.
+    foreach (LegacyProfileUrl::PATHS as $index => $path) {
+        $router->get($path, LegacyProfileController::class)->name('profile.legacy.' . $index);
+    }
 
     // Open to guests as well: the controller gives them the card, where the site and the member allow it.
     $router->get('/profile/{id:number}', ProfileController::class)->name('profile.view');

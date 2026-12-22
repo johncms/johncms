@@ -1,5 +1,5 @@
 ---
-source: 634ceb20db
+source: 0ef940f3cf
 ---
 
 # Upgrading from version 9.9
@@ -334,6 +334,30 @@ does not change. The `/redirect/` page itself stays for links from other sites a
 
 External links in visitors' texts get `rel="ugc nofollow noopener"`, so search engines do not treat
 them as recommendations of the site. Links in the news stay ordinary.
+
+## Old links to profiles
+
+The addresses `/profile/?user=5`, `/profile/index.php?user=5` and `/users/profile.php?user=5` answer with a
+permanent redirect (301) to `/profile/5/`, and those with `act=karma`, `ban`, `guestbook` or `activity` to
+the matching page of the profile.
+
+On nginx, requests for `.php` usually do not reach the CMS. Add before `location ~ \.php$`:
+
+```nginx
+location = /profile/index.php { rewrite ^ /index.php last; }
+location = /users/profile.php { rewrite ^ /index.php last; }
+```
+
+To make the links in the forum posts lead straight to the new address, run once:
+
+```bash
+php system/bin/console forum:convert-profile-links --dry-run
+php system/bin/console forum:convert-profile-links
+```
+
+The first command only counts the links. A link belongs to the site when it has no domain or has the one from
+the site address setting; if the site used to have another name, add `--host=old-name.com`. Code examples and
+links to other sites do not change.
 
 ## Private messages are migrated to conversations
 

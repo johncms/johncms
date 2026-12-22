@@ -381,4 +381,31 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
     {
         return DailyCounts::count(ForumMessage::query(), 'date', $start, $days);
     }
+
+    public function getTextsContaining(string $words, int $afterId, int $limit): array
+    {
+        /** @var array<int, string> $texts */
+        $texts = ForumMessage::query()
+            ->withoutGlobalScope('access')
+            ->toBase()
+            ->where('id', '>', $afterId)
+            ->where('text', 'like', '%' . addcslashes($words, '%_\\') . '%')
+            ->orderBy('id')
+            ->limit($limit)
+            ->pluck('text', 'id')
+            ->all();
+
+        return $texts;
+    }
+
+    public function replaceText(int $id, string $from, string $to): bool
+    {
+        // Past the model: rewriting an address is no edit of the post.
+        return ForumMessage::query()
+            ->withoutGlobalScope('access')
+            ->toBase()
+            ->where('id', $id)
+            ->where('text', $from)
+            ->update(['text' => $to]) > 0;
+    }
 }

@@ -125,4 +125,14 @@ interface ForumMessageRepositoryInterface
      * @return list<int> One number per day, oldest first.
      */
     public function countPostedByDay(int $start, int $days): array;
+
+    /**
+     * The stored texts with the given words after a post, deleted posts included, by id.
+     *
+     * @return array<int, string>
+     */
+    public function getTextsContaining(string $words, int $afterId, int $limit): array;
+
+    /** Replaces the text of a post unless it has been changed since it was read. */
+    public function replaceText(int $id, string $from, string $to): bool;
 }

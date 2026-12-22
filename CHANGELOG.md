@@ -373,6 +373,10 @@ Detailed change can see in the [repository log](https://github.com/johncms/johnc
   сообщениях форума их переписывает миграция, в остальных текстах — вывод. Все ответы CMS отдают
   `Referrer-Policy: strict-origin-when-cross-origin`.
 
+- Старые адреса профилей (`/profile/?user=5`, `/users/profile.php?user=5`) отвечают редиректом 301 на
+  новые. Команда `forum:convert-profile-links` переписывает такие ссылки в сообщениях форума; на nginx
+  для адресов на `.php` нужны два `location`, см. руководство по обновлению.
+
 - Разметка темы форума для поисковиков (`DiscussionForumPosting`) содержит ответы открытой страницы
   (`comment`) и полный текст сообщений вместо первых 500 символов.
 
