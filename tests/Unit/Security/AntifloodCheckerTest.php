@@ -23,6 +23,9 @@ final class AntifloodCheckerTest extends TestCase
     use BootsInMemoryDatabase;
     use RunsMigrations;
 
+    /** When the user of the test posted. */
+    private int $postedAt = 0;
+
     protected function setUp(): void
     {
         $this->bootDatabase();
@@ -41,7 +44,7 @@ final class AntifloodCheckerTest extends TestCase
 
         $checker = new AntifloodChecker(CurrentUserFactory::withProfile($this->userWhoJustPosted()), $this->accessChecker(allows: true));
 
-        self::assertSame(4, $checker->getRemainingSeconds());
+        $this->assertDelay(4, $checker);
     }
 
     public function testEverybodyElseWaitsWhatTheSiteConfigured(): void
@@ -50,7 +53,7 @@ final class AntifloodCheckerTest extends TestCase
 
         $checker = new AntifloodChecker(CurrentUserFactory::withProfile($this->userWhoJustPosted()), $this->accessChecker(allows: false));
 
-        self::assertSame(60, $checker->getRemainingSeconds());
+        $this->assertDelay(60, $checker);
     }
 
     /**
@@ -62,14 +65,14 @@ final class AntifloodCheckerTest extends TestCase
         $this->configureAntiflood(day: 10, night: 300, mode: 1);
         $checker = new AntifloodChecker(CurrentUserFactory::withProfile($this->userWhoJustPosted()), $this->accessChecker(allows: false));
 
-        self::assertSame(300, $checker->getRemainingSeconds(), 'Nobody of the staff is online');
+        $this->assertDelay(300, $checker, 'Nobody of the staff is online');
 
         $moderator = $this->createUser(lastdate: time());
         Capsule::table(AuthTables::USER_ROLES)->insert(
             ['user_id' => $moderator->id, 'role_id' => 3, 'granted_at' => time()]
         );
 
-        self::assertSame(10, $checker->getRemainingSeconds());
+        $this->assertDelay(10, $checker);
     }
 
     public function testAGrantThatRanOutDoesNotCountAsStaffOnline(): void
@@ -87,7 +90,7 @@ final class AntifloodCheckerTest extends TestCase
 
         $checker = new AntifloodChecker(CurrentUserFactory::withProfile($this->userWhoJustPosted()), $this->accessChecker(allows: false));
 
-        self::assertSame(300, $checker->getRemainingSeconds());
+        $this->assertDelay(300, $checker);
     }
 
     /**
@@ -102,7 +105,7 @@ final class AntifloodCheckerTest extends TestCase
 
         $checker = new AntifloodChecker(CurrentUserFactory::withProfile($this->userWhoJustPosted()), $this->accessChecker(allows: false));
 
-        self::assertSame(60, $checker->getRemainingSeconds());
+        $this->assertDelay(60, $checker);
     }
 
     public function testTheDayNightModeAppliesTheNightDelayOutsideTheHoursOfTheDay(): void
@@ -112,7 +115,18 @@ final class AntifloodCheckerTest extends TestCase
 
         $checker = new AntifloodChecker(CurrentUserFactory::withProfile($this->userWhoJustPosted()), $this->accessChecker(allows: false));
 
-        self::assertSame(60, $checker->getRemainingSeconds());
+        $this->assertDelay(60, $checker);
+    }
+
+    /** The delay counts from the post, and the seconds the test itself took are already out of it. */
+    private function assertDelay(int $expected, AntifloodChecker $checker, string $message = ''): void
+    {
+        $before = time();
+        $delay = $checker->getRemainingSeconds() - $this->postedAt;
+        $after = time();
+
+        self::assertGreaterThanOrEqual($expected, $delay + $after, $message);
+        self::assertLessThanOrEqual($expected, $delay + $before, $message);
     }
 
     private function configureAntiflood(int $day, int $night, int $mode, int $dayFrom = 10, int $dayTo = 22): void
@@ -128,8 +142,9 @@ final class AntifloodCheckerTest extends TestCase
 
     private function userWhoJustPosted(): User
     {
+        $this->postedAt = time();
         $user = new User();
-        $user->forceFill(['id' => 1, 'lastpost' => time()]);
+        $user->forceFill(['id' => 1, 'lastpost' => $this->postedAt]);
 
         return $user;
     }
