@@ -223,6 +223,7 @@ return static function (ContainerConfigurator $container): void {
                 // provider answers, both carrying scalar constructor arguments.
                 ROOT_PATH . 'system/src/Content/ContentContext.php',
                 ROOT_PATH . 'system/src/Content/Embed/EmbeddedMedia.php',
+                ROOT_PATH . 'system/src/Content/Link/RedirectLink.php',
                 // The cache settings and the enums behind them are value objects, and the
                 // implementation takes an intersection-typed pool the container cannot resolve:
                 // both are assembled by CachePoolFactory instead.

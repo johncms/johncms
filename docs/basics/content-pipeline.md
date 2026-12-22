@@ -79,12 +79,13 @@ $preview = mb_strimwidth($this->content->toPlainText($message->text), 0, 300, '.
 
 ### Контекст
 
-`ContentContext` — это то, что конвейер знает о тексте. Оба поля необязательны:
+`ContentContext` — это то, что конвейер знает о тексте. Все поля необязательны:
 
 | Поле | Значение |
 | --- | --- |
 | `policy` | Политика очистки: значение enum `HtmlPolicy` или имя политики, которую объявил модуль. По умолчанию `HtmlPolicy::RichContent` — см. [Очистка HTML](html-sanitizer.md) |
 | `adminSmilies` | Рисовать ли смайлы, доступные только персоналу. По умолчанию `false` |
+| `editorial` | Текст написала редакция сайта (новость, страница), а не посетитель: внешние ссылки в нём не получают `rel="ugc nofollow"`. По умолчанию `false` |
 
 Один и тот же контекст получает каждый шаг конвейера, поэтому модулю, который добавляет свой шаг, не нужно придумывать отдельный способ передать в него условия вывода.
 
@@ -94,12 +95,13 @@ $preview = mb_strimwidth($this->content->toPlainText($message->text), 0, 300, '.
 
 ## Шаги конвейера
 
-Шаг — это сервис, реализующий `Johncms\Content\Transformer\ContentTransformerInterface`. Встроенных три:
+Шаг — это сервис, реализующий `Johncms\Content\Transformer\ContentTransformerInterface`. Встроенные:
 
 | Шаг | Приоритет | Что делает |
 | --- | --- | --- |
 | `OembedTransformer` | 100 | превращает `<oembed url="…">` редактора в плеер |
 | `ImagePopupTransformer` | 50 | оборачивает картинку в ссылку, открывающую просмотрщик |
+| `ExternalLinkTransformer` | 20 | ставит внешним ссылкам `rel="ugc nofollow noopener"`, если текст не редакционный, и превращает старые ссылки через `/redirect/?url=` в прямые |
 | `SmiliesTransformer` | −100 | рисует смайлы по готовому тексту |
 
 Приоритет задаёт порядок: чем больше, тем раньше.
@@ -120,20 +122,19 @@ use Johncms\Content\ContentContext;
 use Johncms\Content\Transformer\ContentTransformerInterface;
 
 /**
- * Внешние ссылки в сообщениях не передают вес сайта и открываются в новой вкладке.
+ * Картинки загружаются, когда до них долистали.
  */
-final readonly class ExternalLinkTransformer implements ContentTransformerInterface
+final readonly class LazyImageTransformer implements ContentTransformerInterface
 {
     public function priority(): int
     {
-        return 20;
+        return 60;
     }
 
     public function transform(HTMLDocument $document, ContentContext $context): void
     {
-        foreach ($document->querySelectorAll('a[href^="http"]') as $link) {
-            $link->setAttribute('rel', 'nofollow noopener');
-            $link->setAttribute('target', '_blank');
+        foreach ($document->querySelectorAll('img') as $image) {
+            $image->setAttribute('loading', 'lazy');
         }
     }
 }
@@ -226,11 +227,11 @@ final readonly class RutubeEmbedProvider implements EmbedProviderInterface
 
 ```php
 $fragment = new HtmlFragment();
-$document = $fragment->parse('<p>Текст со <a href="https://example.org">ссылкой</a></p>');
+$document = $fragment->parse('<p><img src="/upload/cat.jpg"></p>');
 
-(new ExternalLinkTransformer())->transform($document, new ContentContext());
+(new LazyImageTransformer())->transform($document, new ContentContext());
 
-self::assertStringContainsString('rel="nofollow noopener"', $fragment->serialize($document));
+self::assertStringContainsString('loading="lazy"', $fragment->serialize($document));
 ```
 
 Готовые тесты конвейера лежат в `tests/Unit/Content/` — их можно взять за образец.

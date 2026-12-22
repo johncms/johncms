@@ -134,6 +134,12 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
             // are attached here, where a response finally exists to carry them.
             $this->cookieQueue->applyTo($response);
 
+            // Another site is told which site its visitor came from, never the page: an address
+            // may carry a search query or a code out of a letter.
+            if (! $response->headers->has('Referrer-Policy')) {
+                $response->headers->set('Referrer-Policy', 'strict-origin-when-cross-origin');
+            }
+
             // The language of a visitor who chose none comes from Accept-Language, so a shared cache
             // must not hand the page in one language to a browser asking for another.
             if ($this->localeResolver->followsBrowser()) {

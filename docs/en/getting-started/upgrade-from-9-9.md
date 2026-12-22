@@ -1,5 +1,5 @@
 ---
-source: 5462eaa25a
+source: 634ceb20db
 ---
 
 # Upgrading from version 9.9
@@ -324,6 +324,16 @@ The standard templates have been updated. Check only your own templates and modu
 ::: warning
 The old scripts accepted an image path directly from the URL. A filename containing `../` could read any image on the disk, including files outside the uploads directory. The new routes accept only a record ID and build the path themselves, so a path cannot be supplied.
 :::
+
+## Links in posts are now direct
+
+Old external links on the forum went through the `/redirect/?url=…` page. `system:update` writes
+the direct addresses into the posts. In other texts
+(comments, private messages, the library) such links become direct when displayed, and the database
+does not change. The `/redirect/` page itself stays for links from other sites and for ads.
+
+External links in visitors' texts get `rel="ugc nofollow noopener"`, so search engines do not treat
+them as recommendations of the site. Links in the news stay ordinary.
 
 ## Private messages are migrated to conversations
 

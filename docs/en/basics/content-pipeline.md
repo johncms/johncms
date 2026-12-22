@@ -1,5 +1,5 @@
 ---
-source: cb21f18f55
+source: af6778a4f3
 description: How user text becomes rendered page markup
 ---
 
@@ -80,12 +80,13 @@ $preview = mb_strimwidth($this->content->toPlainText($message->text), 0, 300, '.
 
 ### Context
 
-`ContentContext` contains information the pipeline needs about the text. Both fields are optional:
+`ContentContext` contains information the pipeline needs about the text. All fields are optional:
 
 | Field | Value |
 | --- | --- |
 | `policy` | Sanitization policy: an `HtmlPolicy` enum value or a policy name declared by a module. Defaults to `HtmlPolicy::RichContent`; see [HTML sanitization](html-sanitizer.md) |
 | `adminSmilies` | Whether to render smilies available only to staff. Defaults to `false` |
+| `editorial` | The site's editors wrote the text (a news article, a page), not a visitor: its external links do not get `rel="ugc nofollow"`. Defaults to `false` |
 
 Each pipeline step receives the same context. A module that adds its own step does not need to invent a separate way to pass rendering conditions.
 
@@ -95,12 +96,13 @@ The pipeline is for **content** displayed on a page as markup. The `HtmlSanitize
 
 ## Pipeline steps
 
-A step is a service that implements `Johncms\Content\Transformer\ContentTransformerInterface`. Three steps are built in:
+A step is a service that implements `Johncms\Content\Transformer\ContentTransformerInterface`. The built-in steps are:
 
 | Step | Priority | What it does |
 | --- | --- | --- |
 | `OembedTransformer` | 100 | Turns editor `<oembed url="…">` elements into players |
 | `ImagePopupTransformer` | 50 | Wraps an image in a link that opens a viewer |
+| `ExternalLinkTransformer` | 20 | Gives external links `rel="ugc nofollow noopener"` unless the text is editorial, and turns old links through `/redirect/?url=` into direct ones |
 | `SmiliesTransformer` | −100 | Renders smilies in the final text |
 
 Priority sets the order: a higher number runs first.
@@ -121,20 +123,19 @@ use Johncms\Content\ContentContext;
 use Johncms\Content\Transformer\ContentTransformerInterface;
 
 /**
- * External links in posts do not pass site reputation and open in a new tab.
+ * Images load when the reader scrolls to them.
  */
-final readonly class ExternalLinkTransformer implements ContentTransformerInterface
+final readonly class LazyImageTransformer implements ContentTransformerInterface
 {
     public function priority(): int
     {
-        return 20;
+        return 60;
     }
 
     public function transform(HTMLDocument $document, ContentContext $context): void
     {
-        foreach ($document->querySelectorAll('a[href^="http"]') as $link) {
-            $link->setAttribute('rel', 'nofollow noopener');
-            $link->setAttribute('target', '_blank');
+        foreach ($document->querySelectorAll('img') as $image) {
+            $image->setAttribute('loading', 'lazy');
         }
     }
 }
@@ -227,11 +228,11 @@ Test a step without the container or database: parse a fragment, run the step, t
 
 ```php
 $fragment = new HtmlFragment();
-$document = $fragment->parse('<p>Text with a <a href="https://example.org">link</a></p>');
+$document = $fragment->parse('<p><img src="/upload/cat.jpg"></p>');
 
-(new ExternalLinkTransformer())->transform($document, new ContentContext());
+(new LazyImageTransformer())->transform($document, new ContentContext());
 
-self::assertStringContainsString('rel="nofollow noopener"', $fragment->serialize($document));
+self::assertStringContainsString('loading="lazy"', $fragment->serialize($document));
 ```
 
 Ready-made pipeline tests are in `tests/Unit/Content/`; use them as examples.

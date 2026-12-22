@@ -27,7 +27,10 @@ public function format(ForumMessage $message): Markup
 
 `ContentContext` says how the text may be cleaned (`policy`, an `HtmlPolicy` or the name a
 module declared — see `escaping.md`) and whether the smilies reserved for the staff render
-(`adminSmilies`).
+(`adminSmilies`). `editorial: true` says the staff wrote the text for the site (a news article):
+its external links stay as they are. Any other text counts as written by a visitor, and
+`ExternalLinkTransformer` gives its external links `rel="ugc nofollow noopener"`. Set it only
+where no ordinary member can write the text — not for the articles of the library.
 
 Do not call `HtmlSanitizerInterface` and `SmiliesRendererInterface` in sequence by hand: that
 chain is what this service replaced, and every place that repeated it parsed the same text
@@ -47,17 +50,17 @@ A step of the pipeline is a service implementing `ContentTransformerInterface`. 
 tags it by the interface alone, so a module registers it the way it registers anything else:
 
 ```php
-final readonly class NofollowTransformer implements ContentTransformerInterface
+final readonly class LazyImageTransformer implements ContentTransformerInterface
 {
     public function priority(): int
     {
-        return 20;
+        return 60;
     }
 
     public function transform(Dom\HTMLDocument $document, ContentContext $context): void
     {
-        foreach ($document->querySelectorAll('a[href^="http"]') as $link) {
-            $link->setAttribute('rel', 'nofollow noopener');
+        foreach ($document->querySelectorAll('img') as $image) {
+            $image->setAttribute('loading', 'lazy');
         }
     }
 }
@@ -72,7 +75,7 @@ Rules:
   concatenated out of strings is how an alt text carrying a quote used to break out of its
   attribute.
 * **Priority is the order**, higher first. The built-in steps are the media (100), the image
-  links (50) and the smilies (-100, over the finished text).
+  links (50), the external links (20) and the smilies (-100, over the finished text).
 * **A step runs on every text of the site.** Keep it to the selector it needs.
 
 The built-in steps live in `system/src/Content/Transformer/`.

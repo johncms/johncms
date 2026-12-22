@@ -7,6 +7,7 @@ namespace Johncms\Modules\News\Application\Collections;
 use Johncms\Comments\Domain\CommentRepositoryInterface;
 use Johncms\Modules\News\Application\Comments\NewsCommentSubject;
 use Johncms\Auth\CurrentUser;
+use Johncms\Content\ContentContext;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Modules\Collections\Application\Api\CollectionSchemaApiInterface;
 use Johncms\Modules\Collections\Application\DTO\CollectionRecordDTO;
@@ -67,8 +68,8 @@ final readonly class NewsViewMapper implements NewsViewMapperInterface
             $result[] = new NewsArticleViewDTO(
                 $item,
                 $urls[$item->id] ?? '',
-                $this->content->renderOrNull($item->previewText ?? ''),
-                $this->content->renderOrNull($item->detailText ?? ''),
+                $this->content->renderOrNull($item->previewText ?? '', new ContentContext(editorial: true)),
+                $this->content->renderOrNull($item->detailText ?? '', new ContentContext(editorial: true)),
                 is_array($tags) ? array_values(array_filter($tags, 'is_string')) : [],
                 $item->publishedAt !== null ? $this->dates->format($item->publishedAt->getTimestamp()) : '',
                 $author !== null ? new NewsAuthorDTO(
@@ -113,7 +114,7 @@ final readonly class NewsViewMapper implements NewsViewMapperInterface
         return new NewsSectionViewDTO(
             $section,
             $url,
-            $this->content->renderOrNull($section->description ?? ''),
+            $this->content->renderOrNull($section->description ?? '', new ContentContext(editorial: true)),
             $this->content->toPlainText($text('meta_title') ?: ($template('section_title') ?: $section->name)),
             $this->content->toPlainText($text('meta_description') ?: $template('section_meta_description'))
                 ?: ($summary ?: $this->content->toPlainText($section->description ?? '')),

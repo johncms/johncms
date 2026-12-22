@@ -368,6 +368,11 @@ Detailed change can see in the [repository log](https://github.com/johncms/johnc
 - В поиске остаётся только первая страница гостевой: новые записи сдвигают старые, поэтому страницы
   со второй и пустая гостевая отдают `noindex,follow`.
 
+- Внешние ссылки в текстах посетителей получают `rel="ugc nofollow noopener"`; в новостях они остаются
+  обычными (`ContentContext::$editorial`). Старые ссылки через `/redirect/?url=` стали прямыми: в
+  сообщениях форума их переписывает миграция, в остальных текстах — вывод. Все ответы CMS отдают
+  `Referrer-Policy: strict-origin-when-cross-origin`.
+
 - В профиле вместо Skype и Jabber указывают Telegram и WhatsApp: из них получаются ссылки. Появились поля
   `users.telegram` и `users.whatsapp`; прежние данные Skype и Jabber остаются в базе, но больше не показываются.
   Имя и дата рождения в профиле необязательны, а несуществующая дата не принимается.
