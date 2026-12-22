@@ -149,7 +149,7 @@ final class PublicProfileTest extends FunctionalTestCase
         $article = Fixture::insert('library_texts', ['name' => 'Open', 'premod' => 1]);
         $hidden = Fixture::insert('library_texts', ['name' => 'Waiting', 'premod' => 0]);
         foreach ([[LibraryCommentSubject::TYPE, $article], [LibraryCommentSubject::TYPE, $hidden], [ProfileGuestbookCommentSubject::TYPE, $member->id]] as [$type, $id]) {
-            Fixture::insert('comments', ['subject_type' => $type, 'subject_id' => $id, 'user_id' => $member->id, 'text' => 'Words']);
+            Fixture::insert('comments', ['subject_type' => $type, 'subject_id' => $id, 'user_id' => $member->id, 'text' => 'Words', 'created_at' => date('Y-m-d H:i:s')]);
         }
 
         $this->open('/profile/' . $member->id . '/');
