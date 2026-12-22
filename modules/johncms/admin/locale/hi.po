@@ -3307,6 +3307,18 @@ msgstr "नए खाते मंज़ूरी की प्रतीक्�
 msgid "An administrator lets every new account in by hand."
 msgstr "एडमिन हर नए खाते को खुद मंज़ूरी देता है।"
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "सदस्यों की प्रोफ़ाइल"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "अतिथियों को सदस्य का संक्षिप्त कार्ड दिखाएँ"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "अतिथि और सर्च इंजन उपनाम, अवतार, स्थिति, भूमिका, पंजीकरण की तारीख, कर्मा और सदस्य का लिखा हुआ देखते हैं। शहर और दूसरी जानकारी जोड़नी है या कार्ड छिपाना है, यह हर सदस्य अपनी सेटिंग्स में तय करता है।"
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "लाइब्रेरी में टिप्पणियाँ"

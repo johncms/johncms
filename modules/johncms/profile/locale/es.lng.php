@@ -84,6 +84,9 @@
       'For registered users only' => 'Solo para usuarios registrados',
       'Ban' => 'Bloqueo',
       'Delete a karma entry' => 'Eliminar una entrada de karma',
+      '%s — member profile' => '%s — perfil del miembro',
+      '%s — profile and publications' => '%s — perfil y publicaciones',
+      'On the site since %s' => 'En el sitio desde el %s',
       'It is necessary to fill in all fields' => 'Completa todos los campos',
       'Old password entered incorrectly' => 'La contraseña anterior es incorrecta',
       'The password confirmation you entered is wrong' => 'La confirmación de la contraseña es incorrecta',
@@ -146,6 +149,16 @@
       'Reason' => 'Motivo',
       'Apply Ban' => 'Aplicar bloqueo',
       'Cancel' => 'Cancelar',
+      'comment' => 
+      array (
+        0 => 'comentario',
+        1 => 'comentarios',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reacción',
+        1 => 'reacciones',
+      ),
       'Hidden' => 'Oculto',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'No se pudo abrir la imagen. Elige un archivo JPG, PNG, GIF o WebP.',
       'The avatar could not be saved. Try again.' => 'No se pudo guardar el avatar. Inténtalo de nuevo.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Menciones',
       'Others can mention me' => 'Permitir que otros me mencionen',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Si alguien escribe @%s en una publicación o comentario, recibirás una notificación. Si desactivas esta opción, tu nombre de usuario dejará de aparecer entre las sugerencias y no recibirás notificaciones de menciones.',
+      'Privacy' => 'Privacidad',
+      'Guests can see my profile' => 'Los visitantes pueden ver mi perfil',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Los visitantes y los motores de búsqueda ven tu apodo, avatar, estado, rol, fecha de registro, karma y lo que escribiste en las secciones abiertas. Tu nombre, tus datos de contacto y tu cumpleaños solo los ven los miembros.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Mostrar también a los visitantes mi ciudad, mi género, mi última visita y lo que escribí sobre mí',
       'Text entering' => 'Entrada de texto',
       'Height of field' => 'Altura del campo',
       'Appearance' => 'Apariencia',
@@ -302,6 +319,7 @@
         0 => 'valoración negativa',
         1 => 'valoraciones negativas',
       ),
+      'Sign in to see the whole profile' => 'Inicia sesión para ver el perfil completo',
       'Nobody has rated this member yet.' => 'Aún nadie ha valorado a este miembro.',
       'vote in the last 24 hours' => 
       array (

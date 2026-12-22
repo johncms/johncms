@@ -635,6 +635,38 @@ msgstr "Il testo è troppo breve"
 msgid "Message already exists"
 msgstr "Il messaggio esiste già"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "post nel forum"
+msgstr[1] "post nel forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "post"
+msgstr[1] "post"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "discussione nel forum"
+msgstr[1] "discussioni nel forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "discussione"
+msgstr[1] "discussioni"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "Post nel forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "Curatore delle discussioni"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

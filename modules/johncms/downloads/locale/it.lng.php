@@ -119,6 +119,17 @@
       'files added today' => 'file aggiunti oggi',
       'Downloads on moderation' => 'File in attesa di moderazione',
       'Downloads are closed' => 'I download sono chiusi',
+      'file in the downloads' => 
+      array (
+        0 => 'file nei download',
+        1 => 'file nei download',
+      ),
+      'file' => 
+      array (
+        0 => 'file',
+        1 => 'file',
+      ),
+      'Files in the downloads' => 'File nei download',
       'by time' => 'per data',
       'by name' => 'per nome',
       'Top level' => 'Livello principale',

@@ -104,6 +104,17 @@
       'articles added today' => 'бүгін қосылған мақалалар',
       'Articles on moderation' => 'Модерациядағы мақалалар',
       'Library is closed' => 'Кітапхана жабық',
+      'library article' => 
+      array (
+        0 => 'кітапхана мақаласы',
+        1 => 'кітапхана мақаласы',
+      ),
+      'article' => 
+      array (
+        0 => 'мақала',
+        1 => 'мақала',
+      ),
+      'Articles in the library' => 'Кітапханадағы мақалалар',
       'Add subsection' => 'Ішкі бөлім қосу',
       'Read the library' => 'Кітапхананы оқу',
       'Manage the sections and the articles' => 'Бөлімдер мен мақалаларды басқару',

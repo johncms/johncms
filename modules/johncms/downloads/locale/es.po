@@ -498,6 +498,22 @@ msgstr "Archivos pendientes de moderación"
 msgid "Downloads are closed"
 msgstr "La sección de descargas está cerrada"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "archivo en las descargas"
+msgstr[1] "archivos en las descargas"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "archivo"
+msgstr[1] "archivos"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Archivos en las descargas"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "por fecha"

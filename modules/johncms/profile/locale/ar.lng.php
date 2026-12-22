@@ -100,6 +100,9 @@
       'For registered users only' => 'للمستخدمين المسجلين فقط',
       'Ban' => 'الحظر',
       'Delete a karma entry' => 'حذف تقييم كارما',
+      '%s — member profile' => '%s — الملف الشخصي للعضو',
+      '%s — profile and publications' => '%s — الملف الشخصي والمنشورات',
+      'On the site since %s' => 'عضو في الموقع منذ %s',
       'It is necessary to fill in all fields' => 'من الضروري تعبئة كافة الحقول',
       'Old password entered incorrectly' => 'كلمة المرور القديمة غير صحيحة',
       'The password confirmation you entered is wrong' => 'تأكيد كلمة المرور الذي أدخلته خاطئ',
@@ -162,6 +165,24 @@
       'Reason' => 'السبب',
       'Apply Ban' => 'تطبيق الحظر',
       'Cancel' => 'إلغاء',
+      'comment' => 
+      array (
+        0 => 'تعليق',
+        1 => 'تعليق',
+        2 => 'تعليق',
+        3 => 'تعليقات',
+        4 => 'تعليقًا',
+        5 => 'تعليق',
+      ),
+      'reaction' => 
+      array (
+        0 => 'تفاعل',
+        1 => 'تفاعل',
+        2 => 'تفاعل',
+        3 => 'تفاعلات',
+        4 => 'تفاعلًا',
+        5 => 'تفاعل',
+      ),
       'Hidden' => 'مخفي',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'تعذر فتح الصورة. يرجى اختيار ملف JPG أو PNG أو GIF أو WebP.',
       'The avatar could not be saved. Try again.' => 'تعذر حفظ الصورة الرمزية. يرجى المحاولة مرة أخرى.',
@@ -258,6 +279,10 @@
       'Mentions' => 'الإشارات',
       'Others can mention me' => 'السماح للآخرين بالإشارة إليّ',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'يصلك إشعار عندما يكتب أحدهم @%s في مشاركة أو تعليق. عند تعطيل هذا الخيار، لن يظهر اسم المستخدم ضمن الاقتراحات ولن تصلك إشعارات الإشارات.',
+      'Privacy' => 'الخصوصية',
+      'Guests can see my profile' => 'يمكن للزوار رؤية ملفي الشخصي',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'يرى الزوار ومحركات البحث كنيتك وصورتك الشخصية وحالتك ودورك وتاريخ تسجيلك والكارما وما كتبته في الأقسام المفتوحة. أما الاسم وجهات الاتصال وعيد الميلاد فتظهر للأعضاء فقط.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'عرض مدينتي ونوع الجنس وآخر زيارة وما كتبته عن نفسي على الزوار أيضًا',
       'Text entering' => 'إدخال النص',
       'Height of field' => 'ارتفاع الحقل',
       'Appearance' => 'المظهر',
@@ -346,6 +371,7 @@
         4 => 'تقييمًا سلبيًا',
         5 => 'تقييم سلبي',
       ),
+      'Sign in to see the whole profile' => 'يرجى تسجيل الدخول لعرض الملف الشخصي كاملًا',
       'Nobody has rated this member yet.' => 'لم يقيّم أحد هذا العضو بعد.',
       'vote in the last 24 hours' => 
       array (

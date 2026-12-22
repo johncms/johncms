@@ -119,6 +119,17 @@
       'files added today' => 'Bu gün əlavə edilmiş fayllar',
       'Downloads on moderation' => 'Yoxlama gözləyən yükləmələr',
       'Downloads are closed' => 'Yükləmələr bölməsi bağlıdır',
+      'file in the downloads' => 
+      array (
+        0 => 'yükləmə faylı',
+        1 => 'yükləmə faylı',
+      ),
+      'file' => 
+      array (
+        0 => 'fayl',
+        1 => 'fayl',
+      ),
+      'Files in the downloads' => 'Yükləmələrdəki fayllar',
       'by time' => 'vaxta görə',
       'by name' => 'ada görə',
       'Top level' => 'Üst səviyyə',

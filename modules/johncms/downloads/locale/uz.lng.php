@@ -119,6 +119,17 @@
       'files added today' => 'bugun qoʻshilgan fayllar',
       'Downloads on moderation' => 'Tekshiruvdagi yuklamalar',
       'Downloads are closed' => 'Yuklamalar markazi yopilgan',
+      'file in the downloads' => 
+      array (
+        0 => 'yuklamalar fayli',
+        1 => 'yuklamalar fayli',
+      ),
+      'file' => 
+      array (
+        0 => 'fayl',
+        1 => 'fayl',
+      ),
+      'Files in the downloads' => 'Yuklamalardagi fayllar',
       'by time' => 'vaqti bilan',
       'by name' => 'nomi bilan',
       'Top level' => 'Yuqori daraja',

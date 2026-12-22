@@ -84,6 +84,9 @@
       'For registered users only' => 'केवल पंजीकृत उपयोगकर्ताओं के लिए',
       'Ban' => 'प्रतिबंध',
       'Delete a karma entry' => 'कर्मा रिकॉर्ड मिटाएँ',
+      '%s — member profile' => '%s — सदस्य की प्रोफ़ाइल',
+      '%s — profile and publications' => '%s — प्रोफ़ाइल और प्रकाशन',
+      'On the site since %s' => 'साइट से जुड़ने की तारीख: %s',
       'It is necessary to fill in all fields' => 'सभी फ़ील्ड भरना ज़रूरी है',
       'Old password entered incorrectly' => 'पुराना पासवर्ड गलत है',
       'The password confirmation you entered is wrong' => 'पासवर्ड की पुष्टि मेल नहीं खाती',
@@ -146,6 +149,16 @@
       'Reason' => 'कारण',
       'Apply Ban' => 'प्रतिबंध लगाएँ',
       'Cancel' => 'रद्द करें',
+      'comment' => 
+      array (
+        0 => 'टिप्पणी',
+        1 => 'टिप्पणियाँ',
+      ),
+      'reaction' => 
+      array (
+        0 => 'प्रतिक्रिया',
+        1 => 'प्रतिक्रियाएँ',
+      ),
       'Hidden' => 'छिपा हुआ',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'चित्र नहीं खुल सका। JPG, PNG, GIF या WebP फ़ाइल चुनें।',
       'The avatar could not be saved. Try again.' => 'अवतार सहेजा नहीं जा सका। फिर से कोशिश करें।',
@@ -242,6 +255,10 @@
       'Mentions' => 'उल्लेख',
       'Others can mention me' => 'दूसरे लोग मेरा उल्लेख कर सकते हैं',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'जब कोई पोस्ट या टिप्पणी में @%s लिखता है, तो आपको सूचना मिलती है। इसे बंद रखने पर आपका उपयोगकर्ता नाम सुझावों में नहीं आएगा और उल्लेख की सूचना नहीं मिलेगी।',
+      'Privacy' => 'गोपनीयता',
+      'Guests can see my profile' => 'अतिथि मेरी प्रोफ़ाइल देख सकते हैं',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'अतिथि और सर्च इंजन आपका उपनाम, अवतार, स्थिति, भूमिका, पंजीकरण की तारीख, कर्मा और खुले अनुभागों में आपका लिखा हुआ देखते हैं। आपका नाम, संपर्क और जन्मदिन केवल सदस्यों को दिखते हैं।',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'अतिथियों को मेरा शहर, लिंग, पिछली विज़िट और अपने बारे में मेरा लिखा हुआ भी दिखाएँ',
       'Text entering' => 'टेक्स्ट दर्ज करना',
       'Height of field' => 'फ़ील्ड की ऊँचाई',
       'Appearance' => 'दिखावट',
@@ -302,6 +319,7 @@
         0 => 'नकारात्मक रेटिंग',
         1 => 'नकारात्मक रेटिंग',
       ),
+      'Sign in to see the whole profile' => 'पूरी प्रोफ़ाइल देखने के लिए साइन इन करें',
       'Nobody has rated this member yet.' => 'अभी तक किसी ने इस सदस्य को रेटिंग नहीं दी है।',
       'vote in the last 24 hours' => 
       array (

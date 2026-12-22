@@ -635,6 +635,38 @@ msgstr "Tekst on liiga lühike"
 msgid "Message already exists"
 msgstr "Postitus on juba olemas"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "postitus foorumis"
+msgstr[1] "postitust foorumis"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "postitus"
+msgstr[1] "postitust"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "teema foorumis"
+msgstr[1] "teemat foorumis"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "teema"
+msgstr[1] "teemat"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "Postitused foorumis"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "Teemade haldur"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

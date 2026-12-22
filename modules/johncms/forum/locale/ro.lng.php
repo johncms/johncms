@@ -110,6 +110,32 @@
       'Empty the lists of hidden topics and posts' => 'Golește listele de subiecte și mesaje ascunse',
       'Text is too short' => 'Textul este prea scurt',
       'Message already exists' => 'Mesajul există deja',
+      'forum post' => 
+      array (
+        0 => 'mesaj pe forum',
+        1 => 'mesaje pe forum',
+        2 => 'de mesaje pe forum',
+      ),
+      'post' => 
+      array (
+        0 => 'mesaj',
+        1 => 'mesaje',
+        2 => 'de mesaje',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'subiect pe forum',
+        1 => 'subiecte pe forum',
+        2 => 'de subiecte pe forum',
+      ),
+      'topic' => 
+      array (
+        0 => 'subiect',
+        1 => 'subiecte',
+        2 => 'de subiecte',
+      ),
+      'Posts on the forum' => 'Mesaje pe forum',
+      'Curator of the topics' => 'Responsabil de subiecte',
       'Edit' => 'Editează',
       'Add subsection' => 'Adaugă o subsecțiune',
       'Open on the site' => 'Deschide pe site',

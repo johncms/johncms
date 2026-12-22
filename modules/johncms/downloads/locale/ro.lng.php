@@ -126,6 +126,19 @@
       'files added today' => 'fișiere adăugate astăzi',
       'Downloads on moderation' => 'Descărcări în așteptarea moderării',
       'Downloads are closed' => 'Secțiunea Descărcări este închisă',
+      'file in the downloads' => 
+      array (
+        0 => 'fișier în descărcări',
+        1 => 'fișiere în descărcări',
+        2 => 'de fișiere în descărcări',
+      ),
+      'file' => 
+      array (
+        0 => 'fișier',
+        1 => 'fișiere',
+        2 => 'de fișiere',
+      ),
+      'Files in the downloads' => 'Fișiere în descărcări',
       'by time' => 'după dată',
       'by name' => 'după nume',
       'Top level' => 'Nivel superior',

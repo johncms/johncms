@@ -498,6 +498,22 @@ msgstr "Downloads in der Moderation"
 msgid "Downloads are closed"
 msgstr "Downloads sind geschlossen"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "Datei in den Downloads"
+msgstr[1] "Dateien in den Downloads"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "Datei"
+msgstr[1] "Dateien"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Dateien in den Downloads"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "nach Datum"

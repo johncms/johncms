@@ -635,6 +635,46 @@ msgstr "Занадто короткий текст"
 msgid "Message already exists"
 msgstr "Повідомлення вже існує"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "повідомлення на форумі"
+msgstr[1] "повідомлення на форумі"
+msgstr[2] "повідомлень на форумі"
+msgstr[3] "повідомлення на форумі"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "повідомлення"
+msgstr[1] "повідомлення"
+msgstr[2] "повідомлень"
+msgstr[3] "повідомлення"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "тема на форумі"
+msgstr[1] "теми на форумі"
+msgstr[2] "тем на форумі"
+msgstr[3] "теми на форумі"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "тема"
+msgstr[1] "теми"
+msgstr[2] "тем"
+msgstr[3] "теми"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "Повідомлення на форумі"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "Куратор тем"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

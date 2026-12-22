@@ -351,6 +351,22 @@ msgstr "Бан"
 msgid "Delete a karma entry"
 msgstr "Видаляти запис карми"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — профіль учасника"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — профіль і публікації"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "На сайті з %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "Необхідно заповнити всі поля"
@@ -628,6 +644,22 @@ msgstr "Застосувати бан"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "Скасувати"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "коментар"
+msgstr[1] "коментарі"
+msgstr[2] "коментарів"
+msgstr[3] "коментаря"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "реакція"
+msgstr[1] "реакції"
+msgstr[2] "реакцій"
+msgstr[3] "реакції"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1052,6 +1084,22 @@ msgstr "Мене можна згадувати"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "Коли хтось пише @%s у повідомленні чи коментарі, ви отримуєте сповіщення. Якщо вимкнути, ваш логін не підказуватиметься, а згадки не сповіщатимуть вас."
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "Приватність"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "Гості бачать мій профіль"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "Гості й пошуковики бачать ваш нікнейм, аватар, статус, роль, дату реєстрації, карму та те, що ви написали у відкритих розділах. Ім’я, контакти й день народження видно лише учасникам."
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "Показувати гостям також моє місто, стать, останній візит і те, що я пишу про себе"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "Введення тексту"
@@ -1213,6 +1261,10 @@ msgstr[0] "негативна оцінка"
 msgstr[1] "негативні оцінки"
 msgstr[2] "негативних оцінок"
 msgstr[3] "негативної оцінки"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "Увійдіть, щоб побачити профіль повністю"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

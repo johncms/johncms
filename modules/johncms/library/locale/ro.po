@@ -458,6 +458,24 @@ msgstr "Articole în așteptarea moderării"
 msgid "Library is closed"
 msgstr "Biblioteca este închisă"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "articol în bibliotecă"
+msgstr[1] "articole în bibliotecă"
+msgstr[2] "de articole în bibliotecă"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "articol"
+msgstr[1] "articole"
+msgstr[2] "de articole"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Articole în bibliotecă"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Adaugă o subsecțiune"

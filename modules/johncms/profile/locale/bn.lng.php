@@ -84,6 +84,9 @@
       'For registered users only' => 'শুধু নিবন্ধিত ব্যবহারকারীদের জন্য',
       'Ban' => 'নিষেধাজ্ঞা',
       'Delete a karma entry' => 'কার্মার রেকর্ড মুছে ফেলার অনুমতি',
+      '%s — member profile' => '%s — সদস্যের প্রোফাইল',
+      '%s — profile and publications' => '%s — প্রোফাইল ও লেখা',
+      'On the site since %s' => 'সাইটে যোগদানের তারিখ: %s',
       'It is necessary to fill in all fields' => 'সব ক্ষেত্র পূরণ করুন',
       'Old password entered incorrectly' => 'পুরোনো পাসওয়ার্ডটি ভুল',
       'The password confirmation you entered is wrong' => 'নতুন পাসওয়ার্ডের সঙ্গে আবার দেওয়া পাসওয়ার্ডটি মেলেনি',
@@ -146,6 +149,16 @@
       'Reason' => 'কারণ',
       'Apply Ban' => 'নিষেধাজ্ঞা প্রয়োগ করুন',
       'Cancel' => 'বাতিল করুন',
+      'comment' => 
+      array (
+        0 => 'মন্তব্য',
+        1 => 'মন্তব্য',
+      ),
+      'reaction' => 
+      array (
+        0 => 'প্রতিক্রিয়া',
+        1 => 'প্রতিক্রিয়া',
+      ),
       'Hidden' => 'লুকানো',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'ছবিটি খোলা যায়নি। একটি JPG, PNG, GIF বা WebP ফাইল বেছে নিন।',
       'The avatar could not be saved. Try again.' => 'অ্যাভাটার সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।',
@@ -242,6 +255,10 @@
       'Mentions' => 'উল্লেখ',
       'Others can mention me' => 'অন্যরা আমাকে উল্লেখ করতে পারবেন',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'কেউ কোনো পোস্ট বা মন্তব্যে @%s লিখলে আপনি একটি নোটিফিকেশন পাবেন। এই সেটিং বন্ধ থাকলে আপনার ব্যবহারকারীর নাম সাজেশন হিসেবে দেখানো হবে না এবং কেউ আপনাকে উল্লেখ করলেও নোটিফিকেশন আসবে না।',
+      'Privacy' => 'গোপনীয়তা',
+      'Guests can see my profile' => 'অতিথিরা আমার প্রোফাইল দেখতে পারেন',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'অতিথি ও সার্চ ইঞ্জিন আপনার ডাকনাম, অ্যাভাটার, অবস্থা, ভূমিকা, নিবন্ধনের তারিখ, কার্মা এবং উন্মুক্ত বিভাগগুলোতে আপনার লেখা দেখতে পায়। আপনার নাম, যোগাযোগের তথ্য ও জন্মদিন শুধু সদস্যদের দেখানো হয়।',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'অতিথিদের আমার শহর, লিঙ্গ, সর্বশেষ ভিজিট এবং নিজের সম্পর্কে আমার লেখাও দেখান',
       'Text entering' => 'লেখার সেটিংস',
       'Height of field' => 'লেখার ক্ষেত্রের উচ্চতা',
       'Appearance' => 'চেহারা',
@@ -302,6 +319,7 @@
         0 => 'নেতিবাচক মূল্যায়ন',
         1 => 'নেতিবাচক মূল্যায়ন',
       ),
+      'Sign in to see the whole profile' => 'সম্পূর্ণ প্রোফাইল দেখতে সাইন ইন করুন',
       'Nobody has rated this member yet.' => 'এই সদস্যকে এখনো কেউ মূল্যায়ন করেননি।',
       'vote in the last 24 hours' => 
       array (

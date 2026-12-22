@@ -635,6 +635,38 @@ msgstr "متن بہت مختصر ہے"
 msgid "Message already exists"
 msgstr "پوسٹ پہلے سے موجود ہے"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "فورم پر پوسٹ"
+msgstr[1] "فورم پر پوسٹس"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "پوسٹ"
+msgstr[1] "پوسٹس"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "فورم پر موضوع"
+msgstr[1] "فورم پر موضوعات"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "موضوع"
+msgstr[1] "موضوعات"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "فورم پر پوسٹس"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "موضوعات کا نگران"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

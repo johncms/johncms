@@ -498,6 +498,22 @@ msgstr "समीक्षा के लिए डाउनलोड"
 msgid "Downloads are closed"
 msgstr "डाउनलोड बंद हैं"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "डाउनलोड फ़ाइल"
+msgstr[1] "डाउनलोड फ़ाइलें"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "फ़ाइल"
+msgstr[1] "फ़ाइलें"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "डाउनलोड में फ़ाइलें"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "समय के अनुसार"

@@ -3307,6 +3307,18 @@ msgstr "নতুন অ্যাকাউন্ট অনুমোদনের 
 msgid "An administrator lets every new account in by hand."
 msgstr "একজন অ্যাডমিনকে প্রতিটি নতুন অ্যাকাউন্ট নিজে অনুমোদন করতে হবে।"
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "সদস্যদের প্রোফাইল"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "অতিথিদের সদস্যের সংক্ষিপ্ত কার্ড দেখান"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "অতিথি ও সার্চ ইঞ্জিন ডাকনাম, অ্যাভাটার, অবস্থা, ভূমিকা, নিবন্ধনের তারিখ, কার্মা এবং সদস্যের লেখা দেখতে পায়। শহর ও অন্যান্য তথ্য যোগ করা হবে নাকি কার্ড লুকানো হবে, তা প্রত্যেক সদস্য নিজের সেটিংসে ঠিক করেন।"
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "লাইব্রেরিতে মন্তব্য"

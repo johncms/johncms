@@ -3347,6 +3347,18 @@ msgstr "الحسابات الجديدة تنتظر التأكيد"
 msgid "An administrator lets every new account in by hand."
 msgstr "يوافق أحد مسؤولي الموقع يدويًا على كل حساب جديد."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "ملفات الأعضاء الشخصية"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "عرض بطاقة مختصرة للعضو على الزوار"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "يرى الزوار ومحركات البحث الكنية والصورة الشخصية والحالة والدور وتاريخ التسجيل والكارما وما كتبه العضو. ويقرر كل عضو من إعداداته إضافة المدينة وتفاصيل أخرى أو إخفاء البطاقة."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "التعليقات في المكتبة"

@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'پاک کردن فهرست موضوع‌ها و پست‌های پنهان',
       'Text is too short' => 'متن بیش از حد کوتاه است',
       'Message already exists' => 'این پست از قبل وجود دارد',
+      'forum post' => 
+      array (
+        0 => 'پست در انجمن',
+        1 => 'پست در انجمن',
+      ),
+      'post' => 
+      array (
+        0 => 'پست',
+        1 => 'پست',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'موضوع در انجمن',
+        1 => 'موضوع در انجمن',
+      ),
+      'topic' => 
+      array (
+        0 => 'موضوع',
+        1 => 'موضوع',
+      ),
+      'Posts on the forum' => 'پست‌ها در انجمن',
+      'Curator of the topics' => 'سرپرست موضوع‌ها',
       'Edit' => 'ویرایش',
       'Add subsection' => 'افزودن زیربخش',
       'Open on the site' => 'باز کردن در سایت',

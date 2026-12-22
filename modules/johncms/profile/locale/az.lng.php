@@ -84,6 +84,9 @@
       'For registered users only' => 'Yalnız qeydiyyatdan keçmiş istifadəçilər üçün',
       'Ban' => 'Qadağa',
       'Delete a karma entry' => 'Karma qeydini sil',
+      '%s — member profile' => '%s — üzvün profili',
+      '%s — profile and publications' => '%s — profil və yazılar',
+      'On the site since %s' => 'Sayta qoşulma tarixi: %s',
       'It is necessary to fill in all fields' => 'Bütün sahələri doldurmaq lazımdır',
       'Old password entered incorrectly' => 'Köhnə parol yanlışdır',
       'The password confirmation you entered is wrong' => 'Təsdiq üçün daxil etdiyiniz parol uyğun gəlmir',
@@ -146,6 +149,16 @@
       'Reason' => 'Səbəb',
       'Apply Ban' => 'Qadağa qoy',
       'Cancel' => 'Ləğv et',
+      'comment' => 
+      array (
+        0 => 'şərh',
+        1 => 'şərh',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reaksiya',
+        1 => 'reaksiya',
+      ),
       'Hidden' => 'Gizli',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Şəkli açmaq mümkün olmadı. JPG, PNG, GIF və ya WebP faylı seçin.',
       'The avatar could not be saved. Try again.' => 'Avatarı saxlamaq mümkün olmadı. Yenidən cəhd edin.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Qeydlər',
       'Others can mention me' => 'Başqaları məni qeyd edə bilər',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Kimsə mesajda və ya şərhdə @%s yazanda bildiriş alırsınız. Bu funksiya söndürüldükdə istifadəçi adınız təklif edilmir və qeyd edildiyiniz barədə bildiriş göndərilmir.',
+      'Privacy' => 'Məxfilik',
+      'Guests can see my profile' => 'Qonaqlar profilimi görə bilər',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Qonaqlar və axtarış sistemləri nikinizi, avatarınızı, statusunuzu, rolunuzu, qeydiyyat tarixinizi, karmanızı və açıq bölmələrdə yazdıqlarınızı görür. Adınızı, əlaqə məlumatlarınızı və ad gününüzü yalnız üzvlər görür.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Qonaqlara şəhərimi, cinsimi, son ziyarətimi və haqqımda yazdıqlarımı da göstər',
       'Text entering' => 'Mətnin daxil edilməsi',
       'Height of field' => 'Sahənin hündürlüyü',
       'Appearance' => 'Görünüş',
@@ -302,6 +319,7 @@
         0 => 'mənfi qiymət',
         1 => 'mənfi qiymət',
       ),
+      'Sign in to see the whole profile' => 'Profili tam görmək üçün daxil olun',
       'Nobody has rated this member yet.' => 'Bu üzvü hələ heç kim qiymətləndirməyib.',
       'vote in the last 24 hours' => 
       array (

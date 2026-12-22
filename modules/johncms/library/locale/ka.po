@@ -453,6 +453,22 @@ msgstr "შესამოწმებელი სტატიები"
 msgid "Library is closed"
 msgstr "ბიბლიოთეკა დახურულია"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "სტატია ბიბლიოთეკაში"
+msgstr[1] "სტატია ბიბლიოთეკაში"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "სტატია"
+msgstr[1] "სტატია"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "სტატიები ბიბლიოთეკაში"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "ქვეგანყოფილების დამატება"

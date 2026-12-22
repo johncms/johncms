@@ -119,6 +119,17 @@
       'files added today' => 'бүгүн кошулган файл',
       'Downloads on moderation' => 'Жүктөө текшерилүүдө',
       'Downloads are closed' => 'Жүктөөлөр жабык',
+      'file in the downloads' => 
+      array (
+        0 => 'жүктөөлөр файлы',
+        1 => 'жүктөөлөр файлы',
+      ),
+      'file' => 
+      array (
+        0 => 'файл',
+        1 => 'файл',
+      ),
+      'Files in the downloads' => 'Жүктөөлөрдөгү файлдар',
       'by time' => 'убакыт боюнча',
       'by name' => 'аты боюнча',
       'Top level' => 'Башкы деңгээл',

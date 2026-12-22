@@ -635,6 +635,34 @@ msgstr "ข้อความสั้นเกินไป"
 msgid "Message already exists"
 msgstr "มีโพสต์นี้อยู่แล้ว"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "โพสต์ในฟอรัม"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "โพสต์"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "กระทู้ในฟอรัม"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "กระทู้"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "โพสต์ในฟอรัม"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "ผู้ดูแลกระทู้"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

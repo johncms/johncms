@@ -448,6 +448,20 @@ msgstr "บทความที่รอการตรวจสอบ"
 msgid "Library is closed"
 msgstr "ห้องสมุดปิดอยู่"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "บทความในห้องสมุด"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "บทความ"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "บทความในห้องสมุด"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "เพิ่มหมวดย่อย"

@@ -635,6 +635,46 @@ msgstr "Tekst jest za krótki"
 msgid "Message already exists"
 msgstr "Post już istnieje"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "post na forum"
+msgstr[1] "posty na forum"
+msgstr[2] "postów na forum"
+msgstr[3] "postów na forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "post"
+msgstr[1] "posty"
+msgstr[2] "postów"
+msgstr[3] "postów"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "temat na forum"
+msgstr[1] "tematy na forum"
+msgstr[2] "tematów na forum"
+msgstr[3] "tematów na forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "temat"
+msgstr[1] "tematy"
+msgstr[2] "tematów"
+msgstr[3] "tematów"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "Posty na forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "Opiekun tematów"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

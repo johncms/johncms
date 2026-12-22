@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'Gizlenen temalaryň we habarlaryň sanawyny arassalamak',
       'Text is too short' => 'Tekst aşa gysga',
       'Message already exists' => 'Habar eýýäm bar',
+      'forum post' => 
+      array (
+        0 => 'forum habary',
+        1 => 'forum habary',
+      ),
+      'post' => 
+      array (
+        0 => 'habar',
+        1 => 'habar',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'forum temasy',
+        1 => 'forum temasy',
+      ),
+      'topic' => 
+      array (
+        0 => 'tema',
+        1 => 'tema',
+      ),
+      'Posts on the forum' => 'Forumdaky habarlar',
+      'Curator of the topics' => 'Kuratory bolýan temalary',
       'Edit' => 'Üýtget',
       'Add subsection' => 'Içki bölüm goş',
       'Open on the site' => 'Saýtda aç',

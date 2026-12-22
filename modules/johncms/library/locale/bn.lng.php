@@ -104,6 +104,17 @@
       'articles added today' => 'আজ যোগ করা নিবন্ধ',
       'Articles on moderation' => 'পর্যালোচনার অপেক্ষায় থাকা নিবন্ধ',
       'Library is closed' => 'লাইব্রেরি বন্ধ',
+      'library article' => 
+      array (
+        0 => 'লাইব্রেরির নিবন্ধ',
+        1 => 'লাইব্রেরির নিবন্ধ',
+      ),
+      'article' => 
+      array (
+        0 => 'নিবন্ধ',
+        1 => 'নিবন্ধ',
+      ),
+      'Articles in the library' => 'লাইব্রেরির নিবন্ধ',
       'Add subsection' => 'উপবিভাগ যোগ করুন',
       'Read the library' => 'লাইব্রেরির নিবন্ধ পড়ার অনুমতি',
       'Manage the sections and the articles' => 'বিভাগ ও নিবন্ধ পরিচালনার অনুমতি',

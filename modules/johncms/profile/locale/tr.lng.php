@@ -84,6 +84,9 @@
       'For registered users only' => 'Yalnızca kayıtlı kullanıcılar için',
       'Ban' => 'Yasak',
       'Delete a karma entry' => 'Karma kaydını silme',
+      '%s — member profile' => '%s — kullanıcı profili',
+      '%s — profile and publications' => '%s — profil ve yayınlar',
+      'On the site since %s' => 'Katılım tarihi: %s',
       'It is necessary to fill in all fields' => 'Tüm alanları doldurmanız gerekir',
       'Old password entered incorrectly' => 'Eski parola yanlış',
       'The password confirmation you entered is wrong' => 'Girdiğiniz parola ile doğrulama parolası eşleşmiyor',
@@ -146,6 +149,16 @@
       'Reason' => 'Neden',
       'Apply Ban' => 'Yasağı uygula',
       'Cancel' => 'İptal',
+      'comment' => 
+      array (
+        0 => 'yorum',
+        1 => 'yorum',
+      ),
+      'reaction' => 
+      array (
+        0 => 'tepki',
+        1 => 'tepki',
+      ),
       'Hidden' => 'Gizli',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Görsel açılamadı. JPG, PNG, GIF veya WebP dosyası seçin.',
       'The avatar could not be saved. Try again.' => 'Avatar kaydedilemedi. Tekrar deneyin.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Bahsetmeler',
       'Others can mention me' => 'Başkaları benden bahsedebilir',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Birisi bir mesajda veya yorumda @%s yazdığında bildirim alırsınız. Bu ayar kapalı olduğunda kullanıcı adınız önerilmez ve sizden bahsedildiğinde bildirim almazsınız.',
+      'Privacy' => 'Gizlilik',
+      'Guests can see my profile' => 'Misafirler profilimi görebilir',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Misafirler ve arama motorları takma adınızı, avatarınızı, durumunuzu, rolünüzü, kayıt tarihinizi, karmanızı ve açık bölümlerde yazdıklarınızı görür. Adınızı, iletişim bilgilerinizi ve doğum gününüzü yalnızca kullanıcılar görür.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Misafirlere şehrimi, cinsiyetimi, son ziyaretimi ve hakkımda yazdıklarımı da göster',
       'Text entering' => 'Metin girişi',
       'Height of field' => 'Alan yüksekliği',
       'Appearance' => 'Görünüm',
@@ -302,6 +319,7 @@
         0 => 'olumsuz oy',
         1 => 'olumsuz oy',
       ),
+      'Sign in to see the whole profile' => 'Profilin tamamını görmek için giriş yapın',
       'Nobody has rated this member yet.' => 'Bu kullanıcıya henüz kimse oy vermedi.',
       'vote in the last 24 hours' => 
       array (

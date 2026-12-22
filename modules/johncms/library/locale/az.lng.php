@@ -104,6 +104,17 @@
       'articles added today' => 'Bu gün əlavə edilmiş məqalələr',
       'Articles on moderation' => 'Yoxlama gözləyən məqalələr',
       'Library is closed' => 'Kitabxana bağlıdır',
+      'library article' => 
+      array (
+        0 => 'kitabxana məqaləsi',
+        1 => 'kitabxana məqaləsi',
+      ),
+      'article' => 
+      array (
+        0 => 'məqalə',
+        1 => 'məqalə',
+      ),
+      'Articles in the library' => 'Kitabxanadakı məqalələr',
       'Add subsection' => 'Alt bölmə əlavə et',
       'Read the library' => 'Kitabxanada oxu',
       'Manage the sections and the articles' => 'Bölmələri və məqalələri idarə et',

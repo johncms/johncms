@@ -84,6 +84,9 @@
       'For registered users only' => 'Faqat roʻyxatdan oʻtgan foydalanuvchilar uchun',
       'Ban' => 'Taqiq',
       'Delete a karma entry' => 'Karma yozuvini oʻchirish',
+      '%s — member profile' => '%s — aʼzo profili',
+      '%s — profile and publications' => '%s — profil va nashrlar',
+      'On the site since %s' => 'Saytga qoʻshilgan sana: %s',
       'It is necessary to fill in all fields' => 'Barcha maydonlarni toʻldirish kerak',
       'Old password entered incorrectly' => 'Eski parol notoʻgʻri kiritilgan',
       'The password confirmation you entered is wrong' => 'Tasdiqlash uchun kiritilgan parol mos kelmadi',
@@ -146,6 +149,16 @@
       'Reason' => 'Sababi',
       'Apply Ban' => 'Taqiqni qoʻllash',
       'Cancel' => 'Bekor qilish',
+      'comment' => 
+      array (
+        0 => 'sharh',
+        1 => 'sharh',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reaksiya',
+        1 => 'reaksiya',
+      ),
       'Hidden' => 'Yashirilgan',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Suratni ochib boʻlmadi. JPG, PNG, GIF yoki WebP faylini tanlang.',
       'The avatar could not be saved. Try again.' => 'Avatarni saqlab boʻlmadi. Qayta urinib koʻring.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Eslatib oʻtishlar',
       'Others can mention me' => 'Boshqalar meni eslatib oʻtishi mumkin',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Kimdir xabar yoki sharhda @%s deb yozsa, sizga bildirishnoma keladi. Bu sozlama oʻchirilsa, foydalanuvchi nomingiz taklif qilinmaydi va sizni eslatib oʻtishganda bildirishnoma kelmaydi.',
+      'Privacy' => 'Maxfiylik',
+      'Guests can see my profile' => 'Mehmonlar profilimni koʻra oladi',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Mehmonlar va qidiruv tizimlari taxallusingiz, avataringiz, holatingiz, rolingiz, roʻyxatdan oʻtgan sanangiz, karmangiz va ochiq boʻlimlarda yozganlaringizni koʻradi. Ismingiz, aloqa maʼlumotlaringiz va tugʻilgan kuningiz faqat aʼzolarga koʻrsatiladi.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Mehmonlarga shahrim, jinsim, soʻnggi tashrifim va oʻzim haqimda yozganlarimni ham koʻrsatish',
       'Text entering' => 'Matn kiritish',
       'Height of field' => 'Maydon balandligi',
       'Appearance' => 'Tashqi koʻrinishi',
@@ -302,6 +319,7 @@
         0 => 'salbiy baho',
         1 => 'salbiy baho',
       ),
+      'Sign in to see the whole profile' => 'Profilni toʻliq koʻrish uchun tizimga kiring',
       'Nobody has rated this member yet.' => 'Bu foydalanuvchini hali hech kim baholamagan.',
       'vote in the last 24 hours' => 
       array (

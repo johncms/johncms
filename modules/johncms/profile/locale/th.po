@@ -339,6 +339,22 @@ msgstr "การแบน"
 msgid "Delete a karma entry"
 msgstr "ลบรายการคาร์มา"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — โปรไฟล์สมาชิก"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — โปรไฟล์และผลงาน"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "เป็นสมาชิกตั้งแต่ %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "ต้องกรอกข้อมูลทุกช่อง"
@@ -616,6 +632,16 @@ msgstr "แบน"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "ยกเลิก"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "ความคิดเห็น"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "การแสดงความรู้สึก"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1040,6 +1066,22 @@ msgstr "ผู้อื่นกล่าวถึงฉันได้"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "เมื่อมีคนเขียน @%s ในโพสต์หรือความคิดเห็น คุณจะได้รับการแจ้งเตือน หากปิด ตัวเลือกชื่อผู้ใช้จะไม่แนะนำชื่อของคุณและการกล่าวถึงจะไม่ส่งการแจ้งเตือน"
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "ความเป็นส่วนตัว"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "ผู้เยี่ยมชมดูโปรไฟล์ของฉันได้"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "ผู้เยี่ยมชมและเครื่องมือค้นหาจะเห็นชื่อเล่น รูปประจำตัว สถานะ บทบาท วันที่ลงทะเบียน คาร์มา และสิ่งที่คุณเขียนในส่วนที่เปิดให้ทุกคนดู ชื่อ ข้อมูลติดต่อ และวันเกิดของคุณจะแสดงแก่สมาชิกเท่านั้น"
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "แสดงเมือง เพศ การเข้าชมล่าสุด และสิ่งที่ฉันเขียนเกี่ยวกับตัวเองแก่ผู้เยี่ยมชมด้วย"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "การป้อนข้อความ"
@@ -1180,6 +1222,10 @@ msgstr[0] "คะแนนบวก"
 msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "คะแนนลบ"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "เข้าสู่ระบบเพื่อดูโปรไฟล์ทั้งหมด"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

@@ -119,6 +119,17 @@
       'files added today' => 'ফাইল আজ যোগ হয়েছে',
       'Downloads on moderation' => 'পর্যালোচনার অপেক্ষায় থাকা ডাউনলোড',
       'Downloads are closed' => 'ডাউনলোড বিভাগ বন্ধ আছে',
+      'file in the downloads' => 
+      array (
+        0 => 'ডাউনলোডে থাকা ফাইল',
+        1 => 'ডাউনলোডে থাকা ফাইল',
+      ),
+      'file' => 
+      array (
+        0 => 'ফাইল',
+        1 => 'ফাইল',
+      ),
+      'Files in the downloads' => 'ডাউনলোডে থাকা ফাইল',
       'by time' => 'সময় অনুযায়ী',
       'by name' => 'নাম অনুযায়ী',
       'Top level' => 'মূল স্তর',

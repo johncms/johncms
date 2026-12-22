@@ -453,6 +453,22 @@ msgstr "Yoxlama gözləyən məqalələr"
 msgid "Library is closed"
 msgstr "Kitabxana bağlıdır"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "kitabxana məqaləsi"
+msgstr[1] "kitabxana məqaləsi"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "məqalə"
+msgstr[1] "məqalə"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Kitabxanadakı məqalələr"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Alt bölmə əlavə et"

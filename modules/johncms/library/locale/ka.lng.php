@@ -104,6 +104,17 @@
       'articles added today' => 'დღეს დამატებული სტატიები',
       'Articles on moderation' => 'შესამოწმებელი სტატიები',
       'Library is closed' => 'ბიბლიოთეკა დახურულია',
+      'library article' => 
+      array (
+        0 => 'სტატია ბიბლიოთეკაში',
+        1 => 'სტატია ბიბლიოთეკაში',
+      ),
+      'article' => 
+      array (
+        0 => 'სტატია',
+        1 => 'სტატია',
+      ),
+      'Articles in the library' => 'სტატიები ბიბლიოთეკაში',
       'Add subsection' => 'ქვეგანყოფილების დამატება',
       'Read the library' => 'ბიბლიოთეკის კითხვა',
       'Manage the sections and the articles' => 'განყოფილებებისა და სტატიების მართვა',

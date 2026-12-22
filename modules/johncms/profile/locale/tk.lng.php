@@ -84,6 +84,9 @@
       'For registered users only' => 'Diňe hasaba alnan ulanyjylar üçin',
       'Ban' => 'Gadaganlyk',
       'Delete a karma entry' => 'Karma ýazgysyny poz',
+      '%s — member profile' => '%s — agzanyň profili',
+      '%s — profile and publications' => '%s — profil we neşirler',
+      'On the site since %s' => 'Saýta goşulan wagty: %s',
       'It is necessary to fill in all fields' => 'Ähli meýdanlary doldurmak gerek',
       'Old password entered incorrectly' => 'Köne parol nädogry girizildi',
       'The password confirmation you entered is wrong' => 'Gaýtadan girizen parolyňyz täze parol bilen gabat gelenok',
@@ -146,6 +149,16 @@
       'Reason' => 'Sebäp',
       'Apply Ban' => 'Gadaganlyk goý',
       'Cancel' => 'Ýatyr',
+      'comment' => 
+      array (
+        0 => 'teswir',
+        1 => 'teswir',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reaksiýa',
+        1 => 'reaksiýa',
+      ),
       'Hidden' => 'Gizlenen',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Suraty açyp bolmady. JPG, PNG, GIF ýa-da WebP faýlyny saýlaň.',
       'The avatar could not be saved. Try again.' => 'Awatary saklap bolmady. Gaýtadan synanyşyň.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Ýatlamalar',
       'Others can mention me' => 'Beýlekiler meni ýatlap biler',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Kimdir biri habarda ýa-da teswirde @%s ýazsa, size bildiriş geler. Bu sazlama öçürilse, ulanyjy adyňyz teklip edilmez we sizi ýatlasalar, bildiriş gelmez.',
+      'Privacy' => 'Gizlinlik',
+      'Guests can see my profile' => 'Myhmanlar profilimi görüp bilýär',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Myhmanlar we gözleg ulgamlary lakamyňyzy, awataryňyzy, ýagdaýyňyzy, roluňyzy, hasaba alnan senäňizi, karmaňyzy we açyk bölümlerde ýazanlaryňyzy görýär. Adyňyzy, habarlaşmak üçin maglumatlaryňyzy we doglan günüňizi diňe agzalar görýär.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Myhmanlara şäherimi, jynsymy, soňky saparymy we özüm hakda ýazanlarymy hem görkezmek',
       'Text entering' => 'Tekst girizmek',
       'Height of field' => 'Meýdanyň beýikligi',
       'Appearance' => 'Daşky görnüş',
@@ -302,6 +319,7 @@
         0 => 'otrisatel baha',
         1 => 'otrisatel baha',
       ),
+      'Sign in to see the whole profile' => 'Profili doly görmek üçin hasabyňyza giriň',
       'Nobody has rated this member yet.' => 'Bu agza entek hiç kim baha bermedi.',
       'vote in the last 24 hours' => 
       array (

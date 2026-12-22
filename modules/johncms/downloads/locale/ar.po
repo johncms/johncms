@@ -526,6 +526,30 @@ msgstr "التنزيلات بانتظار المراجعة"
 msgid "Downloads are closed"
 msgstr "قسم التنزيلات مغلق"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "ملف في التنزيلات"
+msgstr[1] "ملف في التنزيلات"
+msgstr[2] "ملف في التنزيلات"
+msgstr[3] "ملفات في التنزيلات"
+msgstr[4] "ملفًا في التنزيلات"
+msgstr[5] "ملف في التنزيلات"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "ملف"
+msgstr[1] "ملف"
+msgstr[2] "ملف"
+msgstr[3] "ملفات"
+msgstr[4] "ملفًا"
+msgstr[5] "ملف"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "الملفات في التنزيلات"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "بحسب الوقت"

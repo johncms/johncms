@@ -3307,6 +3307,18 @@ msgstr "Yeni hesablar təsdiq gözləyir"
 msgid "An administrator lets every new account in by hand."
 msgstr "Administrator hər yeni hesabı əl ilə təsdiqləyir."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Üzvlərin profilləri"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Qonaqlara üzvün qısa kartını göstər"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Qonaqlar və axtarış sistemləri niki, avatarı, statusu, rolu, qeydiyyat tarixini, karmanı və üzvün yazdıqlarını görür. Şəhəri və digər məlumatları əlavə etmək və ya kartı gizlətmək barədə hər üzv öz parametrlərində qərar verir."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Kitabxanada şərhlər"

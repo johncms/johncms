@@ -491,6 +491,20 @@ msgstr "待審核的檔案"
 msgid "Downloads are closed"
 msgstr "下載已關閉"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "個下載區檔案"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "個檔案"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "下載區的檔案"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "依時間"

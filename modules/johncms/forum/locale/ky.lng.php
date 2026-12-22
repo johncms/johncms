@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'Жашырылган темалардын жана билдирүүлөрдүн тизмелерин тазалоо',
       'Text is too short' => 'Тексти өтө эле кыска',
       'Message already exists' => 'Мындай билдирүү мурда болгон',
+      'forum post' => 
+      array (
+        0 => 'форум билдирүүсү',
+        1 => 'форум билдирүүсү',
+      ),
+      'post' => 
+      array (
+        0 => 'билдирүү',
+        1 => 'билдирүү',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'форум темасы',
+        1 => 'форум темасы',
+      ),
+      'topic' => 
+      array (
+        0 => 'тема',
+        1 => 'тема',
+      ),
+      'Posts on the forum' => 'Форумдагы билдирүүлөр',
+      'Curator of the topics' => 'Куратору болгон темалар',
       'Edit' => 'Оңдоо',
       'Add subsection' => 'Ички бөлүм кошуу',
       'Open on the site' => 'Сайттан ачуу',

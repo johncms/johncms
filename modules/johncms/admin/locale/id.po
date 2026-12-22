@@ -3297,6 +3297,18 @@ msgstr "Akun baru menunggu persetujuan"
 msgid "An administrator lets every new account in by hand."
 msgstr "Admin menyetujui setiap akun baru secara manual."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Profil anggota"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Tampilkan kartu ringkas anggota kepada pengunjung"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Pengunjung dan mesin pencari melihat nama panggilan, avatar, status, peran, tanggal pendaftaran, karma, dan tulisan anggota. Setiap anggota menentukan di pengaturannya apakah akan menambahkan kota dan rincian lain atau menyembunyikan kartu."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Komentar di perpustakaan"

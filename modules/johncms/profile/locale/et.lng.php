@@ -84,6 +84,9 @@
       'For registered users only' => 'Ainult registreeritud kasutajatele',
       'Ban' => 'Bänn',
       'Delete a karma entry' => 'Kustuta karmakirje',
+      '%s — member profile' => '%s — kasutaja profiil',
+      '%s — profile and publications' => '%s — profiil ja postitused',
+      'On the site since %s' => 'Saidil alates %s',
       'It is necessary to fill in all fields' => 'Täida kõik väljad',
       'Old password entered incorrectly' => 'Vana parool sisestati valesti',
       'The password confirmation you entered is wrong' => 'Paroolikinnitus ei ühti',
@@ -146,6 +149,16 @@
       'Reason' => 'Põhjus',
       'Apply Ban' => 'Rakenda bänn',
       'Cancel' => 'Loobu',
+      'comment' => 
+      array (
+        0 => 'kommentaar',
+        1 => 'kommentaari',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reaktsioon',
+        1 => 'reaktsiooni',
+      ),
       'Hidden' => 'Peidetud',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Pilti ei õnnestunud avada. Vali JPG-, PNG-, GIF- või WebP-fail.',
       'The avatar could not be saved. Try again.' => 'Profiilipilti ei õnnestunud salvestada. Proovi uuesti.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Mainimised',
       'Others can mention me' => 'Teised saavad mind mainida',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Kui keegi kirjutab postituses või kommentaaris @%s, saad teavituse. Kui see valik on välja lülitatud, sinu kasutajanime ei pakuta ja mainimisest ei teavitata.',
+      'Privacy' => 'Privaatsus',
+      'Guests can see my profile' => 'Külalised näevad minu profiili',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Külalised ja otsingumootorid näevad sinu hüüdnime, profiilipilti, olekut, rolli, registreerumise kuupäeva, karmat ja seda, mida oled avatud jaotistes kirjutanud. Nime, kontakte ja sünnipäeva näevad ainult sisse loginud kasutajad.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Näita külalistele ka minu linna, sugu, viimast külastust ja seda, mida olen endast kirjutanud',
       'Text entering' => 'Teksti sisestamine',
       'Height of field' => 'Välja kõrgus',
       'Appearance' => 'Välimus',
@@ -302,6 +319,7 @@
         0 => 'negatiivne hinnang',
         1 => 'negatiivset hinnangut',
       ),
+      'Sign in to see the whole profile' => 'Kogu profiili nägemiseks logi sisse',
       'Nobody has rated this member yet.' => 'Keegi pole seda kasutajat veel hinnanud.',
       'vote in the last 24 hours' => 
       array (

@@ -3317,6 +3317,18 @@ msgstr "Novi nalozi čekaju odobrenje"
 msgid "An administrator lets every new account in by hand."
 msgstr "Administrator ručno odobrava svaki novi nalog."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Profili korisnika"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Prikaži gostima kratku karticu korisnika"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Gosti i pretraživači vide nadimak, avatar, status, ulogu, datum registracije, karmu i ono što je korisnik napisao. Svaki korisnik u svojim podešavanjima odlučuje da li će dodati grad i druge podatke ili sakriti karticu."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Komentari u biblioteci"

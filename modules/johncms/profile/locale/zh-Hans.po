@@ -339,6 +339,22 @@ msgstr "封禁"
 msgid "Delete a karma entry"
 msgstr "删除声望记录"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — 成员资料"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — 个人资料与发表内容"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "加入本站时间：%s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "请填写所有字段"
@@ -616,6 +632,16 @@ msgstr "执行封禁"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "取消"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "条评论"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "次表情回应"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1040,6 +1066,22 @@ msgstr "允许他人提及我"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "有人在帖子或评论中输入 @%s 时，您会收到通知。关闭后，您的用户名不会出现在建议列表中，您也不会收到提及通知。"
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "隐私"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "游客可以查看我的资料"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "游客和搜索引擎可以看到您的昵称、头像、状态、角色、注册日期、声望以及您在公开版块发表的内容。您的姓名、联系方式和生日仅对成员显示。"
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "同时向游客显示我的城市、性别、最后访问时间和个人简介"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "文本输入"
@@ -1180,6 +1222,10 @@ msgstr[0] "次好评"
 msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "次差评"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "登录后即可查看完整资料"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

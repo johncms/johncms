@@ -635,6 +635,46 @@ msgstr "Tekstas per trumpas"
 msgid "Message already exists"
 msgstr "Pranešimas jau yra"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "pranešimas forume"
+msgstr[1] "pranešimai forume"
+msgstr[2] "pranešimo forume"
+msgstr[3] "pranešimų forume"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "pranešimas"
+msgstr[1] "pranešimai"
+msgstr[2] "pranešimo"
+msgstr[3] "pranešimų"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "tema forume"
+msgstr[1] "temos forume"
+msgstr[2] "temos forume"
+msgstr[3] "temų forume"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "tema"
+msgstr[1] "temos"
+msgstr[2] "temos"
+msgstr[3] "temų"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "Pranešimai forume"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "Temų prižiūrėtojas"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

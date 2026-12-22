@@ -3297,6 +3297,18 @@ msgstr "新帳號須等待審核"
 msgid "An administrator lets every new account in by hand."
 msgstr "管理員會逐一人工核准每個新帳號。"
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "會員個人檔案"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "向訪客顯示會員的簡要名片"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "訪客和搜尋引擎可以看到暱稱、頭像、狀態、角色、註冊日期、聲望以及會員發表的內容。是否加入城市等其他資訊或隱藏名片，由會員在自己的設定中決定。"
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "圖書館中的評論"

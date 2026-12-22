@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'Die Listen ausgeblendeter Themen und Beiträge leeren',
       'Text is too short' => 'Der Text ist zu kurz',
       'Message already exists' => 'Dieser Beitrag existiert bereits.',
+      'forum post' => 
+      array (
+        0 => 'Beitrag im Forum',
+        1 => 'Beiträge im Forum',
+      ),
+      'post' => 
+      array (
+        0 => 'Beitrag',
+        1 => 'Beiträge',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'Thema im Forum',
+        1 => 'Themen im Forum',
+      ),
+      'topic' => 
+      array (
+        0 => 'Thema',
+        1 => 'Themen',
+      ),
+      'Posts on the forum' => 'Beiträge im Forum',
+      'Curator of the topics' => 'Betreute Themen',
       'Edit' => 'Bearbeiten',
       'Add subsection' => 'Unterbereich hinzufügen',
       'Open on the site' => 'Auf der Website öffnen',

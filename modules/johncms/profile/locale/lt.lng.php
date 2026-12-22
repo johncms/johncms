@@ -92,6 +92,9 @@
       'For registered users only' => 'Tik registruotiems vartotojams',
       'Ban' => 'Blokavimas',
       'Delete a karma entry' => 'Ištrinti karmos įrašą',
+      '%s — member profile' => '%s — vartotojo profilis',
+      '%s — profile and publications' => '%s — profilis ir publikacijos',
+      'On the site since %s' => 'Svetainėje nuo %s',
       'It is necessary to fill in all fields' => 'Užpildykite visus laukus',
       'Old password entered incorrectly' => 'Senas slaptažodis įvestas neteisingai',
       'The password confirmation you entered is wrong' => 'Slaptažodžio patvirtinimas nesutampa',
@@ -154,6 +157,20 @@
       'Reason' => 'Priežastis',
       'Apply Ban' => 'Taikyti blokavimą',
       'Cancel' => 'Atšaukti',
+      'comment' => 
+      array (
+        0 => 'komentaras',
+        1 => 'komentarai',
+        2 => 'komentaro',
+        3 => 'komentarų',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reakcija',
+        1 => 'reakcijos',
+        2 => 'reakcijos',
+        3 => 'reakcijų',
+      ),
       'Hidden' => 'Paslėpta',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Nepavyko atidaryti paveikslėlio. Pasirinkite JPG, PNG, GIF arba WebP failą.',
       'The avatar could not be saved. Try again.' => 'Nepavyko išsaugoti profilio paveikslėlio. Bandykite dar kartą.',
@@ -250,6 +267,10 @@
       'Mentions' => 'Paminėjimai',
       'Others can mention me' => 'Kiti gali mane paminėti',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Kai kas nors pranešime ar komentare parašo @%s, gaunate pranešimą. Išjungus šį nustatymą jūsų vartotojo vardas nesiūlomas, o apie paminėjimus nepranešama.',
+      'Privacy' => 'Privatumas',
+      'Guests can see my profile' => 'Svečiai gali matyti mano profilį',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Svečiai ir paieškos sistemos mato jūsų slapyvardį, profilio paveikslėlį, būseną, vaidmenį, registracijos datą, karmą ir tai, ką parašėte atviruose skyriuose. Vardą, kontaktus ir gimtadienį mato tik prisijungę vartotojai.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Svečiams taip pat rodyti mano miestą, lytį, paskutinį apsilankymą ir tai, ką parašiau apie save',
       'Text entering' => 'Teksto įvedimas',
       'Height of field' => 'Lauko aukštis',
       'Appearance' => 'Išvaizda',
@@ -324,6 +345,7 @@
         2 => 'neigiamo įvertinimo',
         3 => 'neigiamų įvertinimų',
       ),
+      'Sign in to see the whole profile' => 'Prisijunkite, kad matytumėte visą profilį',
       'Nobody has rated this member yet.' => 'Šio vartotojo dar niekas neįvertino.',
       'vote in the last 24 hours' => 
       array (

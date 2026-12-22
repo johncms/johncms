@@ -3317,6 +3317,18 @@ msgstr "Conturile noi așteaptă aprobarea"
 msgid "An administrator lets every new account in by hand."
 msgstr "Un administrator aprobă manual fiecare cont nou."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Profilurile utilizatorilor"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Afișează oaspeților o fișă scurtă a utilizatorului"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Oaspeții și motoarele de căutare văd porecla, avatarul, starea, rolul, data înregistrării, karma și ce a scris utilizatorul. Fiecare utilizator hotărăște în setările sale dacă adaugă orașul și alte date sau dacă ascunde fișa."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Comentarii în bibliotecă"

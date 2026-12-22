@@ -119,6 +119,17 @@
       'files added today' => 'fichiers ajoutés aujourd’hui',
       'Downloads on moderation' => 'Téléchargements en attente de modération',
       'Downloads are closed' => 'Les téléchargements sont fermés',
+      'file in the downloads' => 
+      array (
+        0 => 'fichier dans les téléchargements',
+        1 => 'fichiers dans les téléchargements',
+      ),
+      'file' => 
+      array (
+        0 => 'fichier',
+        1 => 'fichiers',
+      ),
+      'Files in the downloads' => 'Fichiers dans les téléchargements',
       'by time' => 'par date',
       'by name' => 'par nom',
       'Top level' => 'Racine',

@@ -453,6 +453,22 @@ msgstr "جائزے کے منتظر مضامین"
 msgid "Library is closed"
 msgstr "لائبریری بند ہے"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "لائبریری میں مضمون"
+msgstr[1] "لائبریری میں مضامین"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "مضمون"
+msgstr[1] "مضامین"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "لائبریری میں مضامین"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "ذیلی سیکشن شامل کریں"

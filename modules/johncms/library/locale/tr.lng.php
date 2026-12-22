@@ -104,6 +104,17 @@
       'articles added today' => 'bugün eklenen makale',
       'Articles on moderation' => 'İnceleme bekleyen makaleler',
       'Library is closed' => 'Kütüphane kapalı',
+      'library article' => 
+      array (
+        0 => 'kütüphane makalesi',
+        1 => 'kütüphane makalesi',
+      ),
+      'article' => 
+      array (
+        0 => 'makale',
+        1 => 'makale',
+      ),
+      'Articles in the library' => 'Kütüphanedeki makaleler',
       'Add subsection' => 'Alt bölüm ekle',
       'Read the library' => 'Kütüphaneyi okuma',
       'Manage the sections and the articles' => 'Bölümleri ve makaleleri yönetme',

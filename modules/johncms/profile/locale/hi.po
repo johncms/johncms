@@ -343,6 +343,22 @@ msgstr "प्रतिबंध"
 msgid "Delete a karma entry"
 msgstr "कर्मा रिकॉर्ड मिटाएँ"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — सदस्य की प्रोफ़ाइल"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — प्रोफ़ाइल और प्रकाशन"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "साइट से जुड़ने की तारीख: %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "सभी फ़ील्ड भरना ज़रूरी है"
@@ -620,6 +636,18 @@ msgstr "प्रतिबंध लगाएँ"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "रद्द करें"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "टिप्पणी"
+msgstr[1] "टिप्पणियाँ"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "प्रतिक्रिया"
+msgstr[1] "प्रतिक्रियाएँ"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1044,6 +1072,22 @@ msgstr "दूसरे लोग मेरा उल्लेख कर सक�
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "जब कोई पोस्ट या टिप्पणी में @%s लिखता है, तो आपको सूचना मिलती है। इसे बंद रखने पर आपका उपयोगकर्ता नाम सुझावों में नहीं आएगा और उल्लेख की सूचना नहीं मिलेगी।"
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "गोपनीयता"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "अतिथि मेरी प्रोफ़ाइल देख सकते हैं"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "अतिथि और सर्च इंजन आपका उपनाम, अवतार, स्थिति, भूमिका, पंजीकरण की तारीख, कर्मा और खुले अनुभागों में आपका लिखा हुआ देखते हैं। आपका नाम, संपर्क और जन्मदिन केवल सदस्यों को दिखते हैं।"
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "अतिथियों को मेरा शहर, लिंग, पिछली विज़िट और अपने बारे में मेरा लिखा हुआ भी दिखाएँ"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "टेक्स्ट दर्ज करना"
@@ -1191,6 +1235,10 @@ msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "नकारात्मक रेटिंग"
 msgstr[1] "नकारात्मक रेटिंग"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "पूरी प्रोफ़ाइल देखने के लिए साइन इन करें"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

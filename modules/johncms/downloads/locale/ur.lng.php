@@ -119,6 +119,17 @@
       'files added today' => 'آج شامل کی گئی فائلیں',
       'Downloads on moderation' => 'جائزے کے منتظر ڈاؤن لوڈز',
       'Downloads are closed' => 'ڈاؤن لوڈز بند ہیں',
+      'file in the downloads' => 
+      array (
+        0 => 'ڈاؤن لوڈز میں فائل',
+        1 => 'ڈاؤن لوڈز میں فائلیں',
+      ),
+      'file' => 
+      array (
+        0 => 'فائل',
+        1 => 'فائلیں',
+      ),
+      'Files in the downloads' => 'ڈاؤن لوڈز میں فائلیں',
       'by time' => 'وقت کے لحاظ سے',
       'by name' => 'نام کے لحاظ سے',
       'Top level' => 'بالائی سطح',

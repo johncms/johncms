@@ -498,6 +498,22 @@ msgstr "Модерациядағы жүктеулер"
 msgid "Downloads are closed"
 msgstr "Жүктеулер бөлімі жабық"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "жүктеулер файлы"
+msgstr[1] "жүктеулер файлы"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "файл"
+msgstr[1] "файл"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Жүктеулердегі файлдар"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "уақыты бойынша"

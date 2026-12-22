@@ -635,6 +635,54 @@ msgstr "النص قصير جداً"
 msgid "Message already exists"
 msgstr "الرسالة موجودة بالفعل"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "مشاركة في المنتدى"
+msgstr[1] "مشاركة في المنتدى"
+msgstr[2] "مشاركة في المنتدى"
+msgstr[3] "مشاركات في المنتدى"
+msgstr[4] "مشاركةً في المنتدى"
+msgstr[5] "مشاركة في المنتدى"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "مشاركة"
+msgstr[1] "مشاركة"
+msgstr[2] "مشاركة"
+msgstr[3] "مشاركات"
+msgstr[4] "مشاركةً"
+msgstr[5] "مشاركة"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "موضوع في المنتدى"
+msgstr[1] "موضوع في المنتدى"
+msgstr[2] "موضوع في المنتدى"
+msgstr[3] "مواضيع في المنتدى"
+msgstr[4] "موضوعًا في المنتدى"
+msgstr[5] "موضوع في المنتدى"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "موضوع"
+msgstr[1] "موضوع"
+msgstr[2] "موضوع"
+msgstr[3] "مواضيع"
+msgstr[4] "موضوعًا"
+msgstr[5] "موضوع"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "المشاركات في المنتدى"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "قيّم على المواضيع"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

@@ -453,6 +453,22 @@ msgstr "समीक्षा के लिए लेख"
 msgid "Library is closed"
 msgstr "लाइब्रेरी बंद है"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "लाइब्रेरी लेख"
+msgstr[1] "लाइब्रेरी लेख"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "लेख"
+msgstr[1] "लेख"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "लाइब्रेरी में लेख"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "उप-अनुभाग जोड़ें"

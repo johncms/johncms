@@ -109,6 +109,19 @@
       'articles added today' => 'članci dodati danas',
       'Articles on moderation' => 'Članci koji čekaju moderaciju',
       'Library is closed' => 'Biblioteka je zatvorena',
+      'library article' => 
+      array (
+        0 => 'članak u biblioteci',
+        1 => 'članka u biblioteci',
+        2 => 'članaka u biblioteci',
+      ),
+      'article' => 
+      array (
+        0 => 'članak',
+        1 => 'članka',
+        2 => 'članaka',
+      ),
+      'Articles in the library' => 'Članci u biblioteci',
       'Add subsection' => 'Dodaj podsekciju',
       'Read the library' => 'Čitaj biblioteku',
       'Manage the sections and the articles' => 'Upravljaj sekcijama i člancima',

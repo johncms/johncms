@@ -126,6 +126,19 @@
       'files added today' => 'datoteke dodate danas',
       'Downloads on moderation' => 'Preuzimanja koja čekaju moderaciju',
       'Downloads are closed' => 'Preuzimanja su zatvorena',
+      'file in the downloads' => 
+      array (
+        0 => 'datoteka u preuzimanjima',
+        1 => 'datoteke u preuzimanjima',
+        2 => 'datoteka u preuzimanjima',
+      ),
+      'file' => 
+      array (
+        0 => 'datoteka',
+        1 => 'datoteke',
+        2 => 'datoteka',
+      ),
+      'Files in the downloads' => 'Datoteke u preuzimanjima',
       'by time' => 'po vremenu',
       'by name' => 'po nazivu',
       'Top level' => 'Najviši nivo',

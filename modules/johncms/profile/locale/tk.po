@@ -343,6 +343,22 @@ msgstr "Gadaganlyk"
 msgid "Delete a karma entry"
 msgstr "Karma ýazgysyny poz"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — agzanyň profili"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — profil we neşirler"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "Saýta goşulan wagty: %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "Ähli meýdanlary doldurmak gerek"
@@ -620,6 +636,18 @@ msgstr "Gadaganlyk goý"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "Ýatyr"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "teswir"
+msgstr[1] "teswir"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "reaksiýa"
+msgstr[1] "reaksiýa"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1044,6 +1072,22 @@ msgstr "Beýlekiler meni ýatlap biler"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "Kimdir biri habarda ýa-da teswirde @%s ýazsa, size bildiriş geler. Bu sazlama öçürilse, ulanyjy adyňyz teklip edilmez we sizi ýatlasalar, bildiriş gelmez."
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "Gizlinlik"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "Myhmanlar profilimi görüp bilýär"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "Myhmanlar we gözleg ulgamlary lakamyňyzy, awataryňyzy, ýagdaýyňyzy, roluňyzy, hasaba alnan senäňizi, karmaňyzy we açyk bölümlerde ýazanlaryňyzy görýär. Adyňyzy, habarlaşmak üçin maglumatlaryňyzy we doglan günüňizi diňe agzalar görýär."
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "Myhmanlara şäherimi, jynsymy, soňky saparymy we özüm hakda ýazanlarymy hem görkezmek"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "Tekst girizmek"
@@ -1191,6 +1235,10 @@ msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "otrisatel baha"
 msgstr[1] "otrisatel baha"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "Profili doly görmek üçin hasabyňyza giriň"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

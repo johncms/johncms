@@ -84,6 +84,9 @@
       'For registered users only' => 'მხოლოდ რეგისტრირებული მომხმარებლებისთვის',
       'Ban' => 'აკრძალვა',
       'Delete a karma entry' => 'კარმის ჩანაწერის წაშლა',
+      '%s — member profile' => '%s — წევრის პროფილი',
+      '%s — profile and publications' => '%s — პროფილი და პუბლიკაციები',
+      'On the site since %s' => 'საიტზეა ამ თარიღიდან: %s',
       'It is necessary to fill in all fields' => 'ყველა ველი უნდა შეივსოს',
       'Old password entered incorrectly' => 'ძველი პაროლი არასწორია',
       'The password confirmation you entered is wrong' => 'დასადასტურებლად შეყვანილი პაროლი არ ემთხვევა ახალ პაროლს',
@@ -146,6 +149,16 @@
       'Reason' => 'მიზეზი',
       'Apply Ban' => 'დაბლოკვა',
       'Cancel' => 'გაუქმება',
+      'comment' => 
+      array (
+        0 => 'კომენტარი',
+        1 => 'კომენტარი',
+      ),
+      'reaction' => 
+      array (
+        0 => 'რეაქცია',
+        1 => 'რეაქცია',
+      ),
       'Hidden' => 'დამალული',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'სურათის გახსნა ვერ მოხერხდა. აირჩიეთ JPG, PNG, GIF ან WebP ფაილი.',
       'The avatar could not be saved. Try again.' => 'ავატარის შენახვა ვერ მოხერხდა. სცადეთ ხელახლა.',
@@ -242,6 +255,10 @@
       'Mentions' => 'ხსენებები',
       'Others can mention me' => 'სხვებს ჩემი ხსენება შეუძლიათ',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'თუ ვინმე შეტყობინებაში ან კომენტარში დაწერს @%s, თქვენ მიიღებთ შეტყობინებას. ამ ფუნქციის გათიშვისას თქვენი მომხმარებლის სახელი შეთავაზებებში აღარ გამოჩნდება და ხსენების შესახებ შეტყობინებას აღარ მიიღებთ.',
+      'Privacy' => 'კონფიდენციალურობა',
+      'Guests can see my profile' => 'სტუმრებს შეუძლიათ ჩემი პროფილის ნახვა',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'სტუმრები და საძიებო სისტემები ხედავენ თქვენს მეტსახელს, ავატარს, სტატუსს, როლს, რეგისტრაციის თარიღს, კარმას და იმას, რაც ღია განყოფილებებში დაწერეთ. თქვენს სახელს, კონტაქტებსა და დაბადების დღეს მხოლოდ წევრები ხედავენ.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'სტუმრებისთვის ჩემი ქალაქის, სქესის, ბოლო ვიზიტისა და ჩემ შესახებ დაწერილის ჩვენებაც',
       'Text entering' => 'ტექსტის შეყვანა',
       'Height of field' => 'ველის სიმაღლე',
       'Appearance' => 'გაფორმება',
@@ -302,6 +319,7 @@
         0 => 'უარყოფითი შეფასება',
         1 => 'უარყოფითი შეფასება',
       ),
+      'Sign in to see the whole profile' => 'პროფილის სრულად სანახავად შედით ანგარიშში',
       'Nobody has rated this member yet.' => 'ამ წევრისთვის შეფასება ჯერ არავის მიუცია.',
       'vote in the last 24 hours' => 
       array (

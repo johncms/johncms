@@ -104,6 +104,17 @@
       'articles added today' => 'bugun qoʻshilgan maqolalar',
       'Articles on moderation' => 'Tekshiruvdagi maqolalar',
       'Library is closed' => 'Kutubxona yopiq',
+      'library article' => 
+      array (
+        0 => 'kutubxona maqolasi',
+        1 => 'kutubxona maqolasi',
+      ),
+      'article' => 
+      array (
+        0 => 'maqola',
+        1 => 'maqola',
+      ),
+      'Articles in the library' => 'Kutubxonadagi maqolalar',
       'Add subsection' => 'Ichki boʻlim qoʻshish',
       'Read the library' => 'Kutubxonani oʻqish',
       'Manage the sections and the articles' => 'Boʻlim va maqolalarni boshqarish',

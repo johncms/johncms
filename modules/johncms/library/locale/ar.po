@@ -473,6 +473,30 @@ msgstr "مقالات بانتظار المراجعة"
 msgid "Library is closed"
 msgstr "المكتبة مغلقة"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "مقالة في المكتبة"
+msgstr[1] "مقالة في المكتبة"
+msgstr[2] "مقالة في المكتبة"
+msgstr[3] "مقالات في المكتبة"
+msgstr[4] "مقالةً في المكتبة"
+msgstr[5] "مقالة في المكتبة"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "مقالة"
+msgstr[1] "مقالة"
+msgstr[2] "مقالة"
+msgstr[3] "مقالات"
+msgstr[4] "مقالةً"
+msgstr[5] "مقالة"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "المقالات في المكتبة"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "إضافة قسم فرعي"

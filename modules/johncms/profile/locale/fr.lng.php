@@ -84,6 +84,9 @@
       'For registered users only' => 'Réservé aux utilisateurs inscrits',
       'Ban' => 'Bannissement',
       'Delete a karma entry' => 'Supprimer un vote de karma',
+      '%s — member profile' => '%s — profil du membre',
+      '%s — profile and publications' => '%s — profil et publications',
+      'On the site since %s' => 'Sur le site depuis le %s',
       'It is necessary to fill in all fields' => 'Remplissez tous les champs',
       'Old password entered incorrectly' => 'L’ancien mot de passe est incorrect',
       'The password confirmation you entered is wrong' => 'Les mots de passe saisis ne correspondent pas',
@@ -146,6 +149,16 @@
       'Reason' => 'Motif',
       'Apply Ban' => 'Appliquer le bannissement',
       'Cancel' => 'Annuler',
+      'comment' => 
+      array (
+        0 => 'commentaire',
+        1 => 'commentaires',
+      ),
+      'reaction' => 
+      array (
+        0 => 'réaction',
+        1 => 'réactions',
+      ),
       'Hidden' => 'Masqué',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Impossible d’ouvrir l’image. Choisissez un fichier JPG, PNG, GIF ou WebP.',
       'The avatar could not be saved. Try again.' => 'Impossible d’enregistrer l’avatar. Réessayez.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Mentions',
       'Others can mention me' => 'Autoriser les autres à me mentionner',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Vous recevez une notification lorsque quelqu’un écrit @%s dans un message ou un commentaire. Si vous désactivez cette option, votre nom d’utilisateur n’est plus suggéré et les mentions ne déclenchent plus de notification.',
+      'Privacy' => 'Confidentialité',
+      'Guests can see my profile' => 'Les invités peuvent voir mon profil',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Les invités et les moteurs de recherche voient votre pseudo, votre avatar, votre statut, votre rôle, votre date d’inscription, votre karma et ce que vous avez écrit dans les sections ouvertes. Votre nom, vos contacts et votre anniversaire ne sont visibles que par les membres.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Montrer aussi aux invités ma ville, mon genre, ma dernière visite et ce que j’ai écrit sur moi',
       'Text entering' => 'Saisie de texte',
       'Height of field' => 'Hauteur du champ',
       'Appearance' => 'Apparence',
@@ -302,6 +319,7 @@
         0 => 'avis négatif',
         1 => 'avis négatifs',
       ),
+      'Sign in to see the whole profile' => 'Connectez-vous pour voir le profil complet',
       'Nobody has rated this member yet.' => 'Ce membre n’a encore reçu aucun avis.',
       'vote in the last 24 hours' => 
       array (

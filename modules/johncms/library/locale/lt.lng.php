@@ -114,6 +114,21 @@
       'articles added today' => 'šiandien pridėti straipsniai',
       'Articles on moderation' => 'Straipsniai, laukiantys moderavimo',
       'Library is closed' => 'Biblioteka uždaryta',
+      'library article' => 
+      array (
+        0 => 'straipsnis bibliotekoje',
+        1 => 'straipsniai bibliotekoje',
+        2 => 'straipsnio bibliotekoje',
+        3 => 'straipsnių bibliotekoje',
+      ),
+      'article' => 
+      array (
+        0 => 'straipsnis',
+        1 => 'straipsniai',
+        2 => 'straipsnio',
+        3 => 'straipsnių',
+      ),
+      'Articles in the library' => 'Straipsniai bibliotekoje',
       'Add subsection' => 'Pridėti poskyrį',
       'Read the library' => 'Skaityti bibliotekos straipsnius',
       'Manage the sections and the articles' => 'Tvarkyti skyrius ir straipsnius',

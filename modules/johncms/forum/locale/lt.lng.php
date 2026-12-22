@@ -110,6 +110,36 @@
       'Empty the lists of hidden topics and posts' => 'Išvalyti paslėptų temų ir pranešimų sąrašus',
       'Text is too short' => 'Tekstas per trumpas',
       'Message already exists' => 'Pranešimas jau yra',
+      'forum post' => 
+      array (
+        0 => 'pranešimas forume',
+        1 => 'pranešimai forume',
+        2 => 'pranešimo forume',
+        3 => 'pranešimų forume',
+      ),
+      'post' => 
+      array (
+        0 => 'pranešimas',
+        1 => 'pranešimai',
+        2 => 'pranešimo',
+        3 => 'pranešimų',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'tema forume',
+        1 => 'temos forume',
+        2 => 'temos forume',
+        3 => 'temų forume',
+      ),
+      'topic' => 
+      array (
+        0 => 'tema',
+        1 => 'temos',
+        2 => 'temos',
+        3 => 'temų',
+      ),
+      'Posts on the forum' => 'Pranešimai forume',
+      'Curator of the topics' => 'Temų prižiūrėtojas',
       'Edit' => 'Redaguoti',
       'Add subsection' => 'Pridėti poskyrį',
       'Open on the site' => 'Atverti svetainėje',

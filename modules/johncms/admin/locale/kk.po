@@ -3307,6 +3307,18 @@ msgstr "Жаңа тіркелгілер растауды күтеді"
 msgid "An administrator lets every new account in by hand."
 msgstr "Әкімші әр жаңа тіркелгіні қолмен мақұлдайды."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Қатысушылардың профильдері"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Қонақтарға қатысушының қысқаша карточкасын көрсету"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Қонақтар мен іздеу жүйелері лақап атты, аватарды, мәртебені, рөлді, тіркелген күнді, карманы және қатысушының жазғандарын көреді. Қаланы және басқа мәліметтерді қосуды немесе карточканы жасыруды әр қатысушы өз баптауларында шешеді."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Кітапханадағы пікірлер"

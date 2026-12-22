@@ -3307,6 +3307,18 @@ msgstr "Yangi hisoblar tasdiq kutadi"
 msgid "An administrator lets every new account in by hand."
 msgstr "Administrator har bir yangi hisobni qoʻlda tasdiqlaydi."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Aʼzolar profillari"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Mehmonlarga aʼzoning qisqacha kartasini koʻrsatish"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Mehmonlar va qidiruv tizimlari taxallus, avatar, holat, rol, roʻyxatdan oʻtgan sana, karma va aʼzo yozgan narsalarni koʻradi. Shahar va boshqa maʼlumotlarni qoʻshish yoki kartani yashirishni har bir aʼzo oʻz sozlamalarida hal qiladi."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Kutubxonadagi sharhlar"

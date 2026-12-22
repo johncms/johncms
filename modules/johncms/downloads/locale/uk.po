@@ -512,6 +512,26 @@ msgstr "Завантаження на модерації"
 msgid "Downloads are closed"
 msgstr "Завантаження закриті"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "файл у завантаженнях"
+msgstr[1] "файли у завантаженнях"
+msgstr[2] "файлів у завантаженнях"
+msgstr[3] "файлу у завантаженнях"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "файл"
+msgstr[1] "файли"
+msgstr[2] "файлів"
+msgstr[3] "файлу"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Файли в завантаженнях"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "за часом"

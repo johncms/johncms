@@ -92,6 +92,9 @@
       'For registered users only' => 'Tylko dla zarejestrowanych użytkowników',
       'Ban' => 'Ban',
       'Delete a karma entry' => 'Usuń wpis z historii karmy',
+      '%s — member profile' => '%s — profil użytkownika',
+      '%s — profile and publications' => '%s — profil i publikacje',
+      'On the site since %s' => 'W serwisie od %s',
       'It is necessary to fill in all fields' => 'Uzupełnij wszystkie pola',
       'Old password entered incorrectly' => 'Stare hasło jest nieprawidłowe',
       'The password confirmation you entered is wrong' => 'Wpisane hasła nie są identyczne',
@@ -154,6 +157,20 @@
       'Reason' => 'Powód',
       'Apply Ban' => 'Nałóż ban',
       'Cancel' => 'Anuluj',
+      'comment' => 
+      array (
+        0 => 'komentarz',
+        1 => 'komentarze',
+        2 => 'komentarzy',
+        3 => 'komentarzy',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reakcja',
+        1 => 'reakcje',
+        2 => 'reakcji',
+        3 => 'reakcji',
+      ),
       'Hidden' => 'Ukryte',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Nie udało się otworzyć obrazu. Wybierz plik JPG, PNG, GIF lub WebP.',
       'The avatar could not be saved. Try again.' => 'Nie udało się zapisać awatara. Spróbuj ponownie.',
@@ -250,6 +267,10 @@
       'Mentions' => 'Wzmianki',
       'Others can mention me' => 'Inni mogą o mnie wspominać',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Gdy ktoś wpisze @%s w poście lub komentarzu, otrzymasz powiadomienie. Po wyłączeniu tej funkcji Twoja nazwa użytkownika nie pojawi się w podpowiedziach, a wzmianka nie wyśle powiadomienia.',
+      'Privacy' => 'Prywatność',
+      'Guests can see my profile' => 'Goście mogą zobaczyć mój profil',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Goście i wyszukiwarki widzą Twój pseudonim, awatar, status, rolę, datę rejestracji, karmę i to, co napiszesz w otwartych działach. Imię, dane kontaktowe i datę urodzin widzą tylko zalogowani użytkownicy.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Pokazuj gościom także moje miasto, płeć, ostatnią wizytę i to, co piszę o sobie',
       'Text entering' => 'Wprowadzanie tekstu',
       'Height of field' => 'Wysokość pola',
       'Appearance' => 'Wygląd',
@@ -324,6 +345,7 @@
         2 => 'negatywnych ocen',
         3 => 'negatywnych ocen',
       ),
+      'Sign in to see the whole profile' => 'Zaloguj się, aby zobaczyć cały profil',
       'Nobody has rated this member yet.' => 'Nikt jeszcze nie ocenił tego użytkownika.',
       'vote in the last 24 hours' => 
       array (

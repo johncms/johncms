@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'छिपे विषयों और पोस्ट की सूचियाँ खाली करें',
       'Text is too short' => 'टेक्स्ट बहुत छोटा है',
       'Message already exists' => 'पोस्ट पहले से मौजूद है',
+      'forum post' => 
+      array (
+        0 => 'फ़ोरम पोस्ट',
+        1 => 'फ़ोरम पोस्ट',
+      ),
+      'post' => 
+      array (
+        0 => 'पोस्ट',
+        1 => 'पोस्ट',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'फ़ोरम विषय',
+        1 => 'फ़ोरम विषय',
+      ),
+      'topic' => 
+      array (
+        0 => 'विषय',
+        1 => 'विषय',
+      ),
+      'Posts on the forum' => 'फ़ोरम पर पोस्ट',
+      'Curator of the topics' => 'विषयों के क्यूरेटर',
       'Edit' => 'संपादित करें',
       'Add subsection' => 'उप-अनुभाग जोड़ें',
       'Open on the site' => 'साइट पर खोलें',

@@ -88,6 +88,9 @@
       'For registered users only' => 'Samo za registrovane korisnike',
       'Ban' => 'Zabrana pristupa',
       'Delete a karma entry' => 'Obriši unos karme',
+      '%s — member profile' => '%s — profil korisnika',
+      '%s — profile and publications' => '%s — profil i objave',
+      'On the site since %s' => 'Na sajtu od %s',
       'It is necessary to fill in all fields' => 'Sva polja moraju biti popunjena',
       'Old password entered incorrectly' => 'Stara lozinka je pogrešno uneta',
       'The password confirmation you entered is wrong' => 'Uneta potvrda lozinke se ne podudara',
@@ -150,6 +153,18 @@
       'Reason' => 'Razlog',
       'Apply Ban' => 'Primeni zabranu',
       'Cancel' => 'Otkaži',
+      'comment' => 
+      array (
+        0 => 'komentar',
+        1 => 'komentara',
+        2 => 'komentara',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reakcija',
+        1 => 'reakcije',
+        2 => 'reakcija',
+      ),
       'Hidden' => 'Skriveno',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Slika nije mogla da se otvori. Izaberite JPG, PNG, GIF ili WebP datoteku.',
       'The avatar could not be saved. Try again.' => 'Avatar nije mogao da se sačuva. Pokušajte ponovo.',
@@ -246,6 +261,10 @@
       'Mentions' => 'Pominjanja',
       'Others can mention me' => 'Drugi mogu da me pomenu',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Kada neko napiše @%s u objavi ili komentaru, dobićete obaveštenje. Kada je opcija isključena, vaše korisničko ime se ne predlaže i ne dobijate obaveštenja o pominjanjima.',
+      'Privacy' => 'Privatnost',
+      'Guests can see my profile' => 'Gosti mogu da vide moj profil',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Gosti i pretraživači vide vaš nadimak, avatar, status, ulogu, datum registracije, karmu i ono što ste napisali u otvorenim odeljcima. Ime, kontakte i rođendan vide samo prijavljeni korisnici.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Prikaži gostima i moj grad, pol, poslednju posetu i ono što pišem o sebi',
       'Text entering' => 'Unos teksta',
       'Height of field' => 'Visina polja',
       'Appearance' => 'Izgled',
@@ -313,6 +332,7 @@
         1 => 'negativne ocene',
         2 => 'negativnih ocena',
       ),
+      'Sign in to see the whole profile' => 'Prijavite se da biste videli ceo profil',
       'Nobody has rated this member yet.' => 'Još niko nije ocenio ovog korisnika.',
       'vote in the last 24 hours' => 
       array (

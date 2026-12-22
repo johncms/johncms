@@ -133,6 +133,21 @@
       'files added today' => 'pliki dodane dzisiaj',
       'Downloads on moderation' => 'Pliki do sprawdzenia',
       'Downloads are closed' => 'Sekcja plików do pobrania jest zamknięta',
+      'file in the downloads' => 
+      array (
+        0 => 'plik do pobrania',
+        1 => 'pliki do pobrania',
+        2 => 'plików do pobrania',
+        3 => 'plików do pobrania',
+      ),
+      'file' => 
+      array (
+        0 => 'plik',
+        1 => 'pliki',
+        2 => 'plików',
+        3 => 'plików',
+      ),
+      'Files in the downloads' => 'Pliki do pobrania',
       'by time' => 'według czasu',
       'by name' => 'według nazwy',
       'Top level' => 'Najwyższy poziom',

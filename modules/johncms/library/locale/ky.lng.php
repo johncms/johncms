@@ -104,6 +104,17 @@
       'articles added today' => 'бүгүн кошулган макала',
       'Articles on moderation' => 'Макалалар текшерилүүдө',
       'Library is closed' => 'Китепкана жабык',
+      'library article' => 
+      array (
+        0 => 'китепкана макаласы',
+        1 => 'китепкана макаласы',
+      ),
+      'article' => 
+      array (
+        0 => 'макала',
+        1 => 'макала',
+      ),
+      'Articles in the library' => 'Китепканадагы макалалар',
       'Add subsection' => 'Ички бөлүм кошуу',
       'Read the library' => 'Китепканадагы макалаларды окуу',
       'Manage the sections and the articles' => 'Бөлүмдөрдү жана макалаларды башкаруу',

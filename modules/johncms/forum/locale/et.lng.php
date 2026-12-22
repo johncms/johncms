@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'Tühjenda peidetud teemade ja postituste nimekirjad',
       'Text is too short' => 'Tekst on liiga lühike',
       'Message already exists' => 'Postitus on juba olemas',
+      'forum post' => 
+      array (
+        0 => 'postitus foorumis',
+        1 => 'postitust foorumis',
+      ),
+      'post' => 
+      array (
+        0 => 'postitus',
+        1 => 'postitust',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'teema foorumis',
+        1 => 'teemat foorumis',
+      ),
+      'topic' => 
+      array (
+        0 => 'teema',
+        1 => 'teemat',
+      ),
+      'Posts on the forum' => 'Postitused foorumis',
+      'Curator of the topics' => 'Teemade haldur',
       'Edit' => 'Muuda',
       'Add subsection' => 'Lisa alajaotis',
       'Open on the site' => 'Ava saidil',

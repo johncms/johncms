@@ -3307,6 +3307,18 @@ msgstr "نئے اکاؤنٹس منظوری کے منتظر رہتے ہیں"
 msgid "An administrator lets every new account in by hand."
 msgstr "ایڈمن ہر نئے اکاؤنٹ کو خود منظور کرتا ہے۔"
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "اراکین کے پروفائل"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "مہمانوں کو رکن کا مختصر کارڈ دکھائیں"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "مہمان اور سرچ انجن عرفی نام، اوتار، حالت، کردار، رجسٹریشن کی تاریخ، کرما اور رکن کی تحریریں دیکھتے ہیں۔ شہر اور دیگر تفصیلات شامل کرنے یا کارڈ چھپانے کا فیصلہ ہر رکن اپنی ترتیبات میں کرتا ہے۔"
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "لائبریری میں تبصرے"

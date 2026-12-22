@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'লুকানো বিষয় ও পোস্টের তালিকা খালি করা',
       'Text is too short' => 'লেখাটি খুব ছোট',
       'Message already exists' => 'এমন পোস্ট আগেই করা হয়েছে',
+      'forum post' => 
+      array (
+        0 => 'ফোরামের পোস্ট',
+        1 => 'ফোরামের পোস্ট',
+      ),
+      'post' => 
+      array (
+        0 => 'পোস্ট',
+        1 => 'পোস্ট',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'ফোরামের বিষয়',
+        1 => 'ফোরামের বিষয়',
+      ),
+      'topic' => 
+      array (
+        0 => 'বিষয়',
+        1 => 'বিষয়',
+      ),
+      'Posts on the forum' => 'ফোরামের পোস্ট',
+      'Curator of the topics' => 'বিষয়গুলোর কিউরেটর',
       'Edit' => 'সম্পাদনা করুন',
       'Add subsection' => 'উপবিভাগ যোগ করুন',
       'Open on the site' => 'সাইটে খুলুন',

@@ -119,6 +119,17 @@
       'files added today' => 'şu gün goşulan faýllar',
       'Downloads on moderation' => 'Barlaga garaşýan faýllar',
       'Downloads are closed' => 'Ýüklemeler bölümi ýapyk',
+      'file in the downloads' => 
+      array (
+        0 => 'ýüklemeler faýly',
+        1 => 'ýüklemeler faýly',
+      ),
+      'file' => 
+      array (
+        0 => 'faýl',
+        1 => 'faýl',
+      ),
+      'Files in the downloads' => 'Ýüklemelerdäki faýllar',
       'by time' => 'wagty boýunça',
       'by name' => 'ady boýunça',
       'Top level' => 'Iň ýokarky dereje',

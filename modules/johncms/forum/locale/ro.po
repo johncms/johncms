@@ -635,6 +635,42 @@ msgstr "Textul este prea scurt"
 msgid "Message already exists"
 msgstr "Mesajul există deja"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "mesaj pe forum"
+msgstr[1] "mesaje pe forum"
+msgstr[2] "de mesaje pe forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "mesaj"
+msgstr[1] "mesaje"
+msgstr[2] "de mesaje"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "subiect pe forum"
+msgstr[1] "subiecte pe forum"
+msgstr[2] "de subiecte pe forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "subiect"
+msgstr[1] "subiecte"
+msgstr[2] "de subiecte"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "Mesaje pe forum"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "Responsabil de subiecte"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

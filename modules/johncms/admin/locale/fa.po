@@ -3307,6 +3307,18 @@ msgstr "حساب‌های جدید منتظر تأیید بمانند"
 msgid "An administrator lets every new account in by hand."
 msgstr "مدیر هر حساب جدید را به‌صورت دستی تأیید می‌کند."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "نمایه‌های اعضا"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "نمایش کارت کوتاه عضو به مهمانان"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "مهمانان و موتورهای جستجو نام مستعار، تصویر نمایه، وضعیت، نقش، تاریخ ثبت‌نام، کارما و نوشته‌های عضو را می‌بینند. هر عضو در تنظیمات خود تصمیم می‌گیرد که شهر و جزئیات دیگر را اضافه کند یا کارت را پنهان کند."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "دیدگاه‌ها در کتابخانه"

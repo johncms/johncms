@@ -119,6 +119,17 @@
       'files added today' => 'आज जोड़ी गई फ़ाइलें',
       'Downloads on moderation' => 'समीक्षा के लिए डाउनलोड',
       'Downloads are closed' => 'डाउनलोड बंद हैं',
+      'file in the downloads' => 
+      array (
+        0 => 'डाउनलोड फ़ाइल',
+        1 => 'डाउनलोड फ़ाइलें',
+      ),
+      'file' => 
+      array (
+        0 => 'फ़ाइल',
+        1 => 'फ़ाइलें',
+      ),
+      'Files in the downloads' => 'डाउनलोड में फ़ाइलें',
       'by time' => 'समय के अनुसार',
       'by name' => 'नाम के अनुसार',
       'Top level' => 'सबसे ऊपरी स्तर',

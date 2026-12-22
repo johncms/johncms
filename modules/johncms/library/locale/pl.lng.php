@@ -114,6 +114,21 @@
       'articles added today' => 'artykuły dodane dzisiaj',
       'Articles on moderation' => 'Artykuły do sprawdzenia',
       'Library is closed' => 'Biblioteka jest zamknięta',
+      'library article' => 
+      array (
+        0 => 'artykuł w bibliotece',
+        1 => 'artykuły w bibliotece',
+        2 => 'artykułów w bibliotece',
+        3 => 'artykułów w bibliotece',
+      ),
+      'article' => 
+      array (
+        0 => 'artykuł',
+        1 => 'artykuły',
+        2 => 'artykułów',
+        3 => 'artykułów',
+      ),
+      'Articles in the library' => 'Artykuły w bibliotece',
       'Add subsection' => 'Dodaj podsekcję',
       'Read the library' => 'Czytaj bibliotekę',
       'Manage the sections and the articles' => 'Zarządzaj sekcjami i artykułami',

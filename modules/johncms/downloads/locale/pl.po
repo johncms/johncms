@@ -512,6 +512,26 @@ msgstr "Pliki do sprawdzenia"
 msgid "Downloads are closed"
 msgstr "Sekcja plików do pobrania jest zamknięta"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "plik do pobrania"
+msgstr[1] "pliki do pobrania"
+msgstr[2] "plików do pobrania"
+msgstr[3] "plików do pobrania"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "plik"
+msgstr[1] "pliki"
+msgstr[2] "plików"
+msgstr[3] "plików"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Pliki do pobrania"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "według czasu"

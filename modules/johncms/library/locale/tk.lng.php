@@ -104,6 +104,17 @@
       'articles added today' => 'şu gün goşulan makalalar',
       'Articles on moderation' => 'Barlaga garaşýan makalalar',
       'Library is closed' => 'Kitaphana ýapyk',
+      'library article' => 
+      array (
+        0 => 'kitaphana makalasy',
+        1 => 'kitaphana makalasy',
+      ),
+      'article' => 
+      array (
+        0 => 'makala',
+        1 => 'makala',
+      ),
+      'Articles in the library' => 'Kitaphanadaky makalalar',
       'Add subsection' => 'Içki bölüm goş',
       'Read the library' => 'Kitaphanadaky makalalary okamak',
       'Manage the sections and the articles' => 'Bölümleri we makalalary dolandyrmak',

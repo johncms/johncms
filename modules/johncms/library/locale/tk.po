@@ -453,6 +453,22 @@ msgstr "Barlaga garaşýan makalalar"
 msgid "Library is closed"
 msgstr "Kitaphana ýapyk"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "kitaphana makalasy"
+msgstr[1] "kitaphana makalasy"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "makala"
+msgstr[1] "makala"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Kitaphanadaky makalalar"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Içki bölüm goş"

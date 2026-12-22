@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'Gizlenen konu ve mesaj listelerini temizleme',
       'Text is too short' => 'Metin çok kısa',
       'Message already exists' => 'Mesaj zaten mevcut',
+      'forum post' => 
+      array (
+        0 => 'forum mesajı',
+        1 => 'forum mesajı',
+      ),
+      'post' => 
+      array (
+        0 => 'mesaj',
+        1 => 'mesaj',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'forum konusu',
+        1 => 'forum konusu',
+      ),
+      'topic' => 
+      array (
+        0 => 'konu',
+        1 => 'konu',
+      ),
+      'Posts on the forum' => 'Forumdaki mesajlar',
+      'Curator of the topics' => 'Sorumlu olduğu konular',
       'Edit' => 'Düzenle',
       'Add subsection' => 'Alt bölüm ekle',
       'Open on the site' => 'Sitede aç',

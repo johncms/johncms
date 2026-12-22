@@ -110,6 +110,32 @@
       'Empty the lists of hidden topics and posts' => 'Isprazni liste skrivenih tema i objava',
       'Text is too short' => 'Tekst je prekratak',
       'Message already exists' => 'Objava već postoji',
+      'forum post' => 
+      array (
+        0 => 'objava na forumu',
+        1 => 'objave na forumu',
+        2 => 'objava na forumu',
+      ),
+      'post' => 
+      array (
+        0 => 'objava',
+        1 => 'objave',
+        2 => 'objava',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'tema na forumu',
+        1 => 'teme na forumu',
+        2 => 'tema na forumu',
+      ),
+      'topic' => 
+      array (
+        0 => 'tema',
+        1 => 'teme',
+        2 => 'tema',
+      ),
+      'Posts on the forum' => 'Objave na forumu',
+      'Curator of the topics' => 'Urednik tema',
       'Edit' => 'Uredi',
       'Add subsection' => 'Dodaj podsekciju',
       'Open on the site' => 'Otvori na sajtu',

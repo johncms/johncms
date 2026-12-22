@@ -343,6 +343,22 @@ msgstr "مسدودیت"
 msgid "Delete a karma entry"
 msgstr "حذف یک رأی کارما"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — نمایهٔ عضو"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — نمایه و نوشته‌ها"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "عضو سایت از %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "همهٔ فیلدها را پر کنید"
@@ -620,6 +636,18 @@ msgstr "اعمال مسدودیت"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "لغو"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "دیدگاه"
+msgstr[1] "دیدگاه"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "واکنش"
+msgstr[1] "واکنش"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1044,6 +1072,22 @@ msgstr "دیگران می‌توانند به من اشاره کنند"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "اگر کسی در یک پست یا دیدگاه @%s بنویسد، اعلانی دریافت می‌کنید. با خاموش کردن این گزینه، نام کاربری شما پیشنهاد نمی‌شود و اشاره به شما اعلانی نمی‌فرستد."
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "حریم خصوصی"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "مهمانان می‌توانند نمایهٔ من را ببینند"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "مهمانان و موتورهای جستجو نام مستعار، تصویر نمایه، وضعیت، نقش، تاریخ ثبت‌نام، کارما و نوشته‌های شما در بخش‌های باز را می‌بینند. نام، اطلاعات تماس و زادروز شما فقط به اعضا نشان داده می‌شود."
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "نمایش شهر، جنسیت، آخرین بازدید و آنچه دربارهٔ خودم نوشته‌ام به مهمانان"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "ورود متن"
@@ -1191,6 +1235,10 @@ msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "رأی منفی"
 msgstr[1] "رأی منفی"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "برای دیدن نمایهٔ کامل وارد شوید"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

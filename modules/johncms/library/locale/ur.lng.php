@@ -104,6 +104,17 @@
       'articles added today' => 'آج شامل کیے گئے مضامین',
       'Articles on moderation' => 'جائزے کے منتظر مضامین',
       'Library is closed' => 'لائبریری بند ہے',
+      'library article' => 
+      array (
+        0 => 'لائبریری میں مضمون',
+        1 => 'لائبریری میں مضامین',
+      ),
+      'article' => 
+      array (
+        0 => 'مضمون',
+        1 => 'مضامین',
+      ),
+      'Articles in the library' => 'لائبریری میں مضامین',
       'Add subsection' => 'ذیلی سیکشن شامل کریں',
       'Read the library' => 'لائبریری پڑھیں',
       'Manage the sections and the articles' => 'سیکشنز اور مضامین کا نظم کریں',

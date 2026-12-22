@@ -133,6 +133,21 @@
       'files added today' => 'šiandien pridėti failai',
       'Downloads on moderation' => 'Atsisiuntimai, laukiantys moderavimo',
       'Downloads are closed' => 'Atsisiuntimų skyrius uždarytas',
+      'file in the downloads' => 
+      array (
+        0 => 'failas atsisiuntimuose',
+        1 => 'failai atsisiuntimuose',
+        2 => 'failo atsisiuntimuose',
+        3 => 'failų atsisiuntimuose',
+      ),
+      'file' => 
+      array (
+        0 => 'failas',
+        1 => 'failai',
+        2 => 'failo',
+        3 => 'failų',
+      ),
+      'Files in the downloads' => 'Failai atsisiuntimuose',
       'by time' => 'pagal laiką',
       'by name' => 'pagal pavadinimą',
       'Top level' => 'Aukščiausias lygis',

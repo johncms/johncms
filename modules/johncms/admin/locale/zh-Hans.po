@@ -3297,6 +3297,18 @@ msgstr "新账号需等待审核"
 msgid "An administrator lets every new account in by hand."
 msgstr "管理员需要手动批准每个新账号。"
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "成员资料"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "向游客显示成员的简要名片"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "游客和搜索引擎可以看到昵称、头像、状态、角色、注册日期、声望以及成员发表的内容。是否添加城市等其他信息或隐藏名片，由成员在自己的设置中决定。"
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "文库评论"

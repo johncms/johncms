@@ -3297,6 +3297,18 @@ msgstr "บัญชีใหม่ต้องรอการยืนยัน
 msgid "An administrator lets every new account in by hand."
 msgstr "ผู้ดูแลระบบต้องอนุมัติบัญชีใหม่ทีละบัญชี"
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "โปรไฟล์สมาชิก"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "แสดงการ์ดแนะนำสมาชิกแบบย่อแก่ผู้เยี่ยมชม"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "ผู้เยี่ยมชมและเครื่องมือค้นหาจะเห็นชื่อเล่น รูปประจำตัว สถานะ บทบาท วันที่ลงทะเบียน คาร์มา และสิ่งที่สมาชิกเขียน สมาชิกแต่ละคนเลือกได้ในการตั้งค่าของตนว่าจะเพิ่มเมืองและข้อมูลอื่นหรือซ่อนการ์ด"
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "ความคิดเห็นในห้องสมุด"

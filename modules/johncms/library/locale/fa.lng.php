@@ -104,6 +104,17 @@
       'articles added today' => 'مقالهٔ افزوده‌شده در امروز',
       'Articles on moderation' => 'مقاله‌های در انتظار بررسی',
       'Library is closed' => 'کتابخانه بسته است',
+      'library article' => 
+      array (
+        0 => 'مقاله در کتابخانه',
+        1 => 'مقاله در کتابخانه',
+      ),
+      'article' => 
+      array (
+        0 => 'مقاله',
+        1 => 'مقاله',
+      ),
+      'Articles in the library' => 'مقاله‌ها در کتابخانه',
       'Add subsection' => 'افزودن زیربخش',
       'Read the library' => 'مشاهدهٔ کتابخانه',
       'Manage the sections and the articles' => 'مدیریت بخش‌ها و مقاله‌ها',

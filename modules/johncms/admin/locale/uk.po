@@ -3327,6 +3327,18 @@ msgstr "Нові облікові записи очікують підтверд
 msgid "An administrator lets every new account in by hand."
 msgstr "Адміністратор пропускає кожен новий обліковий запис вручну."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Профілі учасників"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Показувати гостям коротку картку учасника"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Гості й пошуковики бачать нікнейм, аватар, статус, роль, дату реєстрації, карму та те, що написав учасник. Додати місто й інші відомості чи приховати картку, кожен учасник вирішує у своїх налаштуваннях."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Коментарі в бібліотеці"

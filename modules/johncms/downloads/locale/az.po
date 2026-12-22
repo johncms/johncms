@@ -498,6 +498,22 @@ msgstr "Yoxlama gözləyən yükləmələr"
 msgid "Downloads are closed"
 msgstr "Yükləmələr bölməsi bağlıdır"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "yükləmə faylı"
+msgstr[1] "yükləmə faylı"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "fayl"
+msgstr[1] "fayl"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Yükləmələrdəki fayllar"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "vaxta görə"

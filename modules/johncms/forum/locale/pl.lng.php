@@ -110,6 +110,36 @@
       'Empty the lists of hidden topics and posts' => 'Opróżniaj listy ukrytych tematów i postów',
       'Text is too short' => 'Tekst jest za krótki',
       'Message already exists' => 'Post już istnieje',
+      'forum post' => 
+      array (
+        0 => 'post na forum',
+        1 => 'posty na forum',
+        2 => 'postów na forum',
+        3 => 'postów na forum',
+      ),
+      'post' => 
+      array (
+        0 => 'post',
+        1 => 'posty',
+        2 => 'postów',
+        3 => 'postów',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'temat na forum',
+        1 => 'tematy na forum',
+        2 => 'tematów na forum',
+        3 => 'tematów na forum',
+      ),
+      'topic' => 
+      array (
+        0 => 'temat',
+        1 => 'tematy',
+        2 => 'tematów',
+        3 => 'tematów',
+      ),
+      'Posts on the forum' => 'Posty na forum',
+      'Curator of the topics' => 'Opiekun tematów',
       'Edit' => 'Edytuj',
       'Add subsection' => 'Dodaj podsekcję',
       'Open on the site' => 'Otwórz w serwisie',

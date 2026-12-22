@@ -498,6 +498,22 @@ msgstr "دانلودهای در انتظار بررسی"
 msgid "Downloads are closed"
 msgstr "بخش دانلودها بسته است"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "فایل در دانلودها"
+msgstr[1] "فایل در دانلودها"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "فایل"
+msgstr[1] "فایل"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "فایل‌ها در دانلودها"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "بر اساس زمان"

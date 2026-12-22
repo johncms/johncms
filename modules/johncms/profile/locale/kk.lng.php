@@ -84,6 +84,9 @@
       'For registered users only' => 'Тек тіркелген пайдаланушылар үшін',
       'Ban' => 'Бұғаттау',
       'Delete a karma entry' => 'Карма жазбасын жою',
+      '%s — member profile' => '%s — қатысушы профилі',
+      '%s — profile and publications' => '%s — профиль және жарияланымдар',
+      'On the site since %s' => 'Сайтқа тіркелген күні: %s',
       'It is necessary to fill in all fields' => 'Барлық өрісті толтыру керек',
       'Old password entered incorrectly' => 'Ескі құпиясөз қате енгізілді',
       'The password confirmation you entered is wrong' => 'Енгізген құпиясөз растауы қате',
@@ -146,6 +149,16 @@
       'Reason' => 'Себеп',
       'Apply Ban' => 'Бұғаттау',
       'Cancel' => 'Бас тарту',
+      'comment' => 
+      array (
+        0 => 'пікір',
+        1 => 'пікір',
+      ),
+      'reaction' => 
+      array (
+        0 => 'реакция',
+        1 => 'реакция',
+      ),
       'Hidden' => 'Жасырын',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Суретті ашу мүмкін болмады. JPG, PNG, GIF немесе WebP файлын таңдаңыз.',
       'The avatar could not be saved. Try again.' => 'Аватарды сақтау мүмкін болмады. Қайталап көріңіз.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Атап өту',
       'Others can mention me' => 'Басқалар мені атап өте алады',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Біреу жазбада немесе пікірде @%s деп жазса, сізге хабарландыру келеді. Бұл параметр өшірулі болса, логиніңіз ұсынылмайды және сізді атап өткенде хабарландыру келмейді.',
+      'Privacy' => 'Құпиялық',
+      'Guests can see my profile' => 'Қонақтар менің профилімді көре алады',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Қонақтар мен іздеу жүйелері лақап атыңызды, аватарыңызды, мәртебеңізді, рөліңізді, тіркелген күніңізді, кармаңызды және ашық бөлімдерде жазғандарыңызды көреді. Атыңызды, байланыс деректеріңізді және туған күніңізді тек қатысушылар көреді.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Қонақтарға қаламды, жынысымды, соңғы кіруімді және өзім туралы жазғанымды да көрсету',
       'Text entering' => 'Мәтін енгізу',
       'Height of field' => 'Өріс биіктігі',
       'Appearance' => 'Сыртқы түрі',
@@ -302,6 +319,7 @@
         0 => 'теріс баға',
         1 => 'теріс баға',
       ),
+      'Sign in to see the whole profile' => 'Профильді толық көру үшін жүйеге кіріңіз',
       'Nobody has rated this member yet.' => 'Бұл пайдаланушыға әлі ешкім баға берген жоқ.',
       'vote in the last 24 hours' => 
       array (

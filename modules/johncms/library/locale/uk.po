@@ -463,6 +463,26 @@ msgstr "Статті на модерації"
 msgid "Library is closed"
 msgstr "Бібліотека закрита"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "стаття в бібліотеці"
+msgstr[1] "статті в бібліотеці"
+msgstr[2] "статей у бібліотеці"
+msgstr[3] "статті в бібліотеці"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "стаття"
+msgstr[1] "статті"
+msgstr[2] "статей"
+msgstr[3] "статті"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Статті в бібліотеці"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Додати підрозділ"

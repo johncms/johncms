@@ -3307,6 +3307,18 @@ msgstr "Richiedi l’approvazione dei nuovi account"
 msgid "An administrator lets every new account in by hand."
 msgstr "Un amministratore deve approvare manualmente ogni nuovo account."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Profili degli utenti"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Mostra agli ospiti una breve scheda dell’utente"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Gli ospiti e i motori di ricerca vedono nickname, avatar, stato, ruolo, data di registrazione, karma e ciò che l’utente ha scritto. Ogni utente decide nelle proprie impostazioni se aggiungere la città e altri dati o nascondere la scheda."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Commenti nella biblioteca"

@@ -104,6 +104,17 @@
       'articles added today' => 'articoli aggiunti oggi',
       'Articles on moderation' => 'Articoli in moderazione',
       'Library is closed' => 'La biblioteca è chiusa',
+      'library article' => 
+      array (
+        0 => 'articolo nella biblioteca',
+        1 => 'articoli nella biblioteca',
+      ),
+      'article' => 
+      array (
+        0 => 'articolo',
+        1 => 'articoli',
+      ),
+      'Articles in the library' => 'Articoli nella biblioteca',
       'Add subsection' => 'Aggiungi sottosezione',
       'Read the library' => 'Leggi la biblioteca',
       'Manage the sections and the articles' => 'Gestisci le sezioni e gli articoli',

@@ -84,6 +84,9 @@
       'For registered users only' => 'صرف رجسٹرڈ صارفین کے لیے',
       'Ban' => 'پابندی',
       'Delete a karma entry' => 'کرما کا اندراج حذف کریں',
+      '%s — member profile' => '%s — رکن کا پروفائل',
+      '%s — profile and publications' => '%s — پروفائل اور تحریریں',
+      'On the site since %s' => 'سائٹ پر شامل ہونے کی تاریخ: %s',
       'It is necessary to fill in all fields' => 'تمام خانے پُر کرنا ضروری ہیں',
       'Old password entered incorrectly' => 'پرانا پاس ورڈ غلط ہے',
       'The password confirmation you entered is wrong' => 'تصدیق کے لیے درج کیا گیا پاس ورڈ درست نہیں ہے',
@@ -146,6 +149,16 @@
       'Reason' => 'وجہ',
       'Apply Ban' => 'پابندی لگائیں',
       'Cancel' => 'منسوخ کریں',
+      'comment' => 
+      array (
+        0 => 'تبصرہ',
+        1 => 'تبصرے',
+      ),
+      'reaction' => 
+      array (
+        0 => 'ردعمل',
+        1 => 'ردعمل',
+      ),
       'Hidden' => 'پوشیدہ',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'تصویر نہیں کھل سکی۔ JPG، PNG، GIF یا WebP فائل منتخب کریں۔',
       'The avatar could not be saved. Try again.' => 'اوتار محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں۔',
@@ -242,6 +255,10 @@
       'Mentions' => 'تذکرے',
       'Others can mention me' => 'دوسرے لوگ میرا تذکرہ کر سکتے ہیں',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'جب کوئی پوسٹ یا تبصرے میں @%s لکھتا ہے تو آپ کو اطلاع ملتی ہے۔ اسے بند کرنے پر آپ کا صارف نام تجاویز میں نہیں آئے گا اور تذکرے کی اطلاع نہیں ملے گی۔',
+      'Privacy' => 'رازداری',
+      'Guests can see my profile' => 'مہمان میرا پروفائل دیکھ سکتے ہیں',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'مہمان اور سرچ انجن آپ کا عرفی نام، اوتار، حالت، کردار، رجسٹریشن کی تاریخ، کرما اور کھلے حصوں میں آپ کی تحریریں دیکھتے ہیں۔ آپ کا نام، رابطے اور سالگرہ صرف اراکین کو دکھائے جاتے ہیں۔',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'مہمانوں کو میرا شہر، صنف، آخری وزٹ اور اپنے بارے میں میری تحریر بھی دکھائیں',
       'Text entering' => 'متن درج کرنا',
       'Height of field' => 'خانے کی اونچائی',
       'Appearance' => 'ظاہری شکل',
@@ -302,6 +319,7 @@
         0 => 'منفی درجہ بندی',
         1 => 'منفی درجہ بندیاں',
       ),
+      'Sign in to see the whole profile' => 'مکمل پروفائل دیکھنے کے لیے سائن ان کریں',
       'Nobody has rated this member yet.' => 'ابھی کسی نے اس رکن کو درجہ بندی نہیں دی۔',
       'vote in the last 24 hours' => 
       array (

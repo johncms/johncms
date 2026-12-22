@@ -3307,6 +3307,18 @@ msgstr "Жаңы аккаунттар ырастоону күтөт"
 msgid "An administrator lets every new account in by hand."
 msgstr "Ар бир жаңы аккаунтка администратор өзү уруксат берет."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Катышуучулардын профилдери"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Конокторго катышуучунун кыскача карточкасын көрсөтүү"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Коноктор жана издөө системалары никти, аватарды, статусту, ролду, катталган күндү, карманы жана катышуучу жазгандарды көрөт. Шаарды жана башка маалыматты кошууну же карточканы жашырууну ар бир катышуучу өз орнотууларында чечет."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Китепканадагы пикирлер"

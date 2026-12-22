@@ -347,6 +347,22 @@ msgstr "Ban"
 msgid "Delete a karma entry"
 msgstr "Șterge o înregistrare de karmă"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — profilul utilizatorului"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — profil și publicații"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "Pe site din %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "Completați toate câmpurile"
@@ -624,6 +640,20 @@ msgstr "Aplică banul"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "Anulează"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "comentariu"
+msgstr[1] "comentarii"
+msgstr[2] "de comentarii"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "reacție"
+msgstr[1] "reacții"
+msgstr[2] "de reacții"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1048,6 +1078,22 @@ msgstr "Alții mă pot menționa"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "Când cineva scrie @%s într-un mesaj sau comentariu, primiți o notificare. Dacă opțiunea este dezactivată, numele dumneavoastră de utilizator nu apare în sugestii și nu primiți notificări pentru mențiuni."
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "Confidențialitate"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "Oaspeții îmi pot vedea profilul"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "Oaspeții și motoarele de căutare văd porecla, avatarul, starea, rolul, data înregistrării, karma și ce ați scris în secțiunile deschise. Numele, contactele și ziua de naștere sunt vizibile doar utilizatorilor autentificați."
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "Arată oaspeților și orașul, genul, ultima vizită și ce am scris despre mine"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "Introducerea textului"
@@ -1202,6 +1248,10 @@ msgid_plural "negative ratings"
 msgstr[0] "evaluare negativă"
 msgstr[1] "evaluări negative"
 msgstr[2] "de evaluări negative"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "Autentificați-vă pentru a vedea întregul profil"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

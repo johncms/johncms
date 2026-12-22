@@ -512,6 +512,26 @@ msgstr "Atsisiuntimai, laukiantys moderavimo"
 msgid "Downloads are closed"
 msgstr "Atsisiuntimų skyrius uždarytas"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "failas atsisiuntimuose"
+msgstr[1] "failai atsisiuntimuose"
+msgstr[2] "failo atsisiuntimuose"
+msgstr[3] "failų atsisiuntimuose"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "failas"
+msgstr[1] "failai"
+msgstr[2] "failo"
+msgstr[3] "failų"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Failai atsisiuntimuose"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "pagal laiką"

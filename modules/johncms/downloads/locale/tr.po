@@ -498,6 +498,22 @@ msgstr "İnceleme bekleyen dosyalar"
 msgid "Downloads are closed"
 msgstr "İndirmeler bölümü kapalı"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "indirme dosyası"
+msgstr[1] "indirme dosyası"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "dosya"
+msgstr[1] "dosya"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "İndirmelerdeki dosyalar"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "zamana göre"

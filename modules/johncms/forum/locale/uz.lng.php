@@ -110,6 +110,28 @@
       'Empty the lists of hidden topics and posts' => 'Yashirilgan mavzular va xabarlar roʻyxatini tozalash',
       'Text is too short' => 'Matn juda qisqa',
       'Message already exists' => 'Xabar allaqachon mavjud',
+      'forum post' => 
+      array (
+        0 => 'forum xabari',
+        1 => 'forum xabari',
+      ),
+      'post' => 
+      array (
+        0 => 'xabar',
+        1 => 'xabar',
+      ),
+      'forum topic' => 
+      array (
+        0 => 'forum mavzusi',
+        1 => 'forum mavzusi',
+      ),
+      'topic' => 
+      array (
+        0 => 'mavzu',
+        1 => 'mavzu',
+      ),
+      'Posts on the forum' => 'Forumdagi xabarlar',
+      'Curator of the topics' => 'Nazoratchisi boʻlgan mavzular',
       'Edit' => 'Tahrirlash',
       'Add subsection' => 'Ichki boʻlim qoʻshish',
       'Open on the site' => 'Saytda ochish',

@@ -119,6 +119,17 @@
       'files added today' => 'فایل افزوده‌شده در امروز',
       'Downloads on moderation' => 'دانلودهای در انتظار بررسی',
       'Downloads are closed' => 'بخش دانلودها بسته است',
+      'file in the downloads' => 
+      array (
+        0 => 'فایل در دانلودها',
+        1 => 'فایل در دانلودها',
+      ),
+      'file' => 
+      array (
+        0 => 'فایل',
+        1 => 'فایل',
+      ),
+      'Files in the downloads' => 'فایل‌ها در دانلودها',
       'by time' => 'بر اساس زمان',
       'by name' => 'بر اساس نام',
       'Top level' => 'ریشه',

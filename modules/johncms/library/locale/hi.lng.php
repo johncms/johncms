@@ -104,6 +104,17 @@
       'articles added today' => 'आज जोड़े गए लेख',
       'Articles on moderation' => 'समीक्षा के लिए लेख',
       'Library is closed' => 'लाइब्रेरी बंद है',
+      'library article' => 
+      array (
+        0 => 'लाइब्रेरी लेख',
+        1 => 'लाइब्रेरी लेख',
+      ),
+      'article' => 
+      array (
+        0 => 'लेख',
+        1 => 'लेख',
+      ),
+      'Articles in the library' => 'लाइब्रेरी में लेख',
       'Add subsection' => 'उप-अनुभाग जोड़ें',
       'Read the library' => 'लाइब्रेरी पढ़ें',
       'Manage the sections and the articles' => 'अनुभाग और लेख प्रबंधित करें',

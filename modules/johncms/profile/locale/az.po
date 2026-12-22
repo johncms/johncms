@@ -343,6 +343,22 @@ msgstr "Qadağa"
 msgid "Delete a karma entry"
 msgstr "Karma qeydini sil"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — üzvün profili"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — profil və yazılar"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "Sayta qoşulma tarixi: %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "Bütün sahələri doldurmaq lazımdır"
@@ -620,6 +636,18 @@ msgstr "Qadağa qoy"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "Ləğv et"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "şərh"
+msgstr[1] "şərh"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "reaksiya"
+msgstr[1] "reaksiya"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1044,6 +1072,22 @@ msgstr "Başqaları məni qeyd edə bilər"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "Kimsə mesajda və ya şərhdə @%s yazanda bildiriş alırsınız. Bu funksiya söndürüldükdə istifadəçi adınız təklif edilmir və qeyd edildiyiniz barədə bildiriş göndərilmir."
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "Məxfilik"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "Qonaqlar profilimi görə bilər"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "Qonaqlar və axtarış sistemləri nikinizi, avatarınızı, statusunuzu, rolunuzu, qeydiyyat tarixinizi, karmanızı və açıq bölmələrdə yazdıqlarınızı görür. Adınızı, əlaqə məlumatlarınızı və ad gününüzü yalnız üzvlər görür."
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "Qonaqlara şəhərimi, cinsimi, son ziyarətimi və haqqımda yazdıqlarımı da göstər"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "Mətnin daxil edilməsi"
@@ -1191,6 +1235,10 @@ msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "mənfi qiymət"
 msgstr[1] "mənfi qiymət"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "Profili tam görmək üçün daxil olun"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

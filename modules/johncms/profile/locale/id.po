@@ -339,6 +339,22 @@ msgstr "Blokir"
 msgid "Delete a karma entry"
 msgstr "Hapus entri karma"
 
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — member profile"
+msgstr "%s — profil anggota"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:18
+#, php-format
+msgid "%s — profile and publications"
+msgstr "%s — profil dan publikasi"
+
+#: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
+#, php-format
+msgid "On the site since %s"
+msgstr "Bergabung sejak %s"
+
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "Anda harus mengisi semua kolom"
@@ -616,6 +632,16 @@ msgstr "Blokir"
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr "Batal"
+
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "komentar"
+
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "reaksi"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
@@ -1040,6 +1066,22 @@ msgstr "Pengguna lain dapat menyebut saya"
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
 msgstr "Saat seseorang menulis @%s di kiriman atau komentar, Anda akan menerima pemberitahuan. Jika fitur ini dinonaktifkan, nama pengguna Anda tidak akan disarankan dan Anda tidak akan menerima pemberitahuan saat disebut."
 
+#: modules/johncms/profile/templates/public/settings.twig:61
+msgid "Privacy"
+msgstr "Privasi"
+
+#: modules/johncms/profile/templates/public/settings.twig:64
+msgid "Guests can see my profile"
+msgstr "Pengunjung dapat melihat profil saya"
+
+#: modules/johncms/profile/templates/public/settings.twig:66
+msgid "Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only."
+msgstr "Pengunjung dan mesin pencari melihat nama panggilan, avatar, status, peran, tanggal pendaftaran, karma, dan tulisan Anda di bagian yang terbuka. Nama, kontak, dan ulang tahun Anda hanya ditampilkan kepada anggota."
+
+#: modules/johncms/profile/templates/public/settings.twig:69
+msgid "Also show guests my city, gender, last visit and what I wrote about myself"
+msgstr "Tampilkan juga kepada pengunjung kota, jenis kelamin, kunjungan terakhir, dan tulisan tentang diri saya"
+
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr "Menulis teks"
@@ -1180,6 +1222,10 @@ msgstr[0] "penilaian positif"
 msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] "penilaian negatif"
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr "Masuk untuk melihat profil lengkap"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."

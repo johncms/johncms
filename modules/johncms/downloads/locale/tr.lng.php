@@ -119,6 +119,17 @@
       'files added today' => 'bugün eklenen dosya',
       'Downloads on moderation' => 'İnceleme bekleyen dosyalar',
       'Downloads are closed' => 'İndirmeler bölümü kapalı',
+      'file in the downloads' => 
+      array (
+        0 => 'indirme dosyası',
+        1 => 'indirme dosyası',
+      ),
+      'file' => 
+      array (
+        0 => 'dosya',
+        1 => 'dosya',
+      ),
+      'Files in the downloads' => 'İndirmelerdeki dosyalar',
       'by time' => 'zamana göre',
       'by name' => 'ada göre',
       'Top level' => 'En üst düzey',

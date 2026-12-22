@@ -498,6 +498,22 @@ msgstr "Tekshiruvdagi yuklamalar"
 msgid "Downloads are closed"
 msgstr "Yuklamalar markazi yopilgan"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "yuklamalar fayli"
+msgstr[1] "yuklamalar fayli"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "fayl"
+msgstr[1] "fayl"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Yuklamalardagi fayllar"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "vaqti bilan"

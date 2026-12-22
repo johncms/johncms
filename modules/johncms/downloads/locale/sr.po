@@ -505,6 +505,24 @@ msgstr "Preuzimanja koja čekaju moderaciju"
 msgid "Downloads are closed"
 msgstr "Preuzimanja su zatvorena"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "datoteka u preuzimanjima"
+msgstr[1] "datoteke u preuzimanjima"
+msgstr[2] "datoteka u preuzimanjima"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "datoteka"
+msgstr[1] "datoteke"
+msgstr[2] "datoteka"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Datoteke u preuzimanjima"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "po vremenu"

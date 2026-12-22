@@ -3307,6 +3307,18 @@ msgstr "Uued kontod ootavad kinnitamist"
 msgid "An administrator lets every new account in by hand."
 msgstr "Haldaja kiidab iga uue konto käsitsi heaks."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Kasutajate profiilid"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Näita külalistele kasutaja lühikaarti"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Külalised ja otsingumootorid näevad hüüdnime, profiilipilti, olekut, rolli, registreerumise kuupäeva, karmat ja seda, mida kasutaja on kirjutanud. Kas lisada linn ja muud andmed või kaart peita, otsustab iga kasutaja oma seadetes."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Kommentaarid raamatukogus"

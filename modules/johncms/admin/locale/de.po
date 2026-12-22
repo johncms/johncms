@@ -3307,6 +3307,18 @@ msgstr "Neue Konten warten auf Bestätigung"
 msgid "An administrator lets every new account in by hand."
 msgstr "Ein Administrator schaltet jedes neue Konto manuell frei."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Mitgliederprofile"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Gästen eine kurze Profilkarte des Mitglieds zeigen"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Gäste und Suchmaschinen sehen Spitznamen, Avatar, Status, Rolle, Registrierungsdatum, Karma und die Beiträge des Mitglieds. Ob Ort und weitere Angaben hinzukommen oder die Karte verborgen bleibt, entscheiden Mitglieder in ihren Einstellungen."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Kommentare in der Bibliothek"

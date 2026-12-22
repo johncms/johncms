@@ -3307,6 +3307,18 @@ msgstr "Täze hasaplar tassyklanmaga garaşýar"
 msgid "An administrator lets every new account in by hand."
 msgstr "Administrator her täze hasaby el bilen tassyklaýar."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Agzalaryň profilleri"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Myhmanlara agzanyň gysgaça kartyny görkezmek"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Myhmanlar we gözleg ulgamlary lakamy, awatary, ýagdaýy, roly, hasaba alnan senesini, karmany we agzanyň ýazanlaryny görýär. Şäheri we beýleki maglumatlary goşmagy ýa-da karty gizlemegi her agza öz sazlamalarynda çözýär."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Kitaphanadaky teswirler"

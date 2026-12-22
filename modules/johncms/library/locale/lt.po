@@ -463,6 +463,26 @@ msgstr "Straipsniai, laukiantys moderavimo"
 msgid "Library is closed"
 msgstr "Biblioteka uždaryta"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "straipsnis bibliotekoje"
+msgstr[1] "straipsniai bibliotekoje"
+msgstr[2] "straipsnio bibliotekoje"
+msgstr[3] "straipsnių bibliotekoje"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "straipsnis"
+msgstr[1] "straipsniai"
+msgstr[2] "straipsnio"
+msgstr[3] "straipsnių"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Straipsniai bibliotekoje"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Pridėti poskyrį"

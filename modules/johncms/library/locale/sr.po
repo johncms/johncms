@@ -458,6 +458,24 @@ msgstr "Članci koji čekaju moderaciju"
 msgid "Library is closed"
 msgstr "Biblioteka je zatvorena"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "članak u biblioteci"
+msgstr[1] "članka u biblioteci"
+msgstr[2] "članaka u biblioteci"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "članak"
+msgstr[1] "članka"
+msgstr[2] "članaka"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Članci u biblioteci"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Dodaj podsekciju"

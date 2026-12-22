@@ -453,6 +453,22 @@ msgstr "Макалалар текшерилүүдө"
 msgid "Library is closed"
 msgstr "Китепкана жабык"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "китепкана макаласы"
+msgstr[1] "китепкана макаласы"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "макала"
+msgstr[1] "макала"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Китепканадагы макалалар"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Ички бөлүм кошуу"

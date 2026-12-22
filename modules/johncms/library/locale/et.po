@@ -453,6 +453,22 @@ msgstr "Modereerimist ootavad artiklid"
 msgid "Library is closed"
 msgstr "Raamatukogu on suletud"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "artikkel raamatukogus"
+msgstr[1] "artiklit raamatukogus"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "artikkel"
+msgstr[1] "artiklit"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Artiklid raamatukogus"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Lisa alajaotis"

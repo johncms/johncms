@@ -84,6 +84,9 @@
       'For registered users only' => 'فقط برای کاربران ثبت‌نام‌شده',
       'Ban' => 'مسدودیت',
       'Delete a karma entry' => 'حذف یک رأی کارما',
+      '%s — member profile' => '%s — نمایهٔ عضو',
+      '%s — profile and publications' => '%s — نمایه و نوشته‌ها',
+      'On the site since %s' => 'عضو سایت از %s',
       'It is necessary to fill in all fields' => 'همهٔ فیلدها را پر کنید',
       'Old password entered incorrectly' => 'گذرواژهٔ قبلی نادرست است',
       'The password confirmation you entered is wrong' => 'گذرواژه و تکرار آن یکسان نیستند',
@@ -146,6 +149,16 @@
       'Reason' => 'دلیل',
       'Apply Ban' => 'اعمال مسدودیت',
       'Cancel' => 'لغو',
+      'comment' => 
+      array (
+        0 => 'دیدگاه',
+        1 => 'دیدگاه',
+      ),
+      'reaction' => 
+      array (
+        0 => 'واکنش',
+        1 => 'واکنش',
+      ),
       'Hidden' => 'پنهان',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'تصویر باز نشد. یک فایل JPG، PNG، GIF یا WebP انتخاب کنید.',
       'The avatar could not be saved. Try again.' => 'تصویر نمایه ذخیره نشد. دوباره تلاش کنید.',
@@ -242,6 +255,10 @@
       'Mentions' => 'اشاره‌ها',
       'Others can mention me' => 'دیگران می‌توانند به من اشاره کنند',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'اگر کسی در یک پست یا دیدگاه @%s بنویسد، اعلانی دریافت می‌کنید. با خاموش کردن این گزینه، نام کاربری شما پیشنهاد نمی‌شود و اشاره به شما اعلانی نمی‌فرستد.',
+      'Privacy' => 'حریم خصوصی',
+      'Guests can see my profile' => 'مهمانان می‌توانند نمایهٔ من را ببینند',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'مهمانان و موتورهای جستجو نام مستعار، تصویر نمایه، وضعیت، نقش، تاریخ ثبت‌نام، کارما و نوشته‌های شما در بخش‌های باز را می‌بینند. نام، اطلاعات تماس و زادروز شما فقط به اعضا نشان داده می‌شود.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'نمایش شهر، جنسیت، آخرین بازدید و آنچه دربارهٔ خودم نوشته‌ام به مهمانان',
       'Text entering' => 'ورود متن',
       'Height of field' => 'ارتفاع فیلد',
       'Appearance' => 'ظاهر',
@@ -302,6 +319,7 @@
         0 => 'رأی منفی',
         1 => 'رأی منفی',
       ),
+      'Sign in to see the whole profile' => 'برای دیدن نمایهٔ کامل وارد شوید',
       'Nobody has rated this member yet.' => 'هنوز کسی به این عضو رأی نداده است.',
       'vote in the last 24 hours' => 
       array (

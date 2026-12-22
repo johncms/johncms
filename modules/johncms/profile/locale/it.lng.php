@@ -84,6 +84,9 @@
       'For registered users only' => 'Solo per gli utenti registrati',
       'Ban' => 'Blocco',
       'Delete a karma entry' => 'Elimina una voce di karma',
+      '%s — member profile' => '%s — profilo utente',
+      '%s — profile and publications' => '%s — profilo e pubblicazioni',
+      'On the site since %s' => 'Sul sito dal %s',
       'It is necessary to fill in all fields' => 'È necessario compilare tutti i campi',
       'Old password entered incorrectly' => 'La vecchia password non è corretta',
       'The password confirmation you entered is wrong' => 'La conferma della password non corrisponde',
@@ -146,6 +149,16 @@
       'Reason' => 'Motivo',
       'Apply Ban' => 'Applica blocco',
       'Cancel' => 'Annulla',
+      'comment' => 
+      array (
+        0 => 'commento',
+        1 => 'commenti',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reazione',
+        1 => 'reazioni',
+      ),
       'Hidden' => 'Nascosto',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Impossibile aprire l’immagine. Scegli un file JPG, PNG, GIF o WebP.',
       'The avatar could not be saved. Try again.' => 'Impossibile salvare l’avatar. Riprova.',
@@ -242,6 +255,10 @@
       'Mentions' => 'Menzioni',
       'Others can mention me' => 'Gli altri possono menzionarmi',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Quando qualcuno scrive @%s in un post o in un commento, ricevi una notifica. Se disattivi questa opzione, il tuo nome utente non verrà suggerito e le menzioni non ti notificheranno.',
+      'Privacy' => 'Privacy',
+      'Guests can see my profile' => 'Gli ospiti possono vedere il mio profilo',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Gli ospiti e i motori di ricerca vedono il tuo nickname, avatar, stato, ruolo, data di registrazione, karma e ciò che hai scritto nelle sezioni aperte. Nome, contatti e compleanno sono visibili solo agli utenti registrati.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Mostra agli ospiti anche la mia città, il genere, l’ultima visita e ciò che ho scritto su di me',
       'Text entering' => 'Inserimento del testo',
       'Height of field' => 'Altezza del campo',
       'Appearance' => 'Aspetto',
@@ -302,6 +319,7 @@
         0 => 'valutazione negativa',
         1 => 'valutazioni negative',
       ),
+      'Sign in to see the whole profile' => 'Accedi per vedere il profilo completo',
       'Nobody has rated this member yet.' => 'Nessuno ha ancora valutato questo utente.',
       'vote in the last 24 hours' => 
       array (

@@ -104,6 +104,17 @@
       'articles added today' => 'täna lisatud artiklid',
       'Articles on moderation' => 'Modereerimist ootavad artiklid',
       'Library is closed' => 'Raamatukogu on suletud',
+      'library article' => 
+      array (
+        0 => 'artikkel raamatukogus',
+        1 => 'artiklit raamatukogus',
+      ),
+      'article' => 
+      array (
+        0 => 'artikkel',
+        1 => 'artiklit',
+      ),
+      'Articles in the library' => 'Artiklid raamatukogus',
       'Add subsection' => 'Lisa alajaotis',
       'Read the library' => 'Loe raamatukogu artikleid',
       'Manage the sections and the articles' => 'Halda jaotisi ja artikleid',

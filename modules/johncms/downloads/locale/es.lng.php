@@ -119,6 +119,17 @@
       'files added today' => 'archivos agregados hoy',
       'Downloads on moderation' => 'Archivos pendientes de moderación',
       'Downloads are closed' => 'La sección de descargas está cerrada',
+      'file in the downloads' => 
+      array (
+        0 => 'archivo en las descargas',
+        1 => 'archivos en las descargas',
+      ),
+      'file' => 
+      array (
+        0 => 'archivo',
+        1 => 'archivos',
+      ),
+      'Files in the downloads' => 'Archivos en las descargas',
       'by time' => 'por fecha',
       'by name' => 'por nombre',
       'Top level' => 'Nivel superior',

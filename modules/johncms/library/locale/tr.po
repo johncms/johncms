@@ -453,6 +453,22 @@ msgstr "İnceleme bekleyen makaleler"
 msgid "Library is closed"
 msgstr "Kütüphane kapalı"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "kütüphane makalesi"
+msgstr[1] "kütüphane makalesi"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "makale"
+msgstr[1] "makale"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Kütüphanedeki makaleler"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Alt bölüm ekle"

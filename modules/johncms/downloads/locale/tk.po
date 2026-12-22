@@ -498,6 +498,22 @@ msgstr "Barlaga garaşýan faýllar"
 msgid "Downloads are closed"
 msgstr "Ýüklemeler bölümi ýapyk"
 
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "ýüklemeler faýly"
+msgstr[1] "ýüklemeler faýly"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] "faýl"
+msgstr[1] "faýl"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
+msgstr "Ýüklemelerdäki faýllar"
+
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
 msgstr "wagty boýunça"

@@ -453,6 +453,22 @@ msgstr "Artigos em moderação"
 msgid "Library is closed"
 msgstr "A biblioteca está fechada"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "artigo na biblioteca"
+msgstr[1] "artigos na biblioteca"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "artigo"
+msgstr[1] "artigos"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Artigos na biblioteca"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Adicionar subseção"

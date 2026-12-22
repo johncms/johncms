@@ -88,6 +88,9 @@
       'For registered users only' => 'Doar pentru utilizatorii înregistrați',
       'Ban' => 'Ban',
       'Delete a karma entry' => 'Șterge o înregistrare de karmă',
+      '%s — member profile' => '%s — profilul utilizatorului',
+      '%s — profile and publications' => '%s — profil și publicații',
+      'On the site since %s' => 'Pe site din %s',
       'It is necessary to fill in all fields' => 'Completați toate câmpurile',
       'Old password entered incorrectly' => 'Parola veche este incorectă',
       'The password confirmation you entered is wrong' => 'Confirmarea parolei nu corespunde',
@@ -150,6 +153,18 @@
       'Reason' => 'Motiv',
       'Apply Ban' => 'Aplică banul',
       'Cancel' => 'Anulează',
+      'comment' => 
+      array (
+        0 => 'comentariu',
+        1 => 'comentarii',
+        2 => 'de comentarii',
+      ),
+      'reaction' => 
+      array (
+        0 => 'reacție',
+        1 => 'reacții',
+        2 => 'de reacții',
+      ),
       'Hidden' => 'Ascuns',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Imaginea nu a putut fi deschisă. Alegeți un fișier JPG, PNG, GIF sau WebP.',
       'The avatar could not be saved. Try again.' => 'Avatarul nu a putut fi salvat. Încercați din nou.',
@@ -246,6 +261,10 @@
       'Mentions' => 'Mențiuni',
       'Others can mention me' => 'Alții mă pot menționa',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Când cineva scrie @%s într-un mesaj sau comentariu, primiți o notificare. Dacă opțiunea este dezactivată, numele dumneavoastră de utilizator nu apare în sugestii și nu primiți notificări pentru mențiuni.',
+      'Privacy' => 'Confidențialitate',
+      'Guests can see my profile' => 'Oaspeții îmi pot vedea profilul',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Oaspeții și motoarele de căutare văd porecla, avatarul, starea, rolul, data înregistrării, karma și ce ați scris în secțiunile deschise. Numele, contactele și ziua de naștere sunt vizibile doar utilizatorilor autentificați.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Arată oaspeților și orașul, genul, ultima vizită și ce am scris despre mine',
       'Text entering' => 'Introducerea textului',
       'Height of field' => 'Înălțimea câmpului',
       'Appearance' => 'Aspect',
@@ -313,6 +332,7 @@
         1 => 'evaluări negative',
         2 => 'de evaluări negative',
       ),
+      'Sign in to see the whole profile' => 'Autentificați-vă pentru a vedea întregul profil',
       'Nobody has rated this member yet.' => 'Nimeni nu a evaluat încă acest utilizator.',
       'vote in the last 24 hours' => 
       array (

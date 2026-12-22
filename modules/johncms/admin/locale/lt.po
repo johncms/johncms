@@ -3327,6 +3327,18 @@ msgstr "Naujos paskyros laukia patvirtinimo"
 msgid "An administrator lets every new account in by hand."
 msgstr "Administratorius patvirtina kiekvieną naują paskyrą rankiniu būdu."
 
+#: modules/johncms/admin/templates/settings.twig:151
+msgid "Member profiles"
+msgstr "Vartotojų profiliai"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Show guests a short card of a member"
+msgstr "Rodyti svečiams trumpą vartotojo kortelę"
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
+msgstr "Svečiai ir paieškos sistemos mato slapyvardį, profilio paveikslėlį, būseną, vaidmenį, registracijos datą, karmą ir tai, ką vartotojas parašė. Ar pridėti miestą ir kitus duomenis, ar paslėpti kortelę, kiekvienas vartotojas sprendžia savo nustatymuose."
+
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
 msgstr "Bibliotekos komentarai"

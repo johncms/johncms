@@ -453,6 +453,22 @@ msgstr "مقاله‌های در انتظار بررسی"
 msgid "Library is closed"
 msgstr "کتابخانه بسته است"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "مقاله در کتابخانه"
+msgstr[1] "مقاله در کتابخانه"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "مقاله"
+msgstr[1] "مقاله"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "مقاله‌ها در کتابخانه"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "افزودن زیربخش"

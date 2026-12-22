@@ -114,6 +114,21 @@
       'articles added today' => 'статей додано сьогодні',
       'Articles on moderation' => 'Статті на модерації',
       'Library is closed' => 'Бібліотека закрита',
+      'library article' => 
+      array (
+        0 => 'стаття в бібліотеці',
+        1 => 'статті в бібліотеці',
+        2 => 'статей у бібліотеці',
+        3 => 'статті в бібліотеці',
+      ),
+      'article' => 
+      array (
+        0 => 'стаття',
+        1 => 'статті',
+        2 => 'статей',
+        3 => 'статті',
+      ),
+      'Articles in the library' => 'Статті в бібліотеці',
       'Add subsection' => 'Додати підрозділ',
       'Read the library' => 'Читати бібліотеку',
       'Manage the sections and the articles' => 'Керувати розділами та статтями',

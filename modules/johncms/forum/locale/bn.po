@@ -635,6 +635,38 @@ msgstr "লেখাটি খুব ছোট"
 msgid "Message already exists"
 msgstr "এমন পোস্ট আগেই করা হয়েছে"
 
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "ফোরামের পোস্ট"
+msgstr[1] "ফোরামের পোস্ট"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:48
+msgid "post"
+msgid_plural "posts"
+msgstr[0] "পোস্ট"
+msgstr[1] "পোস্ট"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+msgid "forum topic"
+msgid_plural "forum topics"
+msgstr[0] "ফোরামের বিষয়"
+msgstr[1] "ফোরামের বিষয়"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:55
+msgid "topic"
+msgid_plural "topics"
+msgstr[0] "বিষয়"
+msgstr[1] "বিষয়"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:81
+msgid "Posts on the forum"
+msgstr "ফোরামের পোস্ট"
+
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:95
+msgid "Curator of the topics"
+msgstr "বিষয়গুলোর কিউরেটর"
+
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"

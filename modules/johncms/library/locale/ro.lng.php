@@ -109,6 +109,19 @@
       'articles added today' => 'articole adăugate astăzi',
       'Articles on moderation' => 'Articole în așteptarea moderării',
       'Library is closed' => 'Biblioteca este închisă',
+      'library article' => 
+      array (
+        0 => 'articol în bibliotecă',
+        1 => 'articole în bibliotecă',
+        2 => 'de articole în bibliotecă',
+      ),
+      'article' => 
+      array (
+        0 => 'articol',
+        1 => 'articole',
+        2 => 'de articole',
+      ),
+      'Articles in the library' => 'Articole în bibliotecă',
       'Add subsection' => 'Adaugă o subsecțiune',
       'Read the library' => 'Citește articole din bibliotecă',
       'Manage the sections and the articles' => 'Gestionează secțiunile și articolele',

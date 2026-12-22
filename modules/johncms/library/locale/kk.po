@@ -453,6 +453,22 @@ msgstr "Модерациядағы мақалалар"
 msgid "Library is closed"
 msgstr "Кітапхана жабық"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "кітапхана мақаласы"
+msgstr[1] "кітапхана мақаласы"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "мақала"
+msgstr[1] "мақала"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Кітапханадағы мақалалар"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Ішкі бөлім қосу"

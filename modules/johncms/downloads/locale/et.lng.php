@@ -119,6 +119,17 @@
       'files added today' => 'täna lisatud failid',
       'Downloads on moderation' => 'Modereerimist ootavad allalaadimised',
       'Downloads are closed' => 'Allalaadimiste jaotis on suletud',
+      'file in the downloads' => 
+      array (
+        0 => 'fail allalaadimistes',
+        1 => 'faili allalaadimistes',
+      ),
+      'file' => 
+      array (
+        0 => 'fail',
+        1 => 'faili',
+      ),
+      'Files in the downloads' => 'Failid allalaadimistes',
       'by time' => 'aja järgi',
       'by name' => 'nime järgi',
       'Top level' => 'Ülatasand',

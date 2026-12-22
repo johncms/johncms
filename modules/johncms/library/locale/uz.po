@@ -453,6 +453,22 @@ msgstr "Tekshiruvdagi maqolalar"
 msgid "Library is closed"
 msgstr "Kutubxona yopiq"
 
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "kutubxona maqolasi"
+msgstr[1] "kutubxona maqolasi"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "maqola"
+msgstr[1] "maqola"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
+msgstr "Kutubxonadagi maqolalar"
+
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55
 msgid "Add subsection"
 msgstr "Ichki boʻlim qoʻshish"

@@ -92,6 +92,9 @@
       'For registered users only' => 'Тільки для зареєстрованих користувачів',
       'Ban' => 'Бан',
       'Delete a karma entry' => 'Видаляти запис карми',
+      '%s — member profile' => '%s — профіль учасника',
+      '%s — profile and publications' => '%s — профіль і публікації',
+      'On the site since %s' => 'На сайті з %s',
       'It is necessary to fill in all fields' => 'Необхідно заповнити всі поля',
       'Old password entered incorrectly' => 'Старий пароль введено неправильно',
       'The password confirmation you entered is wrong' => 'Підтвердження пароля введено неправильно',
@@ -154,6 +157,20 @@
       'Reason' => 'Причина',
       'Apply Ban' => 'Застосувати бан',
       'Cancel' => 'Скасувати',
+      'comment' => 
+      array (
+        0 => 'коментар',
+        1 => 'коментарі',
+        2 => 'коментарів',
+        3 => 'коментаря',
+      ),
+      'reaction' => 
+      array (
+        0 => 'реакція',
+        1 => 'реакції',
+        2 => 'реакцій',
+        3 => 'реакції',
+      ),
       'Hidden' => 'Приховано',
       'The picture could not be opened. Choose a JPG, PNG, GIF or WebP file.' => 'Не вдалося відкрити зображення. Виберіть файл JPG, PNG, GIF або WebP.',
       'The avatar could not be saved. Try again.' => 'Не вдалося зберегти аватар. Спробуйте ще раз.',
@@ -250,6 +267,10 @@
       'Mentions' => 'Згадки',
       'Others can mention me' => 'Мене можна згадувати',
       'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Коли хтось пише @%s у повідомленні чи коментарі, ви отримуєте сповіщення. Якщо вимкнути, ваш логін не підказуватиметься, а згадки не сповіщатимуть вас.',
+      'Privacy' => 'Приватність',
+      'Guests can see my profile' => 'Гості бачать мій профіль',
+      'Guests and search engines see your nickname, avatar, status, role, registration date, karma and what you wrote in the open sections. Your name, contacts and birthday are shown to members only.' => 'Гості й пошуковики бачать ваш нікнейм, аватар, статус, роль, дату реєстрації, карму та те, що ви написали у відкритих розділах. Ім’я, контакти й день народження видно лише учасникам.',
+      'Also show guests my city, gender, last visit and what I wrote about myself' => 'Показувати гостям також моє місто, стать, останній візит і те, що я пишу про себе',
       'Text entering' => 'Введення тексту',
       'Height of field' => 'Висота поля',
       'Appearance' => 'Відображення',
@@ -324,6 +345,7 @@
         2 => 'негативних оцінок',
         3 => 'негативної оцінки',
       ),
+      'Sign in to see the whole profile' => 'Увійдіть, щоб побачити профіль повністю',
       'Nobody has rated this member yet.' => 'Учасника ще ніхто не оцінював.',
       'vote in the last 24 hours' => 
       array (
