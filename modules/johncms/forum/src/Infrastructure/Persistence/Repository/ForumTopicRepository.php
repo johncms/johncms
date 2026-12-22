@@ -355,14 +355,6 @@ final class ForumTopicRepository implements ForumTopicRepositoryInterface
             ->cursor();
     }
 
-    public function getLatestVisibleByAuthor(int $userId, int $limit): iterable
-    {
-        $topics = $this->visibleQuery();
-        $topics->with('section.parentSection')->where('user_id', $userId)->orderByDesc('id')->limit($limit);
-
-        return $topics->get();
-    }
-
     public function countVisibleByAuthor(int $userId): int
     {
         return $this->visibleQuery()->where('user_id', $userId)->count();
@@ -376,6 +368,7 @@ final class ForumTopicRepository implements ForumTopicRepositoryInterface
         $topics->with('section.parentSection')
             ->where('user_id', '!=', $userId)
             ->where('curators', 'like', '%i:' . $userId . ';s:%')
+            ->orderByDesc('last_post_date')
             ->orderByDesc('id')
             ->limit($limit);
 

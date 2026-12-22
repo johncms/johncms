@@ -624,21 +624,21 @@ msgstr ""
 msgid "Message already exists"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:44
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:45
 msgid "forum post"
 msgid_plural "forum posts"
 msgstr[0] ""
 
-#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:46
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:47
 msgid "forum topic"
 msgid_plural "forum topics"
 msgstr[0] ""
 
-#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:53
-msgid "Latest topics on the forum"
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:71
+msgid "Latest posts on the forum"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:54
+#: modules/johncms/forum/src/Application/Services/ForumPublicProfileProvider.php:85
 msgid "Curator of the topics"
 msgstr ""
 

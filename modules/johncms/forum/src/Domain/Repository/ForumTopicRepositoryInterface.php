@@ -90,18 +90,11 @@ interface ForumTopicRepositoryInterface
      */
     public function getCursorForSitemap(): iterable;
 
-    /**
-     * The topics an account started that are not deleted, the newest first, whoever is looking.
-     *
-     * @return iterable<ForumTopic>
-     */
-    public function getLatestVisibleByAuthor(int $userId, int $limit): iterable;
-
     /** The topics an account started that are not deleted. */
     public function countVisibleByAuthor(int $userId): int;
 
     /**
-     * The topics of others the account was appointed a curator of, not deleted, the newest first.
+     * The topics of others the account was appointed a curator of, not deleted, those with the newest posts first.
      *
      * @return iterable<ForumTopic>
      */

@@ -59,7 +59,8 @@ final class PublicProfileTest extends FunctionalTestCase
         $page = HTMLDocument::createFromString($html, LIBXML_NOERROR);
 
         self::assertSame('Frodo', $page->querySelector('.site-profile__identity h2')?->textContent);
-        self::assertNotNull($page->querySelector('a[href="/forum/talk/open-topic-' . $topic . '/"]'));
+        $post = Capsule::table('forum_messages')->where('topic_id', $topic)->value('id');
+        self::assertNotNull($page->querySelector('a[href="/forum/post/' . $post . '/"]'));
         self::assertStringNotContainsString('Hidden topic', $html);
         foreach (self::PRIVATE_DATA as $field => $value) {
             if ($value !== 1) {
@@ -139,7 +140,8 @@ final class PublicProfileTest extends FunctionalTestCase
             Fixture::insert('download__files', ['rus_name' => 'Shown file', 'slug' => 'file-' . $number] + $file);
         }
 
-        $html = (string) $this->open('/profile/' . $author->id . '/')->getContent();
+        $uri = '/profile/' . $author->id . '/';
+        $html = (string) $this->open($uri)->getContent();
         $page = HTMLDocument::createFromString($html, LIBXML_NOERROR);
 
         self::assertNotNull($page->querySelector('a[href="/library/shelf/shown-' . $shown . '/"]'));
@@ -150,6 +152,44 @@ final class PublicProfileTest extends FunctionalTestCase
         }
         self::assertNull($page->querySelector('meta[name="robots"]'), 'The works are enough for the index.');
         self::assertSame(12, $this->node($page, 'ProfilePage')['mainEntity']['agentInteractionStatistic']['userInteractionCount']);
+
+        $this->topic($author);
+        $page = HTMLDocument::createFromString((string) $this->open($uri)->getContent(), LIBXML_NOERROR);
+        $sections = [];
+        foreach ($page->querySelectorAll('.site-profile-block') as $block) {
+            $sections[] = explode('/', (string) $block->querySelector('.site-profile-feed a')?->getAttribute('href'))[1];
+        }
+        self::assertSame(['forum', 'library', 'downloads'], $sections);
+    }
+
+    public function testTheLatestPostOfEachTopicIsListedWhoeverStartedIt(): void
+    {
+        $member = FunctionalUserFactory::create();
+        $own = $this->topic($member);
+        $others = $this->topic(FunctionalUserFactory::create(), name: 'Others topic');
+        $post = static fn (int $topic, string $text, int $deleted = 0): int => Fixture::insert('forum_messages', [
+            'topic_id'  => $topic,
+            'user_id'   => $member->id,
+            'user_name' => $member->name,
+            'date'      => time(),
+            'text'      => $text,
+            'deleted'   => $deleted,
+        ]);
+        $post($others, '<p>Older words</p>');
+        $latest = $post($others, '<blockquote>Quoted</blockquote><p>Latest <b>words</b></p>');
+        $post($others, '<p>Deleted words</p>', 1);
+        $newest = $post($own, '<p>Newest words</p>');
+
+        $page = HTMLDocument::createFromString((string) $this->open('/profile/' . $member->id . '/')->getContent(), LIBXML_NOERROR);
+        $rows = [];
+        foreach ($page->querySelectorAll('.site-profile-feed__row') as $row) {
+            $rows[] = [$row->querySelector('a')?->getAttribute('href'), $row->querySelector('a')?->textContent, $row->querySelector('.site-profile-feed__text')?->textContent];
+        }
+
+        self::assertSame([
+            ['/forum/post/' . $newest . '/', 'Open topic', 'Newest words'],
+            ['/forum/post/' . $latest . '/', 'Others topic', 'Latest words'],
+        ], $rows);
     }
 
     public function testTheCuratedTopicsOfOthersAreListed(): void

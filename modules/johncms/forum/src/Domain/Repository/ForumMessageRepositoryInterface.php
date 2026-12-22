@@ -55,6 +55,13 @@ interface ForumMessageRepositoryInterface
     public function countVisibleByAuthor(int $userId): int;
 
     /**
+     * The latest of these posts in each topic, the newest first, with their topics.
+     *
+     * @return iterable<ForumMessage>
+     */
+    public function getLatestVisibleByAuthor(int $userId, int $limit): iterable;
+
+    /**
      * Count all messages of a topic (including deleted), optionally filtered by author.
      *
      * @param int[] $filterUserIds

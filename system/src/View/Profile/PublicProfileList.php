@@ -10,7 +10,8 @@ namespace Johncms\View\Profile;
 final readonly class PublicProfileList
 {
     /**
-     * @param non-empty-list<array{title: string, url: string, date: string}> $links
+     * @param non-empty-list<array{title: string, url: string, date: string, text?: string}> $links
+     *                       The text is the start of the work, as plain words.
      * @param string $allUrl A page with everything the list is the start of; empty when there is none.
      * @param int    $total  How much that page shows.
      */

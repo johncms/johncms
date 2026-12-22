@@ -52,6 +52,7 @@ final readonly class LibraryPublicProfileProvider implements PublicProfileProvid
             written: $count,
             figures: [['label' => dn__('library', 'library article', 'library articles', $count), 'count' => $count]],
             lists:   [new PublicProfileList(title: d__('library', 'Latest articles in the library'), icon: 'book-open', links: $links)],
+            weight:  20,
         );
     }
 }

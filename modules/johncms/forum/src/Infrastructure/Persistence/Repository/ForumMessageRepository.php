@@ -151,6 +151,24 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
         return $this->visibleQuery()->where('user_id', $userId)->count();
     }
 
+    public function getLatestVisibleByAuthor(int $userId, int $limit): iterable
+    {
+        $ids = $this->visibleQuery()
+            ->where('user_id', $userId)
+            ->whereHas('topic.section')
+            ->groupBy('topic_id')
+            ->selectRaw('MAX(id) AS latest_id')
+            ->orderByDesc('latest_id')
+            ->limit($limit)
+            ->pluck('latest_id')
+            ->all();
+
+        $posts = ForumMessage::query()->withoutGlobalScope('access');
+        $posts->with('topic')->whereKey($ids)->orderByDesc('id');
+
+        return $posts->get();
+    }
+
     /**
      * The posts a guest may read, whoever is looking.
      *

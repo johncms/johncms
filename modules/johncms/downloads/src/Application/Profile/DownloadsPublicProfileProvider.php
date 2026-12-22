@@ -60,6 +60,7 @@ final readonly class DownloadsPublicProfileProvider implements PublicProfileProv
                     total:  $count,
                 ),
             ],
+            weight:  30,
         );
     }
 }

@@ -14,11 +14,13 @@ final readonly class PublicProfileBlock
      * @param list<array{label: string, count: int}> $figures What stands under the nickname, the
      *                     label in the form the number asks for ("forum posts").
      * @param list<PublicProfileList> $lists
+     * @param int $weight The lighter blocks come first: the forum is 10, the library 20, the downloads 30.
      */
     public function __construct(
         public int $written,
         public array $figures,
         public array $lists = [],
+        public int $weight = 100,
     ) {
     }
 }

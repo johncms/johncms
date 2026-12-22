@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\Services;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
-use Johncms\Modules\Forum\Domain\Models\ForumTopic;
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 use Johncms\Utils\DateFormatterInterface;
@@ -14,11 +14,11 @@ use Johncms\View\Profile\PublicProfileList;
 use Johncms\View\Profile\PublicProfileProviderInterface;
 
 /**
- * The posts and the topics of a member in the card guests see.
+ * The latest posts and the curated topics of a member in the card guests see.
  */
 final readonly class ForumPublicProfileProvider implements PublicProfileProviderInterface
 {
-    private const int TOPICS = 10;
+    private const int ROWS = 10;
 
     public function __construct(
         private AccessCheckerInterface $accessChecker,
@@ -26,6 +26,7 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
         private ForumTopicRepositoryInterface $topics,
         private ForumTopicPathService $paths,
         private DateFormatterInterface $dates,
+        private DescriptionExcerpt $excerpt,
     ) {
     }
 
@@ -49,18 +50,31 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
         return new PublicProfileBlock(
             written: $count,
             figures: $figures,
-            lists:   array_values(array_filter([
-                $this->list(d__('forum', 'Latest topics on the forum'), 'messages-square', $this->topics->getLatestVisibleByAuthor($userId, self::TOPICS)),
-                $this->list(d__('forum', 'Curator of the topics'), 'eye', $this->topics->getLatestVisibleByCurator($userId, self::TOPICS)),
-            ])),
+            lists:   array_values(array_filter([$this->posts($userId), $this->curatedTopics($userId)])),
+            weight:  10,
         );
     }
 
-    /** @param iterable<ForumTopic> $topics */
-    private function list(string $title, string $icon, iterable $topics): ?PublicProfileList
+    /** One row per topic: a lively discussion would otherwise take the whole list. */
+    private function posts(int $userId): ?PublicProfileList
     {
         $links = [];
-        foreach ($topics as $topic) {
+        foreach ($this->messages->getLatestVisibleByAuthor($userId, self::ROWS) as $post) {
+            $links[] = [
+                'title' => (string) $post->topic?->name,
+                'url'   => '/forum/post/' . $post->id . '/',
+                'date'  => $this->dates->format((int) $post->getRawOriginal('date')),
+                'text'  => $this->excerpt->of((string) $post->text),
+            ];
+        }
+
+        return $links === [] ? null : new PublicProfileList(title: d__('forum', 'Latest posts on the forum'), icon: 'messages-square', links: $links);
+    }
+
+    private function curatedTopics(int $userId): ?PublicProfileList
+    {
+        $links = [];
+        foreach ($this->topics->getLatestVisibleByCurator($userId, self::ROWS) as $topic) {
             $links[] = [
                 'title' => (string) $topic->name,
                 'url'   => $this->paths->getTopicUrl($topic),
@@ -68,6 +82,6 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
             ];
         }
 
-        return $links === [] ? null : new PublicProfileList(title: $title, icon: $icon, links: $links);
+        return $links === [] ? null : new PublicProfileList(title: d__('forum', 'Curator of the topics'), icon: 'eye', links: $links);
     }
 }

@@ -124,6 +124,7 @@
                                     <span class="site-profile-feed__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: list.icon, size: 14} only %}</span>
                                     <div class="site-profile-feed__body">
                                         <div class="site-profile-feed__title"><a href="{{ link.url }}">{{ link.title }}</a></div>
+                                        {% if link.text|default('') %}<p class="site-profile-feed__text">{{ link.text }}</p>{% endif %}
                                     </div>
                                     <span class="site-profile-feed__date">{{ link.date }}</span>
                                 </li>

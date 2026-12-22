@@ -16,6 +16,7 @@ use Johncms\Users\PublicProfiles;
 use Johncms\Users\User;
 use Johncms\Users\UserImages;
 use Johncms\Utils\DateFormatterInterface;
+use Johncms\View\Profile\PublicProfileBlock;
 use Johncms\View\Profile\PublicProfileProviderInterface;
 
 /**
@@ -51,6 +52,8 @@ final readonly class GetPublicProfileUseCase
                 $blocks[] = $block;
             }
         }
+
+        usort($blocks, static fn (PublicProfileBlock $left, PublicProfileBlock $right): int => $left->weight <=> $right->weight);
 
         $onSite = (new DateTimeImmutable('@' . $user->datereg))->diff(new DateTimeImmutable());
 

@@ -440,7 +440,7 @@
       'Start the first one.' => 'Начните первую.',
       'Users' => 'Пользователи',
       'Guests' => 'Гости',
-      'Latest topics on the forum' => 'Последние темы на форуме',
+      'Latest posts on the forum' => 'Последние сообщения на форуме',
       'forum post' => 
       array (
         0 => 'пост на форуме',
