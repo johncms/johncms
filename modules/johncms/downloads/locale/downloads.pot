@@ -468,13 +468,18 @@ msgstr ""
 msgid "Downloads are closed"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:53
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:62
 msgid "file in the downloads"
 msgid_plural "files in the downloads"
 msgstr[0] ""
 
-#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:56
-msgid "Latest files in the downloads"
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:63
+msgid "file"
+msgid_plural "files"
+msgstr[0] ""
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php:69
+msgid "Files in the downloads"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123

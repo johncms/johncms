@@ -13,76 +13,74 @@
 {% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
-    <div class="site-profile">
-        <section class="card site-profile__identity">
-            <div class="card-body">
-                {% set karma_votes = profile.karmaPlus + profile.karmaMinus %}
-                {% set positive_share = karma_votes ? (profile.karmaPlus * 100 / karma_votes)|round : 0 %}
+    {% set karma_votes = profile.karmaPlus + profile.karmaMinus %}
+    {% set positive_share = karma_votes ? (profile.karmaPlus * 100 / karma_votes)|round : 0 %}
+    {% set figures = profile.blocks|reduce((all, block) => all|merge(block.figures), []) %}
+    {% if profile.comments %}
+        {% set figures = figures|merge([{short: n__('comment', 'comments', profile.comments), count: profile.comments}]) %}
+    {% endif %}
+    {% if profile.reactions %}
+        {% set figures = figures|merge([{short: n__('reaction', 'reactions', profile.reactions), count: profile.reactions}]) %}
+    {% endif %}
+    {% set details = profile.details %}
+    <div class="site-profile site-profile--card">
+        <section class="card site-profile-hero">
+            <div class="site-profile-hero__main">
                 <div class="site-profile__avatar{% if karma_votes %} site-profile__avatar--karma{% endif %}"{% if karma_votes %} style="--karma-positive: {{ positive_share }}%"{% endif %}>
                     <img src="{{ avatar(profile.id) }}" alt="" width="128" height="128">
                 </div>
-                <h1>{{ profile.name }}</h1>
-                {% if profile.rightsName %}
-                    <div class="mt-2"><span class="badge counter-badge rounded-pill">{{ profile.rightsName }}</span></div>
-                {% endif %}
-                <dl class="site-profile__figures site-profile__figures--wrap mt-3">
-                    <div>
-                        {% if profile.yearsOnSite %}
-                            <dt>{{ n__('year on the site', 'years on the site', profile.yearsOnSite) }}</dt>
-                            <dd>{{ profile.yearsOnSite|format_number }}</dd>
-                        {% else %}
-                            <dt>{{ n__('day on the site', 'days on the site', profile.daysOnSite) }}</dt>
-                            <dd>{{ profile.daysOnSite|format_number }}</dd>
-                        {% endif %}
+                <div class="site-profile-hero__body">
+                    <div class="site-profile-hero__name">
+                        <h1>{{ profile.name }}</h1>
+                        {% if profile.rightsName %}<span class="badge counter-badge rounded-pill">{{ profile.rightsName }}</span>{% endif %}
                     </div>
-                    {% for block in profile.blocks %}
-                        {% for figure in block.figures %}
-                            <div>
-                                <dt>{{ figure.label }}</dt>
-                                <dd>{{ figure.count|format_number }}</dd>
-                            </div>
-                        {% endfor %}
+                    <p class="site-profile-hero__since">{{ __('On the site since %s')|format(profile.registered) }}</p>
+                    {% if profile.status %}
+                        <p class="site-profile-hero__status">
+                            {% include '@theme/components/icon.twig' with {name: 'quote', size: 15} only %}
+                            <span>{{ profile.status }}</span>
+                        </p>
+                    {% endif %}
+                </div>
+            </div>
+            {% if figures %}
+                <dl class="site-profile__figures site-profile-hero__figures">
+                    {% for figure in figures %}
+                        <div>
+                            <dt>{{ figure.short }}</dt>
+                            <dd>{{ figure.count|format_number }}</dd>
+                        </div>
                     {% endfor %}
                 </dl>
-            </div>
+            {% endif %}
         </section>
 
-        <section class="card site-profile__facts" aria-label="{{ __('Information') }}">
-            <div class="card-body">
-                {% if profile.status %}
-                    <p class="site-profile__status">
-                        {% include '@theme/components/icon.twig' with {name: 'quote', size: 15} only %}
-                        <span>{{ profile.status }}</span>
-                    </p>
-                {% endif %}
-                <h2 class="site-profile__block-title">{{ __('Information') }}</h2>
-                <dl class="site-profile__facts-list">
-                    {% include '@profile/public/components/profile-fact.twig' with {icon: 'calendar', label: __('Registered'), value: profile.registered} only %}
-                    {% if profile.details.lastVisit|default('') %}
-                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'clock', label: __('Last visit'), value: profile.details.lastVisit} only %}
+        {% if details and (details.lastVisit or details.gender or details.city or details.about) %}
+            <section class="card site-profile__facts" aria-label="{{ __('Information') }}">
+                <div class="card-body">
+                    {% if details.lastVisit or details.gender or details.city %}
+                        <h2 class="site-profile__block-title">{{ __('Information') }}</h2>
+                        <dl class="site-profile__facts-list">
+                            {% if details.lastVisit %}
+                                {% include '@profile/public/components/profile-fact.twig' with {icon: 'clock', label: __('Last visit'), value: details.lastVisit} only %}
+                            {% endif %}
+                            {% if details.gender %}
+                                {% include '@profile/public/components/profile-fact.twig' with {icon: 'user', label: __('Gender'), value: details.gender} only %}
+                            {% endif %}
+                            {% if details.city %}
+                                {% include '@profile/public/components/profile-fact.twig' with {icon: 'map-pin', label: __('City, Country'), value: details.city} only %}
+                            {% endif %}
+                        </dl>
                     {% endif %}
-                    {% if profile.details.gender|default('') %}
-                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'user', label: __('Gender'), value: profile.details.gender} only %}
+                    {% if details.about %}
+                        <h2 class="site-profile__block-title">{{ __('About myself') }}</h2>
+                        <div class="site-profile__about" data-profile-about data-expand-label="{{ __('Expand') }}" data-collapse-label="{{ __('Collapse') }}">
+                            <div class="site-profile__about-body">{{ details.about }}</div>
+                        </div>
                     {% endif %}
-                    {% if profile.details.city|default('') %}
-                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'map-pin', label: __('City, Country'), value: profile.details.city} only %}
-                    {% endif %}
-                    {% if profile.comments %}
-                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'message-square', label: __('Comments'), value: profile.comments|format_number} only %}
-                    {% endif %}
-                    {% if profile.reactions %}
-                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'thumbs-up', label: __('Reactions received'), value: profile.reactions|format_number} only %}
-                    {% endif %}
-                </dl>
-                {% if profile.details.about|default('') %}
-                    <h2 class="site-profile__block-title">{{ __('About myself') }}</h2>
-                    <div class="site-profile__about" data-profile-about data-expand-label="{{ __('Expand') }}" data-collapse-label="{{ __('Collapse') }}">
-                        <div class="site-profile__about-body">{{ profile.details.about }}</div>
-                    </div>
-                {% endif %}
-                <p class="form-text mt-3 mb-0"><a href="/login/">{{ __('Sign in to see the whole profile') }}</a></p>
-            </div>
-        </section>
+                </div>
+            </section>
+        {% endif %}
 
         {% if karma_votes %}
             {% set points = profile.karmaPlus - profile.karmaMinus %}
@@ -103,9 +101,11 @@
             </section>
         {% endif %}
 
+        <p class="form-text m-0"><a href="/login/">{{ __('Sign in to see the whole profile') }}</a></p>
+
         {% set lists = profile.blocks|reduce((all, block) => all|merge(block.lists), []) %}
         {% if lists %}
-            <div class="site-profile__sections site-profile__sections--no-feed">
+            <div class="site-profile__works">
                 {% for list in lists %}
                     <section class="site-profile-block">
                         <div class="site-profile-block__head">
@@ -118,15 +118,24 @@
                                 </a>
                             {% endif %}
                         </div>
-                        <ul class="site-profile-feed">
+                        <ul class="card site-profile-works">
                             {% for link in list.links %}
-                                <li class="site-profile-feed__row">
-                                    <span class="site-profile-feed__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: list.icon, size: 14} only %}</span>
-                                    <div class="site-profile-feed__body">
-                                        <div class="site-profile-feed__title"><a href="{{ link.url }}">{{ link.title }}</a></div>
-                                        {% if link.text|default('') %}<p class="site-profile-feed__text">{{ link.text }}</p>{% endif %}
+                                {% set cover = link.image|default('') or link.icon|default('') %}
+                                <li class="site-profile-works__row{% if cover %} site-profile-works__row--cover{% endif %}">
+                                    {% if cover %}
+                                        <span class="site-profile-works__cover" aria-hidden="true">
+                                            {% if link.image|default('') %}
+                                                <img src="{{ link.image }}" alt="" width="56" height="56" loading="lazy">
+                                            {% else %}
+                                                {% include '@theme/components/icon.twig' with {name: link.icon, size: 22} only %}
+                                            {% endif %}
+                                        </span>
+                                    {% endif %}
+                                    <div class="site-profile-works__body">
+                                        <a class="site-profile-works__title stretched-link" href="{{ link.url }}">{{ link.title }}</a>
+                                        {% if link.text|default('') %}<p class="site-profile-works__text">{{ link.text }}</p>{% endif %}
                                     </div>
-                                    <span class="site-profile-feed__date">{{ link.date }}</span>
+                                    <span class="site-profile-works__date">{{ link.date }}</span>
                                 </li>
                             {% endfor %}
                         </ul>

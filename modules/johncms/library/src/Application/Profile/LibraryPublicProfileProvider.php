@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Profile;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
@@ -25,6 +26,7 @@ final readonly class LibraryPublicProfileProvider implements PublicProfileProvid
         private LibraryTextRepositoryInterface $articles,
         private LibraryArticlePathService $paths,
         private DateFormatterInterface $dates,
+        private DescriptionExcerpt $excerpt,
     ) {
     }
 
@@ -39,7 +41,9 @@ final readonly class LibraryPublicProfileProvider implements PublicProfileProvid
             $links[] = [
                 'title' => (string) $article->getAttribute('name'),
                 'url'   => $this->paths->getArticleUrl($article),
-                'date'  => $this->dates->format((int) $article->getAttribute('time')),
+                'date'  => $this->dates->day((int) $article->getAttribute('time')),
+                'text'  => $this->excerpt->of((string) $article->getAttribute('announce'))
+                    ?: $this->excerpt->of((string) $article->getAttribute('beginning')),
             ];
         }
         if ($links === []) {
@@ -50,8 +54,14 @@ final readonly class LibraryPublicProfileProvider implements PublicProfileProvid
 
         return new PublicProfileBlock(
             written: $count,
-            figures: [['label' => dn__('library', 'library article', 'library articles', $count), 'count' => $count]],
-            lists:   [new PublicProfileList(title: d__('library', 'Latest articles in the library'), icon: 'book-open', links: $links)],
+            figures: [
+                [
+                    'label' => dn__('library', 'library article', 'library articles', $count),
+                    'short' => dn__('library', 'article', 'articles', $count),
+                    'count' => $count,
+                ],
+            ],
+            lists:   [new PublicProfileList(title: d__('library', 'Articles in the library'), icon: 'book-open', links: $links)],
             weight:  20,
         );
     }

@@ -52,7 +52,8 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     {
         return $this->reachableQuery()
             ->where('uploader_id', $userId)
-            ->select(['id', 'cat_id', 'slug', 'name', 'time'])
+            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'announce'])
+            ->selectRaw('SUBSTR(text, 1, 2000) AS beginning')
             ->orderByDesc('time')
             ->orderByDesc('id')
             ->limit($limit)

@@ -1314,3 +1314,19 @@ msgstr "%s — профиль и публикации"
 #: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php
 msgid "On the site since %s"
 msgstr "На сайте с %s"
+
+#: modules/johncms/profile/templates/public/card.twig
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] "комментарий"
+msgstr[1] "комментария"
+msgstr[2] "комментариев"
+msgstr[3] "комментариев"
+
+#: modules/johncms/profile/templates/public/card.twig
+msgid "reaction"
+msgid_plural "reactions"
+msgstr[0] "реакция"
+msgstr[1] "реакции"
+msgstr[2] "реакций"
+msgstr[3] "реакций"

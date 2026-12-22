@@ -1743,5 +1743,13 @@ msgstr[2] "файлов в загрузках"
 msgstr[3] "файлов в загрузках"
 
 #: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php
-msgid "Latest files in the downloads"
-msgstr "Последние файлы в загрузках"
+msgid "Files in the downloads"
+msgstr "Файлы в загрузках"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php
+msgid "file"
+msgid_plural "files"
+msgstr[0] "файл"
+msgstr[1] "файла"
+msgstr[2] "файлов"
+msgstr[3] "файлов"

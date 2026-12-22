@@ -59,11 +59,10 @@ final class FilePresenter
     {
         $old = time() - self::NEW_FILE_PERIOD;
         $config = config('johncms');
-        $extension = strtolower(pathinfo($file->name, PATHINFO_EXTENSION));
         $path = $file->dir . '/' . $file->name;
 
         $data = $file->toArray();
-        $data['type_icon'] = self::TYPE_ICONS[$extension] ?? 'file';
+        $data['type_icon'] = self::typeIcon($file->name);
         $data['display_size'] = is_file($path) ? self::formatFileSize((int) filesize($path)) : '';
         $data['display_date'] = $this->dateFormatter->day((int) $file->time);
         $data['detail_url'] = $this->filePathService->getFileUrl($file);
@@ -89,6 +88,12 @@ final class FilePresenter
         }
 
         return $data;
+    }
+
+    /** The icon of a file by its name. */
+    public static function typeIcon(string $fileName): string
+    {
+        return self::TYPE_ICONS[strtolower(pathinfo($fileName, PATHINFO_EXTENSION))] ?? 'file';
     }
 
     public static function formatFileSize(int|float $size): string

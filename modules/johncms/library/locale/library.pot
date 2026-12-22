@@ -469,13 +469,18 @@ msgstr ""
 msgid "Library is closed"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:53
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:59
 msgid "library article"
 msgid_plural "library articles"
 msgstr[0] ""
 
-#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:54
-msgid "Latest articles in the library"
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:60
+msgid "article"
+msgid_plural "articles"
+msgstr[0] ""
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php:64
+msgid "Articles in the library"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:55

@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\UseCases;
 
-use DateTimeImmutable;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Modules\Profile\Application\DTO\PublicProfileDetailsDTO;
@@ -55,8 +54,6 @@ final readonly class GetPublicProfileUseCase
 
         usort($blocks, static fn (PublicProfileBlock $left, PublicProfileBlock $right): int => $left->weight <=> $right->weight);
 
-        $onSite = (new DateTimeImmutable('@' . $user->datereg))->diff(new DateTimeImmutable());
-
         $karma = (bool) config('johncms.karma.on');
 
         return new PublicProfileDTO(
@@ -65,8 +62,6 @@ final readonly class GetPublicProfileUseCase
             rightsName:   $this->staffTitles->titleFor($user->id),
             registeredAt: $user->datereg,
             registered:   $this->dates->day($user->datereg),
-            yearsOnSite:  $onSite->y,
-            daysOnSite:   max(1, (int) $onSite->days),
             avatarUrl:    $this->images->avatarUrl($user->id),
             blocks:       $blocks,
             status:       trim((string) $user->status),

@@ -11,8 +11,9 @@ final readonly class PublicProfileBlock
 {
     /**
      * @param int $written How many texts of the member a guest may read here.
-     * @param list<array{label: string, count: int}> $figures What stands under the nickname, the
-     *                     label in the form the number asks for ("forum posts").
+     * @param list<array{label: string, short: string, count: int}> $figures The numbers of the works. The
+     *                     labels take the form the number asks for: the full one is read on its own
+     *                     ("forum posts"), the short one stands under the number ("posts").
      * @param list<PublicProfileList> $lists
      * @param int $weight The lighter blocks come first: the forum is 10, the library 20, the downloads 30.
      */

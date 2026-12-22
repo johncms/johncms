@@ -5,8 +5,10 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Profile;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Modules\Downloads\Application\Services\FileCover;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\View\Profile\PublicProfileBlock;
@@ -18,13 +20,15 @@ use Johncms\View\Profile\PublicProfileProviderInterface;
  */
 final readonly class DownloadsPublicProfileProvider implements PublicProfileProviderInterface
 {
-    private const int FILES = 10;
+    private const int FILES = 6;
 
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private DownloadFileRepositoryInterface $files,
         private DownloadFilePathService $paths,
+        private FileCover $cover,
         private DateFormatterInterface $dates,
+        private DescriptionExcerpt $excerpt,
     ) {
     }
 
@@ -39,7 +43,10 @@ final readonly class DownloadsPublicProfileProvider implements PublicProfileProv
             $links[] = [
                 'title' => $file->rus_name,
                 'url'   => $this->paths->getFileUrl($file),
-                'date'  => $this->dates->format($file->time),
+                'date'  => $this->dates->day($file->time),
+                'text'  => $this->excerpt->of((string) $file->about),
+                'image' => $this->cover->image($file),
+                'icon'  => $this->cover->icon($file),
             ];
         }
         if ($links === []) {
@@ -50,10 +57,16 @@ final readonly class DownloadsPublicProfileProvider implements PublicProfileProv
 
         return new PublicProfileBlock(
             written: $count,
-            figures: [['label' => dn__('downloads', 'file in the downloads', 'files in the downloads', $count), 'count' => $count]],
+            figures: [
+                [
+                    'label' => dn__('downloads', 'file in the downloads', 'files in the downloads', $count),
+                    'short' => dn__('downloads', 'file', 'files', $count),
+                    'count' => $count,
+                ],
+            ],
             lists:   [
                 new PublicProfileList(
-                    title:  d__('downloads', 'Latest files in the downloads'),
+                    title:  d__('downloads', 'Files in the downloads'),
                     icon:   'download',
                     links:  $links,
                     allUrl: $count > self::FILES ? '/downloads/user-files/' . $userId . '/' : '',

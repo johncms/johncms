@@ -30,7 +30,7 @@ interface LibraryTextRepositoryInterface
     public function countPublishedByAuthor(int $userId): int;
 
     /**
-     * The same articles without their texts, the newest first.
+     * The same articles, the newest first. Of their texts only the start is read, as "beginning".
      *
      * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
      */

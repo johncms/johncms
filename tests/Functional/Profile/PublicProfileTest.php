@@ -68,6 +68,11 @@ final class PublicProfileTest extends FunctionalTestCase
         $post = Capsule::table('forum_messages')->where('topic_id', $topic)->value('id');
         self::assertNotNull($page->querySelector('a[href="/forum/post/' . $post . '/"]'));
         self::assertStringNotContainsString('Hidden topic', $html);
+        $figures = [];
+        foreach ($page->querySelectorAll('.site-profile-hero__figures > div') as $figure) {
+            $figures[] = $figure->querySelector('dd')?->textContent . ' ' . $figure->querySelector('dt')?->textContent;
+        }
+        self::assertSame(['1 ' . dn__('forum', 'post', 'posts', 1), '1 ' . dn__('forum', 'topic', 'topics', 1)], $figures);
         foreach (self::PRIVATE_DATA as $field => $value) {
             if ($value !== 1) {
                 self::assertStringNotContainsString($value, $html, $field);
@@ -118,6 +123,7 @@ final class PublicProfileTest extends FunctionalTestCase
             self::assertStringContainsString($detail, $html);
         }
         $link = HTMLDocument::createFromString($html, LIBXML_NOERROR)->querySelector('.site-profile__about a');
+        self::assertNull(HTMLDocument::createFromString($closed, LIBXML_NOERROR)->querySelector('.site-profile__facts'), 'No empty card in place of the details.');
         self::assertSame('ugc nofollow noopener', $link?->getAttribute('rel'));
     }
 
@@ -156,13 +162,14 @@ final class PublicProfileTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create();
         $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf', 'parent' => 0]);
         $article = ['cat_id' => $section, 'uploader_id' => $author->id, 'premod' => 1, 'active' => 1, 'time' => time()];
-        $shown = Fixture::insert('library_texts', ['name' => 'Shown article', 'slug' => 'shown'] + $article);
+        $shown = Fixture::insert('library_texts', ['name' => 'Shown article', 'slug' => 'shown', 'announce' => 'Announced', 'text' => '<p>Not this</p>'] + $article);
+        Fixture::insert('library_texts', ['name' => 'Silent article', 'slug' => 'silent', 'announce' => '', 'text' => '<p>First <b>lines</b></p>'] + ['time' => time() - 60] + $article);
         Fixture::insert('library_texts', ['name' => 'Waiting article', 'slug' => 'waiting', 'premod' => 0] + $article);
         Fixture::insert('library_texts', ['name' => 'Lost article', 'slug' => 'lost', 'cat_id' => 999999] + $article);
         $file = ['refid' => 0, 'user_id' => $author->id, 'type' => 2, 'active' => 1, 'time' => time()];
         Fixture::insert('download__files', ['rus_name' => 'Hidden file', 'slug' => 'hidden', 'active' => 0] + $file);
         foreach (range(1, 11) as $number) {
-            Fixture::insert('download__files', ['rus_name' => 'Shown file', 'slug' => 'file-' . $number] + $file);
+            Fixture::insert('download__files', ['rus_name' => 'Shown file', 'slug' => 'file-' . $number, 'name' => 'file.zip', 'about' => '<p>What it <b>does</b></p>'] + $file);
         }
 
         $uri = '/profile/' . $author->id . '/';
@@ -170,19 +177,26 @@ final class PublicProfileTest extends FunctionalTestCase
         $page = HTMLDocument::createFromString($html, LIBXML_NOERROR);
 
         self::assertNotNull($page->querySelector('a[href="/library/shelf/shown-' . $shown . '/"]'));
-        self::assertCount(10, $page->querySelectorAll('.site-profile-feed a[href^="/downloads/file-"]'));
+        self::assertCount(6, $page->querySelectorAll('.site-profile-works__row--cover a[href^="/downloads/file-"]'));
+        $row = $page->querySelector('.site-profile-works__row--cover');
+        self::assertSame('What it does', $row?->querySelector('.site-profile-works__text')?->textContent);
+        self::assertNotNull($row->querySelector('.site-profile-works__cover svg'), 'A file without a picture has the icon of its type.');
         self::assertNotNull($page->querySelector('a[href="/downloads/user-files/' . $author->id . '/"]'));
+        self::assertSame(['Announced', 'First lines'], array_map(
+            static fn (Element $text): string => (string) $text->textContent,
+            iterator_to_array($page->querySelectorAll('.site-profile-works__row:not(.site-profile-works__row--cover) .site-profile-works__text'))
+        ), 'The start of the text stands in for a missing announce.');
         foreach (['Waiting article', 'Lost article', 'Hidden file'] as $closed) {
             self::assertStringNotContainsString($closed, $html);
         }
         self::assertNull($page->querySelector('meta[name="robots"]'), 'The works are enough for the index.');
-        self::assertSame(12, $this->node($page, 'ProfilePage')['mainEntity']['agentInteractionStatistic']['userInteractionCount']);
+        self::assertSame(13, $this->node($page, 'ProfilePage')['mainEntity']['agentInteractionStatistic']['userInteractionCount']);
 
         $this->topic($author);
         $page = HTMLDocument::createFromString((string) $this->open($uri)->getContent(), LIBXML_NOERROR);
         $sections = [];
         foreach ($page->querySelectorAll('.site-profile-block') as $block) {
-            $sections[] = explode('/', (string) $block->querySelector('.site-profile-feed a')?->getAttribute('href'))[1];
+            $sections[] = explode('/', (string) $block->querySelector('li a')?->getAttribute('href'))[1];
         }
         self::assertSame(['forum', 'library', 'downloads'], $sections);
     }
@@ -207,8 +221,8 @@ final class PublicProfileTest extends FunctionalTestCase
 
         $page = HTMLDocument::createFromString((string) $this->open('/profile/' . $member->id . '/')->getContent(), LIBXML_NOERROR);
         $rows = [];
-        foreach ($page->querySelectorAll('.site-profile-feed__row') as $row) {
-            $rows[] = [$row->querySelector('a')?->getAttribute('href'), $row->querySelector('a')?->textContent, $row->querySelector('.site-profile-feed__text')?->textContent];
+        foreach ($page->querySelectorAll('.site-profile-works__row') as $row) {
+            $rows[] = [$row->querySelector('a')?->getAttribute('href'), $row->querySelector('a')?->textContent, $row->querySelector('.site-profile-works__text')?->textContent];
         }
 
         self::assertSame([

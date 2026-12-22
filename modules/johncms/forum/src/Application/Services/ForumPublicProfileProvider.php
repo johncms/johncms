@@ -42,9 +42,19 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
         }
 
         $topics = $this->topics->countVisibleByAuthor($userId);
-        $figures = [['label' => dn__('forum', 'forum post', 'forum posts', $count), 'count' => $count]];
+        $figures = [
+            [
+                'label' => dn__('forum', 'forum post', 'forum posts', $count),
+                'short' => dn__('forum', 'post', 'posts', $count),
+                'count' => $count,
+            ],
+        ];
         if ($topics > 0) {
-            $figures[] = ['label' => dn__('forum', 'forum topic', 'forum topics', $topics), 'count' => $topics];
+            $figures[] = [
+                'label' => dn__('forum', 'forum topic', 'forum topics', $topics),
+                'short' => dn__('forum', 'topic', 'topics', $topics),
+                'count' => $topics,
+            ];
         }
 
         return new PublicProfileBlock(
@@ -63,12 +73,12 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
             $links[] = [
                 'title' => (string) $post->topic?->name,
                 'url'   => '/forum/post/' . $post->id . '/',
-                'date'  => $this->dates->format((int) $post->getRawOriginal('date')),
+                'date'  => $this->dates->day((int) $post->getRawOriginal('date')),
                 'text'  => $this->excerpt->of((string) $post->text),
             ];
         }
 
-        return $links === [] ? null : new PublicProfileList(title: d__('forum', 'Latest posts on the forum'), icon: 'messages-square', links: $links);
+        return $links === [] ? null : new PublicProfileList(title: d__('forum', 'Posts on the forum'), icon: 'messages-square', links: $links);
     }
 
     private function curatedTopics(int $userId): ?PublicProfileList
@@ -78,7 +88,7 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
             $links[] = [
                 'title' => (string) $topic->name,
                 'url'   => $this->paths->getTopicUrl($topic),
-                'date'  => $this->dates->format((int) $topic->last_post_date),
+                'date'  => $this->dates->day((int) $topic->last_post_date),
             ];
         }
 

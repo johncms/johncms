@@ -210,8 +210,8 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:190
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:212
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:226
-#: modules/johncms/profile/templates/public/card.twig:89
-#: modules/johncms/profile/templates/public/card.twig:93
+#: modules/johncms/profile/templates/public/card.twig:87
+#: modules/johncms/profile/templates/public/card.twig:91
 #: modules/johncms/profile/templates/public/karma.twig:21
 #: modules/johncms/profile/templates/public/view.twig:193
 #: modules/johncms/profile/templates/public/view.twig:197
@@ -333,6 +333,7 @@ msgid "%s — profile and publications"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Services/PublicProfileMeta.php:28
+#: modules/johncms/profile/templates/public/card.twig:37
 #, php-format
 msgid "On the site since %s"
 msgstr ""
@@ -374,7 +375,6 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
-#: modules/johncms/profile/templates/public/card.twig:71
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
 msgid "Comments"
 msgstr ""
@@ -519,7 +519,6 @@ msgid "Account and security"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/account.twig:58
-#: modules/johncms/profile/templates/public/card.twig:60
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
 msgstr ""
@@ -618,78 +617,72 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:31
-#: modules/johncms/profile/templates/public/view.twig:66
-msgid "year on the site"
-msgid_plural "years on the site"
+#: modules/johncms/profile/templates/public/card.twig:20
+msgid "comment"
+msgid_plural "comments"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/card.twig:34
-#: modules/johncms/profile/templates/public/view.twig:69
-msgid "day on the site"
-msgid_plural "days on the site"
+#: modules/johncms/profile/templates/public/card.twig:23
+msgid "reaction"
+msgid_plural "reactions"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/card.twig:50
-#: modules/johncms/profile/templates/public/card.twig:58
+#: modules/johncms/profile/templates/public/card.twig:59
+#: modules/johncms/profile/templates/public/card.twig:62
 #: modules/johncms/profile/templates/public/view.twig:119
 #: modules/johncms/profile/templates/public/view.twig:133
 msgid "Information"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:62
+#: modules/johncms/profile/templates/public/card.twig:65
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:290
 msgid "Last visit"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:65
+#: modules/johncms/profile/templates/public/card.twig:68
 #: modules/johncms/profile/templates/public/edit.twig:129
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:68
+#: modules/johncms/profile/templates/public/card.twig:71
 #: modules/johncms/profile/templates/public/edit.twig:118
 #: modules/johncms/profile/templates/public/view.twig:154
 msgid "City, Country"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:74
-msgid "Reactions received"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/card.twig:78
+#: modules/johncms/profile/templates/public/card.twig:76
 #: modules/johncms/profile/templates/public/edit.twig:139
 #: modules/johncms/profile/templates/public/view.twig:182
 msgid "About myself"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:79
+#: modules/johncms/profile/templates/public/card.twig:77
 #: modules/johncms/profile/templates/public/view.twig:183
 msgid "Expand"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:79
+#: modules/johncms/profile/templates/public/card.twig:77
 #: modules/johncms/profile/templates/public/view.twig:183
 msgid "Collapse"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:83
-msgid "Sign in to see the whole profile"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/card.twig:98
+#: modules/johncms/profile/templates/public/card.twig:96
 #: modules/johncms/profile/templates/public/view.twig:203
 msgid "positive rating"
 msgid_plural "positive ratings"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/card.twig:99
+#: modules/johncms/profile/templates/public/card.twig:97
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/card.twig:104
+msgid "Sign in to see the whole profile"
+msgstr ""
 
 #: modules/johncms/profile/templates/public/card.twig:116
 #: modules/johncms/profile/templates/public/view.twig:269
@@ -1102,6 +1095,16 @@ msgstr ""
 #: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"
 msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:66
+msgid "year on the site"
+msgid_plural "years on the site"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/view.twig:69
+msgid "day on the site"
+msgid_plural "days on the site"
+msgstr[0] ""
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"

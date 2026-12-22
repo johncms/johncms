@@ -19,8 +19,6 @@ final readonly class PublicProfileDTO
         public string $rightsName,
         public int $registeredAt,
         public string $registered,
-        public int $yearsOnSite,
-        public int $daysOnSite,
         /** The address of the avatar; empty when the member has none. */
         public string $avatarUrl,
         public array $blocks,

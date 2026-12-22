@@ -8,7 +8,6 @@ use Illuminate\Database\Eloquent\Collection;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
-use Johncms\Modules\Downloads\Domain\Services\ScreenService;
 use Johncms\Users\Repository\UserRepositoryInterface;
 use Johncms\Users\User;
 
@@ -21,6 +20,7 @@ final readonly class FileListRowMapper
 {
     public function __construct(
         private FilePresenter $presenter,
+        private FileCover $cover,
         private AccessCheckerInterface $access,
         private UserRepositoryInterface $users,
     ) {
@@ -74,7 +74,7 @@ final readonly class FileListRowMapper
                 'size'        => $presented['display_size'],
                 'date'        => $presented['display_date'],
                 'downloads'   => (int) $file->field,
-                'thumb'       => $this->thumb($file, $presented['type_icon']),
+                'thumb'       => $this->cover->image($file),
                 'icon'        => $presented['type_icon'],
                 'author'      => $this->author($authors[(int) $file->user_id] ?? null),
                 'awaiting'    => $awaiting,
@@ -88,17 +88,6 @@ final readonly class FileListRowMapper
         }
 
         return $rows;
-    }
-
-    /** The address of the preview of the file; empty when it has no picture to show. */
-    private function thumb(DownloadFile $file, string $typeIcon): string
-    {
-        if ($typeIcon === 'file-image') {
-            // The time of the file in the address: a new version is not hidden by the cache of the browser.
-            return '/downloads/preview/' . $file->id . '?v=' . (int) @filemtime($file->dir . '/' . $file->name);
-        }
-
-        return ScreenService::getScreens($file->id)[0]['preview'] ?? '';
     }
 
     /**

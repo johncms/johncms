@@ -1091,5 +1091,13 @@ msgstr[2] "статей в библиотеке"
 msgstr[3] "статей в библиотеке"
 
 #: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php
-msgid "Latest articles in the library"
-msgstr "Последние статьи в библиотеке"
+msgid "Articles in the library"
+msgstr "Статьи в библиотеке"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php
+msgid "article"
+msgid_plural "articles"
+msgstr[0] "статья"
+msgstr[1] "статьи"
+msgstr[2] "статей"
+msgstr[3] "статей"
