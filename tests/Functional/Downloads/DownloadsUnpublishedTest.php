@@ -31,6 +31,8 @@ final class DownloadsUnpublishedTest extends FunctionalTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        // The screenshots live in the folders of the site under the id of the file.
+        Fixture::startIdsAtRandom('download__files');
 
         $this->directory = sys_get_temp_dir() . '/johncms-functional-' . bin2hex(random_bytes(4));
         mkdir($this->directory);
