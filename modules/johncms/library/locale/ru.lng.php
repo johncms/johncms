@@ -327,6 +327,14 @@
       'The article is hidden: only the moderators see it.' => 'Статья скрыта: её видят только модераторы.',
       'Changes saved. The article is hidden by the moderators: the readers do not see it.' => 'Изменения сохранены. Статья скрыта модераторами: читатели её не видят.',
       'The article is waiting for moderation. It stays in the queue until you turn this on.' => 'Статья ждёт модерации. Она останется в очереди, пока вы не включите публикацию.',
+      'library article' => 
+      array (
+        0 => 'статья в библиотеке',
+        1 => 'статьи в библиотеке',
+        2 => 'статей в библиотеке',
+        3 => 'статей в библиотеке',
+      ),
+      'Latest articles in the library' => 'Последние статьи в библиотеке',
     ),
   ),
 );

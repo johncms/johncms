@@ -151,11 +151,6 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
         return $this->visibleQuery()->where('user_id', $userId)->count();
     }
 
-    public function getVisibleAuthorIds(): array
-    {
-        return array_map(intval(...), $this->visibleQuery()->where('user_id', '>', 0)->distinct()->pluck('user_id')->all());
-    }
-
     /**
      * The posts a guest may read, whoever is looking.
      *

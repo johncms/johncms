@@ -9,11 +9,17 @@ namespace Johncms\View\Profile;
  */
 final readonly class PublicProfileList
 {
-    /** @param non-empty-list<array{title: string, url: string, date: string}> $links */
+    /**
+     * @param non-empty-list<array{title: string, url: string, date: string}> $links
+     * @param string $allUrl A page with everything the list is the start of; empty when there is none.
+     * @param int    $total  How much that page shows.
+     */
     public function __construct(
         public string $title,
         public string $icon,
         public array $links,
+        public string $allUrl = '',
+        public int $total = 0,
     ) {
     }
 }

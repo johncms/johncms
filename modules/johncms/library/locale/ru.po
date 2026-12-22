@@ -1081,3 +1081,15 @@ msgstr "Изменения сохранены. Статья скрыта мод�
 
 msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
 msgstr "Статья ждёт модерации. Она останется в очереди, пока вы не включите публикацию."
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php
+msgid "library article"
+msgid_plural "library articles"
+msgstr[0] "статья в библиотеке"
+msgstr[1] "статьи в библиотеке"
+msgstr[2] "статей в библиотеке"
+msgstr[3] "статей в библиотеке"
+
+#: modules/johncms/library/src/Application/Profile/LibraryPublicProfileProvider.php
+msgid "Latest articles in the library"
+msgstr "Последние статьи в библиотеке"

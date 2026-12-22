@@ -26,6 +26,16 @@ interface LibraryTextRepositoryInterface
      */
     public function getTopByRating(int $limit): Collection;
 
+    /** The published articles the account added. */
+    public function countPublishedByAuthor(int $userId): int;
+
+    /**
+     * The same articles without their texts, the newest first.
+     *
+     * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
+     */
+    public function getPublishedByAuthor(int $userId, int $limit): Collection;
+
     public function countNew(): int;
 
     /** The queue of the moderators; the articles they have hidden are not in it. */

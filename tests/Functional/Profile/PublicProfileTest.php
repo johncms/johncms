@@ -9,8 +9,6 @@ use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\Modules\Profile\Application\Comments\ProfileGuestbookCommentSubject;
-use Johncms\Modules\Profile\Application\Sitemap\PublicProfileUrlsProvider;
-use Johncms\Sitemap\SitemapUrlEntry;
 use Johncms\System\Users\UserConfig;
 use Johncms\Users\PublicProfiles;
 use Johncms\Users\User;
@@ -127,6 +125,33 @@ final class PublicProfileTest extends FunctionalTestCase
         self::assertSame(1, di(CommentsService::class)->countVisibleOf($member->id));
     }
 
+    public function testTheArticlesAndFilesAreListedWithoutTheForum(): void
+    {
+        $author = FunctionalUserFactory::create();
+        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf', 'parent' => 0]);
+        $article = ['cat_id' => $section, 'uploader_id' => $author->id, 'premod' => 1, 'active' => 1, 'time' => time()];
+        $shown = Fixture::insert('library_texts', ['name' => 'Shown article', 'slug' => 'shown'] + $article);
+        Fixture::insert('library_texts', ['name' => 'Waiting article', 'slug' => 'waiting', 'premod' => 0] + $article);
+        Fixture::insert('library_texts', ['name' => 'Lost article', 'slug' => 'lost', 'cat_id' => 999999] + $article);
+        $file = ['refid' => 0, 'user_id' => $author->id, 'type' => 2, 'active' => 1, 'time' => time()];
+        Fixture::insert('download__files', ['rus_name' => 'Hidden file', 'slug' => 'hidden', 'active' => 0] + $file);
+        foreach (range(1, 11) as $number) {
+            Fixture::insert('download__files', ['rus_name' => 'Shown file', 'slug' => 'file-' . $number] + $file);
+        }
+
+        $html = (string) $this->open('/profile/' . $author->id . '/')->getContent();
+        $page = HTMLDocument::createFromString($html, LIBXML_NOERROR);
+
+        self::assertNotNull($page->querySelector('a[href="/library/shelf/shown-' . $shown . '/"]'));
+        self::assertCount(10, $page->querySelectorAll('.site-profile-feed a[href^="/downloads/file-"]'));
+        self::assertNotNull($page->querySelector('a[href="/downloads/user-files/' . $author->id . '/"]'));
+        foreach (['Waiting article', 'Lost article', 'Hidden file'] as $closed) {
+            self::assertStringNotContainsString($closed, $html);
+        }
+        self::assertNull($page->querySelector('meta[name="robots"]'), 'The works are enough for the index.');
+        self::assertSame(12, $this->node($page, 'ProfilePage')['mainEntity']['agentInteractionStatistic']['userInteractionCount']);
+    }
+
     public function testTheCuratedTopicsOfOthersAreListed(): void
     {
         $curator = FunctionalUserFactory::create();
@@ -163,7 +188,6 @@ final class PublicProfileTest extends FunctionalTestCase
         $page = HTMLDocument::createFromString((string) $this->open('/forum/talk/open-topic-' . $topic . '/')->getContent(), LIBXML_NOERROR);
         self::assertNull($page->querySelector('a[href^="/profile/"]'));
         self::assertArrayNotHasKey('url', $this->node($page, 'DiscussionForumPosting')['author']);
-        self::assertNotContains($member->id, $this->sitemapIds());
     }
 
     /** @return iterable<string, array{array<string, mixed>}> */
@@ -200,18 +224,6 @@ final class PublicProfileTest extends FunctionalTestCase
         $closed = HTMLDocument::createFromString((string) $this->handleRequest($uri)->getContent(), LIBXML_NOERROR);
         self::assertNull($closed->querySelector('a[href^="/profile/"]'));
         self::assertArrayNotHasKey('url', $this->node($closed, 'DiscussionForumPosting')['author']);
-    }
-
-    public function testTheSitemapNamesTheCardsWithWorks(): void
-    {
-        $author = FunctionalUserFactory::create();
-        $this->topic($author);
-        $silent = FunctionalUserFactory::create();
-
-        $ids = $this->sitemapIds();
-        self::assertContains($author->id, $ids);
-        self::assertNotContains($silent->id, $ids);
-        self::assertSame([], $this->sitemapIds(enabled: false));
     }
 
     public function testAMemberHidesTheCardAndAResetDoesNotPublishIt(): void
@@ -268,19 +280,9 @@ final class PublicProfileTest extends FunctionalTestCase
      * @param callable(): T $test
      * @return T
      */
-    private function withCards(callable $test, bool $enabled = true): mixed
+    private function withCards(callable $test): mixed
     {
-        return $this->withConfig(['johncms' => ['public_profiles' => $enabled]], $test);
-    }
-
-    /** @return list<int> */
-    private function sitemapIds(bool $enabled = true): array
-    {
-        $provider = $this->container()->get(PublicProfileUrlsProvider::class);
-        self::assertInstanceOf(PublicProfileUrlsProvider::class, $provider);
-        $entries = $this->withCards(static fn (): array => iterator_to_array($provider->getEntries('https://site.test'), false), $enabled);
-
-        return array_map(static fn (SitemapUrlEntry $entry): int => (int) basename($entry->loc), $entries);
+        return $this->withConfig(['johncms' => ['public_profiles' => true]], $test);
     }
 
     /** @return array<string, mixed> */

@@ -682,6 +682,11 @@ msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] ""
 
+#: modules/johncms/profile/templates/public/card.twig:116
+#: modules/johncms/profile/templates/public/view.twig:269
+msgid "all %s"
+msgstr ""
+
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
@@ -1163,10 +1168,6 @@ msgstr ""
 
 #: modules/johncms/profile/templates/public/view.twig:259
 msgid "No messages or guestbook entries yet."
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:269
-msgid "all %s"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/view.twig:313

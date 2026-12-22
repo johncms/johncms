@@ -25,7 +25,7 @@
                 {% if profile.rightsName %}
                     <div class="mt-2"><span class="badge counter-badge rounded-pill">{{ profile.rightsName }}</span></div>
                 {% endif %}
-                <dl class="site-profile__figures mt-3">
+                <dl class="site-profile__figures site-profile__figures--wrap mt-3">
                     <div>
                         {% if profile.yearsOnSite %}
                             <dt>{{ n__('year on the site', 'years on the site', profile.yearsOnSite) }}</dt>
@@ -111,6 +111,12 @@
                         <div class="site-profile-block__head">
                             <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: list.icon, size: 16} only %}</span>
                             <h2>{{ list.title }}</h2>
+                            {% if list.allUrl %}
+                                <a class="site-profile-block__link" href="{{ list.allUrl }}">
+                                    {{- __('all %s')|format(list.total|format_number) -}}
+                                    {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
+                                </a>
+                            {% endif %}
                         </div>
                         <ul class="site-profile-feed">
                             {% for link in list.links %}

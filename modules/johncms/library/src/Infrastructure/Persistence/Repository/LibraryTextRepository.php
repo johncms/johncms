@@ -11,6 +11,7 @@ use Johncms\Database\Query\DailyCounts;
 use Johncms\Modules\Admin\Domain\Enums\SortDirection;
 use Johncms\Modules\Library\Domain\Enums\ArticleListSort;
 use Johncms\Modules\Library\Domain\Enums\ArticleListStatus;
+use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 
@@ -40,6 +41,35 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
             ->orderByDesc('r.cnt')
             ->limit($limit)
             ->get();
+    }
+
+    public function countPublishedByAuthor(int $userId): int
+    {
+        return $this->reachableQuery()->where('uploader_id', $userId)->count();
+    }
+
+    public function getPublishedByAuthor(int $userId, int $limit): Collection
+    {
+        return $this->reachableQuery()
+            ->where('uploader_id', $userId)
+            ->select(['id', 'cat_id', 'slug', 'name', 'time'])
+            ->orderByDesc('time')
+            ->orderByDesc('id')
+            ->limit($limit)
+            ->get();
+    }
+
+    /**
+     * The published articles that have an address: one left without its section has none.
+     *
+     * @return Builder<LibraryText>
+     */
+    private function reachableQuery(): Builder
+    {
+        $articles = LibraryText::query()->where(LibraryText::PUBLISHED);
+        $articles->whereIn('cat_id', LibraryCategory::query()->select('id'));
+
+        return $articles;
     }
 
     public function countNew(): int

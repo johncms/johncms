@@ -207,6 +207,7 @@ abstract class FunctionalTestCase extends TestCase
         restore_exception_handler();
 
         $this->useMemoryCache();
+        $this->closeTheProfiles();
         $this->useDatabase();
         $this->migrateEverything();
         // Unlike unit fixtures, HTTP tests represent a site that has completed its schema update.
@@ -231,6 +232,15 @@ abstract class FunctionalTestCase extends TestCase
         $config['cache'] = ['driver' => CacheDriver::Memory->value] + ($config['cache'] ?? []);
 
         ConfigRepository::init($config);
+    }
+
+    /**
+     * The profiles are closed to guests, as on a new site, whatever the developer has switched on
+     * at their own installation. A test of the open ones says so through withConfig().
+     */
+    private function closeTheProfiles(): void
+    {
+        ConfigRepository::init(array_replace_recursive(ConfigRepository::all(), ['johncms' => ['public_profiles' => 0]]));
     }
 
     /**

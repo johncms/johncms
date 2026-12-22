@@ -70,9 +70,4 @@ final readonly class ForumPublicProfileProvider implements PublicProfileProvider
 
         return $links === [] ? null : new PublicProfileList(title: $title, icon: $icon, links: $links);
     }
-
-    public function publicAuthorIds(): iterable
-    {
-        return $this->accessChecker->allows(ForumPermissions::VIEW) ? $this->messages->getVisibleAuthorIds() : [];
-    }
 }

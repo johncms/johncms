@@ -14,11 +14,4 @@ interface PublicProfileProviderInterface
 {
     /** Null when the member has nothing here a guest may read. */
     public function publicProfile(int $userId): ?PublicProfileBlock;
-
-    /**
-     * The members publicProfile() has something for: their cards go to the sitemap.
-     *
-     * @return iterable<int>
-     */
-    public function publicAuthorIds(): iterable;
 }

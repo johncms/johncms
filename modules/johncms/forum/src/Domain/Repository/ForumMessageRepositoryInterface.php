@@ -55,13 +55,6 @@ interface ForumMessageRepositoryInterface
     public function countVisibleByAuthor(int $userId): int;
 
     /**
-     * The accounts with a post a guest may read.
-     *
-     * @return list<int>
-     */
-    public function getVisibleAuthorIds(): array;
-
-    /**
      * Count all messages of a topic (including deleted), optionally filtered by author.
      *
      * @param int[] $filterUserIds

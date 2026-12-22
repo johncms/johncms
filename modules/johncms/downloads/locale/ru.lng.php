@@ -452,6 +452,14 @@
       'No votes yet' => 'Голосов пока нет',
       'Remove from Favorites' => 'Удалить из избранного',
       'Add to Favorites' => 'В избранное',
+      'file in the downloads' => 
+      array (
+        0 => 'файл в загрузках',
+        1 => 'файла в загрузках',
+        2 => 'файлов в загрузках',
+        3 => 'файлов в загрузках',
+      ),
+      'Latest files in the downloads' => 'Последние файлы в загрузках',
     ),
     'column' => 
     array (

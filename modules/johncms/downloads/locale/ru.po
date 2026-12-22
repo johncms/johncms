@@ -1733,3 +1733,15 @@ msgstr "Удалить из избранного"
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "В избранное"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php
+msgid "file in the downloads"
+msgid_plural "files in the downloads"
+msgstr[0] "файл в загрузках"
+msgstr[1] "файла в загрузках"
+msgstr[2] "файлов в загрузках"
+msgstr[3] "файлов в загрузках"
+
+#: modules/johncms/downloads/src/Application/Profile/DownloadsPublicProfileProvider.php
+msgid "Latest files in the downloads"
+msgstr "Последние файлы в загрузках"
