@@ -54,7 +54,6 @@
     translate: -50% 0;
     &::before { content: ""; inline-size: .4375rem; block-size: .4375rem; border-radius: 50%; background: var(--fg-dim); }
   }
-  [dir="rtl"] &__presence-pin { translate: 50% 0; }
   &__presence-pin--online { color: var(--accent); &::before { background: var(--accent); } }
   &__presence { margin-block: .75rem 1.125rem; color: var(--fg-muted); font-size: .8125rem; }
   &__presence-dot { display: inline-block; inline-size: .375rem; block-size: .375rem; margin-inline-end: .4375rem; border-radius: 50%; background: var(--fg-dim); vertical-align: .1em; }

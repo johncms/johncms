@@ -103,12 +103,6 @@ parameters:
 			path: modules/johncms/collections/src/Infrastructure/Persistence/Repository/ContentCollectionItemRepository.php
 
 		-
-			message: '#^Parameter \#4 \$tabs of class Johncms\\Modules\\Community\\Application\\DTO\\CommunityTopResultDTO constructor expects array\<int, array\{name\: string, url\: string, active\: bool\}\>, array\{forum\: array\{active\: true\}\|array\{name\: string, url\: ''/community/top/''\|''/community/top/comm/''\|''/community/top…'', active\: bool\}, guest\: array\{active\: true\}\|array\{name\: string, url\: ''/community/top/''\|''/community/top/comm/''\|''/community/top…'', active\: bool\}, comm\: array\{active\: true\}\|array\{name\: string, url\: ''/community/top/''\|''/community/top/comm/''\|''/community/top…'', active\: bool\}, karma\?\: array\{active\: true\}\|array\{name\: string, url\: ''/community/top/''\|''/community/top/comm/''\|''/community/top…'', active\: true\}\} given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php
-
-		-
 			message: '#^Parameter \#5 \$list of class Johncms\\Modules\\Community\\Application\\DTO\\CommunityTopResultDTO constructor expects array\<int, Johncms\\Users\\User\>, array\<Illuminate\\Database\\Eloquent\\Model\> given\.$#'
 			identifier: argument.type
 			count: 1

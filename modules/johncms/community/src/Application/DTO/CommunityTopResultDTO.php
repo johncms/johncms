@@ -9,7 +9,7 @@ use Johncms\Users\User;
 final readonly class CommunityTopResultDTO
 {
     /**
-     * @param array<int, array{name: string, url: string, active: bool}> $tabs
+     * @param array<string, array{name: string, url: string, active: bool}> $tabs
      * @param array<int, User> $list
      */
     public function __construct(

@@ -73,7 +73,9 @@ final readonly class ViewTopUseCase
                 $active = 'forum';
         }
 
-        $tabs[$active]['active'] = true;
+        foreach ($tabs as $key => $tab) {
+            $tabs[$key]['active'] = $key === $active;
+        }
 
         return new CommunityTopResultDTO(
             $title,
