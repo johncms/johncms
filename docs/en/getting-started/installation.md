@@ -1,5 +1,5 @@
 ---
-source: 3580296155
+source: d10886bcfe
 ---
 
 # Installation and requirements
@@ -15,10 +15,15 @@ To run JohnCMS, your hosting needs the following software:
 
 The following PHP extensions are required:
 
-* imagick or gd
+* dom
+* gd
+* libxml
 * mbstring
 * pdo
 * simplexml
+* zip
+
+The imagick extension is optional. When it is installed, JohnCMS processes pictures with it instead of gd.
 
 ### Installation
 
