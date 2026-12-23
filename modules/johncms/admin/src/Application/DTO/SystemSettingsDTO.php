@@ -16,16 +16,12 @@ final readonly class SystemSettingsDTO
         public string $metaTitle,
         public string $metaKeywords,
         public string $metaDescription,
-        public int $userEmailRequired,
-        public int $userEmailConfirmation,
         public string $privacyPolicyUrl,
         public string $termsOfUseUrl,
         public string $personalDataPolicyUrl,
         public string $cookiePolicyUrl,
-        // Switches of the modules that are not permissions of anybody: whether a module has
-        // comments at all, and whether a new account waits for an administrator.
+        // Not a permission of anybody: whether the module has comments at all.
         public bool $albumComments,
-        public bool $registrationModeration,
         public string $homepageWelcome = '',
         public bool $publicProfiles = false,
         public string $siteShortName = '',

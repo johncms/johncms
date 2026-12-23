@@ -33,14 +33,11 @@ final readonly class UpdateSystemSettingsUseCase
         $config['meta_title'] = $dto->metaTitle;
         $config['meta_key'] = $dto->metaKeywords;
         $config['meta_desc'] = $dto->metaDescription;
-        $config['user_email_required'] = $dto->userEmailRequired;
-        $config['user_email_confirmation'] = $dto->userEmailConfirmation;
         $config['privacy_policy_url'] = $dto->privacyPolicyUrl;
         $config['terms_of_use_url'] = $dto->termsOfUseUrl;
         $config['personal_data_policy_url'] = $dto->personalDataPolicyUrl;
         $config['cookie_policy_url'] = $dto->cookiePolicyUrl;
         $config['mod_album_comm'] = $dto->albumComments;
-        $config['registration_moderation'] = $dto->registrationModeration;
         $config['public_profiles'] = $dto->publicProfiles;
 
         $this->configRepository->saveJohncms($config);

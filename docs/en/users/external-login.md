@@ -1,5 +1,5 @@
 ---
-source: 1160febeea
+source: 4919a8882e
 ---
 
 # Login through external services
@@ -14,7 +14,7 @@ VK uses **VK ID** (`id.vk.com`, OAuth 2.1), not the legacy `oauth.vk.com` flow. 
 
 ## Configuration
 
-The **Sign-in services** tab in settings is at `/admin/settings/sign-in` (requires `admin.settings.manage`):
+The **Registration and sign-in** tab in settings is at `/admin/settings/sign-in` (requires `admin.settings.manage`):
 
 * The application's `Client ID` and `Client secret`, registered with the provider.
 * The **Enabled** switch. A service appears on sign-in screens only if it is enabled **and** both keys are filled in.

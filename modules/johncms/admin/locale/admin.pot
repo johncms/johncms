@@ -61,8 +61,8 @@ msgid "Reactions"
 msgstr ""
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
-#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
-msgid "Sign-in services"
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
 msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
@@ -144,7 +144,7 @@ msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
-#: modules/johncms/admin/templates/settings.twig:206
+#: modules/johncms/admin/templates/settings.twig:197
 #: modules/johncms/admin/templates/user/view.twig:55
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 #: modules/johncms/admin/templates/users/delete-dialog.twig:41
@@ -235,16 +235,16 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:72
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:71
-#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:38
-#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:45
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:81
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:88
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:106
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:75
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:189
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:176
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
 msgstr ""
@@ -477,7 +477,7 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
-#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:73
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
@@ -535,9 +535,10 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:57
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:48
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:59
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr ""
@@ -549,7 +550,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:51
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
 msgstr ""
@@ -941,59 +942,59 @@ msgstr ""
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:129
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:127
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:130
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:128
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:129
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:132
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:130
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:139
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:137
 msgid "The settings are saved, but the icon did not arrive. Choose the file again."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:140
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:138
 #, php-format
 msgid "The settings are saved, but the icon is larger than %d MB."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:141
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:139
 msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:142
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:140
 #, php-format
 msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:143
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:141
 msgid "The settings are saved, but the picture of the icon could not be processed."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:144
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:142
 msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:145
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:143
 #, php-format
 msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:146
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:144
 msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:175
 msgid "System Settings"
 msgstr ""
 
@@ -1690,7 +1691,7 @@ msgid "Activity"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
-#: modules/johncms/admin/templates/settings.twig:190
+#: modules/johncms/admin/templates/external-providers.twig:28
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:6
 #: modules/johncms/admin/templates/users/results.twig:29
 msgid "Registration"
@@ -1918,7 +1919,7 @@ msgid "Underline"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:40
-#: modules/johncms/admin/templates/external-providers.twig:22
+#: modules/johncms/admin/templates/external-providers.twig:52
 msgid "The list is empty"
 msgstr ""
 
@@ -2080,7 +2081,7 @@ msgid "Change the search or reset the filters."
 msgstr ""
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
-#: modules/johncms/admin/templates/settings.twig:214
+#: modules/johncms/admin/templates/settings.twig:205
 msgid "Time"
 msgstr ""
 
@@ -2184,7 +2185,7 @@ msgid "In use"
 msgstr ""
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
-#: modules/johncms/admin/templates/external-providers.twig:40
+#: modules/johncms/admin/templates/external-providers.twig:68
 msgid "Not configured"
 msgstr ""
 
@@ -2219,7 +2220,7 @@ msgid "Open the comments"
 msgstr ""
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
-#: modules/johncms/admin/templates/external-providers.twig:69
+#: modules/johncms/admin/templates/external-providers.twig:97
 msgid "Saved. Fill in to replace."
 msgstr ""
 
@@ -2470,7 +2471,7 @@ msgid "Max. picture size"
 msgstr ""
 
 #: modules/johncms/admin/templates/editor-images.twig:41
-#: modules/johncms/admin/templates/settings.twig:233
+#: modules/johncms/admin/templates/settings.twig:224
 msgid "KB"
 msgstr ""
 
@@ -2510,43 +2511,69 @@ msgstr ""
 msgid "Applied when a picture is scaled down or re-encoded."
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:19
+#: modules/johncms/admin/templates/external-providers.twig:32
+msgid "E-mail is required for registration"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:33
+msgid "Request a confirmation email to activate the user's account."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:34
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
+#: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
+msgid "New accounts wait for confirmation"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:40
+msgid "An administrator lets every new account in by hand."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:48
+msgid "Sign-in services"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:49
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:38
+#: modules/johncms/admin/templates/external-providers.twig:66
 msgid "Turned on"
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:46
+#: modules/johncms/admin/templates/external-providers.twig:74
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:52
+#: modules/johncms/admin/templates/external-providers.twig:80
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:57
+#: modules/johncms/admin/templates/external-providers.twig:85
 msgid "Members who sign in through it: %d."
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:63
+#: modules/johncms/admin/templates/external-providers.twig:91
 msgid "Client ID"
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:67
+#: modules/johncms/admin/templates/external-providers.twig:95
 msgid "Client secret"
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:74
+#: modules/johncms/admin/templates/external-providers.twig:102
 msgid "Callback URL"
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:77
+#: modules/johncms/admin/templates/external-providers.twig:105
 msgid "Copy"
 msgstr ""
 
-#: modules/johncms/admin/templates/external-providers.twig:81
+#: modules/johncms/admin/templates/external-providers.twig:109
 msgid "Give this address to the service when registering the application."
 msgstr ""
 
@@ -3353,65 +3380,47 @@ msgstr ""
 msgid "If the link is filled in, it will be displayed in the site footer."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:192
-msgid "E-mail is required for registration"
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:193
-msgid "Request a confirmation email to activate the user's account."
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:194
-#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
-#: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
-msgid "New accounts wait for confirmation"
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:194
-msgid "An administrator lets every new account in by hand."
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:199
+#: modules/johncms/admin/templates/settings.twig:190
 msgid "Member profiles"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:201
+#: modules/johncms/admin/templates/settings.twig:192
 msgid "Show guests a short card of a member"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:201
+#: modules/johncms/admin/templates/settings.twig:192
 msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:208
+#: modules/johncms/admin/templates/settings.twig:199
 msgid "Comments in the albums"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:209
+#: modules/johncms/admin/templates/settings.twig:200
 msgid "Who may open a module and write in it is set by the permissions of the roles."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:216
+#: modules/johncms/admin/templates/settings.twig:207
 msgid "Time of the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:222
+#: modules/johncms/admin/templates/settings.twig:213
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:227
+#: modules/johncms/admin/templates/settings.twig:218
 msgid "Files"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:230
+#: modules/johncms/admin/templates/settings.twig:221
 msgid "Max. file size"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:236
+#: modules/johncms/admin/templates/settings.twig:227
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:238
+#: modules/johncms/admin/templates/settings.twig:229
 msgid "The server accepts files up to %s: a larger limit here does not help."
 msgstr ""
 

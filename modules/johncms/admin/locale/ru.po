@@ -79,6 +79,11 @@ msgstr "Реакции"
 msgid "Sign-in services"
 msgstr "Сервисы входа"
 
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+msgid "Registration and sign-in"
+msgstr "Регистрация и вход"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:134
@@ -3401,6 +3406,10 @@ msgstr "Новые аккаунты ждут подтверждения"
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
 msgstr "Администратор пускает каждый новый аккаунт вручную."
+
+#: modules/johncms/admin/templates/external-providers.twig:50
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "Могут ли гости вообще регистрироваться, задаётся правами роли гостя."
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"

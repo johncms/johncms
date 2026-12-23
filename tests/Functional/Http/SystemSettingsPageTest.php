@@ -125,6 +125,24 @@ final class SystemSettingsPageTest extends FunctionalTestCase
         );
     }
 
+    public function testRegistrationIsSetBesideTheSignInServices(): void
+    {
+        $settings = ['user_email_required' => 1, 'user_email_confirmation' => 0, 'registration_moderation' => true];
+        $content = $this->withConfig(
+            ['johncms' => $settings],
+            fn (): string => (string) $this->handleRequest('/admin/settings/sign-in', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent()
+        );
+        $page = HTMLDocument::createFromString($content, LIBXML_NOERROR);
+        $general = $this->page();
+
+        foreach ($settings as $name => $enabled) {
+            $switch = $page->querySelector('#sign-in-form input[name="' . $name . '"]');
+            self::assertNotNull($switch, $name);
+            self::assertSame((bool) $enabled, $switch->hasAttribute('checked'), $name);
+            self::assertStringNotContainsString('name="' . $name . '"', $general);
+        }
+    }
+
     private function page(): string
     {
         $response = $this->handleRequest('/admin/settings', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));

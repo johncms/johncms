@@ -11,7 +11,7 @@
         {key: 'captcha', url: '/admin/settings/captcha', title: d__('admin', 'Captcha')},
         {key: 'mentions', url: '/admin/settings/mentions', title: d__('admin', 'Mentions')},
         {key: 'reactions', url: '/admin/settings/reactions', title: d__('admin', 'Reactions')},
-        {key: 'sign_in', url: '/admin/settings/sign-in', title: d__('admin', 'Sign-in services')},
+        {key: 'sign_in', url: '/admin/settings/sign-in', title: d__('admin', 'Registration and sign-in')},
     ] %}
         <li class="nav-item">
             <a class="nav-link{{ tab.key == active ? ' active' }}" href="{{ tab.url }}"{% if tab.key == active %} aria-current="page"{% endif %}>{{ tab.title }}</a>

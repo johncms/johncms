@@ -1,5 +1,5 @@
 ---
-source: 0ef940f3cf
+source: a6654b41a7
 ---
 
 # Upgrading from version 9.9
@@ -209,7 +209,7 @@ After upgrading the CMS, run `system:update`: it applies migrations, synchronize
 The command is available in the console and as a background task under “Maintenance”. Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:migrate-legacy-access` and `auth:drop-legacy-columns` data migration commands are still run separately.
 :::
 
-The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to “System settings”, and the comment switches of the library and the downloads to the settings of these modules in the admin panel: `/admin/library/settings` and `/admin/downloads/settings`.
+The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to the settings, the “Registration and sign-in” tab (`/admin/settings/sign-in`), and the comment switches of the library and the downloads to the settings of these modules in the admin panel: `/admin/library/settings` and `/admin/downloads/settings`.
 
 ## IP bans and “Antispy” have been removed
 

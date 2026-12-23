@@ -1,6 +1,6 @@
 {#
-    The settings of the site: what it is, how it looks and its homepage on the left, how accounts
-    are opened, the time and the files on the right.
+    The settings of the site: what it is, how it looks and its homepage on the left, the
+    cards of members, the time and the files on the right.
 
     @var array  settings        Current values, keyed by field name.
     @var array  themes          Names of the installed themes.
@@ -186,15 +186,6 @@
         </div>
 
         <div class="col-lg-4 d-flex flex-column gap-3">
-            <section class="card">
-                {{ ui.card_head('users', __('Registration')) }}
-                <div class="card-body d-flex flex-column gap-3">
-                    {{ ui.switch('user_email_required', __('E-mail is required for registration'), settings.user_email_required) }}
-                    {{ ui.switch('user_email_confirmation', __('Request a confirmation email to activate the user\'s account.'), settings.user_email_confirmation) }}
-                    {{ ui.switch('registration_moderation', __('New accounts wait for confirmation'), settings.registration_moderation, __('An administrator lets every new account in by hand.')) }}
-                </div>
-            </section>
-
             <section class="card">
                 {{ ui.card_head('user', __('Member profiles')) }}
                 <div class="card-body d-flex flex-column gap-3">

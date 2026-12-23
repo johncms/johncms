@@ -13,7 +13,7 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
 {
     public function testTheWelcomeIsSavedAsPlainTextIndependentlyOfSeoAndOtherSettings(): void
     {
-        $repository = new FakeSystemConfigRepository(['custom_module_setting' => 'keep']);
+        $repository = new FakeSystemConfigRepository(['custom_module_setting' => 'keep', 'registration_moderation' => true]);
         $dto = new SystemSettingsDTO(
             theme: 'default',
             email: 'admin@example.com',
@@ -24,14 +24,11 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
             metaTitle: 'Community',
             metaKeywords: '',
             metaDescription: 'Search description',
-            userEmailRequired: 0,
-            userEmailConfirmation: 0,
             privacyPolicyUrl: '',
             termsOfUseUrl: '',
             personalDataPolicyUrl: '',
             cookiePolicyUrl: '',
             albumComments: true,
-            registrationModeration: false,
             homepageWelcome: '<b>Welcome</b>',
             publicProfiles: true,
         );
@@ -42,5 +39,7 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
         self::assertSame('Search description', $repository->saved['meta_desc']);
         self::assertTrue($repository->saved['public_profiles']);
         self::assertSame('keep', $repository->saved['custom_module_setting']);
+        // Edited on the page of registration: this form does not send it and must not reset it.
+        self::assertTrue($repository->saved['registration_moderation']);
     }
 }

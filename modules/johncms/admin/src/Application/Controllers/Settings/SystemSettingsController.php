@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Admin\Application\Controllers\Settings;
 
-use Johncms\Auth\RegistrationSettings;
 use Johncms\Http\Session;
 use Johncms\Http\UploadedFileDTO;
 use Johncms\Http\UploadedFileMapper;
@@ -37,7 +36,6 @@ final readonly class SystemSettingsController
         private NavChain $navChain,
         private UpdateSystemSettingsUseCase $updateSystemSettingsUseCase,
         private ThemeListProviderInterface $themeListProvider,
-        private RegistrationSettings $registrationSettings,
         private Session $session,
         private UploadLimits $uploadLimits,
         private UpdateSiteLogoUseCase $updateSiteLogoUseCase,
@@ -162,14 +160,11 @@ final readonly class SystemSettingsController
             metaTitle: $request->body('meta_title', 'johncms'),
             metaKeywords: $request->body('meta_key', 'johncms'),
             metaDescription: $request->body('meta_desc', 'johncms'),
-            userEmailRequired: $request->bodyInt('user_email_required'),
-            userEmailConfirmation: $request->bodyInt('user_email_confirmation'),
             privacyPolicyUrl: trim($request->body('privacy_policy_url', '')),
             termsOfUseUrl: trim($request->body('terms_of_use_url', '')),
             personalDataPolicyUrl: trim($request->body('personal_data_policy_url', '')),
             cookiePolicyUrl: trim($request->body('cookie_policy_url', '')),
             albumComments: (bool) $request->bodyInt('mod_album_comm'),
-            registrationModeration: (bool) $request->bodyInt('registration_moderation'),
             publicProfiles: (bool) $request->bodyInt('public_profiles'),
             siteShortName: trim($request->body('site_short_name', '')),
         );
@@ -236,8 +231,6 @@ final readonly class SystemSettingsController
             'homepage_welcome'        => (string) config('johncms.homepage_welcome', ''),
             'email'                   => (string) config('johncms.email', ''),
             'flsz'                    => (int) config('johncms.flsz', 0),
-            'user_email_required'     => (bool) config('johncms.user_email_required', false),
-            'user_email_confirmation' => (bool) config('johncms.user_email_confirmation', false),
             'timeshift'               => $timeShift,
             'meta_title'              => (string) config('johncms.meta_title', ''),
             'meta_key'                => (string) config('johncms.meta_key', ''),
@@ -248,7 +241,6 @@ final readonly class SystemSettingsController
             'cookie_policy_url'       => (string) config('johncms.cookie_policy_url', ''),
             'skindef'                 => (string) config('johncms.skindef', 'default'),
             'mod_album_comm'          => (bool) config('johncms.mod_album_comm', false),
-            'registration_moderation' => $this->registrationSettings->moderationEnabled(),
             'public_profiles'         => (bool) config('johncms.public_profiles', false),
             'site_logo_url'           => (string) config('johncms.site_logo_url', ''),
             'site_short_name'         => (string) config('johncms.site_short_name', ''),
