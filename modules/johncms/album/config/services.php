@@ -7,7 +7,9 @@ namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
+use Johncms\Modules\Album\Domain\Repository\AlbumSettingsRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
+use Johncms\Modules\Album\Infrastructure\Config\LocalAlbumSettingsRepository;
 use Johncms\Modules\Album\Infrastructure\Persistence\Repository\EloquentAlbumPhotoRepository;
 use Johncms\Modules\Album\Infrastructure\Persistence\Repository\EloquentAlbumRepository;
 use Johncms\Modules\Album\Infrastructure\Persistence\Repository\EloquentAlbumVoteRepository;
@@ -56,4 +58,5 @@ return static function (ContainerConfigurator $container): void {
     $services->set(AlbumRepositoryInterface::class, EloquentAlbumRepository::class)->public();
     $services->set(AlbumPhotoRepositoryInterface::class, EloquentAlbumPhotoRepository::class)->public();
     $services->set(AlbumVoteRepositoryInterface::class, EloquentAlbumVoteRepository::class)->public();
+    $services->set(AlbumSettingsRepositoryInterface::class, LocalAlbumSettingsRepository::class)->autowire()->public();
 };

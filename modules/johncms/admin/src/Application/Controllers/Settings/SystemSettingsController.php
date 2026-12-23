@@ -164,7 +164,6 @@ final readonly class SystemSettingsController
             termsOfUseUrl: trim($request->body('terms_of_use_url', '')),
             personalDataPolicyUrl: trim($request->body('personal_data_policy_url', '')),
             cookiePolicyUrl: trim($request->body('cookie_policy_url', '')),
-            albumComments: (bool) $request->bodyInt('mod_album_comm'),
             publicProfiles: (bool) $request->bodyInt('public_profiles'),
             siteShortName: trim($request->body('site_short_name', '')),
         );
@@ -240,7 +239,6 @@ final readonly class SystemSettingsController
             'personal_data_policy_url' => (string) config('johncms.personal_data_policy_url', ''),
             'cookie_policy_url'       => (string) config('johncms.cookie_policy_url', ''),
             'skindef'                 => (string) config('johncms.skindef', 'default'),
-            'mod_album_comm'          => (bool) config('johncms.mod_album_comm', false),
             'public_profiles'         => (bool) config('johncms.public_profiles', false),
             'site_logo_url'           => (string) config('johncms.site_logo_url', ''),
             'site_short_name'         => (string) config('johncms.site_short_name', ''),

@@ -144,7 +144,6 @@ msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
-#: modules/johncms/admin/templates/settings.twig:197
 #: modules/johncms/admin/templates/user/view.twig:55
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 #: modules/johncms/admin/templates/users/delete-dialog.twig:41
@@ -243,8 +242,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:75
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:176
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:175
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:183
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
 msgstr ""
@@ -994,7 +993,7 @@ msgstr ""
 msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:175
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:174
 msgid "System Settings"
 msgstr ""
 
@@ -2081,7 +2080,7 @@ msgid "Change the search or reset the filters."
 msgstr ""
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
-#: modules/johncms/admin/templates/settings.twig:205
+#: modules/johncms/admin/templates/settings.twig:197
 msgid "Time"
 msgstr ""
 
@@ -2471,7 +2470,7 @@ msgid "Max. picture size"
 msgstr ""
 
 #: modules/johncms/admin/templates/editor-images.twig:41
-#: modules/johncms/admin/templates/settings.twig:224
+#: modules/johncms/admin/templates/settings.twig:216
 msgid "KB"
 msgstr ""
 
@@ -3393,34 +3392,26 @@ msgid "Guests and search engines see the nickname, avatar, status, role, registr
 msgstr ""
 
 #: modules/johncms/admin/templates/settings.twig:199
-msgid "Comments in the albums"
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:200
-msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
-
-#: modules/johncms/admin/templates/settings.twig:207
 msgid "Time of the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:213
+#: modules/johncms/admin/templates/settings.twig:205
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:218
+#: modules/johncms/admin/templates/settings.twig:210
 msgid "Files"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:221
+#: modules/johncms/admin/templates/settings.twig:213
 msgid "Max. file size"
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:227
+#: modules/johncms/admin/templates/settings.twig:219
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
 msgstr ""
 
-#: modules/johncms/admin/templates/settings.twig:229
+#: modules/johncms/admin/templates/settings.twig:221
 msgid "The server accepts files up to %s: a larger limit here does not help."
 msgstr ""
 

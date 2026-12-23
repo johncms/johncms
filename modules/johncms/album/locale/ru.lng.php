@@ -186,6 +186,11 @@
       '%d–%d of %d' => '%d–%d из %d',
       'The list is empty' => 'Список пуст',
       'Total:' => 'Всего:',
+      'ERROR: Can not write file `system.local.php`' => 'ОШИБКА: не удалось записать файл `system.local.php`',
+      'Settings are saved successfully' => 'Настройки сохранены',
+      'Settings' => 'Настройки',
+      'Comments in the albums' => 'Комментарии в альбомах',
+      'Turned off, the discussions of the photos are hidden from members. The comments already written are kept.' => 'Если выключить, обсуждения фото скрыты от участников. Уже написанные комментарии сохраняются.',
     ),
   ),
 );

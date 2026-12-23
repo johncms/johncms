@@ -194,14 +194,6 @@
             </section>
 
             <section class="card">
-                {{ ui.card_head('message-square', __('Comments')) }}
-                <div class="card-body d-flex flex-column gap-3">
-                    {{ ui.switch('mod_album_comm', __('Comments in the albums'), settings.mod_album_comm) }}
-                    <div class="form-text mt-0">{{ __('Who may open a module and write in it is set by the permissions of the roles.') }}</div>
-                </div>
-            </section>
-
-            <section class="card">
                 {{ ui.card_head('calendar', __('Time')) }}
                 <div class="card-body">
                     <label class="form-label" for="timeshift">{{ __('Time of the site') }}</label>

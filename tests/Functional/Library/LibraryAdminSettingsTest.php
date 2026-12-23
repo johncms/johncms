@@ -51,6 +51,5 @@ final class LibraryAdminSettingsTest extends FunctionalTestCase
         $content = (string) $this->handleRequest('/admin/settings', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
 
         self::assertStringNotContainsString('name="mod_lib_comm"', $content);
-        self::assertStringContainsString('name="mod_album_comm"', $content);
     }
 }

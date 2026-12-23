@@ -51,6 +51,5 @@ final class DownloadsAdminSettingsTest extends FunctionalTestCase
         $content = (string) $this->handleRequest('/admin/settings', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
 
         self::assertStringNotContainsString('name="mod_down_comm"', $content);
-        self::assertStringContainsString('name="mod_album_comm"', $content);
     }
 }

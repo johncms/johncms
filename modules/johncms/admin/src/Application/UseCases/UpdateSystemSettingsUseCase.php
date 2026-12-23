@@ -37,7 +37,6 @@ final readonly class UpdateSystemSettingsUseCase
         $config['terms_of_use_url'] = $dto->termsOfUseUrl;
         $config['personal_data_policy_url'] = $dto->personalDataPolicyUrl;
         $config['cookie_policy_url'] = $dto->cookiePolicyUrl;
-        $config['mod_album_comm'] = $dto->albumComments;
         $config['public_profiles'] = $dto->publicProfiles;
 
         $this->configRepository->saveJohncms($config);

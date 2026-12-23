@@ -1,0 +1,40 @@
+{#
+    The settings of the albums.
+
+    @var bool   comments        Whether the photos have a discussion.
+    @var string form_action
+    @var string error_message   Empty unless the configuration could not be written.
+    @var string success_message Empty unless a save has just succeeded.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-xxl-9">
+            {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
+            {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+
+            <form method="post" action="{{ form_action }}" class="d-flex flex-column gap-3">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'message-square', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Comments') }}
+                    </div>
+                    <div class="card-body">
+                        <div class="form-check form-switch">
+                            <input class="form-check-input" type="checkbox" role="switch" name="comments" value="1" id="album-comments"{% if comments %} checked{% endif %}>
+                            <label class="form-check-label" for="album-comments">
+                                {{ __('Comments in the albums') }}
+                                <span class="form-text d-block mt-0">{{ __('Turned off, the discussions of the photos are hidden from members. The comments already written are kept.') }}</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                {% include '@admin/components/ui/form-footer.twig' with {cancel_url: '/admin'} only %}
+            </form>
+        </div>
+    </div>
+{% endblock %}

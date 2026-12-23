@@ -736,3 +736,22 @@ msgstr "Список пуст"
 msgid "Total:"
 msgstr "Всего:"
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:43
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ОШИБКА: не удалось записать файл `system.local.php`"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:46
+msgid "Settings are saved successfully"
+msgstr "Настройки сохранены"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:53
+msgid "Settings"
+msgstr "Настройки"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Comments in the albums"
+msgstr "Комментарии в альбомах"
+
+#: modules/johncms/album/templates/admin/settings.twig:31
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "Если выключить, обсуждения фото скрыты от участников. Уже написанные комментарии сохраняются."

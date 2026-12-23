@@ -13,7 +13,7 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
 {
     public function testTheWelcomeIsSavedAsPlainTextIndependentlyOfSeoAndOtherSettings(): void
     {
-        $repository = new FakeSystemConfigRepository(['custom_module_setting' => 'keep', 'registration_moderation' => true]);
+        $repository = new FakeSystemConfigRepository(['custom_module_setting' => 'keep', 'registration_moderation' => true, 'mod_album_comm' => true]);
         $dto = new SystemSettingsDTO(
             theme: 'default',
             email: 'admin@example.com',
@@ -28,7 +28,6 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
             termsOfUseUrl: '',
             personalDataPolicyUrl: '',
             cookiePolicyUrl: '',
-            albumComments: true,
             homepageWelcome: '<b>Welcome</b>',
             publicProfiles: true,
         );
@@ -39,7 +38,8 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
         self::assertSame('Search description', $repository->saved['meta_desc']);
         self::assertTrue($repository->saved['public_profiles']);
         self::assertSame('keep', $repository->saved['custom_module_setting']);
-        // Edited on the page of registration: this form does not send it and must not reset it.
+        // Edited on pages of their own: this form does not send them and must not reset them.
         self::assertTrue($repository->saved['registration_moderation']);
+        self::assertTrue($repository->saved['mod_album_comm']);
     }
 }

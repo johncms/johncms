@@ -776,8 +776,6 @@
       'An administrator lets every new account in by hand.' => 'Администратор пускает каждый новый аккаунт вручную.',
       'Whether guests may register at all is set by the permissions of the guest role.' => 'Могут ли гости вообще регистрироваться, задаётся правами роли гостя.',
       'Comments in the library' => 'Комментарии в библиотеке',
-      'Comments in the albums' => 'Комментарии в альбомах',
-      'Who may open a module and write in it is set by the permissions of the roles.' => 'Кто может открывать модуль и писать в нём, задаётся правами ролей.',
       'Time of the site' => 'Время сайта',
       'Pick the time the site should show now. A member can set a shift of their own in the profile.' => 'Выберите, какое время сайт должен показывать сейчас. Пользователь может задать свой сдвиг в профиле.',
       'Files' => 'Файлы',

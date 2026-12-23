@@ -2,7 +2,9 @@
 
 declare(strict_types=1);
 
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
+use Johncms\Modules\Album\Application\Controllers\Admin\AlbumSettingsController;
 use Johncms\Modules\Album\Application\Controllers\AlbumIndexController;
 use Johncms\Modules\Album\Application\Controllers\DeleteAlbumController;
 use Johncms\Modules\Album\Application\Controllers\DeletePhotoController;
@@ -106,4 +108,11 @@ return static function (RouteCollection $router): void {
         $r->map(['GET', 'POST'], '/album/{al:number}', ShowAlbumController::class)->name('album.show');
     });
     $albumGroup->addMiddleware(AuthorizedUserMiddleware::class);
+
+    // The settings change the site as a whole, so they are for whoever manages its settings.
+    $settings = $router->group('', function (RouteCollection $r): void {
+        $r->get(AlbumSettingsController::URL, [AlbumSettingsController::class, 'form'])->name('album.admin.settings');
+        $r->post(AlbumSettingsController::URL, [AlbumSettingsController::class, 'save'])->name('album.admin.settings.save');
+    });
+    $settings->permission(CorePermissions::ADMIN_SETTINGS_MANAGE)->adminArea();
 };

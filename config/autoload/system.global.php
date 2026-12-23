@@ -70,7 +70,7 @@ return [
         // not decided since the setting was split off mod_reg, and the old number still answers.
         'registration_moderation' => null,
         // Whether a module has comments at all. A feature of the module, not a right of anybody,
-        // so these stay settings; they are edited in /admin/settings.
+        // so these stay settings; each is edited in the settings of its module in the panel.
         'mod_lib_comm'            => true,
         'mod_down_comm'           => true,
         'mod_album_comm'          => true,

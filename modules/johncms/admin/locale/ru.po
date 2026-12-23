@@ -3415,14 +3415,6 @@ msgstr "Могут ли гости вообще регистрироваться
 msgid "Comments in the library"
 msgstr "Комментарии в библиотеке"
 
-#: modules/johncms/admin/templates/settings.twig:154
-msgid "Comments in the albums"
-msgstr "Комментарии в альбомах"
-
-#: modules/johncms/admin/templates/settings.twig:155
-msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr "Кто может открывать модуль и писать в нём, задаётся правами ролей."
-
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
 msgstr "Время сайта"

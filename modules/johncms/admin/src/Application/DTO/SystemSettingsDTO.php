@@ -20,8 +20,6 @@ final readonly class SystemSettingsDTO
         public string $termsOfUseUrl,
         public string $personalDataPolicyUrl,
         public string $cookiePolicyUrl,
-        // Not a permission of anybody: whether the module has comments at all.
-        public bool $albumComments,
         public string $homepageWelcome = '',
         public bool $publicProfiles = false,
         public string $siteShortName = '',

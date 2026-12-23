@@ -1,5 +1,5 @@
 ---
-source: a6654b41a7
+source: 1833211779
 ---
 
 # Upgrading from version 9.9
@@ -209,7 +209,7 @@ After upgrading the CMS, run `system:update`: it applies migrations, synchronize
 The command is available in the console and as a background task under “Maintenance”. Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:migrate-legacy-access` and `auth:drop-legacy-columns` data migration commands are still run separately.
 :::
 
-The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to the settings, the “Registration and sign-in” tab (`/admin/settings/sign-in`), and the comment switches of the library and the downloads to the settings of these modules in the admin panel: `/admin/library/settings` and `/admin/downloads/settings`.
+The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to the settings, the “Registration and sign-in” tab (`/admin/settings/sign-in`), and the comment switches of the library, the downloads and the albums to the settings of these modules in the admin panel: `/admin/library/settings`, `/admin/downloads/settings` and `/admin/album/settings`.
 
 ## IP bans and “Antispy” have been removed
 
@@ -404,7 +404,7 @@ The old public URLs have been removed without redirects: they were forms, not pa
 
 The admin section opens to users who have both `admin.access` and `downloads.moderate`; the “Download moderator” role gets `admin.access` by default. Moving a file also requires `downloads.file.move`.
 
-The downloads comments switch has moved from the system settings to `/admin/downloads/settings`; the value is stored under the same `mod_down_comm` key. That key used to switch the album comments as well; albums now have their own `mod_album_comm` key, enabled by default. If the downloads comments were switched off on your site, the album comments will be switched on after the upgrade: switch them off in the system settings if needed.
+The downloads comments switch has moved from the system settings to `/admin/downloads/settings`; the value is stored under the same `mod_down_comm` key. That key used to switch the album comments as well; albums now have their own `mod_album_comm` key, enabled by default. If the downloads comments were switched off on your site, the album comments will be switched on after the upgrade: switch them off in `/admin/album/settings` if needed.
 
 ## The library is managed in the admin panel
 
