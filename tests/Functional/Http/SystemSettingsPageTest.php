@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Http;
 
+use Dom\HTMLDocument;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
@@ -98,6 +99,30 @@ final class SystemSettingsPageTest extends FunctionalTestCase
             self::assertSame(1, preg_match('#<input[^>]*name="public_profiles"[^>]*>#', $content, $input));
             self::assertSame($checked, str_contains($input[0], 'checked'));
         }
+    }
+
+    public function testTheFieldsAreGroupedByWhatTheyAreAbout(): void
+    {
+        $page = HTMLDocument::createFromString($this->page(), LIBXML_NOERROR);
+        $cards = [];
+        foreach ($page->querySelectorAll('#settings-form .col-lg-8 .card') as $card) {
+            $names = [];
+            foreach ($card->querySelectorAll('input[name], select[name], textarea[name]') as $field) {
+                $names[] = (string) $field->getAttribute('name');
+            }
+            // The switches that remove a picture depend on what the site has uploaded.
+            $cards[] = array_values(array_filter($names, static fn(string $name): bool => ! str_starts_with($name, 'remove_')));
+        }
+
+        self::assertSame(
+            [
+                ['copyright', 'site_short_name', 'homeurl', 'madm'],
+                ['skindef', 'logo', 'icon', 'icon_svg'],
+                ['homepage_welcome', 'meta_title', 'meta_desc', 'meta_key'],
+                ['privacy_policy_url', 'terms_of_use_url', 'personal_data_policy_url', 'cookie_policy_url'],
+            ],
+            $cards
+        );
     }
 
     private function page(): string

@@ -1,5 +1,5 @@
 {#
-    The settings of the site: what it is and how search engines see it on the left, how accounts
+    The settings of the site: what it is, how it looks and its homepage on the left, how accounts
     are opened, the time and the files on the right.
 
     @var array  settings        Current values, keyed by field name.
@@ -48,26 +48,40 @@
                 <div class="card-body">
                     <div class="row g-3">
                         <div class="col-md-7">
+                            <label class="form-label" for="copyright">{{ __('Site name') }}</label>
+                            <input type="text" id="copyright" name="copyright" class="form-control" value="{{ settings.copyright }}" aria-describedby="site-name-help">
+                            <div class="form-text" id="site-name-help">{{ __('Shown in the header, in the letters of the site and in link previews.') }}</div>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label" for="site_short_name">{{ __('Short name') }}</label>
+                            <input type="text" id="site_short_name" name="site_short_name" class="form-control" maxlength="30" value="{{ settings.site_short_name }}" placeholder="{{ settings.copyright }}" aria-describedby="site-short-name-help">
+                            <div class="form-text" id="site-short-name-help">{{ __('The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site.') }}</div>
+                        </div>
+                        <div class="col-md-7">
                             <label class="form-label" for="homeurl">{{ __('Address of the site') }}</label>
                             <input type="url" id="homeurl" name="homeurl" class="form-control" value="{{ settings.homeurl }}" placeholder="https://example.com">
                             <div class="form-text">{{ __('Without the slash at the end.') }}</div>
                         </div>
                         <div class="col-md-5">
+                            <label class="form-label" for="madm">{{ __('Site Email') }}</label>
+                            <input type="email" id="madm" name="madm" maxlength="50" class="form-control" value="{{ settings.email }}">
+                            <div class="form-text">{{ __('The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address.') }}</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                {{ ui.card_head('palette', __('Appearance')) }}
+                <div class="card-body">
+                    <div class="row g-3">
+                        <div class="col-12">
                             <label class="form-label" for="skindef">{{ __('Theme') }}</label>
                             <select id="skindef" name="skindef" class="form-select">
                                 {% for theme in themes %}
                                     <option{% if settings.skindef == theme %} selected{% endif %}>{{ theme }}</option>
                                 {% endfor %}
                             </select>
-                        </div>
-                        <div class="col-md-7">
-                            <label class="form-label" for="madm">{{ __('Site Email') }}</label>
-                            <input type="email" id="madm" name="madm" maxlength="50" class="form-control" value="{{ settings.email }}">
-                            <div class="form-text">{{ __('The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address.') }}</div>
-                        </div>
-                        <div class="col-md-5">
-                            <label class="form-label" for="copyright">{{ __('Site copyright') }}</label>
-                            <input type="text" id="copyright" name="copyright" class="form-control" value="{{ settings.copyright }}">
                         </div>
                         <div class="col-12">
                             <span class="form-label d-block" id="logo-label">{{ __('Logo') }}</span>
@@ -103,7 +117,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-md-7">
+                        <div class="col-12">
                             <label class="form-label" for="icon_svg">{{ __('The icon as SVG') }}</label>
                             <div class="admin-site-logo">
                                 {% if settings.site_icon_svg_url %}
@@ -120,37 +134,32 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-md-5">
-                            <label class="form-label" for="site_short_name">{{ __('Short name') }}</label>
-                            <input type="text" id="site_short_name" name="site_short_name" class="form-control" maxlength="30" value="{{ settings.site_short_name }}" placeholder="{{ settings.copyright }}" aria-describedby="site-short-name-help">
-                            <div class="form-text" id="site-short-name-help">{{ __('The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site.') }}</div>
-                        </div>
-                        <div class="col-12">
-                            <label class="form-label" for="homepage_welcome">{{ __('Homepage welcome text') }}</label>
-                            <textarea rows="3" id="homepage_welcome" name="homepage_welcome" class="form-control" aria-describedby="homepage-welcome-help">{{ settings.homepage_welcome }}</textarea>
-                            <div class="form-text" id="homepage-welcome-help">{{ __('Optional plain text below the site name on the homepage. Independent of the search engine description.') }}</div>
-                        </div>
                     </div>
                 </div>
             </section>
 
             <section class="card">
-                {{ ui.card_head('search', __('Search engines')) }}
+                {{ ui.card_head('house', __('Homepage')) }}
                 <div class="card-body">
                     <div class="row g-3">
+                        <div class="col-12">
+                            <label class="form-label" for="homepage_welcome">{{ __('Homepage welcome text') }}</label>
+                            <textarea rows="3" id="homepage_welcome" name="homepage_welcome" class="form-control" aria-describedby="homepage-welcome-help">{{ settings.homepage_welcome }}</textarea>
+                            <div class="form-text" id="homepage-welcome-help">{{ __('Optional plain text below the site name on the homepage. Independent of the search engine description.') }}</div>
+                        </div>
                         <div class="col-12">
                             <label class="form-label" for="meta_title">{{ __('Title') }}</label>
                             <input type="text" id="meta_title" name="meta_title" class="form-control" value="{{ settings.meta_title }}">
                         </div>
                         <div class="col-md-6">
-                            <label class="form-label" for="meta_key">{{ __('Keywords') }}</label>
-                            <textarea rows="3" id="meta_key" name="meta_key" class="form-control">{{ settings.meta_key }}</textarea>
-                        </div>
-                        <div class="col-md-6">
                             <label class="form-label" for="meta_desc">{{ __('Description') }}</label>
                             <textarea rows="3" id="meta_desc" name="meta_desc" class="form-control">{{ settings.meta_desc }}</textarea>
                         </div>
-                        <div class="col-12 form-text mt-1">{{ __('The title, keywords and description of the homepage.') }}</div>
+                        <div class="col-md-6">
+                            <label class="form-label" for="meta_key">{{ __('Keywords') }}</label>
+                            <textarea rows="3" id="meta_key" name="meta_key" class="form-control">{{ settings.meta_key }}</textarea>
+                        </div>
+                        <div class="col-12 form-text mt-1">{{ __('The title, description and keywords are what search engines read.') }}</div>
                     </div>
                 </div>
             </section>
@@ -224,7 +233,7 @@
                             <span class="input-group-text">{{ __('KB') }}</span>
                         </div>
                         <div class="form-text">
-                            {{ __('For what members upload: files in the downloads, photos in the albums, attachments in the forum.') }}
+                            {{ __('For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos.') }}
                             {% if upload_limit %}
                                 {{ __('The server accepts files up to %s: a larger limit here does not help.')|format(upload_limit|format_size) }}
                             {% endif %}

@@ -3280,8 +3280,16 @@ msgid "The letters of the site are sent from it, and the messages of the feedbac
 msgstr "С него уходят письма сайта, и на него приходят сообщения из формы обратной связи, если в контактах не указан другой адрес."
 
 #: modules/johncms/admin/templates/settings.twig:67
-msgid "Site copyright"
-msgstr "Копирайт сайта"
+msgid "Site name"
+msgstr "Название сайта"
+
+#: modules/johncms/admin/templates/settings.twig:53
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "Показывается в шапке, в письмах сайта и в превью ссылок."
+
+#: modules/johncms/admin/templates/settings.twig:75
+msgid "Appearance"
+msgstr "Оформление"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
@@ -3336,8 +3344,8 @@ msgid "Optional plain text below the site name on the homepage. Independent of t
 msgstr "Необязательный обычный текст под названием сайта на главной. Не зависит от описания для поисковых систем."
 
 #: modules/johncms/admin/templates/settings.twig:99
-msgid "Search engines"
-msgstr "Поисковики"
+msgid "Homepage"
+msgstr "Главная страница"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
@@ -3349,8 +3357,8 @@ msgid "Description"
 msgstr "Описание"
 
 #: modules/johncms/admin/templates/settings.twig:114
-msgid "The title, keywords and description of the homepage."
-msgstr "Заголовок, ключевые слова и описание главной страницы."
+msgid "The title, description and keywords are what search engines read."
+msgstr "Заголовок, описание и ключевые слова — для поисковых систем."
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
@@ -3423,8 +3431,8 @@ msgid "Max. file size"
 msgstr "Макс. размер файла"
 
 #: modules/johncms/admin/templates/settings.twig:182
-msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr "Для того, что загружают пользователи: файлов в загрузках, фото в альбомах, вложений на форуме."
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "Для того, что загружают пользователи: файлов в загрузках, фото в альбомах, вложений на форуме и в личных сообщениях, аватаров и фото профиля."
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
