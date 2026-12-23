@@ -973,6 +973,41 @@ msgstr "Настройки сохранены, но логотип должен 
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "Настройки сохранены, но картинку логотипа не удалось обработать."
 
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:139
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "Настройки сохранены, но иконка не загрузилась. Выберите файл ещё раз."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:140
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "Настройки сохранены, но иконка больше %d МБ."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:141
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "Настройки сохранены, но иконка должна быть картинкой PNG, JPEG или WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:142
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "Настройки сохранены, но иконка меньше %1$d×%1$d пикселей."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:143
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "Настройки сохранены, но картинку иконки не удалось обработать."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:144
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "Настройки сохранены, но в SVG-файле иконки нет рисунка, который можно показать."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:145
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "Настройки сохранены, но SVG-файл иконки больше %d КБ."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:146
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "Настройки сохранены, но SVG-иконка нет: загрузите вместе с ней основную картинку иконки."
+
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
 msgstr "Системные настройки"
@@ -3259,6 +3294,38 @@ msgstr "Показывается в шапке вместо первой бук�
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
 msgstr "Удалить логотип"
+
+#: modules/johncms/admin/templates/settings.twig:92
+msgid "Site icon"
+msgstr "Иконка сайта"
+
+#: modules/johncms/admin/templates/settings.twig:99
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "Показывается во вкладке браузера, в результатах поиска и на рабочем столе телефона. Квадратная картинка не меньше %1$d×%1$d пикселей: PNG, JPEG или WebP, до %2$d МБ. Остальные размеры создаются из неё."
+
+#: modules/johncms/admin/templates/settings.twig:101
+msgid "Remove the icon"
+msgstr "Удалить иконку"
+
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "The icon as SVG"
+msgstr "Иконка в SVG"
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "Необязательно, в дополнение к картинке выше. Чёткая в любом размере; этот формат рекомендует Яндекс."
+
+#: modules/johncms/admin/templates/settings.twig:118
+msgid "Remove the SVG icon"
+msgstr "Удалить SVG-иконку"
+
+#: modules/johncms/admin/templates/settings.twig:124
+msgid "Short name"
+msgstr "Короткое название"
+
+#: modules/johncms/admin/templates/settings.twig:126
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "Название под иконкой на рабочем столе, лучше до 12 символов. Если пусто — название сайта."
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"

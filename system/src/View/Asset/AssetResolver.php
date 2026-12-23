@@ -57,6 +57,12 @@ final class AssetResolver
         return $this->locate($path) !== null;
     }
 
+    /** The file of the asset on the disk, for what is read by the site; null when no theme has it. */
+    public function path(string $path): ?string
+    {
+        return $this->locate($path);
+    }
+
     private function locate(string $path): ?string
     {
         $path = ltrim($path, '/');

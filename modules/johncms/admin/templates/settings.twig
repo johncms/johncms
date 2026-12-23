@@ -7,6 +7,8 @@
     @var array  time_shifts     value, label (the shift and the time it gives now).
     @var int    upload_limit    The largest upload PHP accepts, in bytes; zero when there is no limit.
     @var int    logo_max_bytes  The largest logo the site takes, in bytes.
+    @var int    icon_max_bytes  The largest icon the site takes, in bytes.
+    @var int    icon_min_side   The smallest side of the icon, in pixels.
     @var string form_action
     @var string error_message   Empty unless the last save failed.
     @var string success_message Empty unless a save has just succeeded.
@@ -85,6 +87,43 @@
                                     {% endif %}
                                 </div>
                             </div>
+                        </div>
+                        <div class="col-12">
+                            <span class="form-label d-block" id="icon-label">{{ __('Site icon') }}</span>
+                            <div class="admin-site-logo">
+                                <span class="admin-site-logo__preview" aria-hidden="true">
+                                    <img src="{{ settings.site_icon_url ?: asset('images/apple-touch-icon.png') }}" alt="" width="40" height="40">
+                                </span>
+                                <div class="admin-site-logo__fields">
+                                    <input type="file" id="icon" name="icon" class="form-control" accept="image/png,image/jpeg,image/webp" aria-labelledby="icon-label" aria-describedby="icon-help">
+                                    <div class="form-text" id="icon-help">{{ __('Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it.')|format(icon_min_side, icon_max_bytes / 1024 / 1024) }}</div>
+                                    {% if settings.site_icon_url %}
+                                        {{ ui.switch('remove_icon', __('Remove the icon'), false, '') }}
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <label class="form-label" for="icon_svg">{{ __('The icon as SVG') }}</label>
+                            <div class="admin-site-logo">
+                                {% if settings.site_icon_svg_url %}
+                                    <span class="admin-site-logo__preview" aria-hidden="true">
+                                        <img src="{{ settings.site_icon_svg_url }}" alt="" width="40" height="40">
+                                    </span>
+                                {% endif %}
+                                <div class="admin-site-logo__fields">
+                                    <input type="file" id="icon_svg" name="icon_svg" class="form-control" accept="image/svg+xml,.svg" aria-describedby="icon-svg-help">
+                                    <div class="form-text" id="icon-svg-help">{{ __('Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format.') }}</div>
+                                    {% if settings.site_icon_svg_url %}
+                                        {{ ui.switch('remove_icon_svg', __('Remove the SVG icon'), false, '') }}
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label" for="site_short_name">{{ __('Short name') }}</label>
+                            <input type="text" id="site_short_name" name="site_short_name" class="form-control" maxlength="30" value="{{ settings.site_short_name }}" placeholder="{{ settings.copyright }}" aria-describedby="site-short-name-help">
+                            <div class="form-text" id="site-short-name-help">{{ __('The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site.') }}</div>
                         </div>
                         <div class="col-12">
                             <label class="form-label" for="homepage_welcome">{{ __('Homepage welcome text') }}</label>

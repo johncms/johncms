@@ -159,6 +159,33 @@ final class InterventionImageProcessor implements ImageProcessorInterface
         }
     }
 
+    public function saveOnBackground(
+        string $source,
+        string $target,
+        int $width,
+        int $height,
+        string $background = 'ffffff',
+        int $margin = 0,
+        int $quality = self::DEFAULT_QUALITY,
+    ): void {
+        if ($margin < 0 || $margin * 2 >= min($width, $height)) {
+            throw new ImageProcessingException('The margin must leave room for the picture.');
+        }
+
+        try {
+            $this->save(
+                $this->manager()->decodePath($source)
+                    ->fillTransparentAreas($background)
+                    ->contain($width - $margin * 2, $height - $margin * 2, $background)
+                    ->resizeCanvas($width, $height, $background),
+                $target,
+                $quality
+            );
+        } catch (InterventionException $exception) {
+            throw $this->failure($source, $exception);
+        }
+    }
+
     public function saveStretched(
         string $source,
         string $target,

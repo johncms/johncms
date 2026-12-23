@@ -1,0 +1,26 @@
+{#
+    The icons of the site for a browser tab, a search engine and a home screen, and the manifest.
+
+    Once the site has an icon of its own, none of the theme is named beside it: a search engine
+    may pick any of the icons a page lists.
+#}
+{% set icons = config('johncms.site_icon.urls', {}) %}
+{% set svg = config('johncms.site_icon_svg_url', '') %}
+{% if icons %}
+    {% if svg %}
+        <link rel="icon" type="image/svg+xml" sizes="any" href="{{ svg }}">
+    {% endif %}
+    {% for size in [120, 32, 16] %}
+        <link rel="icon" type="image/png" sizes="{{ size }}x{{ size }}" href="{{ icons['icon-' ~ size] }}">
+    {% endfor %}
+    <link rel="apple-touch-icon" sizes="180x180" href="{{ icons['apple-touch-icon'] }}">
+{% else %}
+    <link rel="icon" type="image/svg+xml" href="{{ asset('images/icon.svg') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/favicon-16x16.png') }}">
+    <link rel="shortcut icon" href="{{ asset('images/favicon.ico') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/apple-touch-icon.png') }}">
+    <link rel="mask-icon" href="{{ asset('images/icon.svg') }}" color="#586776">
+{% endif %}
+<meta name="apple-mobile-web-app-title" content="{{ config('johncms.site_short_name', '') ?: config('johncms.copyright', '') }}">
+<link rel="manifest" href="/site.webmanifest">

@@ -62,7 +62,7 @@
         {% endfor %}
         {# A picture of the page or one the site set for previews is wide; the logo and the icon are square. #}
         <meta name="twitter:card" content="{{ twitter_card|default('') ?: (layout_og_image ? 'summary_large_image' : 'summary') }}">
-        <meta property="og:image" content="{{ absolute_url(layout_og_image ?: config('johncms.site_logo_url', '') ?: asset('images/apple-touch-icon.png')) }}">
+        <meta property="og:image" content="{{ absolute_url(layout_og_image ?: config('johncms.site_logo_url', '') ?: config('johncms.site_icon.urls', {})['icon-512']|default('') ?: asset('images/apple-touch-icon.png')) }}">
     {% endif %}
     {{ structured_data(canonical|default('')) }}
     {% if app.color_scheme == 'auto' %}
@@ -79,13 +79,7 @@
     </script>
     {% block vite %}{{ vite('public', app.is_rtl) }}{% endblock %}
     {% block module_assets %}{{ module_assets('public') }}{% endblock %}
-    <link rel="icon" type="image/svg+xml" href="{{ asset('images/icon.svg') }}">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon-32x32.png') }}">
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('images/favicon-16x16.png') }}">
-    <link rel="shortcut icon" href="{{ asset('images/favicon.ico') }}">
-    <link rel="apple-touch-icon" href="{{ asset('images/apple-touch-icon.png') }}">
-    <link rel="mask-icon" href="{{ asset('images/icon.svg') }}" color="#586776">
-    <link rel="manifest" href="{{ asset('site.webmanifest') }}">
+    {% include '@theme/components/site-icons.twig' only %}
     {% block styles %}{% endblock %}
     <title>{% block title %}{% include '@theme/components/document-title.twig' with {title: title|default('')} only %}{% endblock %}</title>
 </head>

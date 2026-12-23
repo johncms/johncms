@@ -2228,15 +2228,15 @@ msgstr ""
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr ""
 
-#: themes/default/templates/layouts/base.twig:92
+#: themes/default/templates/layouts/base.twig:87
 msgid "Download"
 msgstr ""
 
-#: themes/default/templates/layouts/base.twig:93
+#: themes/default/templates/layouts/base.twig:88
 msgid "Loading image…"
 msgstr ""
 
-#: themes/default/templates/layouts/base.twig:94
+#: themes/default/templates/layouts/base.twig:89
 msgid "The image could not be loaded."
 msgstr ""
 

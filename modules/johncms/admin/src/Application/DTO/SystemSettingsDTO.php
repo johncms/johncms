@@ -28,6 +28,7 @@ final readonly class SystemSettingsDTO
         public bool $registrationModeration,
         public string $homepageWelcome = '',
         public bool $publicProfiles = false,
+        public string $siteShortName = '',
     ) {
     }
 }

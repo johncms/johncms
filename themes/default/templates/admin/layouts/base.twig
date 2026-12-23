@@ -3,7 +3,7 @@
     scripts that belong to every page, with no chrome around the content.
 
     The panel has a base of its own rather than extending the one of the public site: it loads its
-    own bundle, carries only the icon it needs, and titles its pages the way a panel does — the
+    own bundle and titles its pages the way a panel does — the
     name of the site is not appended to them.
 
     @var string title       Page title.
@@ -45,7 +45,7 @@
     <meta name="theme-color" content="#586776">
     {% block vite %}{{ vite('admin', app.is_rtl) }}{% endblock %}
     {% block module_assets %}{{ module_assets('admin') }}{% endblock %}
-    <link rel="shortcut icon" href="{{ asset('images/favicon.ico') }}">
+    {% include '@theme/components/site-icons.twig' only %}
     {% block styles %}{% endblock %}
     <title>{% block title %}{{ layout_document_title }}{% endblock %}</title>
 </head>

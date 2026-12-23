@@ -6,6 +6,7 @@ use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Http\Controller\ExternalAuthController;
 use Johncms\Http\Controller\FileController;
 use Johncms\Http\Controller\ImpersonationController;
+use Johncms\Http\Controller\SiteManifestController;
 use Johncms\Http\Controller\SmileyPickerController;
 use Johncms\Http\Controller\StyleGuideController;
 use Johncms\Reactions\Controllers\ReactionsController;
@@ -16,6 +17,9 @@ return static function (RouteCollection $router): void {
     $router->get('/style-guide', StyleGuideController::class)
         ->name('style_guide')
         ->permission(CorePermissions::ADMIN_ACCESS);
+
+    // The name and the icon of the site on a home screen. The theme carries the base of it.
+    $router->get(SiteManifestController::URL, SiteManifestController::class)->name('site.manifest');
 
     // Stored files that the web server cannot hand out itself, because their disk is not public.
     // The address is built by FileStore::DOWNLOAD_PATH, which is what the modules render.

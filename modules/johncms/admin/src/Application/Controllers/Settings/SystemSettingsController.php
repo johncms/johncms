@@ -6,18 +6,23 @@ namespace Johncms\Modules\Admin\Application\Controllers\Settings;
 
 use Johncms\Auth\RegistrationSettings;
 use Johncms\Http\Session;
+use Johncms\Http\UploadedFileDTO;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\UploadLimits;
 use Johncms\Modules\Admin\Application\DTO\SystemSettingsDTO;
+use Johncms\Modules\Admin\Application\UseCases\UpdateSiteIconUseCase;
 use Johncms\Modules\Admin\Application\UseCases\UpdateSiteLogoUseCase;
 use Johncms\Modules\Admin\Application\UseCases\UpdateSystemSettingsUseCase;
+use Johncms\Modules\Admin\Domain\Enums\SiteIconProblem;
 use Johncms\Modules\Admin\Domain\Enums\SiteLogoProblem;
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
+use Johncms\Modules\Admin\Domain\Exceptions\SiteIconException;
 use Johncms\Modules\Admin\Domain\Exceptions\SiteLogoException;
 use Johncms\Modules\Admin\Domain\Services\ThemeListProviderInterface;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\View\SiteIcon\SiteIconFile;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 
 final readonly class SystemSettingsController
@@ -36,6 +41,7 @@ final readonly class SystemSettingsController
         private Session $session,
         private UploadLimits $uploadLimits,
         private UpdateSiteLogoUseCase $updateSiteLogoUseCase,
+        private UpdateSiteIconUseCase $updateSiteIconUseCase,
         private UploadedFileMapper $uploadedFileMapper,
     ) {
     }
@@ -50,11 +56,15 @@ final readonly class SystemSettingsController
         try {
             $this->updateSystemSettingsUseCase->execute($this->buildDto($request));
             $this->saveLogo($request);
+            $this->saveIcon($request);
         } catch (ConfigWriteException) {
             return $this->renderForm(__('ERROR: Can not write file `system.local.php`'));
         } catch (SiteLogoException $exception) {
             // The rest of the form is already saved, so the page is opened anew to show it.
             $this->session->flash('error_message', $this->logoError($exception->problem));
+            redirect(self::URL);
+        } catch (SiteIconException $exception) {
+            $this->session->flash('error_message', $this->iconError($exception->problem));
             redirect(self::URL);
         }
 
@@ -74,10 +84,43 @@ final readonly class SystemSettingsController
             return;
         }
 
-        $upload = $request->files->get('logo');
-        if ($upload instanceof UploadedFile && $upload->getError() !== UPLOAD_ERR_NO_FILE) {
-            $this->updateSiteLogoUseCase->upload($this->uploadedFileMapper->fromUploadedFile($upload));
+        $upload = $this->uploaded($request, 'logo');
+        if ($upload !== null) {
+            $this->updateSiteLogoUseCase->upload($upload);
         }
+    }
+
+    /**
+     * @throws ConfigWriteException
+     * @throws SiteIconException
+     */
+    private function saveIcon(Request $request): void
+    {
+        if ($request->bodyInt('remove_icon')) {
+            $this->updateSiteIconUseCase->remove();
+
+            return;
+        }
+
+        $removeSvg = (bool) $request->bodyInt('remove_icon_svg');
+        if ($removeSvg) {
+            $this->updateSiteIconUseCase->removeSvg();
+        }
+
+        $this->updateSiteIconUseCase->upload(
+            picture: $this->uploaded($request, 'icon'),
+            svg: $removeSvg ? null : $this->uploaded($request, 'icon_svg'),
+        );
+    }
+
+    /** The file of the field, or null when none was chosen. */
+    private function uploaded(Request $request, string $field): ?UploadedFileDTO
+    {
+        $upload = $request->files->get($field);
+
+        return $upload instanceof UploadedFile && $upload->getError() !== UPLOAD_ERR_NO_FILE
+            ? $this->uploadedFileMapper->fromUploadedFile($upload)
+            : null;
     }
 
     private function logoError(SiteLogoProblem $problem): string
@@ -87,6 +130,20 @@ final readonly class SystemSettingsController
             SiteLogoProblem::TooLarge     => sprintf(__('The settings are saved, but the logo is larger than %d MB.'), UpdateSiteLogoUseCase::MAX_BYTES / 1024 / 1024),
             SiteLogoProblem::NotAPicture  => __('The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture.'),
             SiteLogoProblem::NotProcessed => __('The settings are saved, but the picture of the logo could not be processed.'),
+        };
+    }
+
+    private function iconError(SiteIconProblem $problem): string
+    {
+        return match ($problem) {
+            SiteIconProblem::NotUploaded       => __('The settings are saved, but the icon did not arrive. Choose the file again.'),
+            SiteIconProblem::TooLarge          => sprintf(__('The settings are saved, but the icon is larger than %d MB.'), UpdateSiteIconUseCase::MAX_BYTES / 1024 / 1024),
+            SiteIconProblem::NotAPicture       => __('The settings are saved, but the icon must be a PNG, JPEG or WebP picture.'),
+            SiteIconProblem::TooSmall          => sprintf(__('The settings are saved, but the icon is smaller than %1$d×%1$d pixels.'), UpdateSiteIconUseCase::MIN_SIDE),
+            SiteIconProblem::NotProcessed      => __('The settings are saved, but the picture of the icon could not be processed.'),
+            SiteIconProblem::NotSvg            => __('The settings are saved, but the SVG file of the icon holds no drawing that can be shown.'),
+            SiteIconProblem::SvgTooLarge       => sprintf(__('The settings are saved, but the SVG file of the icon is larger than %d KB.'), UpdateSiteIconUseCase::SVG_MAX_BYTES / 1024),
+            SiteIconProblem::SvgWithoutPicture => __('The settings are saved, but the SVG icon was not: upload the main picture of the icon with it.'),
         };
     }
 
@@ -114,6 +171,7 @@ final readonly class SystemSettingsController
             albumComments: (bool) $request->bodyInt('mod_album_comm'),
             registrationModeration: (bool) $request->bodyInt('registration_moderation'),
             publicProfiles: (bool) $request->bodyInt('public_profiles'),
+            siteShortName: trim($request->body('site_short_name', '')),
         );
     }
 
@@ -135,6 +193,8 @@ final readonly class SystemSettingsController
                 'time_shifts'     => $this->timeShifts(),
                 'upload_limit'    => $this->uploadLimits->maxUploadBytes(),
                 'logo_max_bytes'  => UpdateSiteLogoUseCase::MAX_BYTES,
+                'icon_max_bytes'  => UpdateSiteIconUseCase::MAX_BYTES,
+                'icon_min_side'   => UpdateSiteIconUseCase::MIN_SIDE,
                 'form_action'     => self::URL,
                 'error_message'   => $errorMessage !== '' ? $errorMessage : (string) $this->session->getFlash('error_message'),
                 'success_message' => (string) $this->session->getFlash('success_message'),
@@ -191,6 +251,9 @@ final readonly class SystemSettingsController
             'registration_moderation' => $this->registrationSettings->moderationEnabled(),
             'public_profiles'         => (bool) config('johncms.public_profiles', false),
             'site_logo_url'           => (string) config('johncms.site_logo_url', ''),
+            'site_short_name'         => (string) config('johncms.site_short_name', ''),
+            'site_icon_url'           => (string) config('johncms.site_icon.urls.' . SiteIconFile::Icon192->value, ''),
+            'site_icon_svg_url'       => (string) config('johncms.site_icon_svg_url', ''),
         ];
     }
 }

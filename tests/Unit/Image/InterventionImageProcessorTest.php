@@ -280,6 +280,32 @@ final class InterventionImageProcessorTest extends TestCase
         return ['below zero' => [-1], 'above a hundred' => [101]];
     }
 
+    public function testOnABackgroundNothingStaysTransparentAndTheMarginIsKept(): void
+    {
+        $image = imagecreatetruecolor(100, 100);
+        imagesavealpha($image, true);
+        imagefill($image, 0, 0, (int) imagecolorallocatealpha($image, 0, 0, 0, 127));
+        imagefilledrectangle($image, 50, 0, 99, 99, (int) imagecolorallocate($image, 200, 0, 0));
+        imagepng($image, $source = $this->path('source.png'));
+
+        $this->processor->saveOnBackground($source, $target = $this->path('out.png'), 200, 200, 'ffffff', 20);
+
+        self::assertSame([200, 200], $this->sizeOf($target));
+        foreach ([[5, 5], [195, 100], [60, 100]] as [$x, $y]) {
+            self::assertFalse($this->isTransparentAt($target, $x, $y));
+            self::assertSame([255, 255, 255], $this->colorAt($target, $x, $y));
+        }
+        self::assertSame([200, 0, 0], $this->colorAt($target, 150, 100));
+    }
+
+    public function testAMarginThatLeavesNoRoomIsRejected(): void
+    {
+        $source = $this->createImage('source.jpg', 100, 100);
+
+        $this->expectException(ImageProcessingException::class);
+        $this->processor->saveOnBackground($source, $this->path('out.png'), 100, 100, 'ffffff', 50);
+    }
+
     public function testTheBlurredThumbnailFillsTheFrameExactly(): void
     {
         $source = $this->createImage('source.jpg', 800, 200);

@@ -113,6 +113,8 @@ use Johncms\Security\HtmlPolicyRegistry;
 use Johncms\Security\HtmlPurifierFactory;
 use Johncms\Security\HtmlSanitizer;
 use Johncms\Security\HtmlSanitizerInterface;
+use Johncms\Security\SvgSanitizer;
+use Johncms\Security\SvgSanitizerInterface;
 use Johncms\Smilies\SmiliesRenderer;
 use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\Storage\StorageInterface;
@@ -570,6 +572,7 @@ return static function (ContainerConfigurator $container): void {
     $services->set(HtmlPolicyRegistry::class)
         ->arg('$providers', tagged_iterator('johncms.html_policy_provider'));
     $services->set(HtmlSanitizerInterface::class, HtmlSanitizer::class)->autowire();
+    $services->set(SvgSanitizerInterface::class, SvgSanitizer::class);
 
     $services->set(RuleCompiler::class)
         ->arg('$factories', tagged_iterator('johncms.validator.rule_factory'));

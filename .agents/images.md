@@ -52,6 +52,7 @@ Arriving at an exact size — they differ in what they give up for it:
 | `saveCropped($source, $target, $width, $height, $position, $quality)` | fills the frame, cuts off what sticks out | the edges |
 | `saveCroppedDown($source, $target, $width, $height, $position, $quality)` | the same proportions, never enlarged: a small source gives a smaller frame | the edges, and the exact size |
 | `savePadded($source, $target, $width, $height, $background, $quality)` | the whole picture, the rest filled with the background | margins on two sides |
+| `saveOnBackground($source, $target, $width, $height, $background, $margin, $quality)` | the whole picture inside a margin, nothing transparent left: an icon of a phone | the transparency, and margins |
 | `saveBlurredThumbnail($source, $target, $width, $height, $quality)` | the source blurred to fill the frame, the scaled-down source centered on top | nothing, but the backdrop is blurred |
 | `saveStretched($source, $target, $width, $height, $quality)` | pulls the picture to the frame | **the proportions** |
 

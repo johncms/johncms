@@ -147,6 +147,27 @@ interface ImageProcessorInterface
     ): void;
 
     /**
+     * Write a copy of exactly the given size with nothing transparent in it: the whole picture
+     * inside a margin, and the background under it and around it.
+     *
+     * savePadded() keeps what is transparent in the picture itself. This is for an icon a system
+     * draws on its own: a phone paints the transparent parts of one black.
+     *
+     * @param string $background Any color the driver understands, not self::TRANSPARENT.
+     * @param int $margin Kept empty on every side, in pixels.
+     * @throws ImageProcessingException
+     */
+    public function saveOnBackground(
+        string $source,
+        string $target,
+        int $width,
+        int $height,
+        string $background = 'ffffff',
+        int $margin = 0,
+        int $quality = self::DEFAULT_QUALITY,
+    ): void;
+
+    /**
      * Write a copy of exactly the given size, **without keeping the proportions**.
      *
      * The picture is pulled to the frame, so anything of a different shape comes out distorted

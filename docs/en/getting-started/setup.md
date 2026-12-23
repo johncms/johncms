@@ -1,5 +1,5 @@
 ---
-source: 8eaf98fda6
+source: 2bb3cc647d
 ---
 
 # Setup
@@ -22,6 +22,20 @@ The scheduler also works through the queue of e-mails, so without this cron job 
 A minute after setting it up, open the home page of the admin panel: the "System" block should say the scheduler is running. Until cron is set up, the same block shows a ready crontab line with the path of your site.
 
 Step by step: [Task scheduler (schedule)](../console/scheduler.md)
+
+## Site icon
+
+The icon is shown in browser tabs, in search results and on the home screen of a phone when a visitor adds the site there. Until you upload your own, the icon of the theme is used. Replace it in **Settings**:
+
+* **Site icon**: a square PNG, JPEG or WebP picture of at least 512×512 pixels. JohnCMS makes the other sizes itself. A transparent background turns white on a phone.
+* **The icon as SVG**: an optional addition. Yandex recommends this format; Google does not support it, so the main picture is needed either way. Scripts, animations and links to other sites are removed from the file.
+* **Short name**: the caption under the icon on a home screen, best up to 12 characters.
+
+Search engines do not update the icon at once: it may take from several days to several weeks. On a phone that already has the site on its home screen, you may need to add it again.
+
+::: info
+The setting does not change `public/favicon.ico`. Pages link to the uploaded icon, but some programs request that address directly; replace the file by hand if you want to.
+:::
 
 ::: info
 Then, if you like, check and change the other settings of the system: go through the other sections of the admin panel and set them the way you need.
