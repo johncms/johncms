@@ -11,12 +11,15 @@ use Johncms\Http\UploadLimits;
 use Johncms\Modules\Admin\Application\DTO\SystemSettingsDTO;
 use Johncms\Modules\Admin\Application\UseCases\UpdateSiteIconUseCase;
 use Johncms\Modules\Admin\Application\UseCases\UpdateSiteLogoUseCase;
+use Johncms\Modules\Admin\Application\UseCases\UpdateSitePreviewUseCase;
 use Johncms\Modules\Admin\Application\UseCases\UpdateSystemSettingsUseCase;
 use Johncms\Modules\Admin\Domain\Enums\SiteIconProblem;
 use Johncms\Modules\Admin\Domain\Enums\SiteLogoProblem;
+use Johncms\Modules\Admin\Domain\Enums\SitePreviewProblem;
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
 use Johncms\Modules\Admin\Domain\Exceptions\SiteIconException;
 use Johncms\Modules\Admin\Domain\Exceptions\SiteLogoException;
+use Johncms\Modules\Admin\Domain\Exceptions\SitePreviewException;
 use Johncms\Modules\Admin\Domain\Services\ThemeListProviderInterface;
 use Johncms\NavChain;
 use Johncms\Http\Request;
@@ -40,6 +43,7 @@ final readonly class SystemSettingsController
         private UploadLimits $uploadLimits,
         private UpdateSiteLogoUseCase $updateSiteLogoUseCase,
         private UpdateSiteIconUseCase $updateSiteIconUseCase,
+        private UpdateSitePreviewUseCase $updateSitePreviewUseCase,
         private UploadedFileMapper $uploadedFileMapper,
     ) {
     }
@@ -53,16 +57,15 @@ final readonly class SystemSettingsController
     {
         try {
             $this->updateSystemSettingsUseCase->execute($this->buildDto($request));
-            $this->saveLogo($request);
-            $this->saveIcon($request);
+            // One refused picture does not stop the others.
+            $errors = array_filter([$this->saveLogo($request), $this->saveIcon($request), $this->savePreview($request)]);
         } catch (ConfigWriteException) {
             return $this->renderForm(__('ERROR: Can not write file `system.local.php`'));
-        } catch (SiteLogoException $exception) {
+        }
+
+        if ($errors !== []) {
             // The rest of the form is already saved, so the page is opened anew to show it.
-            $this->session->flash('error_message', $this->logoError($exception->problem));
-            redirect(self::URL);
-        } catch (SiteIconException $exception) {
-            $this->session->flash('error_message', $this->iconError($exception->problem));
+            $this->session->flash('error_message', implode(' ', $errors));
             redirect(self::URL);
         }
 
@@ -71,33 +74,34 @@ final readonly class SystemSettingsController
     }
 
     /**
+     * @return string|null Why the picture was refused; null when there is nothing to say.
      * @throws ConfigWriteException
-     * @throws SiteLogoException
      */
-    private function saveLogo(Request $request): void
+    private function saveLogo(Request $request): ?string
     {
-        if ($request->bodyInt('remove_logo')) {
-            $this->updateSiteLogoUseCase->remove();
-
-            return;
+        try {
+            if ($request->bodyInt('remove_logo')) {
+                $this->updateSiteLogoUseCase->remove();
+            } elseif (($upload = $this->uploaded($request, 'logo')) !== null) {
+                $this->updateSiteLogoUseCase->upload($upload);
+            }
+        } catch (SiteLogoException $exception) {
+            return $this->logoError($exception->problem);
         }
 
-        $upload = $this->uploaded($request, 'logo');
-        if ($upload !== null) {
-            $this->updateSiteLogoUseCase->upload($upload);
-        }
+        return null;
     }
 
     /**
+     * @return string|null Why the picture was refused; null when there is nothing to say.
      * @throws ConfigWriteException
-     * @throws SiteIconException
      */
-    private function saveIcon(Request $request): void
+    private function saveIcon(Request $request): ?string
     {
         if ($request->bodyInt('remove_icon')) {
             $this->updateSiteIconUseCase->remove();
 
-            return;
+            return null;
         }
 
         $removeSvg = (bool) $request->bodyInt('remove_icon_svg');
@@ -105,10 +109,35 @@ final readonly class SystemSettingsController
             $this->updateSiteIconUseCase->removeSvg();
         }
 
-        $this->updateSiteIconUseCase->upload(
-            picture: $this->uploaded($request, 'icon'),
-            svg: $removeSvg ? null : $this->uploaded($request, 'icon_svg'),
-        );
+        try {
+            $this->updateSiteIconUseCase->upload(
+                picture: $this->uploaded($request, 'icon'),
+                svg: $removeSvg ? null : $this->uploaded($request, 'icon_svg'),
+            );
+        } catch (SiteIconException $exception) {
+            return $this->iconError($exception->problem);
+        }
+
+        return null;
+    }
+
+    /**
+     * @return string|null Why the picture was refused; null when there is nothing to say.
+     * @throws ConfigWriteException
+     */
+    private function savePreview(Request $request): ?string
+    {
+        try {
+            if ($request->bodyInt('remove_preview')) {
+                $this->updateSitePreviewUseCase->remove();
+            } elseif (($upload = $this->uploaded($request, 'preview')) !== null) {
+                $this->updateSitePreviewUseCase->upload($upload);
+            }
+        } catch (SitePreviewException $exception) {
+            return $this->previewError($exception->problem);
+        }
+
+        return null;
     }
 
     /** The file of the field, or null when none was chosen. */
@@ -142,6 +171,21 @@ final readonly class SystemSettingsController
             SiteIconProblem::NotSvg            => __('The settings are saved, but the SVG file of the icon holds no drawing that can be shown.'),
             SiteIconProblem::SvgTooLarge       => sprintf(__('The settings are saved, but the SVG file of the icon is larger than %d KB.'), UpdateSiteIconUseCase::SVG_MAX_BYTES / 1024),
             SiteIconProblem::SvgWithoutPicture => __('The settings are saved, but the SVG icon was not: upload the main picture of the icon with it.'),
+        };
+    }
+
+    private function previewError(SitePreviewProblem $problem): string
+    {
+        return match ($problem) {
+            SitePreviewProblem::NotUploaded  => __('The settings are saved, but the picture for link previews did not arrive. Choose the file again.'),
+            SitePreviewProblem::TooLarge     => sprintf(__('The settings are saved, but the picture for link previews is larger than %d MB.'), UpdateSitePreviewUseCase::MAX_BYTES / 1024 / 1024),
+            SitePreviewProblem::NotAPicture  => __('The settings are saved, but the picture for link previews must be PNG, JPEG or WebP.'),
+            SitePreviewProblem::TooSmall     => sprintf(
+                __('The settings are saved, but the picture for link previews is smaller than %d×%d pixels.'),
+                UpdateSitePreviewUseCase::MIN_WIDTH,
+                UpdateSitePreviewUseCase::MIN_HEIGHT
+            ),
+            SitePreviewProblem::NotProcessed => __('The settings are saved, but the picture for link previews could not be processed.'),
         };
     }
 
@@ -189,6 +233,13 @@ final readonly class SystemSettingsController
                 'logo_max_bytes'  => UpdateSiteLogoUseCase::MAX_BYTES,
                 'icon_max_bytes'  => UpdateSiteIconUseCase::MAX_BYTES,
                 'icon_min_side'   => UpdateSiteIconUseCase::MIN_SIDE,
+                'preview_limits'  => [
+                    'width'      => UpdateSitePreviewUseCase::WIDTH,
+                    'height'     => UpdateSitePreviewUseCase::HEIGHT,
+                    'min_width'  => UpdateSitePreviewUseCase::MIN_WIDTH,
+                    'min_height' => UpdateSitePreviewUseCase::MIN_HEIGHT,
+                    'max_bytes'  => UpdateSitePreviewUseCase::MAX_BYTES,
+                ],
                 'form_action'     => self::URL,
                 'error_message'   => $errorMessage !== '' ? $errorMessage : (string) $this->session->getFlash('error_message'),
                 'success_message' => (string) $this->session->getFlash('success_message'),
@@ -243,6 +294,7 @@ final readonly class SystemSettingsController
             'site_logo_url'           => (string) config('johncms.site_logo_url', ''),
             'site_short_name'         => (string) config('johncms.site_short_name', ''),
             'site_icon_url'           => (string) config('johncms.site_icon.urls.' . SiteIconFile::Icon192->value, ''),
+            'preview_url'             => (string) config('johncms.og_image', ''),
             'site_icon_svg_url'       => (string) config('johncms.site_icon_svg_url', ''),
         ];
     }

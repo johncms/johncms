@@ -11,17 +11,17 @@ use Johncms\Storage\StorageInterface;
 use Psr\Log\LoggerInterface;
 
 /**
- * The logo of the site on the default disk. It is not registered in the files table: the
- * settings keep its path and address, so showing it costs the page no query, and the web
- * server hands the picture out like any other static file.
+ * The logo of the site and the picture of its link previews on the default disk.
+ * Neither is registered in the files table: the settings keep the path and the address, so
+ * showing one costs the page no query, and the web server hands it out like any static file.
  *
- * Every upload gets a name of its own, so a browser never keeps showing the previous logo.
+ * Every upload gets a name of its own, so a browser never keeps showing the previous picture.
  */
 final readonly class SiteLogoStorage implements SiteLogoStorageInterface
 {
     private const string DIRECTORY = 'site/';
 
-    private const array EXTENSIONS = ['png', 'gif'];
+    private const array EXTENSIONS = ['png', 'jpg', 'gif'];
 
     public function __construct(
         private StorageInterface $storage,
@@ -32,18 +32,19 @@ final readonly class SiteLogoStorage implements SiteLogoStorageInterface
     /**
      * @param callable(string): void $generate Writes the logo to the path it is given, in the
      *                                         format of the extension of that path.
-     * @param string $extension The format of the logo: "png", or "gif" for one that animates.
+     * @param string $extension The format of the picture: "png", "jpg", or "gif" for one that animates.
+     * @param string $name What the picture is, the beginning of the name of its file.
      * @return string Path of the stored logo on the disk.
      * @throws StorageException
      * @throws \Throwable Whatever the handler throws.
      */
-    public function store(callable $generate, string $extension): string
+    public function store(callable $generate, string $extension, string $name = 'logo'): string
     {
         if (! in_array($extension, self::EXTENSIONS, true)) {
-            throw new InvalidArgumentException(sprintf('A logo is stored as PNG or GIF, not as "%s".', $extension));
+            throw new InvalidArgumentException(sprintf('A picture of the site is stored as PNG, JPEG or GIF, not as "%s".', $extension));
         }
 
-        $path = self::DIRECTORY . 'logo-' . bin2hex(random_bytes(6)) . '.' . $extension;
+        $path = self::DIRECTORY . $name . '-' . bin2hex(random_bytes(6)) . '.' . $extension;
         $this->storage->storeGenerated($path, $generate);
 
         return $path;

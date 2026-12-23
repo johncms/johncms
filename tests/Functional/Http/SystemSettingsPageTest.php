@@ -117,7 +117,7 @@ final class SystemSettingsPageTest extends FunctionalTestCase
         self::assertSame(
             [
                 ['copyright', 'site_short_name', 'homeurl', 'madm'],
-                ['skindef', 'logo', 'icon', 'icon_svg'],
+                ['skindef', 'logo', 'icon', 'icon_svg', 'preview'],
                 ['homepage_welcome', 'meta_title', 'meta_desc', 'meta_key'],
                 ['privacy_policy_url', 'terms_of_use_url', 'personal_data_policy_url', 'cookie_policy_url'],
             ],
@@ -141,6 +141,16 @@ final class SystemSettingsPageTest extends FunctionalTestCase
             self::assertSame((bool) $enabled, $switch->hasAttribute('checked'), $name);
             self::assertStringNotContainsString('name="' . $name . '"', $general);
         }
+    }
+
+    public function testThePictureOfLinkPreviewsIsShownAndCanBeRemoved(): void
+    {
+        $content = $this->withConfig(['johncms' => ['og_image' => '']], fn (): string => $this->page());
+        self::assertStringNotContainsString('name="remove_preview"', $content);
+
+        $content = $this->withConfig(['johncms' => ['og_image' => '/upload/site/preview-abc.jpg']], fn (): string => $this->page());
+        self::assertStringContainsString('<img src="/upload/site/preview-abc.jpg"', $content);
+        self::assertStringContainsString('name="remove_preview"', $content);
     }
 
     private function page(): string

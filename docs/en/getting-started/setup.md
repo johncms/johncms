@@ -1,5 +1,5 @@
 ---
-source: 2bb3cc647d
+source: f7c7807615
 ---
 
 # Setup
@@ -30,6 +30,8 @@ The icon is shown in browser tabs, in search results and on the home screen of a
 * **Site icon**: a square PNG, JPEG or WebP picture of at least 512×512 pixels. JohnCMS makes the other sizes itself. A transparent background turns white on a phone.
 * **The icon as SVG**: an optional addition. Yandex recommends this format; Google does not support it, so the main picture is needed either way. Scripts, animations and links to other sites are removed from the file.
 * **Short name**: the caption under the icon on a home screen, best up to 12 characters.
+
+The **picture for link previews** is uploaded there too: messengers and social networks show it with a link to a page that has no picture of its own. The best size is 1200×630 pixels. Without it, the logo is shown.
 
 Search engines do not update the icon at once: it may take from several days to several weeks. On a phone that already has the site on its home screen, you may need to add it again.
 

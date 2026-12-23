@@ -1013,6 +1013,28 @@ msgstr "Настройки сохранены, но SVG-файл иконки б
 msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
 msgstr "Настройки сохранены, но SVG-иконка нет: загрузите вместе с ней основную картинку иконки."
 
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "Настройки сохранены, но картинка для превью ссылок не загрузилась. Выберите файл ещё раз."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "Настройки сохранены, но картинка для превью ссылок больше %d МБ."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "Настройки сохранены, но картинка для превью ссылок должна быть PNG, JPEG или WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "Настройки сохранены, но картинка для превью ссылок меньше %d×%d пикселей."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "Настройки сохранены, но картинку для превью ссылок не удалось обработать."
+
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
 msgstr "Системные настройки"
@@ -3331,6 +3353,18 @@ msgstr "Необязательно, в дополнение к картинке 
 #: modules/johncms/admin/templates/settings.twig:118
 msgid "Remove the SVG icon"
 msgstr "Удалить SVG-иконку"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "Картинка для превью ссылок"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "Показывается в мессенджерах и соцсетях рядом со ссылкой на страницу без своей картинки. Лучше всего %d×%d пикселей, не меньше %d×%d: PNG, JPEG или WebP, до %d МБ. Лишнее по краям обрезается. Без неё показывается логотип."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "Удалить картинку"
 
 #: modules/johncms/admin/templates/settings.twig:124
 msgid "Short name"

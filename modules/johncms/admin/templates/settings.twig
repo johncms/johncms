@@ -9,6 +9,7 @@
     @var int    logo_max_bytes  The largest logo the site takes, in bytes.
     @var int    icon_max_bytes  The largest icon the site takes, in bytes.
     @var int    icon_min_side   The smallest side of the icon, in pixels.
+    @var array  preview_limits  width, height, min_width, min_height in pixels, max_bytes.
     @var string form_action
     @var string error_message   Empty unless the last save failed.
     @var string success_message Empty unless a save has just succeeded.
@@ -130,6 +131,23 @@
                                     <div class="form-text" id="icon-svg-help">{{ __('Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format.') }}</div>
                                     {% if settings.site_icon_svg_url %}
                                         {{ ui.switch('remove_icon_svg', __('Remove the SVG icon'), false, '') }}
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <span class="form-label d-block" id="preview-label">{{ __('Picture for link previews') }}</span>
+                            <div class="admin-site-logo">
+                                {% if settings.preview_url %}
+                                    <span class="admin-site-logo__preview admin-site-logo__preview--wide" aria-hidden="true">
+                                        <img src="{{ settings.preview_url }}" alt="" width="76" height="40">
+                                    </span>
+                                {% endif %}
+                                <div class="admin-site-logo__fields">
+                                    <input type="file" id="preview" name="preview" class="form-control" accept="image/png,image/jpeg,image/webp" aria-labelledby="preview-label" aria-describedby="preview-help">
+                                    <div class="form-text" id="preview-help">{{ __('Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown.')|format(preview_limits.width, preview_limits.height, preview_limits.min_width, preview_limits.min_height, preview_limits.max_bytes / 1024 / 1024) }}</div>
+                                    {% if settings.preview_url %}
+                                        {{ ui.switch('remove_preview', __('Remove the picture'), false, '') }}
                                     {% endif %}
                                 </div>
                             </div>
