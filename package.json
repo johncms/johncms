@@ -34,7 +34,6 @@
         "@eslint/js": "^10.0.1",
         "@types/bootstrap": "^5.2.11",
         "@types/jquery": "^4.0.1",
-        "@types/lodash": "^4.17.28",
         "@vitejs/plugin-vue": "^6.0.8",
         "eslint": "^10.16.0",
         "eslint-plugin-vue": "^10.13.0",
@@ -58,7 +57,6 @@
         "ckeditor5": "49.3.2",
         "flatpickr": "^4.6",
         "jquery": "^3.6.0",
-        "lodash": "^4.17.21",
         "vue": "^3.5.40"
     }
 }

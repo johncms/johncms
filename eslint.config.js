@@ -44,7 +44,6 @@ export default [
                 $: 'readonly',
                 jQuery: 'readonly',
                 axios: 'readonly',
-                _: 'readonly',
                 Prism: 'readonly',
                 flatpickr: 'readonly',
             },

@@ -14,12 +14,10 @@
  */
 import jquery from 'jquery';
 import axios from 'axios';
-import lodash from 'lodash';
 import { csrfToken } from './csrf';
 
 window.$ = window.jQuery = jquery;
 window.axios = axios;
-window._ = lodash;
 
 axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
 

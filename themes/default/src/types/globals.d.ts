@@ -4,7 +4,6 @@
  */
 import type jQueryStatic from 'jquery';
 import type { AxiosStatic } from 'axios';
-import type { LoDashStatic } from 'lodash';
 import type flatpickrFunction from 'flatpickr';
 
 interface Captcha {
@@ -23,7 +22,6 @@ declare global {
         $: typeof jQueryStatic;
         jQuery: typeof jQueryStatic;
         axios: AxiosStatic;
-        _: LoDashStatic;
         flatpickr: typeof flatpickrFunction;
         Prism: PrismStatic;
         hcaptcha?: Captcha;
@@ -33,7 +31,6 @@ declare global {
     const $: typeof jQueryStatic;
     const jQuery: typeof jQueryStatic;
     const axios: AxiosStatic;
-    const _: LoDashStatic;
     const flatpickr: typeof flatpickrFunction;
     const Prism: PrismStatic;
 
