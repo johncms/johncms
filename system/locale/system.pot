@@ -1707,6 +1707,37 @@ msgstr ""
 msgid "Return to my account"
 msgstr ""
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr ""
+
+#: themes/default/templates/components/lightbox.twig:12
+msgid "Loading image…"
+msgstr ""
+
+#: themes/default/templates/components/lightbox.twig:14
+msgid "The image could not be loaded."
+msgstr ""
+
+#: themes/default/templates/components/lightbox.twig:17
+msgid "Download"
+msgstr ""
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr ""
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr ""
+
+#: themes/default/templates/components/lightbox.twig:26
+#: themes/default/templates/components/toasts.twig:7
+#: modules/johncms/notifications/templates/public/panel.twig:17
+#: modules/johncms/online/templates/public/layout.twig:32
+msgid "Close"
+msgstr ""
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2067,12 +2098,6 @@ msgstr ""
 msgid "Buttons"
 msgstr ""
 
-#: themes/default/templates/components/toasts.twig:7
-#: modules/johncms/notifications/templates/public/panel.twig:17
-#: modules/johncms/online/templates/public/layout.twig:32
-msgid "Close"
-msgstr ""
-
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9
 msgid "Changing email address"
@@ -2226,18 +2251,6 @@ msgstr ""
 #: themes/default/templates/emails/restore-password.twig:27
 #: themes/default/templates/emails/restore-password.txt.twig:22
 msgid "If you receive this mail by mistake, just ignore this letter"
-msgstr ""
-
-#: themes/default/templates/layouts/base.twig:87
-msgid "Download"
-msgstr ""
-
-#: themes/default/templates/layouts/base.twig:88
-msgid "Loading image…"
-msgstr ""
-
-#: themes/default/templates/layouts/base.twig:89
-msgid "The image could not be loaded."
 msgstr ""
 
 #: themes/default/templates/layouts/default.twig:17

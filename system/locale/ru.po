@@ -2237,6 +2237,18 @@ msgstr "Загрузка изображения…"
 msgid "The image could not be loaded."
 msgstr "Не удалось загрузить изображение."
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Изображение"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Предыдущее изображение"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Следующее изображение"
+
 #: themes/default/templates/layouts/default.twig:17
 msgid "Skip to content"
 msgstr "Перейти к содержимому"

@@ -6,12 +6,12 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+import { ready } from './dom';
+
 Prism.manual = true;
 
-$(function () {
-  $(".post-body").each(function () {
-    Prism.highlightAllUnder(this);
-  });
+ready(() => {
+  document.querySelectorAll('.post-body').forEach(text => Prism.highlightAllUnder(text));
 
   const scrollButton = document.querySelector(".to-top");
 
@@ -31,7 +31,7 @@ $(function () {
 
   window.addEventListener("scroll", updateButtonState);
   window.addEventListener("load", updateButtonState);  // важно: после полной загрузки
-  document.addEventListener("DOMContentLoaded", updateButtonState);
+  updateButtonState();
 
   document.querySelectorAll('.to-top').forEach(button => {
     button.addEventListener('click', function (e) {
@@ -43,7 +43,7 @@ $(function () {
   });
 });
 
-$(document).ready(function () {
+ready(() => {
   flatpickr(".flatpickr", {
     dateFormat: 'd.m.Y',
   });
@@ -51,4 +51,4 @@ $(document).ready(function () {
     dateFormat: 'd.m.Y H:i',
     enableTime: true,
   });
-})
+});

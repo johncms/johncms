@@ -29,7 +29,6 @@ export default [
             // Local tooling of the agents, not part of the site.
             '.claude/',
             // Third-party code, kept as it was downloaded.
-            'themes/*/src/js/jquery.magnific-popup.js',
             'themes/*/src/js/prism.js',
         ],
     },
@@ -41,8 +40,6 @@ export default [
             globals: {
                 ...globals.browser,
                 // Published by src/js/bootstrap.ts for the scripts of the templates.
-                $: 'readonly',
-                jQuery: 'readonly',
                 axios: 'readonly',
                 Prism: 'readonly',
                 flatpickr: 'readonly',

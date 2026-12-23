@@ -1,129 +1,206 @@
-import { afterEach, beforeAll, describe, expect, it } from 'vitest';
-
-// The lightbox is Magnific Popup itself, as the site loads it: the test opens pictures in it and
-// reads what it shows. Its zoom takes 300 ms each way.
-const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
-const ZOOM = 350;
+import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 /** A gallery of a post (components/message.twig): links to the pictures around their thumbnails. */
 const gallery = (id, pictures) => `
     <div class="image-gallery" id="${id}">
         ${pictures.map(({href, title = '', source = ''}) => `
             <a class="gallery-item" href="${href}"${title ? ` title="${title}"` : ''}${source ? ` data-source="${source}"` : ''}>
-                <img src="${href}.thumb" alt="">
+                <img src="${href}.thumb" alt="Thumbnail">
             </a>`).join('')}
     </div>`;
 
-/** The pictures the lightbox set up a gallery for, counted by the gallery. */
-const setUps = new Map();
+const part = name => document.querySelector(`[data-lightbox-${name}]`);
+const dialog = () => document.querySelector('[data-lightbox]');
+const picture = () => part('stage').querySelector('img');
+const shown = () => new URL(picture().src).pathname;
+const item = index => document.querySelectorAll('#post .gallery-item')[index];
 
-const wrap = () => document.querySelector('.mfp-wrap');
-const title = () => document.querySelector('.mfp-title')?.innerHTML;
+function press(key, options = {}) {
+    const event = new KeyboardEvent('keydown', {key, bubbles: true, cancelable: true, ...options});
+    dialog().dispatchEvent(event);
 
-async function open(link) {
-    link.click();
-    await wait(ZOOM);
+    return event;
+}
+
+function swipe(x, y = 0, fingers = 1) {
+    const point = (clientX, clientY) => ({clientX, clientY});
+    dialog().dispatchEvent(Object.assign(new Event('touchstart'), {touches: Array(fingers).fill(point(200, 200))}));
+    dialog().dispatchEvent(Object.assign(new Event('touchend'), {changedTouches: [point(200 + x, 200 + y)]}));
 }
 
 beforeAll(async () => {
-    Object.assign(document.body.dataset, {
-        lightboxDownload: 'Original',
-        lightboxLoading: '<i>Wait</i>',
-        lightboxError: 'No picture',
-    });
+    // The dialog of components/lightbox.twig.
     document.body.innerHTML = gallery('post', [
         {href: '/a.png', title: 'Sea & <b>sky</b>', source: '/a-full.png'},
         {href: '/b.png', source: 'javascript:alert(1)', title: 'Script'},
         {href: '/c.png', source: 'https://[broken', title: 'Broken'},
         {href: '/d.png', source: '/d-full.png'},
-    ]) + '<div id="comments"></div>';
-
-    await import('../../themes/default/src/js/globals.ts');
-    await import('../../themes/default/src/js/jquery.magnific-popup.js');
-    const plugin = window.$.fn.magnificPopup;
-    window.$.fn.magnificPopup = function (...args) {
-        if (this[0]?.id) setUps.set(this[0].id, (setUps.get(this[0].id) ?? 0) + 1);
-
-        return plugin.apply(this, args);
-    };
+    ]) + `<div id="comments"></div>
+        <dialog data-lightbox>
+            <div data-lightbox-stage></div>
+            <span data-lightbox-loading hidden></span>
+            <p data-lightbox-error hidden>No picture</p>
+            <div data-lightbox-caption>
+                <span data-lightbox-title></span>
+                <a data-lightbox-download hidden>Original</a>
+                <span data-lightbox-counter hidden></span>
+            </div>
+            <button type="button" data-lightbox-prev hidden></button>
+            <button type="button" data-lightbox-next hidden></button>
+            <button type="button" data-lightbox-close></button>
+        </dialog>`;
     await import('../../themes/default/src/js/lightbox.ts');
-    await wait(0);
 });
 
-afterEach(async () => {
-    if (wrap()) {
-        window.$.magnificPopup.close();
-        await wait(ZOOM);
-    }
+beforeEach(() => {
+    document.documentElement.dir = 'ltr';
+});
+
+afterEach(() => {
+    if (dialog().open) dialog().close();
 });
 
 describe('a gallery', () => {
-    const item = index => document.querySelectorAll('#post .gallery-item')[index];
+    it('opens a picture with the others of it, the title taken as text', () => {
+        item(0).click();
 
-    it('opens a picture with the others of it, the title taken as text', async () => {
-        await open(item(0));
-
-        expect(document.querySelector('.mfp-img').getAttribute('src')).toBe('/a.png');
-        expect(document.querySelector('.mfp-counter').textContent).toBe('1 of 4');
-        expect(title()).toContain('Sea &amp; &lt;b&gt;sky&lt;/b&gt;');
+        expect(dialog().open).toBe(true);
+        expect(shown()).toBe('/a.png');
+        expect(part('counter').textContent).toBe('1 / 4');
+        expect(part('title').textContent).toBe('Sea & <b>sky</b>');
+        expect(part('title').children).toHaveLength(0);
+        expect(part('prev').hidden || part('next').hidden || part('counter').hidden).toBe(false);
     });
 
-    it('offers the original of a picture that has one, opened apart', async () => {
-        await open(item(0));
+    it('offers the original of a picture that has one', () => {
+        item(0).click();
 
-        const link = document.querySelector('.mfp-title a');
-        expect(title()).toMatch(/sky&lt;\/b&gt; · <a /);
-        expect(link.getAttribute('href')).toBe('https://site.test/a-full.png');
-        expect([link.target, link.rel, link.textContent]).toEqual(['_blank', 'noopener', 'Original']);
+        expect(part('download').hidden).toBe(false);
+        expect(part('download').href).toBe('https://site.test/a-full.png');
     });
 
-    it('offers no original at an address that is not of the web, or no address at all', async () => {
-        await open(item(1));
-        expect(title()).toBe('Script');
+    it('offers no original at an address that is not of the web, or no address at all', () => {
+        item(1).click();
+        expect(part('download').hidden).toBe(true);
+        expect(part('download').getAttribute('href')).toBe('');
 
-        document.querySelector('.mfp-arrow-right').click();
-        await wait(0);
-        expect(title()).toBe('Broken');
+        part('next').click();
+        expect(part('title').textContent).toBe('Broken');
+        expect(part('download').hidden).toBe(true);
     });
 
-    it('shows the link to the original alone when the picture has no title', async () => {
-        await open(item(3));
+    it('leads on by its buttons and by a click on the picture, round and round', () => {
+        item(0).click();
+        part('prev').click();
+        expect(shown()).toBe('/d.png');
 
-        expect(title()).toMatch(/^<a /);
+        picture().click();
+        expect(shown()).toBe('/a.png');
     });
 
-    it('says, in the words of the site, that it loads a picture and that it could not', async () => {
-        await open(item(0));
+    it('leads on by the arrows, turned round where the text runs from the right', () => {
+        item(0).click();
+        expect(press('ArrowRight').defaultPrevented).toBe(true);
+        expect(shown()).toBe('/b.png');
+        press('ArrowLeft');
+        press('ArrowRight', {altKey: true});
+        press('Enter');
+        expect(shown()).toBe('/a.png');
 
-        expect(document.querySelector('.mfp-preloader').textContent).toBe('<i>Wait</i>');
+        document.documentElement.dir = 'rtl';
+        press('ArrowLeft');
+        expect(shown()).toBe('/b.png');
+    });
 
-        document.querySelector('.mfp-img').dispatchEvent(new Event('error'));
-        await wait(0);
-        expect(document.querySelector('.mfp-preloader').textContent).toBe('No picture');
+    it('leads on by a swipe, not by a tap, a scroll or two fingers', () => {
+        item(0).click();
+        swipe(-20);
+        swipe(-80, 100);
+        swipe(-100, 0, 2);
+        expect(shown()).toBe('/a.png');
+
+        swipe(-100);
+        expect(shown()).toBe('/b.png');
+        swipe(100);
+        expect(shown()).toBe('/a.png');
+
+        document.documentElement.dir = 'rtl';
+        swipe(100);
+        expect(shown()).toBe('/b.png');
     });
 });
 
-describe('the pictures a live list brings', () => {
-    it('open in a gallery of their own, the galleries already there set up no second time', async () => {
-        const comments = document.getElementById('comments');
-        comments.innerHTML = gallery('comment', [{href: '/e.png', title: 'New'}]);
+describe('the loading of a picture', () => {
+    it('is shown until the picture comes, or turns out not to', () => {
+        item(0).click();
+        expect([part('loading').hidden, part('error').hidden]).toEqual([false, true]);
 
-        comments.dispatchEvent(new CustomEvent('live-list:update', {bubbles: true, detail: {form: null}}));
-        comments.dispatchEvent(new CustomEvent('live-list:update', {bubbles: true, detail: {form: null}}));
+        picture().dispatchEvent(new Event('load'));
+        expect([part('loading').hidden, part('error').hidden]).toEqual([true, true]);
 
-        expect(setUps.get('post')).toBe(1);
-        expect(setUps.get('comment')).toBe(1);
-        await open(comments.querySelector('.gallery-item'));
-        expect(title()).toBe('New');
+        part('next').click();
+        picture().dispatchEvent(new Event('error'));
+        expect([part('loading').hidden, part('error').hidden, picture().hidden]).toEqual([true, false, true]);
+
+        part('next').click();
+        expect([part('loading').hidden, part('error').hidden]).toEqual([false, true]);
     });
 
-    it('opens a single picture of a text, one that came after the page as well', async () => {
+    it('takes no notice of a picture already left', () => {
+        item(0).click();
+        const left = picture();
+        part('next').click();
+
+        left.dispatchEvent(new Event('error'));
+
+        expect([part('loading').hidden, part('error').hidden]).toEqual([false, true]);
+    });
+});
+
+describe('a picture on its own', () => {
+    beforeEach(() => {
+        // It comes with a live list, after the script has run.
         document.getElementById('comments').innerHTML = '<a class="image-preview" href="/f.png" title="Alone" data-source="/f-full.png"><img src="/f.png" alt=""></a>';
+        document.querySelector('.image-preview img').click();
+    });
 
-        await open(document.querySelector('.image-preview'));
+    it('opens without the way to another', () => {
+        expect(shown()).toBe('/f.png');
+        expect(part('prev').hidden && part('next').hidden && part('counter').hidden).toBe(true);
 
-        expect(document.querySelector('.mfp-img').getAttribute('src')).toBe('/f.png');
-        expect(document.querySelector('.mfp-counter')?.textContent ?? '').toBe('');
-        expect(document.querySelector('.mfp-title a').getAttribute('href')).toBe('https://site.test/f-full.png');
+        press('ArrowRight');
+        swipe(-100);
+        expect(shown()).toBe('/f.png');
+    });
+
+    it('closes by a click on it', () => {
+        picture().click();
+
+        expect(dialog().open).toBe(false);
+    });
+});
+
+describe('the dialog', () => {
+    it('closes by its button and by a click beside the picture, not on the caption', () => {
+        item(0).click();
+        part('title').click();
+        expect(dialog().open).toBe(true);
+
+        part('stage').click();
+        expect(dialog().open).toBe(false);
+        expect(picture()).toBeNull();
+
+        item(0).click();
+        part('close').click();
+        expect(dialog().open).toBe(false);
+    });
+
+    it('leaves the link alone when it is opened in a tab of its own', () => {
+        const event = new MouseEvent('click', {bubbles: true, cancelable: true, ctrlKey: true});
+        document.addEventListener('click', stop => stop.preventDefault(), {once: true});
+
+        item(0).dispatchEvent(event);
+
+        expect(dialog().open).toBe(false);
     });
 });

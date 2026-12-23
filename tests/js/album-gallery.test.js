@@ -72,7 +72,7 @@ beforeEach(() => {
     vi.spyOn(URL, 'createObjectURL').mockImplementation(() => `blob:photo-${++objects}`);
     vi.spyOn(URL, 'revokeObjectURL').mockImplementation(() => {});
     document.documentElement.dir = 'ltr';
-    document.querySelector('.mfp-wrap')?.remove();
+    document.querySelector('dialog')?.remove();
 });
 
 describe('a photo', () => {
@@ -100,7 +100,7 @@ describe('a photo', () => {
         press('ArrowRight', {target: document.getElementById('search')});
         press('ArrowRight', {altKey: true});
         press('ArrowRight', {shiftKey: true});
-        document.body.insertAdjacentHTML('beforeend', '<div class="mfp-wrap"></div>');
+        document.body.insertAdjacentHTML('beforeend', '<dialog open></dialog>');
         press('ArrowRight');
 
         expect(assign).not.toHaveBeenCalled();

@@ -204,7 +204,7 @@ The scripts of the themes are written in TypeScript, and `npm run typecheck` che
 (`tsconfig.json`). A part of the markup a script cannot do without is found with
 `required(root, selector, HTMLButtonElement)` (`src/js/dom.ts`), which says what is missing
 instead of failing on null later. The only `.js` files left are third-party code kept as it was
-downloaded (`prism.js`, `jquery.magnific-popup.js`, marked `// @ts-nocheck`) and the build script
+downloaded (`prism.js`, marked `// @ts-nocheck`) and the build script
 of the icon sprite; they are not type-checked.
 
 Types:
@@ -216,7 +216,7 @@ Types:
   `HTMLElement`; anything else is a cast, `form.elements.namedItem('text') as HTMLTextAreaElement`, or
   better a `required()` with the class expected.
 * The target of an event is an `EventTarget`: `(event.target as Element).closest(…)`.
-* What the scripts find on `window` — jQuery, axios, Prism, the captchas — and the event of the
+* What the scripts find on `window` — axios, Prism, the captchas — and the event of the
   live list are declared in `themes/default/src/types/globals.d.ts`.
 
 ### Tests

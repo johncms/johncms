@@ -1,6 +1,6 @@
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 
-// What the layout loads before the script: Prism, flatpickr and jQuery as globals.
+// What the layout loads before the script: Prism and flatpickr as globals.
 const highlighted = vi.hoisted(() => []);
 const pickers = vi.hoisted(() => []);
 

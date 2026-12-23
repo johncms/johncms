@@ -23,7 +23,7 @@ if (navigation) {
   document.addEventListener('keydown', event => {
     if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey
       || (event.target instanceof Element && event.target.closest('input, textarea, select, [contenteditable]'))
-      || document.querySelector('.mfp-wrap')) {
+      || document.querySelector('dialog[open]')) {
       return;
     }
 

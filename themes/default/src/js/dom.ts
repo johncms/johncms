@@ -21,3 +21,15 @@ export function required<E extends Element>(root: ParentNode, selector: string, 
 
     return found;
 }
+
+/**
+ * Runs once the page is parsed and its deferred scripts are done, the translation of the date
+ * picker (components/date-picker-locale.twig) among them.
+ */
+export function ready(start: () => void): void {
+    if (document.readyState === 'complete') {
+        start();
+    } else {
+        document.addEventListener('DOMContentLoaded', start, {once: true});
+    }
+}

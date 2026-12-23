@@ -6,8 +6,7 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
-// Must stay first: both libraries below register their jQuery plugins while they
-// are evaluated, and only find jQuery if it has already been published on window.
+// Must stay first: the scripts imported after this module read the globals as they load.
 import './globals';
 import flatpickr from 'flatpickr';
 import 'bootstrap';

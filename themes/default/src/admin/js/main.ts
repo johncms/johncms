@@ -6,6 +6,8 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+import { ready } from './dom';
+
 type Theme = 'light' | 'dark' | 'auto';
 
 const THEMES: readonly string[] = ['light', 'dark', 'auto'];
@@ -92,11 +94,9 @@ function initThemeToggle(): void {
   }
 }
 
-$(function () {
-  initThemeToggle();
-});
+ready(initThemeToggle);
 
-$(document).ready(function () {
+ready(() => {
   flatpickr(".flatpickr", {
     dateFormat: 'd.m.Y',
   });
@@ -104,4 +104,4 @@ $(document).ready(function () {
     dateFormat: 'd.m.Y H:i',
     enableTime: true,
   });
-})
+});

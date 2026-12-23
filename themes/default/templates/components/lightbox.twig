@@ -1,0 +1,29 @@
+{#
+    The dialog the pictures of the site open in: one per page, filled by src/js/lightbox.ts from the
+    link that opened it. Without the script such a link opens the picture itself.
+
+    A picture on its own is a link with the class image-preview; links with the class gallery-item
+    inside an .image-gallery open together, with the way to the next one. On the link: href is the
+    picture, title its caption, data-source the original to download.
+#}
+<dialog class="site-lightbox" data-lightbox aria-label="{{ d__('system', 'Picture') }}">
+    <div class="site-lightbox__stage" data-lightbox-stage></div>
+    <span class="site-lightbox__loading spinner-border" role="status" data-lightbox-loading hidden>
+        <span class="visually-hidden">{{ d__('system', 'Loading image…') }}</span>
+    </span>
+    <p class="site-lightbox__error" role="alert" data-lightbox-error hidden>{{ d__('system', 'The image could not be loaded.') }}</p>
+    <div class="site-lightbox__caption" data-lightbox-caption aria-live="polite">
+        <span class="site-lightbox__title" data-lightbox-title></span>
+        <a class="site-lightbox__download" target="_blank" rel="noopener" data-lightbox-download hidden>{{ d__('system', 'Download') }}</a>
+        <span class="site-lightbox__counter" data-lightbox-counter hidden></span>
+    </div>
+    <button type="button" class="site-lightbox__button site-lightbox__button--prev" aria-label="{{ d__('system', 'Previous picture') }}" data-lightbox-prev hidden>
+        {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 28, class: 'site-icon--directional'} only %}
+    </button>
+    <button type="button" class="site-lightbox__button site-lightbox__button--next" aria-label="{{ d__('system', 'Next picture') }}" data-lightbox-next hidden>
+        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 28, class: 'site-icon--directional'} only %}
+    </button>
+    <button type="button" class="site-lightbox__button site-lightbox__button--close" aria-label="{{ d__('system', 'Close') }}" data-lightbox-close autofocus>
+        {% include '@theme/components/icon.twig' with {name: 'x', size: 24} only %}
+    </button>
+</dialog>

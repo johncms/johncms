@@ -7,16 +7,13 @@
  */
 
 /**
- * Legacy scripts, templates and Vue components reference these libraries as
- * bare globals. They live in a module of their own because the imports of a module
- * are all evaluated before its body: libraries that look for window.jQuery while
- * they load, such as Bootstrap and flatpickr, must be imported after this one.
+ * What the scripts, the templates and the Vue components take from window. It lives in a module of
+ * its own because the imports of a module are all evaluated before its body: a script imported
+ * after this one finds it there.
  */
-import jquery from 'jquery';
 import axios from 'axios';
 import { csrfToken } from './csrf';
 
-window.$ = window.jQuery = jquery;
 window.axios = axios;
 
 /**

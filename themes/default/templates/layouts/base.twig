@@ -83,13 +83,11 @@
     {% block styles %}{% endblock %}
     <title>{% block title %}{% include '@theme/components/document-title.twig' with {title: title|default('')} only %}{% endblock %}</title>
 </head>
-<body class="{{ app.color_scheme }}"
-      data-lightbox-download="{{ d__('system', 'Download') }}"
-      data-lightbox-loading="{{ d__('system', 'Loading image…') }}"
-      data-lightbox-error="{{ d__('system', 'The image could not be loaded.') }}">
+<body class="{{ app.color_scheme }}">
 {% block body %}{% endblock %}
 {% include '@theme/components/toasts.twig' only %}
 {% include '@theme/components/confirm-dialog.twig' only %}
+{% include '@theme/components/lightbox.twig' only %}
 {% block scripts %}
     {% include '@theme/components/date-picker-locale.twig' %}
 {% endblock %}
