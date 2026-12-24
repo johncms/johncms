@@ -111,6 +111,14 @@ msgstr "Альбом сүрөттөрүн жабык сактагычка көч
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "Сүрөттөрдү көчүрүп, колдонулбай калган жалпыга ачык эски көчүрмөлөрдү өчүрөт."
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "КАТА: `system.local.php` файлын жазуу мүмкүн эмес"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "Орнотуулар ийгиликтүү сакталды"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "Аракеттер өтө көп болду. Кийинчерээк кайра аракет кылыңыз."
@@ -256,6 +264,10 @@ msgstr "бүгүн кошулган сүрөт"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "Сүрөт альбомдору"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "Орнотуулар"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -459,6 +471,14 @@ msgstr "Тыйын чычкандын сүрөтү укмуш!"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "Сулуу көпөлөк."
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "Альбомдордогу пикирлер"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "Өчүрүлсө, сүрөттөрдүн талкуулары катышуучулардан жашырылат. Жазылган пикирлер сакталып калат."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

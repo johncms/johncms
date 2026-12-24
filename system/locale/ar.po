@@ -1753,6 +1753,10 @@ msgstr "تتصفح الموقع الآن بحساب %s."
 msgid "Return to my account"
 msgstr "العودة إلى حسابي"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "صورة"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2282,6 +2286,14 @@ msgstr "إذا تلقيت هذا البريد عن طريق الخطأ، فقط 
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "تنزيل"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "الصورة السابقة"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "الصورة التالية"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

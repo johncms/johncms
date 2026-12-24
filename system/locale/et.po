@@ -1721,6 +1721,10 @@ msgstr "Sirvid saiti kasutajana %s."
 msgid "Return to my account"
 msgstr "Naase oma kontole"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Pilt"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "Kui said selle kirja ekslikult, eira seda"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Laadi alla"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Eelmine pilt"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Järgmine pilt"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

@@ -111,6 +111,14 @@ msgstr "نقل صور الألبومات إلى مساحة التخزين الخ
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "ينقل الصور ويزيل النسخ العامة القديمة التي لم تعد مرتبطة بأي صورة."
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "خطأ: تعذرت الكتابة في الملف `system.local.php`"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "تم حفظ الإعدادات بنجاح"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "محاولات كثيرة. يرجى المحاولة لاحقًا."
@@ -256,6 +264,10 @@ msgstr "صور أُضيفت اليوم"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "ألبومات الصور"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "الإعدادات"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -463,6 +475,14 @@ msgstr "لقطة رائعة للسنجاب!"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "فراشة جميلة."
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "التعليقات في الألبومات"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "عند الإيقاف تُخفى مناقشات الصور عن الأعضاء، وتبقى التعليقات المكتوبة محفوظة."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

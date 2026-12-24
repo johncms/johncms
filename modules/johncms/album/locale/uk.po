@@ -111,6 +111,14 @@ msgstr "Перенести фотографії альбомів до прива
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "Переносить фотографії й видаляє попередні публічні копії, на які більше немає посилань у базі."
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ПОМИЛКА: Не вдалося записати файл `system.local.php`"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "Налаштування успішно збережено"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "Забагато спроб. Спробуйте пізніше."
@@ -256,6 +264,10 @@ msgstr "фото додано сьогодні"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "Фотоальбоми"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "Налаштування"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -461,6 +473,14 @@ msgstr "Чудовий знімок білки!"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "Чарівний метелик."
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "Коментарі в альбомах"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "Якщо вимкнути, обговорення фото приховані від користувачів. Уже написані коментарі зберігаються."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

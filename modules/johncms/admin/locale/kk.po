@@ -73,6 +73,11 @@ msgid "Reactions"
 msgstr "Реакциялар"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "Тіркелу және кіру"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "Жүйеге кіру қызметтері"
@@ -968,6 +973,63 @@ msgstr "Баптаулар сақталды, бірақ логотип PNG, JPEG
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "Баптаулар сақталды, бірақ логотип суретін өңдеу мүмкін болмады."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "Баптаулар сақталды, бірақ белгіше жүктелмеді. Файлды қайта таңдаңыз."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "Баптаулар сақталды, бірақ белгішенің көлемі %d МБ шегінен асады."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "Баптаулар сақталды, бірақ белгіше PNG, JPEG немесе WebP суреті болуы керек."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "Баптаулар сақталды, бірақ белгіше тым кішкентай, ең азы %1$d×%1$d пиксель."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "Баптаулар сақталды, бірақ белгішенің суретін өңдеу мүмкін болмады."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "Баптаулар сақталды, бірақ белгішенің SVG файлында көрсетуге болатын сурет жоқ."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "Баптаулар сақталды, бірақ белгішенің SVG файлы %d КБ шегінен асады."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "Баптаулар сақталды, бірақ SVG белгішесі сақталмады: онымен бірге белгішенің негізгі суретін де жүктеңіз."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "Баптаулар сақталды, бірақ сілтеме алдын ала көрінісінің суреті жүктелмеді. Файлды қайта таңдаңыз."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "Баптаулар сақталды, бірақ сілтеме алдын ала көрінісінің суреті %d МБ шегінен асады."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "Баптаулар сақталды, бірақ сілтеме алдын ала көрінісінің суреті PNG, JPEG немесе WebP болуы керек."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "Баптаулар сақталды, бірақ сілтеме алдын ала көрінісінің суреті тым кішкентай, ең азы %d×%d пиксель."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "Баптаулар сақталды, бірақ сілтеме алдын ала көрінісінің суретін өңдеу мүмкін болмады."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3204,6 +3266,22 @@ msgstr "Бұл рөл өз рөліңізден жоғары"
 msgid "Site"
 msgstr "Сайт"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "Сайт атауы"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "Тақырыпшада, сайт хаттарында және сілтемелердің алдын ала көрінісінде көрсетіледі."
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "Қысқа атау"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "Басты экрандағы белгішенің астындағы атау, 12 таңбадан аспағаны дұрыс. Бос болса, сайт атауы қолданылады."
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "Сайт мекенжайы"
@@ -3224,6 +3302,10 @@ msgstr "Сайттың электрондық поштасы"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "Сайт хаттары осы мекенжайдан жіберіледі, ал кері байланыс пішінінің хабарлары контактілерде басқа мекенжай көрсетілмесе осында келеді."
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "Сыртқы көрініс"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "Сайттың авторлық құқығы"
@@ -3240,6 +3322,46 @@ msgstr "Тақырыпшада сайт атауының бірінші әрпі
 msgid "Remove the logo"
 msgstr "Логотипті алып тастау"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "Сайт белгішесі"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "Браузер қойындыларында, іздеу нәтижелерінде және телефонның басты экранында көрсетіледі. Кемінде %1$d×%1$d пиксель шаршы сурет: PNG, JPEG немесе WebP, ең көбі %2$d МБ. Қалған өлшемдер содан жасалады."
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "Белгішені алып тастау"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "SVG пішіміндегі белгіше"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "Міндетті емес, жоғарыдағы суретке қосымша. Кез келген өлшемде анық; Yandex осы пішімді ұсынады."
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "SVG белгішесін алып тастау"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "Сілтеме алдын ала көрінісінің суреті"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "Мессенджерлер мен әлеуметтік желілерде өз суреті жоқ беттің сілтемесімен бірге көрсетіледі. Ең дұрысы %d×%d пиксель, кемінде %d×%d: PNG, JPEG немесе WebP, ең көбі %d МБ. Сыймаған шеттері қиылады. Сурет болмаса, логотип көрсетіледі."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "Суретті алып тастау"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "Басты бет"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "Басты беттегі сәлемдесу мәтіні"
@@ -3255,6 +3377,10 @@ msgstr "Іздеу жүйелері"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Түйін сөздер"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "Тақырыпты, сипаттаманы және кілт сөздерді іздеу жүйелері оқиды."
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3307,6 +3433,10 @@ msgstr "Жаңа тіркелгілер растауды күтеді"
 msgid "An administrator lets every new account in by hand."
 msgstr "Әкімші әр жаңа тіркелгіні қолмен мақұлдайды."
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "Қонақтардың жалпы тіркеле алуы қонақ рөлінің рұқсаттарымен белгіленеді."
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "Қатысушылардың профильдері"
@@ -3346,6 +3476,10 @@ msgstr "Файлдар"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "Макс. файлдың көлемі"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "Қатысушылар жүктейтін нәрселер үшін: жүктеулердегі файлдар, альбомдардағы суреттер, форум мен жеке хабарламалардағы тіркемелер, аватарлар және профиль суреттері."
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

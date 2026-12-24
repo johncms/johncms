@@ -72,6 +72,11 @@ msgid "Reactions"
 msgstr "表情回應"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "註冊與登入"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "登入服務"
@@ -966,6 +971,63 @@ msgstr "設定已儲存，但標誌必須是 PNG、JPEG、WebP 或 GIF 圖片。
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "設定已儲存，但無法處理標誌圖片。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "設定已儲存，但圖示未能上傳。請重新選擇檔案。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "設定已儲存，但圖示大於 %d MB。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "設定已儲存，但圖示必須是 PNG、JPEG 或 WebP 圖片。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "設定已儲存，但圖示小於 %1$d×%1$d 像素。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "設定已儲存，但無法處理圖示的圖片。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "設定已儲存，但圖示的 SVG 檔案中沒有可顯示的圖形。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "設定已儲存，但圖示的 SVG 檔案大於 %d KB。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "設定已儲存，但 SVG 圖示未儲存：請同時上傳圖示的主要圖片。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "設定已儲存，但連結預覽圖片未能上傳。請重新選擇檔案。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "設定已儲存，但連結預覽圖片大於 %d MB。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "設定已儲存，但連結預覽圖片必須是 PNG、JPEG 或 WebP 格式。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "設定已儲存，但連結預覽圖片小於 %d×%d 像素。"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "設定已儲存，但無法處理連結預覽圖片。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3194,6 +3256,22 @@ msgstr "此角色的層級高於您自身角色"
 msgid "Site"
 msgstr "網站"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "網站名稱"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "顯示在頁首、網站信件和連結預覽中。"
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "簡稱"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "主畫面上圖示下方的名稱，最好不超過 12 個字元。留空則使用網站名稱。"
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "網站網址"
@@ -3214,6 +3292,10 @@ msgstr "網站電子郵件"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "網站的信件由此位址寄出，意見回饋表單的訊息也會寄至此位址，除非聯絡方式中設定了其他地址。"
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "外觀"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "網站版權"
@@ -3230,6 +3312,46 @@ msgstr "顯示在頁首，取代網站名稱的第一個字母。正方形圖片
 msgid "Remove the logo"
 msgstr "移除標誌"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "網站圖示"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "顯示在瀏覽器分頁、搜尋結果和手機主畫面上。請使用至少 %1$d×%1$d 像素的正方形圖片：PNG、JPEG 或 WebP，最大 %2$d MB。其他尺寸由此圖片產生。"
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "移除圖示"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "SVG 格式的圖示"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "選填，作為上方圖片的補充。任何尺寸都清晰；Yandex 建議使用此格式。"
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "移除 SVG 圖示"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "連結預覽圖片"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "在通訊軟體和社群網路中，與沒有專屬圖片的頁面連結一同顯示。最佳尺寸為 %d×%d 像素，至少 %d×%d：PNG、JPEG 或 WebP，最大 %d MB。超出的邊緣會被裁切。未設定時顯示標誌。"
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "移除圖片"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "首頁"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "首頁歡迎文字"
@@ -3245,6 +3367,10 @@ msgstr "搜尋引擎"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "關鍵字"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "標題、描述和關鍵字供搜尋引擎讀取。"
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3297,6 +3423,10 @@ msgstr "新帳號須等待審核"
 msgid "An administrator lets every new account in by hand."
 msgstr "管理員會逐一人工核准每個新帳號。"
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "訪客能否註冊由訪客角色的權限決定。"
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "會員個人檔案"
@@ -3336,6 +3466,10 @@ msgstr "檔案"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "檔案大小上限"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "用於會員上傳的內容：下載區的檔案、相簿中的照片、論壇和私人訊息中的附件、頭像和個人檔案照片。"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

@@ -111,6 +111,14 @@ msgstr "將相簿照片移至私人儲存空間"
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "移動照片，並移除不再被引用的舊公開副本。"
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "錯誤：無法寫入檔案 `system.local.php`"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "設定已成功儲存"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "嘗試次數過多。請稍後再試。"
@@ -256,6 +264,10 @@ msgstr "今日新增的照片"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "相簿"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "設定"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -458,6 +470,14 @@ msgstr "松鼠拍得真棒！"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "好可愛的蝴蝶。"
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "相簿中的評論"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "關閉後，會員將看不到照片的討論。已發表的評論會保留。"
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

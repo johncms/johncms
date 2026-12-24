@@ -111,6 +111,14 @@ msgstr "एल्बम की फ़ोटो निजी स्टोरे�
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "फ़ोटो स्थानांतरित करता है और उन पुरानी सार्वजनिक प्रतियों को हटाता है जिनका अब इस्तेमाल नहीं होता।"
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "त्रुटि: `system.local.php` फ़ाइल में लिखा नहीं जा सका"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "सेटिंग्स सहेज ली गईं"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "बहुत ज़्यादा कोशिशें हुईं। बाद में दोबारा कोशिश करें।"
@@ -256,6 +264,10 @@ msgstr "आज जोड़ी गई फ़ोटो"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "फ़ोटो एल्बम"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "सेटिंग्स"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -459,6 +471,14 @@ msgstr "गिलहरी की शानदार तस्वीर!"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "प्यारी तितली।"
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "एल्बम में टिप्पणियाँ"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "बंद होने पर फ़ोटो की चर्चाएँ सदस्यों से छिपी रहती हैं। पहले से लिखी टिप्पणियाँ बनी रहती हैं।"
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

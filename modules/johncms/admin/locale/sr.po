@@ -74,6 +74,11 @@ msgid "Reactions"
 msgstr "Reakcije"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "Registracija i prijava"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "Usluge za prijavu"
@@ -970,6 +975,63 @@ msgstr "Podešavanja su sačuvana, ali logotip mora da bude slika u formatu PNG,
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "Podešavanja su sačuvana, ali obrada slike logotipa nije uspela."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "Podešavanja su sačuvana, ali ikona nije stigla. Izaberite datoteku ponovo."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "Podešavanja su sačuvana, ali ikona je veća od %d MB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "Podešavanja su sačuvana, ali ikona mora biti slika u formatu PNG, JPEG ili WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "Podešavanja su sačuvana, ali ikona je manja od %1$d×%1$d piksela."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "Podešavanja su sačuvana, ali obrada slike ikone nije uspela."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "Podešavanja su sačuvana, ali SVG datoteka ikone ne sadrži crtež koji se može prikazati."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "Podešavanja su sačuvana, ali SVG datoteka ikone je veća od %d KB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "Podešavanja su sačuvana, ali SVG ikona nije: otpremite uz nju i glavnu sliku ikone."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "Podešavanja su sačuvana, ali slika za pregled linkova nije stigla. Izaberite datoteku ponovo."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "Podešavanja su sačuvana, ali slika za pregled linkova je veća od %d MB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "Podešavanja su sačuvana, ali slika za pregled linkova mora biti u formatu PNG, JPEG ili WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "Podešavanja su sačuvana, ali slika za pregled linkova je manja od %d×%d piksela."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "Podešavanja su sačuvana, ali obrada slike za pregled linkova nije uspela."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3214,6 +3276,22 @@ msgstr "Ova uloga ima viši rang od vaše"
 msgid "Site"
 msgstr "Sajt"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "Naziv sajta"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "Prikazuje se u zaglavlju, u e-porukama sajta i u pregledu linkova."
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "Kratak naziv"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "Naziv ispod ikone na početnom ekranu, najbolje do 12 znakova. Ako je prazno, koristi se naziv sajta."
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "Adresa sajta"
@@ -3234,6 +3312,10 @@ msgstr "Adresa e-pošte sajta"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "Sa ove adrese se šalje e-pošta sajta i na nju stižu poruke sa obrasca za kontakt, osim ako je u kontaktima navedena druga adresa."
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "Izgled"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "Autorska prava sajta"
@@ -3250,6 +3332,46 @@ msgstr "Prikazuje se u zaglavlju umesto prvog slova naziva sajta. Kvadratna slik
 msgid "Remove the logo"
 msgstr "Ukloni logotip"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "Ikona sajta"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "Prikazuje se na karticama pregledača, u rezultatima pretrage i na početnom ekranu telefona. Kvadratna slika od najmanje %1$d×%1$d piksela: PNG, JPEG ili WebP, do %2$d MB. Ostale veličine se prave od nje."
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "Ukloni ikonu"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "Ikona u formatu SVG"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "Opciono, uz sliku iznad. Oštra u svakoj veličini; Yandex preporučuje ovaj format."
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "Ukloni SVG ikonu"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "Slika za pregled linkova"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "Prikazuje se u aplikacijama za poruke i na društvenim mrežama uz link ka stranici koja nema svoju sliku. Najbolje %d×%d piksela, najmanje %d×%d: PNG, JPEG ili WebP, do %d MB. Ivice koje ne staju se odsecaju. Bez nje se prikazuje logotip."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "Ukloni sliku"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "Početna stranica"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "Tekst dobrodošlice na početnoj stranici"
@@ -3265,6 +3387,10 @@ msgstr "Pretraživači"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Ključne reči"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "Naslov, opis i ključne reči su ono što čitaju pretraživači."
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3317,6 +3443,10 @@ msgstr "Novi nalozi čekaju odobrenje"
 msgid "An administrator lets every new account in by hand."
 msgstr "Administrator ručno odobrava svaki novi nalog."
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "Da li gosti uopšte mogu da se registruju određuju dozvole uloge gosta."
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "Profili korisnika"
@@ -3356,6 +3486,10 @@ msgstr "Datoteke"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "Najveća veličina datoteke"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "Za ono što korisnici otpremaju: datoteke u preuzimanjima, fotografije u albumima, priloge na forumu i u privatnim porukama, avatare i fotografije profila."
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

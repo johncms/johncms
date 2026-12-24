@@ -1721,6 +1721,10 @@ msgstr "Siteyi %s adlı kullanıcı olarak geziyorsunuz."
 msgid "Return to my account"
 msgstr "Hesabıma dön"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Görsel"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "Bu e-posta size yanlışlıkla geldiyse iletiyi yok sayın"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "İndir"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Önceki görsel"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Sonraki görsel"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

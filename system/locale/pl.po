@@ -1737,6 +1737,10 @@ msgstr "Przeglądasz serwis jako użytkownik %s."
 msgid "Return to my account"
 msgstr "Wróć do mojego konta"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Obraz"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2264,6 +2268,14 @@ msgstr "Jeśli wiadomość trafiła do Ciebie przez pomyłkę, zignoruj ją"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Pobierz"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Poprzedni obraz"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Następny obraz"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

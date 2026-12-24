@@ -1713,6 +1713,10 @@ msgstr "您正以 %s 的身份浏览本站。"
 msgid "Return to my account"
 msgstr "返回我的账号"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "图片"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2237,6 +2241,14 @@ msgstr "如果这封邮件误发给了您，请忽略"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "下载"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "上一张图片"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "下一张图片"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

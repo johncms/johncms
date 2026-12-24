@@ -1713,6 +1713,10 @@ msgstr "คุณกำลังเรียกดูเว็บไซต์ใ
 msgid "Return to my account"
 msgstr "กลับไปยังบัญชีของฉัน"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "รูปภาพ"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2237,6 +2241,14 @@ msgstr "หากได้รับอีเมลนี้โดยไม่ไ
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "ดาวน์โหลด"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "รูปภาพก่อนหน้า"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "รูปภาพถัดไป"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

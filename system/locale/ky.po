@@ -1721,6 +1721,10 @@ msgstr "Сиз сайтты «%s» колдонуучусунун атынан �
 msgid "Return to my account"
 msgstr "Өз аккаунтума кайтуу"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Сүрөт"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "Эгер сиз бул электрондук катты катачыл�
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Жүктөп алуу"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Мурунку сүрөт"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Кийинки сүрөт"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

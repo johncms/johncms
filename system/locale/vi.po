@@ -1713,6 +1713,10 @@ msgstr "Bạn đang duyệt trang web dưới danh nghĩa %s."
 msgid "Return to my account"
 msgstr "Trở về tài khoản của tôi"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Ảnh"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2237,6 +2241,14 @@ msgstr "Nếu em nhận được thư này bằng cách sai lầm, chỉ cần b
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Tải xuống"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Ảnh trước"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Ảnh sau"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

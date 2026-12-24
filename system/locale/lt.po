@@ -1737,6 +1737,10 @@ msgstr "Naršote svetainėje vartotojo %s vardu."
 msgid "Return to my account"
 msgstr "Grįžti į savo paskyrą"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Paveikslėlis"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2264,6 +2268,14 @@ msgstr "Jei šį laišką gavote per klaidą, nepaisykite jo"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Atsisiųsti"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Ankstesnis paveikslėlis"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Kitas paveikslėlis"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

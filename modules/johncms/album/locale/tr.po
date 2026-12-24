@@ -111,6 +111,14 @@ msgstr "Albüm fotoğraflarını özel depolama alanına taşı"
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "Fotoğrafları taşır ve artık başvurulmayan eski herkese açık kopyaları kaldırır."
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "HATA: `system.local.php` dosyasına yazılamıyor"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "Ayarlar kaydedildi"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "Çok fazla deneme yaptınız. Daha sonra tekrar deneyin."
@@ -256,6 +264,10 @@ msgstr "bugün eklenen fotoğraf"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "Fotoğraf albümleri"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "Ayarlar"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -459,6 +471,14 @@ msgstr "Harika bir sincap fotoğrafı!"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "Ne güzel bir kelebek."
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "Albüm yorumları"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "Kapatıldığında fotoğrafların tartışmaları kullanıcılardan gizlenir. Yazılmış yorumlar korunur."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

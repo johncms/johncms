@@ -72,6 +72,11 @@ msgid "Reactions"
 msgstr "Cảm xúc"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "Đăng ký và đăng nhập"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "Dịch vụ đăng nhập"
@@ -966,6 +971,63 @@ msgstr "Đã lưu cài đặt nhưng logo phải là ảnh PNG, JPEG, WebP hoặ
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "Đã lưu cài đặt nhưng không thể xử lý ảnh logo."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "Đã lưu cài đặt, nhưng chưa nhận được biểu tượng. Hãy chọn lại tập tin."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "Đã lưu cài đặt, nhưng biểu tượng lớn hơn %d MB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "Đã lưu cài đặt, nhưng biểu tượng phải là ảnh PNG, JPEG hoặc WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "Đã lưu cài đặt, nhưng biểu tượng nhỏ hơn %1$d×%1$d pixel."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "Đã lưu cài đặt, nhưng không thể xử lý ảnh của biểu tượng."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "Đã lưu cài đặt, nhưng tập tin SVG của biểu tượng không có hình vẽ nào hiển thị được."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "Đã lưu cài đặt, nhưng tập tin SVG của biểu tượng lớn hơn %d KB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "Đã lưu cài đặt, nhưng chưa lưu biểu tượng SVG: hãy tải lên kèm ảnh chính của biểu tượng."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "Đã lưu cài đặt, nhưng chưa nhận được ảnh xem trước liên kết. Hãy chọn lại tập tin."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "Đã lưu cài đặt, nhưng ảnh xem trước liên kết lớn hơn %d MB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "Đã lưu cài đặt, nhưng ảnh xem trước liên kết phải là PNG, JPEG hoặc WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "Đã lưu cài đặt, nhưng ảnh xem trước liên kết nhỏ hơn %d×%d pixel."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "Đã lưu cài đặt, nhưng không thể xử lý ảnh xem trước liên kết."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3194,6 +3256,22 @@ msgstr "Vai trò này cao hơn vai trò của bạn"
 msgid "Site"
 msgstr "Website"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "Tên trang web"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "Hiển thị ở đầu trang, trong thư của trang web và trong phần xem trước liên kết."
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "Tên ngắn"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "Tên dưới biểu tượng trên màn hình chính, tốt nhất không quá 12 ký tự. Nếu để trống, tên trang web sẽ được dùng."
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "Địa chỉ trang web"
@@ -3214,6 +3292,10 @@ msgstr "Email của trang web"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "Trang web gửi thư từ địa chỉ này. Tin nhắn từ biểu mẫu liên hệ cũng được gửi đến đây, trừ khi phần liên hệ chỉ định địa chỉ khác."
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "Hình thức"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "Bản quyền trang web"
@@ -3230,6 +3312,46 @@ msgstr "Hiển thị ở đầu trang thay cho chữ cái đầu tiên trong tê
 msgid "Remove the logo"
 msgstr "Gỡ logo"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "Biểu tượng trang web"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "Hiển thị trên thẻ trình duyệt, trong kết quả tìm kiếm và trên màn hình chính của điện thoại. Ảnh vuông tối thiểu %1$d×%1$d pixel: PNG, JPEG hoặc WebP, tối đa %2$d MB. Các kích thước khác được tạo từ ảnh này."
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "Gỡ biểu tượng"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "Biểu tượng dạng SVG"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "Tùy chọn, bổ sung cho ảnh ở trên. Sắc nét ở mọi kích thước; Yandex khuyên dùng định dạng này."
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "Gỡ biểu tượng SVG"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "Ảnh xem trước liên kết"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "Hiển thị trong ứng dụng nhắn tin và mạng xã hội kèm liên kết đến trang không có ảnh riêng. Tốt nhất là %d×%d pixel, tối thiểu %d×%d: PNG, JPEG hoặc WebP, tối đa %d MB. Phần rìa thừa sẽ bị cắt. Nếu không có ảnh này, logo sẽ được hiển thị."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "Gỡ ảnh"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "Trang chủ"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "Lời chào trên trang chủ"
@@ -3245,6 +3367,10 @@ msgstr "Công cụ tìm kiếm"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Từ khóa"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "Tiêu đề, mô tả và từ khóa là nội dung mà công cụ tìm kiếm đọc."
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3297,6 +3423,10 @@ msgstr "Tài khoản mới phải chờ xác nhận"
 msgid "An administrator lets every new account in by hand."
 msgstr "Quản trị viên phê duyệt thủ công từng tài khoản mới."
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "Khách có được đăng ký hay không là do quyền của vai trò khách quy định."
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "Hồ sơ thành viên"
@@ -3336,6 +3466,10 @@ msgstr "Tập tin"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "Dung lượng tập tin tối đa"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "Dành cho những gì thành viên tải lên: tập tin trong mục tải xuống, ảnh trong album, tập tin đính kèm trên diễn đàn và trong tin nhắn riêng, hình đại diện và ảnh hồ sơ."
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

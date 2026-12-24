@@ -1721,6 +1721,10 @@ msgstr "თქვენ საიტს სხვა მომხმარებ
 msgid "Return to my account"
 msgstr "ჩემს ანგარიშზე დაბრუნება"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "სურათი"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "თუ ეს წერილი შეცდომით მიიღ�
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "ჩამოტვირთვა"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "წინა სურათი"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "შემდეგი სურათი"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

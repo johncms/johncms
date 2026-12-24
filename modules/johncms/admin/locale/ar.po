@@ -77,6 +77,11 @@ msgid "Reactions"
 msgstr "التفاعلات"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "التسجيل وتسجيل الدخول"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "خدمات تسجيل الدخول"
@@ -976,6 +981,63 @@ msgstr "تم حفظ الإعدادات، لكن يجب أن يكون الشعا�
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "تم حفظ الإعدادات، لكن تعذرت معالجة صورة الشعار."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "تم حفظ الإعدادات، لكن لم يصل ملف الأيقونة. اختر الملف مرة أخرى."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "تم حفظ الإعدادات، لكن حجم الأيقونة أكبر من %d ميغابايت."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "تم حفظ الإعدادات، لكن يجب أن تكون الأيقونة صورة بتنسيق PNG أو JPEG أو WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "تم حفظ الإعدادات، لكن أبعاد الأيقونة أقل من %1$d×%1$d بكسل."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "تم حفظ الإعدادات، لكن تعذرت معالجة صورة الأيقونة."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "تم حفظ الإعدادات، لكن ملف SVG للأيقونة لا يحتوي على رسم يمكن عرضه."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "تم حفظ الإعدادات، لكن حجم ملف SVG للأيقونة أكبر من %d كيلوبايت."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "تم حفظ الإعدادات، لكن لم تُحفظ أيقونة SVG: ارفع معها الصورة الأساسية للأيقونة."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "تم حفظ الإعدادات، لكن لم تصل صورة معاينة الروابط. اختر الملف مرة أخرى."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "تم حفظ الإعدادات، لكن حجم صورة معاينة الروابط أكبر من %d ميغابايت."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "تم حفظ الإعدادات، لكن يجب أن تكون صورة معاينة الروابط بتنسيق PNG أو JPEG أو WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "تم حفظ الإعدادات، لكن أبعاد صورة معاينة الروابط أقل من %d×%d بكسل."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "تم حفظ الإعدادات، لكن تعذرت معالجة صورة معاينة الروابط."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3244,6 +3306,22 @@ msgstr "هذا الدور أعلى مرتبة من دورك"
 msgid "Site"
 msgstr "الموقع"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "اسم الموقع"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "يظهر في رأس الصفحة وفي رسائل الموقع وفي معاينة الروابط."
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "الاسم المختصر"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "الاسم الظاهر تحت الأيقونة على الشاشة الرئيسية، ويُفضّل ألا يتجاوز 12 حرفًا. إذا تُرك فارغًا يُستخدم اسم الموقع."
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "عنوان الموقع"
@@ -3264,6 +3342,10 @@ msgstr "بريد الموقع الإلكتروني"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "تُرسل رسائل الموقع من هذا العنوان، وتصل إليه رسائل نموذج الملاحظات ما لم يُحدد عنوان آخر في إعدادات الاتصال."
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "الشكل العام"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "حقوق النشر للموقع"
@@ -3280,6 +3362,46 @@ msgstr "يظهر في رأس الصفحة مكان الحرف الأول من ا
 msgid "Remove the logo"
 msgstr "إزالة الشعار"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "أيقونة الموقع"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "تظهر في علامات تبويب المتصفح وفي نتائج البحث وعلى الشاشة الرئيسية للهاتف. صورة مربعة لا تقل أبعادها عن %1$d×%1$d بكسل بتنسيق PNG أو JPEG أو WebP، بحجم يصل إلى %2$d ميغابايت. تُنشأ منها بقية المقاسات."
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "إزالة الأيقونة"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "الأيقونة بتنسيق SVG"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "اختيارية، إضافةً إلى الصورة أعلاه. تبقى واضحة بأي حجم، ومحرك Yandex يوصي بهذا التنسيق."
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "إزالة أيقونة SVG"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "صورة معاينة الروابط"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "تظهر في تطبيقات المراسلة والشبكات الاجتماعية مع رابط أي صفحة ليست لها صورة خاصة. الأبعاد المفضلة %d×%d بكسل، والحد الأدنى %d×%d، بتنسيق PNG أو JPEG أو WebP وبحجم يصل إلى %d ميغابايت. تُقتطع الأطراف الزائدة. وفي حال عدم وجودها يظهر الشعار."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "إزالة الصورة"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "الصفحة الرئيسية"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "نص الترحيب في الصفحة الرئيسية"
@@ -3295,6 +3417,10 @@ msgstr "محركات البحث"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "الكلمات الرئيسية"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "العنوان والوصف والكلمات الرئيسية هي ما تقرؤه محركات البحث."
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3347,6 +3473,10 @@ msgstr "الحسابات الجديدة تنتظر التأكيد"
 msgid "An administrator lets every new account in by hand."
 msgstr "يوافق أحد مسؤولي الموقع يدويًا على كل حساب جديد."
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "السماح للزوار بالتسجيل أصلًا تحدده صلاحيات دور الزائر."
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "ملفات الأعضاء الشخصية"
@@ -3386,6 +3516,10 @@ msgstr "الملفات"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "الحد الأقصى لحجم الملف"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "لما يرفعه الأعضاء: ملفات قسم التنزيلات، وصور الألبومات، ومرفقات المنتدى والرسائل الخاصة، والصور الشخصية وصور الملف الشخصي."
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

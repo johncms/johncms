@@ -111,6 +111,14 @@ msgstr "Déplacer les photos des albums vers le stockage privé"
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "Déplace les photos et supprime les anciennes copies publiques inutilisées."
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "Paramètres enregistrés"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "Trop de tentatives. Réessayez plus tard."
@@ -256,6 +264,10 @@ msgstr "photos ajoutées aujourd’hui"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "Albums photo"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "Paramètres"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -459,6 +471,14 @@ msgstr "Superbe photo de l’écureuil !"
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "Un joli papillon."
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "Commentaires dans les albums"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "Si l’option est désactivée, les discussions des photos sont masquées pour les membres. Les commentaires déjà écrits sont conservés."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

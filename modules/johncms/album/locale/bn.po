@@ -111,6 +111,14 @@ msgstr "অ্যালবামের ছবি ব্যক্তিগত স
 msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr "ছবিগুলো সরিয়ে নেয় এবং ডেটাবেসে আর উল্লেখ নেই এমন পুরোনো প্রকাশ্য কপিগুলো মুছে ফেলে।"
 
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ত্রুটি: `system.local.php` ফাইলে লেখা যাচ্ছে না"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে"
+
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
 msgstr "অনেকবার চেষ্টা করা হয়েছে। পরে আবার চেষ্টা করুন।"
@@ -256,6 +264,10 @@ msgstr "ছবি আজ যোগ হয়েছে"
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
 msgstr "ছবির অ্যালবাম"
+
+#: modules/johncms/album/src/Application/Controllers/Admin/AlbumSettingsController.php:51
+msgid "Settings"
+msgstr "সেটিংস"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -459,6 +471,14 @@ msgstr "কাঠবিড়ালির ছবিটা দারুণ হয
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
 msgstr "কী সুন্দর প্রজাপতি!"
+
+#: modules/johncms/album/templates/admin/settings.twig:29
+msgid "Comments in the albums"
+msgstr "অ্যালবামে মন্তব্য"
+
+#: modules/johncms/album/templates/admin/settings.twig:30
+msgid "Turned off, the discussions of the photos are hidden from members. The comments already written are kept."
+msgstr "বন্ধ থাকলে ছবির আলোচনা সদস্যদের কাছে লুকানো থাকে। আগে লেখা মন্তব্য থেকে যায়।"
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"

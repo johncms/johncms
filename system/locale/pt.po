@@ -1721,6 +1721,10 @@ msgstr "Você está navegando pelo site como %s."
 msgid "Return to my account"
 msgstr "Voltar para minha conta"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Imagem"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "Se você recebeu este e-mail por engano, basta ignorá-lo"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Baixar"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Imagem anterior"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Próxima imagem"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

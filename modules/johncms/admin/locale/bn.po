@@ -73,6 +73,11 @@ msgid "Reactions"
 msgstr "প্রতিক্রিয়া"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "নিবন্ধন ও সাইন ইন"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "সাইন-ইন সেবা"
@@ -968,6 +973,63 @@ msgstr "সেটিংস সংরক্ষিত হয়েছে, তব�
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "সেটিংস সংরক্ষিত হয়েছে, তবে লোগোর ছবিটি প্রক্রিয়া করা যায়নি।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনটি আপলোড হয়নি। ফাইলটি আবার বেছে নিন।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনটি %d MB-এর চেয়ে বড়।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনটি PNG, JPEG বা WebP ছবি হতে হবে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনটি %1$d×%1$d পিক্সেলের চেয়ে ছোট।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনের ছবিটি প্রক্রিয়া করা যায়নি।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনের SVG ফাইলে দেখানোর মতো কোনো অঙ্কন নেই।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু আইকনের SVG ফাইলটি %d KB-এর চেয়ে বড়।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু SVG আইকনটি সংরক্ষণ করা হয়নি: এর সঙ্গে আইকনের মূল ছবিটিও আপলোড করুন।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু লিংক প্রিভিউর ছবিটি আপলোড হয়নি। ফাইলটি আবার বেছে নিন।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু লিংক প্রিভিউর ছবিটি %d MB-এর চেয়ে বড়।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু লিংক প্রিভিউর ছবিটি PNG, JPEG বা WebP হতে হবে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু লিংক প্রিভিউর ছবিটি %d×%d পিক্সেলের চেয়ে ছোট।"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে, কিন্তু লিংক প্রিভিউর ছবিটি প্রক্রিয়া করা যায়নি।"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3204,6 +3266,22 @@ msgstr "এই ভূমিকার স্তর আপনার নিজে�
 msgid "Site"
 msgstr "সাইট"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "সাইটের নাম"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "হেডারে, সাইটের মেইলে ও লিংক প্রিভিউতে দেখানো হয়।"
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "সংক্ষিপ্ত নাম"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "হোম স্ক্রিনে আইকনের নিচের নাম, 12 অক্ষরের মধ্যে হলে ভালো। খালি থাকলে সাইটের নাম ব্যবহার করা হয়।"
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "সাইটের ঠিকানা"
@@ -3224,6 +3302,10 @@ msgstr "সাইটের ইমেইল"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "সাইটের মেইল এই ঠিকানা থেকে পাঠানো হয়। যোগাযোগের সেটিংসে অন্য ঠিকানা না থাকলে মতামত ফর্মের বার্তাও এখানে আসে।"
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "চেহারা"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "সাইটের কপিরাইট"
@@ -3240,6 +3322,46 @@ msgstr "হেডারে সাইটের নামের প্রথম �
 msgid "Remove the logo"
 msgstr "লোগো সরান"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "সাইটের আইকন"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "ব্রাউজারের ট্যাবে, অনুসন্ধানের ফলাফলে ও ফোনের হোম স্ক্রিনে দেখানো হয়। অন্তত %1$d×%1$d পিক্সেলের বর্গাকার ছবি: PNG, JPEG বা WebP, সর্বোচ্চ %2$d MB। বাকি মাপগুলো এটি থেকেই তৈরি হয়।"
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "আইকন সরান"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "SVG আইকন"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "ঐচ্ছিক, উপরের ছবির অতিরিক্ত। যেকোনো মাপে স্পষ্ট থাকে; Yandex এই ফরম্যাটের পরামর্শ দেয়।"
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "SVG আইকন সরান"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "লিংক প্রিভিউর ছবি"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "যে পৃষ্ঠার নিজস্ব ছবি নেই, মেসেঞ্জার ও সামাজিক মাধ্যমে তার লিংকের সঙ্গে দেখানো হয়। সবচেয়ে ভালো %d×%d পিক্সেল, অন্তত %d×%d: PNG, JPEG বা WebP, সর্বোচ্চ %d MB। বাড়তি প্রান্ত কেটে ফেলা হয়। ছবি না থাকলে লোগো দেখানো হয়।"
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "ছবি সরান"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "প্রথম পৃষ্ঠা"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "প্রথম পৃষ্ঠার স্বাগতবার্তা"
@@ -3255,6 +3377,10 @@ msgstr "সার্চ ইঞ্জিন"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "কীওয়ার্ড"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "শিরোনাম, বিবরণ ও কীওয়ার্ড সার্চ ইঞ্জিনের জন্য।"
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3307,6 +3433,10 @@ msgstr "নতুন অ্যাকাউন্ট অনুমোদনের 
 msgid "An administrator lets every new account in by hand."
 msgstr "একজন অ্যাডমিনকে প্রতিটি নতুন অ্যাকাউন্ট নিজে অনুমোদন করতে হবে।"
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "অতিথিরা আদৌ নিবন্ধন করতে পারবেন কি না, তা অতিথি ভূমিকার অনুমতি দিয়ে ঠিক করা হয়।"
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "সদস্যদের প্রোফাইল"
@@ -3346,6 +3476,10 @@ msgstr "ফাইল"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "ফাইলের সর্বোচ্চ আকার"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "সদস্যরা যা আপলোড করেন তার জন্য: ডাউনলোডের ফাইল, অ্যালবামের ছবি, ফোরাম ও ব্যক্তিগত বার্তার সংযুক্তি, অ্যাভাটার ও প্রোফাইল ছবি।"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

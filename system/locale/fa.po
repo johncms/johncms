@@ -1721,6 +1721,10 @@ msgstr "در حال مرور سایت با حساب %s هستید."
 msgid "Return to my account"
 msgstr "بازگشت به حساب خودم"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "تصویر"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "اگر این ایمیل اشتباهی به دست شما رسیده ا
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "دانلود"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "تصویر قبلی"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "تصویر بعدی"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

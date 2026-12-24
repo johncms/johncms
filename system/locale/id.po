@@ -1713,6 +1713,10 @@ msgstr "Anda sedang menjelajahi situs sebagai %s."
 msgid "Return to my account"
 msgstr "Kembali ke akun saya"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Gambar"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2237,6 +2241,14 @@ msgstr "Jika Anda menerima email ini secara tidak sengaja, abaikan saja"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Unduh"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Gambar sebelumnya"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Gambar berikutnya"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

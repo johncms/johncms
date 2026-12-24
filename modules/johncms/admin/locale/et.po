@@ -73,6 +73,11 @@ msgid "Reactions"
 msgstr "Reaktsioonid"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "Registreerimine ja sisselogimine"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "Sisselogimisteenused"
@@ -968,6 +973,63 @@ msgstr "Seaded salvestati, kuid logo peab olema PNG-, JPEG-, WebP- või GIF-pilt
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "Seaded salvestati, kuid logopilti ei õnnestunud töödelda."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "Seaded on salvestatud, kuid ikoon ei jõudnud kohale. Vali fail uuesti."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "Seaded on salvestatud, kuid ikoon on suurem kui %d MB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "Seaded on salvestatud, kuid ikoon peab olema PNG-, JPEG- või WebP-pilt."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "Seaded on salvestatud, kuid ikoon on väiksem kui %1$d×%1$d pikslit."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "Seaded on salvestatud, kuid ikooni pilti ei õnnestunud töödelda."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "Seaded on salvestatud, kuid ikooni SVG-failis pole joonist, mida saaks kuvada."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "Seaded on salvestatud, kuid ikooni SVG-fail on suurem kui %d KB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "Seaded on salvestatud, kuid SVG-ikoon mitte: laadi koos sellega üles ka ikooni põhipilt."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "Seaded on salvestatud, kuid linkide eelvaate pilt ei jõudnud kohale. Vali fail uuesti."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "Seaded on salvestatud, kuid linkide eelvaate pilt on suurem kui %d MB."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "Seaded on salvestatud, kuid linkide eelvaate pilt peab olema PNG, JPEG või WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "Seaded on salvestatud, kuid linkide eelvaate pilt on väiksem kui %d×%d pikslit."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "Seaded on salvestatud, kuid linkide eelvaate pilti ei õnnestunud töödelda."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3204,6 +3266,22 @@ msgstr "See roll on sinu rollist kõrgem"
 msgid "Site"
 msgstr "Sait"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "Saidi nimi"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "Kuvatakse päises, saidi kirjades ja linkide eelvaates."
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "Lühinimi"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "Nimi ikooni all avakuval, soovitavalt kuni 12 märki. Kui väli on tühi, kasutatakse saidi nime."
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "Saidi aadress"
@@ -3224,6 +3302,10 @@ msgstr "Saidi e-posti aadress"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "Sellelt aadressilt saadetakse saidi kirjad. Tagasisidevormi sõnumid saabuvad samuti siia, kui kontaktide seadetes pole määratud muud aadressi."
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "Välimus"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "Saidi autoriõigus"
@@ -3240,6 +3322,46 @@ msgstr "Kuvatakse päises saidi nime esimese tähe asemel. Ruudukujuline PNG-, J
 msgid "Remove the logo"
 msgstr "Eemalda logo"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "Saidi ikoon"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "Kuvatakse brauseri vahekaartidel, otsingutulemustes ja telefoni avakuval. Ruudukujuline pilt, vähemalt %1$d×%1$d pikslit: PNG, JPEG või WebP, kuni %2$d MB. Ülejäänud suurused luuakse sellest."
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "Eemalda ikoon"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "Ikoon SVG-vormingus"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "Valikuline, lisaks ülalolevale pildile. Terav igas suuruses; Yandex soovitab seda vormingut."
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "Eemalda SVG-ikoon"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "Linkide eelvaate pilt"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "Kuvatakse sõnumirakendustes ja sotsiaalvõrgustikes koos lingiga lehele, millel oma pilti pole. Soovitavalt %d×%d pikslit, vähemalt %d×%d: PNG, JPEG või WebP, kuni %d MB. Üleulatuvad servad lõigatakse ära. Kui pilti pole, kuvatakse logo."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "Eemalda pilt"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "Avaleht"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "Avalehe tervitustekst"
@@ -3255,6 +3377,10 @@ msgstr "Otsingumootorid"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Märksõnad"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "Pealkirja, kirjeldust ja märksõnu loevad otsingumootorid."
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3307,6 +3433,10 @@ msgstr "Uued kontod ootavad kinnitamist"
 msgid "An administrator lets every new account in by hand."
 msgstr "Haldaja kiidab iga uue konto käsitsi heaks."
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "Kas külalised üldse registreeruda saavad, määravad külalise rolli õigused."
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "Kasutajate profiilid"
@@ -3346,6 +3476,10 @@ msgstr "Failid"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "Faili suurim maht"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "Kasutajate üleslaaditud sisu jaoks: allalaadimiste failid, albumite fotod, foorumi ja privaatsõnumite manused, profiilipildid ja profiilifotod."
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

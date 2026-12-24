@@ -1721,6 +1721,10 @@ msgstr "Siz saýta şu ulanyjynyň adyndan seredýärsiňiz: %s."
 msgid "Return to my account"
 msgstr "Öz hasabyma dolan"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "Surat"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "Bu hat size ýalňyşlyk bilen gelen bolsa, oňa üns bermäň"
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "Ýükläp al"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "Öňki surat"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "Indiki surat"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"

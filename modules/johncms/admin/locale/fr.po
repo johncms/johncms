@@ -73,6 +73,11 @@ msgid "Reactions"
 msgstr "Réactions"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:80
+msgid "Registration and sign-in"
+msgstr "Inscription et connexion"
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr "Services de connexion"
@@ -968,6 +973,63 @@ msgstr "Les paramètres ont été enregistrés, mais le logo doit être une imag
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
 msgstr "Les paramètres ont été enregistrés, mais l’image du logo n’a pas pu être traitée."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:166
+msgid "The settings are saved, but the icon did not arrive. Choose the file again."
+msgstr "Les paramètres sont enregistrés, mais l’icône n’a pas été reçue. Choisissez à nouveau le fichier."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:167
+#, php-format
+msgid "The settings are saved, but the icon is larger than %d MB."
+msgstr "Les paramètres sont enregistrés, mais l’icône dépasse %d Mo."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:168
+msgid "The settings are saved, but the icon must be a PNG, JPEG or WebP picture."
+msgstr "Les paramètres sont enregistrés, mais l’icône doit être une image PNG, JPEG ou WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:169
+#, php-format
+msgid "The settings are saved, but the icon is smaller than %1$d×%1$d pixels."
+msgstr "Les paramètres sont enregistrés, mais l’icône est plus petite que %1$d×%1$d pixels."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:170
+msgid "The settings are saved, but the picture of the icon could not be processed."
+msgstr "Les paramètres sont enregistrés, mais l’image de l’icône n’a pas pu être traitée."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:171
+msgid "The settings are saved, but the SVG file of the icon holds no drawing that can be shown."
+msgstr "Les paramètres sont enregistrés, mais le fichier SVG de l’icône ne contient aucun dessin affichable."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:172
+#, php-format
+msgid "The settings are saved, but the SVG file of the icon is larger than %d KB."
+msgstr "Les paramètres sont enregistrés, mais le fichier SVG de l’icône dépasse %d Ko."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:173
+msgid "The settings are saved, but the SVG icon was not: upload the main picture of the icon with it."
+msgstr "Les paramètres sont enregistrés, mais pas l’icône SVG : téléversez en même temps l’image principale de l’icône."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:180
+msgid "The settings are saved, but the picture for link previews did not arrive. Choose the file again."
+msgstr "Les paramètres sont enregistrés, mais l’image pour l’aperçu des liens n’a pas été reçue. Choisissez à nouveau le fichier."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:181
+#, php-format
+msgid "The settings are saved, but the picture for link previews is larger than %d MB."
+msgstr "Les paramètres sont enregistrés, mais l’image pour l’aperçu des liens dépasse %d Mo."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:182
+msgid "The settings are saved, but the picture for link previews must be PNG, JPEG or WebP."
+msgstr "Les paramètres sont enregistrés, mais l’image pour l’aperçu des liens doit être au format PNG, JPEG ou WebP."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:184
+#, php-format
+msgid "The settings are saved, but the picture for link previews is smaller than %d×%d pixels."
+msgstr "Les paramètres sont enregistrés, mais l’image pour l’aperçu des liens est plus petite que %d×%d pixels."
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:188
+msgid "The settings are saved, but the picture for link previews could not be processed."
+msgstr "Les paramètres sont enregistrés, mais l’image pour l’aperçu des liens n’a pas pu être traitée."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -3204,6 +3266,22 @@ msgstr "Ce rôle est supérieur au vôtre"
 msgid "Site"
 msgstr "Site web"
 
+#: modules/johncms/admin/templates/settings.twig:52
+msgid "Site name"
+msgstr "Nom du site"
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Shown in the header, in the letters of the site and in link previews."
+msgstr "Affiché dans l’en-tête, dans les e-mails du site et dans l’aperçu des liens."
+
+#: modules/johncms/admin/templates/settings.twig:57
+msgid "Short name"
+msgstr "Nom court"
+
+#: modules/johncms/admin/templates/settings.twig:59
+msgid "The name under the icon on a home screen, best up to 12 characters. Empty: the name of the site."
+msgstr "Nom affiché sous l’icône sur l’écran d’accueil, de préférence 12 caractères au maximum. Si le champ est vide, le nom du site est utilisé."
+
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
 msgstr "Adresse du site"
@@ -3224,6 +3302,10 @@ msgstr "Adresse e-mail du site"
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
 msgstr "Elle sert à envoyer les e-mails du site et à recevoir les messages du formulaire de contact, sauf si une autre adresse est définie dans les contacts."
 
+#: modules/johncms/admin/templates/settings.twig:76
+msgid "Appearance"
+msgstr "Apparence"
+
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
 msgstr "Mention de droits d’auteur du site"
@@ -3240,6 +3322,46 @@ msgstr "Affiché dans l’en-tête à la place de la première lettre du nom du 
 msgid "Remove the logo"
 msgstr "Retirer le logo"
 
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Site icon"
+msgstr "Icône du site"
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "Shown in browser tabs, in search results and on the home screen of a phone. A square picture of at least %1$d×%1$d pixels: PNG, JPEG or WebP, up to %2$d MB. The other sizes are made from it."
+msgstr "Affichée dans les onglets du navigateur, dans les résultats de recherche et sur l’écran d’accueil du téléphone. Image carrée d’au moins %1$d×%1$d pixels : PNG, JPEG ou WebP, %2$d Mo au maximum. Les autres tailles sont créées à partir de celle-ci."
+
+#: modules/johncms/admin/templates/settings.twig:116
+msgid "Remove the icon"
+msgstr "Retirer l’icône"
+
+#: modules/johncms/admin/templates/settings.twig:122
+msgid "The icon as SVG"
+msgstr "Icône au format SVG"
+
+#: modules/johncms/admin/templates/settings.twig:131
+msgid "Optional, in addition to the picture above. Sharp at any size; Yandex recommends this format."
+msgstr "Facultative, en complément de l’image ci-dessus. Nette à toutes les tailles ; Yandex recommande ce format."
+
+#: modules/johncms/admin/templates/settings.twig:133
+msgid "Remove the SVG icon"
+msgstr "Retirer l’icône SVG"
+
+#: modules/johncms/admin/templates/settings.twig:139
+msgid "Picture for link previews"
+msgstr "Image pour l’aperçu des liens"
+
+#: modules/johncms/admin/templates/settings.twig:148
+msgid "Shown in messengers and social networks with a link to a page that has no picture of its own. Best %d×%d pixels, at least %d×%d: PNG, JPEG or WebP, up to %d MB. The edges that do not fit are cut off. Without it, the logo is shown."
+msgstr "Affichée dans les messageries et les réseaux sociaux avec le lien vers une page qui n’a pas sa propre image. Idéalement %d×%d pixels, au moins %d×%d : PNG, JPEG ou WebP, %d Mo au maximum. Les bords qui dépassent sont rognés. Sans cette image, le logo est affiché."
+
+#: modules/johncms/admin/templates/settings.twig:150
+msgid "Remove the picture"
+msgstr "Retirer l’image"
+
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Homepage"
+msgstr "Page d’accueil"
+
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
 msgstr "Texte de bienvenue de la page d’accueil"
@@ -3255,6 +3377,10 @@ msgstr "Moteurs de recherche"
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Mots-clés"
+
+#: modules/johncms/admin/templates/settings.twig:180
+msgid "The title, description and keywords are what search engines read."
+msgstr "Le titre, la description et les mots-clés sont destinés aux moteurs de recherche."
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
@@ -3307,6 +3433,10 @@ msgstr "Soumettre les nouveaux comptes à approbation"
 msgid "An administrator lets every new account in by hand."
 msgstr "Un administrateur approuve manuellement chaque nouveau compte."
 
+#: modules/johncms/admin/templates/external-providers.twig:44
+msgid "Whether guests may register at all is set by the permissions of the guest role."
+msgstr "Ce sont les autorisations du rôle invité qui déterminent si les invités peuvent s’inscrire."
+
 #: modules/johncms/admin/templates/settings.twig:151
 msgid "Member profiles"
 msgstr "Profils des membres"
@@ -3346,6 +3476,10 @@ msgstr "Fichiers"
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
 msgstr "Taille maximale des fichiers"
+
+#: modules/johncms/admin/templates/settings.twig:237
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum and in private messages, avatars and profile photos."
+msgstr "Pour ce que les membres téléversent : fichiers des téléchargements, photos des albums, pièces jointes du forum et des messages privés, avatars et photos de profil."
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."

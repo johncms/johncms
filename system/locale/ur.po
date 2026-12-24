@@ -1721,6 +1721,10 @@ msgstr "آپ %s کے طور پر سائٹ دیکھ رہے ہیں۔"
 msgid "Return to my account"
 msgstr "میرے اکاؤنٹ پر واپس جائیں"
 
+#: themes/default/templates/components/lightbox.twig:9
+msgid "Picture"
+msgstr "تصویر"
+
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
@@ -2246,6 +2250,14 @@ msgstr "اگر یہ ای میل آپ کو غلطی سے ملی ہے تو اسے 
 #: themes/default/templates/layouts/base.twig:91
 msgid "Download"
 msgstr "ڈاؤن لوڈ کریں"
+
+#: themes/default/templates/components/lightbox.twig:20
+msgid "Previous picture"
+msgstr "پچھلی تصویر"
+
+#: themes/default/templates/components/lightbox.twig:23
+msgid "Next picture"
+msgstr "اگلی تصویر"
 
 #: themes/default/templates/layouts/base.twig:92
 msgid "Loading image…"
