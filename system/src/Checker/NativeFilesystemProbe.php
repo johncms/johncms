@@ -22,6 +22,11 @@ final readonly class NativeFilesystemProbe implements FilesystemProbeInterface
             return null;
         }
         $directory = $this->existingParent($path);
+        // Some shared hostings disable these functions, which leaves them undefined.
+        if (! function_exists('disk_free_space') || ! function_exists('disk_total_space')) {
+            return null;
+        }
+
         $free = @disk_free_space($directory);
         $total = @disk_total_space($directory);
         if ($free === false || $total === false || $total <= 0) {

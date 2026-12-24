@@ -29,6 +29,11 @@ final class MxRecordValidator extends ConstraintValidator
             return;
         }
 
+        // A hosting that disabled the function leaves nothing to check the domain with.
+        if (! function_exists('checkdnsrr')) {
+            return;
+        }
+
         // A records count as well as MX ones: a domain accepting mail on its own host is
         // deliverable, and the previous engine accepted it too.
         if (checkdnsrr($host, 'MX') || checkdnsrr($host, 'A')) {

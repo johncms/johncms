@@ -158,6 +158,12 @@ final class CachePoolFactory
 
     private function probeSymlink(string $directory): bool
     {
+        // A function the hosting has disabled is undefined, and calling it is an Error that "@"
+        // does not silence.
+        if (! function_exists('symlink')) {
+            return false;
+        }
+
         $target = $directory . DIRECTORY_SEPARATOR . '.symlinks-probe';
         $link = $directory . DIRECTORY_SEPARATOR . '.symlinks-probe-link';
 

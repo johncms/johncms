@@ -43,6 +43,11 @@ final readonly class LocalServerStatus implements ServerStatusInterface
 
     public function disk(): ?array
     {
+        // Some shared hostings disable these functions, which leaves them undefined.
+        if (! function_exists('disk_free_space') || ! function_exists('disk_total_space')) {
+            return null;
+        }
+
         $free = @disk_free_space(ROOT_PATH);
         $total = @disk_total_space(ROOT_PATH);
 

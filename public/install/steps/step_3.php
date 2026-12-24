@@ -27,7 +27,8 @@ $defaultUser = '';
 $defaultPassword = '';
 $defaultDatabase = 'johncms';
 
-if (file_exists('/.dockerenv')) {
+// Silenced: the root of the server is outside of open_basedir on a shared hosting.
+if (@file_exists('/.dockerenv')) {
     $envFile = ROOT_PATH . '.env';
     if (file_exists($envFile)) {
         $env = [];

@@ -21,6 +21,8 @@ use Tests\Support\FunctionalDatabase;
  * It runs under the built-in server of PHP instead, in a checkout without database.local.php and
  * system.local.php — the way CI has one — against the MySQL database TEST_DATABASE_URL names,
  * which it drops and creates anew. Elsewhere the test skips itself.
+ *
+ * The server is limited the way a shared hosting is: functions disabled, open_basedir set.
  */
 final class InstallerTest extends TestCase
 {
@@ -31,6 +33,12 @@ final class InstallerTest extends TestCase
 
     /** What makes a checkout a site, and the installer refuse to run. */
     private const array INSTALLED = ['database.local.php', 'system.local.php'];
+
+    /** What free and shared hostings take away. Calling a disabled function is an Error in PHP 8. */
+    private const array DISABLED_FUNCTIONS = [
+        'checkdnsrr', 'disk_free_space', 'disk_total_space', 'exec', 'passthru', 'popen', 'proc_open',
+        'set_time_limit', 'shell_exec', 'symlink', 'system',
+    ];
 
     /** @var resource|null */
     private static $server = null;
@@ -380,7 +388,18 @@ PHP);
 
         self::$log = sys_get_temp_dir() . '/johncms-installer-test.log';
         $server = proc_open(
-            [PHP_BINARY, '-S', self::$address, '-t', ROOT_PATH . 'public', __DIR__ . '/router.php'],
+            [
+                PHP_BINARY,
+                '-d',
+                'disable_functions=' . implode(',', self::DISABLED_FUNCTIONS),
+                '-d',
+                'open_basedir=' . ROOT_PATH . PATH_SEPARATOR . sys_get_temp_dir(),
+                '-S',
+                self::$address,
+                '-t',
+                ROOT_PATH . 'public',
+                __DIR__ . '/router.php',
+            ],
             [0 => ['pipe', 'r'], 1 => ['file', self::$log, 'w'], 2 => ['file', self::$log, 'w']],
             $pipes,
             ROOT_PATH

@@ -45,7 +45,7 @@ final readonly class MaintenanceController
     /** A scan renames files on disk and adds records, so it is only started by a form. */
     public function scan(Request $request): ViewResponse
     {
-        set_time_limit(99999);
+        ini_set('max_execution_time', '99999');
 
         $category = $this->section($request->bodyInt('section'));
         if ($category !== null && ! is_dir($category->dir)) {
@@ -90,7 +90,7 @@ final readonly class MaintenanceController
     /** The pass covers the whole downloads whatever the category it was started from. */
     public function clean(Request $request): ViewResponse
     {
-        set_time_limit(99999);
+        ini_set('max_execution_time', '99999');
 
         $category = $this->section($request->bodyInt('section'));
         $this->cleanMissing->execute();
