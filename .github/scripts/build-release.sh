@@ -103,6 +103,9 @@ done
 EXTRA=$(cd "$STAGE" && find . \( -name '.env' -o -name '*.local.php' -o -name '.git' -o -name '.DS_Store' \) -not -path './vendor/*')
 [[ -z $EXTRA ]] || fail "these files must not be released: $EXTRA"
 
+# A class of a package from require-dev is found here, not by a visitor of the page that needs it.
+in_stage 'php' < "$ROOT/.github/scripts/check-imports.php" || fail "the release lacks classes its code uses."
+
 # The release has to start without the development packages: the console boots the container, the
 # installer renders its first two pages. What that leaves in data/ is not shipped.
 in_stage '
