@@ -29,6 +29,7 @@ automatically; `CLAUDE.md` is a symlink to it for Claude Code.
 | `captcha.md` | captcha: asking for one in a form, scopes, settings, adding a provider |
 | `testing.md` | writing a test: the two PHP suites, the functional harness, accounts and fixtures, the tests of the scripts |
 | `system-checks.md` | adding system diagnostics, selecting profiles and testing probes |
+| `releasing.md` | making a release: the tag, the workflow, the archive |
 | `review/` | self-review protocol and checklists, run on demand (see below) |
 | `scripts/verify.sh` | the deterministic gate: the lint, types and tests of the scripts on the host, then `composer check` (coding standard, phpstan, tests, Twig lint, `ide-twig.json`) in the container — the list CI runs |
 | `scripts/check-po.php` | checks of the translations: missing and empty strings, plural forms, placeholders, tags, line breaks |

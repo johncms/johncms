@@ -27,6 +27,7 @@ guide first:
 * Asking a form for a captcha, adding a captcha provider → read `.agents/captcha.md`
 * Writing a test: the two suites, the harness of a functional test, accounts and fixtures, the tests of the scripts → read `.agents/testing.md`
 * Adding or changing a system diagnostic check → read `.agents/system-checks.md`
+* Making a release, changing what its archive holds → read `.agents/releasing.md`
 * Self-review, when the user asks for it (architecture, security, PHP quality, localization) → read `.agents/review/README.md`
 
 ## Self-Review

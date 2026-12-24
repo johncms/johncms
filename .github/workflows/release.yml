@@ -1,0 +1,85 @@
+name: Release
+
+# A pushed tag (10.0.0, 10.0.0-beta.1) runs the checks, builds the archive and leaves a draft of
+# the release with it: a person reads the notes and publishes. Started by hand, the workflow only
+# builds the archive of a branch and keeps it as an artifact of the run, to try before tagging.
+on:
+  push:
+    tags: ['[0-9]+.[0-9]+.[0-9]+*']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to build, e.g. 10.0.0. Nothing is released.
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    if: github.event_name == 'push'
+    uses: ./.github/workflows/tests.yml
+
+  build:
+    name: Build the archive
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ github.event_name == 'push' && github.ref_name || inputs.version }}
+    steps:
+      - uses: actions/checkout@v6
+
+      # First, since it takes a second and the build takes minutes.
+      - name: Take the notes from the changelog
+        if: github.event_name == 'push'
+        run: |
+          mkdir -p dist
+          .github/scripts/release-notes.sh "$VERSION" > dist/notes.md
+
+      # The oldest PHP the CMS supports.
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: pdo_mysql, gd, zip, intl
+          coverage: none
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+          cache: npm
+
+      - name: Build the archive
+        run: .github/scripts/build-release.sh "$VERSION"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release
+          path: dist/
+          if-no-files-found: error
+
+  draft:
+    name: Draft the release
+    if: github.event_name == 'push'
+    needs: [checks, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: release
+          path: dist
+
+      - name: Create the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ github.ref_name }}
+        run: |
+          options=()
+          if [[ "$VERSION" == *-* ]]; then
+            options+=(--prerelease)
+          fi
+          gh release create "$VERSION" dist/*.zip dist/*.sha256 \
+            --draft --verify-tag --title "JohnCMS $VERSION" --notes-file dist/notes.md "${options[@]}"

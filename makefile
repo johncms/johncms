@@ -61,3 +61,7 @@ crowdin-upload-translations:
 	@crowdin upload translations --branch ${CROWDIN_BRANCH} --auto-approve-imported --import-eq-suggestions
 
 crowdin-upload-all: crowdin-upload crowdin-upload-translations
+
+# The archive of a release from the last commit, in dist/: the one the release workflow builds.
+release-build:
+	@.github/scripts/build-release.sh "$(VERSION)"
