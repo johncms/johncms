@@ -20,26 +20,6 @@ use Johncms\Http\Request;
 
 $viewData += ['title' => __('Checking parameters'), 'page_title' => __('Checking parameters')];
 
-$report = $container->get(SystemCheckerInterface::class)->run(CheckProfile::Installer);
-$check_extensions = [];
-foreach ($report->sections as $section) {
-    foreach ($section['checks'] as $check) {
-        $check_extensions[] = [
-            'name' => $check->name,
-            'value' => $check->value,
-            'error' => $check->status !== CheckStatus::Passed,
-            'description' => $check->description,
-        ];
-    }
-}
-
-$error_extensions = array_filter(
-    $check_extensions,
-    static function ($item) {
-        return $item['error'];
-    }
-);
-
 $folders = [
     CACHE_PATH,
     LOG_PATH,
@@ -60,6 +40,34 @@ $folders = [
     // The sitemap and robots.txt are written here.
     PUBLIC_PATH,
 ];
+
+// Some hosting unpackers and FTP clients skip empty files or folders, and the folders above hold
+// nothing else. What cannot be created is reported by the check of the permissions below.
+foreach ($folders as $folder) {
+    if (! is_dir($folder)) {
+        @mkdir($folder, 0o775, true);
+    }
+}
+
+$report = $container->get(SystemCheckerInterface::class)->run(CheckProfile::Installer);
+$check_extensions = [];
+foreach ($report->sections as $section) {
+    foreach ($section['checks'] as $check) {
+        $check_extensions[] = [
+            'name' => $check->name,
+            'value' => $check->value,
+            'error' => $check->status !== CheckStatus::Passed,
+            'description' => $check->description,
+        ];
+    }
+}
+
+$error_extensions = array_filter(
+    $check_extensions,
+    static function ($item) {
+        return $item['error'];
+    }
+);
 
 $folder_right_errors = [];
 foreach ($folders as $folder) {

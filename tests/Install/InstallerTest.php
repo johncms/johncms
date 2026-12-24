@@ -102,6 +102,7 @@ final class InstallerTest extends TestCase
 
         self::assertSame(200, $this->get('/install/')->getStatusCode(), 'The first step did not open.');
         self::assertSame(200, $this->get('/install/?step=2')->getStatusCode(), 'The check of the server did not open.');
+        $this->assertMissingFoldersAreCreated();
 
         // The database: a wrong password and a database that is not there are refused with a word
         // about the field; the right details build the schema and lead on.
@@ -170,6 +171,36 @@ final class InstallerTest extends TestCase
         self::assertSame(200, $this->get('/mail')->getStatusCode(), 'The mail did not open.');
         self::assertSame(200, $this->get('/admin')->getStatusCode(), 'The panel did not let the new administrator in.');
         $this->assertModuleUpdatesUseFreshServices();
+    }
+
+    /**
+     * Some hosting unpackers skip empty files, and the folders of uploads hold nothing else.
+     */
+    private function assertMissingFoldersAreCreated(): void
+    {
+        $library = UPLOAD_PATH . 'library';
+        $aside = UPLOAD_PATH . 'library-installer-test';
+        // The deepest first, the order they are removed in.
+        $folders = ['/images/big', '/images/orig', '/images/small', '/images', '/tmp', ''];
+        self::assertTrue(rename($library, $aside));
+
+        try {
+            $page = $this->content($this->get('/install/?step=2'));
+
+            foreach ($folders as $folder) {
+                self::assertDirectoryExists($library . $folder);
+            }
+
+            self::assertStringNotContainsString('public/upload/library', $page);
+        } finally {
+            foreach ($folders as $folder) {
+                if (is_dir($library . $folder)) {
+                    rmdir($library . $folder);
+                }
+            }
+
+            rename($aside, $library);
+        }
     }
 
     private function assertModuleUpdatesUseFreshServices(): void
