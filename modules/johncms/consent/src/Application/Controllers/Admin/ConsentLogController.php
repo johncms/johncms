@@ -49,7 +49,7 @@ final readonly class ConsentLogController
         $items = $entries->map(fn (ConsentLog $entry): array => [
             'id'            => $entry->id,
             'user_id'       => $entry->user_id,
-            'user_name'     => $names[$entry->user_id] ?? null,
+            'user_name'     => $entry->user_id === null ? null : ($names[$entry->user_id] ?? null),
             'consent_id'    => $entry->consent_id,
             'consent_title' => $entry->consent !== null ? $this->titleFormatter->toPlainText($entry->consent->title) : null,
             'context'       => $entry->consent?->context,

@@ -135,7 +135,6 @@ final class EditorImageUploadTest extends FunctionalTestCase
 
         $path = $this->temporaryFile('png');
         imagepng($image, $path);
-        imagedestroy($image);
 
         return $path;
     }

@@ -338,7 +338,6 @@ final class CollectionUploadsTest extends FunctionalTestCase
         $image = imagecreatetruecolor(2, 2);
         imagefill($image, 0, 0, imagecolorallocate($image, 20, 40, 60));
         imagepng($image, $path);
-        imagedestroy($image);
         return $path;
     }
 }

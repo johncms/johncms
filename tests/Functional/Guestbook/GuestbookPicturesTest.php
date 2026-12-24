@@ -178,7 +178,6 @@ final class GuestbookPicturesTest extends FunctionalTestCase
         imagefill($image, 0, 0, (int) imagecolorallocate($image, random_int(0, 255), random_int(0, 255), random_int(0, 255)));
         $path = sys_get_temp_dir() . '/johncms-guestbook-' . bin2hex(random_bytes(6)) . '.png';
         imagepng($image, $path);
-        imagedestroy($image);
         $this->temporaryFiles[] = $path;
 
         $response = $this->handleRequest(

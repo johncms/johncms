@@ -458,7 +458,6 @@ final class EditorUploadsTest extends FunctionalTestCase
         imagesetpixel($image, random_int(0, 3), random_int(0, 3), (int) imagecolorallocate($image, random_int(0, 255), 0, 0));
         $path = $this->temporaryFile('png');
         imagepng($image, $path);
-        imagedestroy($image);
 
         return $path;
     }

@@ -638,7 +638,6 @@ final class CommentsServiceTest extends FunctionalTestCase
         imagefill($image, 0, 0, (int) imagecolorallocate($image, random_int(0, 255), random_int(0, 255), random_int(0, 255)));
         $path = sys_get_temp_dir() . '/johncms-comment-picture-' . bin2hex(random_bytes(6)) . '.png';
         imagepng($image, $path);
-        imagedestroy($image);
 
         try {
             $file = $this->uploads->store(new UploadedFileDTO('picture.png', 'image/png', (int) filesize($path), $path, UPLOAD_ERR_OK), 'comment', $userId);
