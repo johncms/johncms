@@ -10,7 +10,9 @@ GitHub; a person reads the draft and publishes it.
 4. Tag the commit and push the tag: `git tag 10.0.0 && git push origin 10.0.0`.
 5. Read the draft under Releases, edit the notes, publish.
 
-A tag with a suffix (`10.0.0-beta.1`) makes a pre-release and may keep `Unreleased`.
+A tag with a suffix (`10.0.0-beta.1`) makes a pre-release and may keep `Unreleased`. `CMS_VERSION`
+carries the suffix too (`10.0-beta.1`): a site compares versions to know that an update has to be
+finished, so a beta that calls itself `10.0` would not notice the final release.
 
 The archive is built by `.github/scripts/build-release.sh`: committed files only, the compiled
 assets, `vendor/` without the development packages, `DEBUG` off and `CACHE_CONTAINER` on. It stops

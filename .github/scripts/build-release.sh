@@ -5,7 +5,9 @@
 #     .github/scripts/build-release.sh <version> [git ref, HEAD by default]
 #
 # The version is the tag of the release: 10.0.0, 10.1.2, 10.0.0-beta.1. It has to agree with
-# CMS_VERSION in config/constants.php, where a trailing ".0" may be left out (10.0 for 10.0.0).
+# CMS_VERSION in config/constants.php, where a trailing ".0" of the numbers may be left out: 10.0 for
+# 10.0.0, 10.0-beta.1 for 10.0.0-beta.1. A pre-release has to call itself one: a site compares this
+# version to know that it has an update to finish.
 #
 # Only committed files get into the archive, so nothing of a developer's site leaks into it. The
 # release workflow (.github/workflows/release.yml) runs this script. On a developer's machine
@@ -31,7 +33,7 @@ cd "$ROOT"
 BASE=${VERSION%%-*}
 SUFFIX=${VERSION#"$BASE"}
 CMS_VERSION=$(git show "$REF:config/constants.php" | sed -n "s/^const CMS_VERSION = '\(.*\)';\$/\1/p")
-[[ $CMS_VERSION == "$BASE" || $CMS_VERSION.0 == "$BASE" ]] \
+[[ $CMS_VERSION == "$VERSION" || $CMS_VERSION == "${BASE%.0}$SUFFIX" ]] \
     || fail "CMS_VERSION is \"$CMS_VERSION\" in $REF, the release is $VERSION. Change config/constants.php or the tag."
 
 WORK=$(mktemp -d "${TMPDIR:-/tmp}/johncms-release.XXXXXX")
@@ -125,7 +127,7 @@ in_stage '
 '
 
 echo "==> archive"
-NAME=johncms_$CMS_VERSION$SUFFIX.zip
+NAME=johncms_$CMS_VERSION.zip
 mkdir -p "$ROOT/dist"
 rm -f "$ROOT/dist/$NAME" "$ROOT/dist/$NAME.sha256"
 # "." and not "*": the shell pattern would leave .htaccess out.
