@@ -38,6 +38,14 @@ ini_set('display_errors', DEBUG ? 'On' : 'Off');
 ini_set('log_errors', 'On');
 ini_set('error_log', \Johncms\Logs\LoggerFactory::currentFile());
 
+// The migrations and the demo data run inside one request each, which on a slow database takes
+// longer than the usual 30 seconds. The limit is only ever raised (0 means there is none), and a
+// hosting that forbids changing it leaves the installer with its own.
+$timeLimit = (int) ini_get('max_execution_time');
+if ($timeLimit > 0 && $timeLimit < 300) {
+    ini_set('max_execution_time', '300');
+}
+
 $container = \Johncms\Container\PSRContainerFactory::getContainer();
 (new \Johncms\Logs\GlobalErrorHandler(
     logger:    $container->get(\Psr\Log\LoggerInterface::class),

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Install;
 
+use PDO;
 use PHPUnit\Framework\TestCase;
 use RuntimeException;
 use Symfony\Component\HttpClient\HttpClient;
@@ -124,6 +125,20 @@ final class InstallerTest extends TestCase
 
         $this->assertRedirectsTo('/install/?step=4', $this->post('/install/?step=3', $form));
         self::assertFileExists(CONFIG_PATH . 'autoload/database.local.php');
+
+        // An attempt cut short after it created an account: the last form leads back to the
+        // database, which is built anew, and nothing of that attempt is left.
+        $connection = new PDO(
+            sprintf('mysql:host=%s;port=%d;dbname=%s', $database['db_host'], $database['db_port'], $database['db_name']),
+            (string) $database['db_user'],
+            (string) $database['db_pass'],
+            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
+        );
+        $connection->exec("SET SESSION sql_mode = ''");
+        $connection->exec("INSERT INTO users (name, name_lat) VALUES ('interrupted', 'interrupted')");
+        $this->assertRedirectsTo('/install/?step=3', $this->get('/install/?step=4'));
+        $this->assertRedirectsTo('/install/?step=4', $this->post('/install/?step=3', $form));
+        self::assertSame(0, (int) $connection->query('SELECT COUNT(*) FROM users')->fetchColumn());
 
         // The site and its administrator: a form left empty is refused, a filled one finishes the job.
         self::assertSame(

@@ -2,27 +2,27 @@ msgid ""
 msgstr ""
 "X-Domain: install\n"
 
-#: public/install/index.php:95
+#: public/install/index.php:103
 #: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
 msgstr ""
 
-#: public/install/index.php:100
+#: public/install/index.php:108
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
 msgstr ""
 
-#: public/install/index.php:105
-#: public/install/steps/step_3.php:24
+#: public/install/index.php:113
+#: public/install/steps/step_3.php:23
 msgid "Database"
 msgstr ""
 
-#: public/install/index.php:110
-#: public/install/steps/step_4.php:41
+#: public/install/index.php:118
+#: public/install/steps/step_4.php:48
 msgid "Setting"
 msgstr ""
 
-#: public/install/index.php:115
+#: public/install/index.php:123
 msgid "Completion"
 msgstr ""
 
@@ -30,44 +30,45 @@ msgstr ""
 msgid "Welcome to JohnCMS installation wizard"
 msgstr ""
 
-#: public/install/steps/step_3.php:129
+#: public/install/steps/step_3.php:131
+#: public/install/steps/step_3.php:156
+msgid "ERROR: Can't write database.local.php"
+msgstr ""
+
+#: public/install/steps/step_3.php:138
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
 msgstr ""
 
-#: public/install/steps/step_3.php:131
+#: public/install/steps/step_3.php:140
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
 msgstr ""
 
-#: public/install/steps/step_3.php:142
+#: public/install/steps/step_3.php:151
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
 msgstr ""
 
-#: public/install/steps/step_3.php:143
+#: public/install/steps/step_3.php:152
 msgid "Please contact your hosting provider's technical support to resolve this issue."
 msgstr ""
 
-#: public/install/steps/step_3.php:147
-msgid "ERROR: Can't write database.local.php"
-msgstr ""
-
-#: public/install/steps/step_3.php:153
+#: public/install/steps/step_3.php:162
 msgid "Invalid database host name"
 msgstr ""
 
-#: public/install/steps/step_3.php:155
+#: public/install/steps/step_3.php:164
 msgid "Invalid database user or password"
 msgstr ""
 
-#: public/install/steps/step_3.php:157
+#: public/install/steps/step_3.php:166
 msgid "Database does not exist"
 msgstr ""
 
-#: public/install/steps/step_4.php:67
+#: public/install/steps/step_4.php:74
 msgid "The login needs at least one letter or digit"
 msgstr ""
 
-#: public/install/steps/step_4.php:205
+#: public/install/steps/step_4.php:218
 msgid "ERROR: Can't write system.local.php"
 msgstr ""
 

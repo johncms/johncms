@@ -12,7 +12,6 @@ declare(strict_types=1);
 
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Checker\DBChecker;
-use Johncms\Config\ConfigLoader;
 use Johncms\Config\ConfigRepository;
 use Johncms\Database\Migrations\Migrator;
 use Johncms\Database\Schema\SchemaInterface;
@@ -84,7 +83,6 @@ if ($request->getMethod() === 'POST') {
         $version_info = $db_checker->versionInfo();
         $check_mysqlnd = $db_checker->checkMysqlnd();
 
-        // Создаем системный файл database.local.php
         $db_settings = [
             'pdo' => [
                 'db_host' => $fields['db_host'],
@@ -99,12 +97,19 @@ if ($request->getMethod() === 'POST') {
         if (
             $check_mysqlnd &&
             (! $version_info['error'] || $request->body('anyway_continue') === 'yes') &&
-            file_put_contents(CONFIG_PATH . 'autoload/database.local.php', $db_file)
+            is_writable(CONFIG_PATH . 'autoload')
         ) {
-            // The connection details have just been written to disk. The configuration in memory
-            // was read before that file existed, and the migrator asks the container for the
-            // database, so it is read again.
-            ConfigRepository::init((new ConfigLoader(CONFIG_PATH . 'autoload'))->load());
+            // The file with the connection details opens the site to visitors, so it is written
+            // last: an installation cut short in the middle, by the time limit of the hosting for
+            // one, leaves no such file, and the next attempt starts over. One may be left by an
+            // earlier attempt.
+            $db_config = CONFIG_PATH . 'autoload/database.local.php';
+            if (is_file($db_config)) {
+                unlink($db_config);
+            }
+
+            // The migrator asks the container for the database, which reads the configuration.
+            ConfigRepository::init(array_replace(ConfigRepository::all(), $db_settings));
 
             // On MySQL below 5.7 a 255-character utf8mb4 column cannot be indexed.
             if ($version_info['error']) {
@@ -118,8 +123,12 @@ if ($request->getMethod() === 'POST') {
             // site is brought up to date with: there is no second description to drift from.
             di(Migrator::class)->run();
 
-            header('Location: /install/?step=4');
-            exit;
+            if (file_put_contents($db_config, $db_file) !== false) {
+                header('Location: /install/?step=4');
+                exit;
+            }
+
+            $errors['unknown'][] = __("ERROR: Can't write database.local.php");
         }
 
         if ($version_info['error']) {

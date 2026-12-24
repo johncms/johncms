@@ -38,6 +38,13 @@ use Symfony\Component\Console\Output\NullOutput;
 
 di(PDO::class);
 
+// Accounts without system.local.php are what an attempt cut short in the middle leaves behind. The
+// database step builds the schema anew, so the installation goes on from there.
+if (User::query()->exists()) {
+    header('Location: /install/?step=3');
+    exit;
+}
+
 $viewData += ['title' => __('Setting'), 'page_title' => __('Setting')];
 
 $fields = [
@@ -84,7 +91,9 @@ if ($request->getMethod() === 'POST') {
         ];
         $configFile = "<?php\n\n" . 'return ' . var_export($system_settings, true) . ";\n";
 
-        if (file_put_contents(CONFIG_PATH . 'autoload/system.local.php', $configFile)) {
+        $configPath = CONFIG_PATH . 'autoload/system.local.php';
+
+        if (is_writable(is_file($configPath) ? $configPath : dirname($configPath))) {
             // The built-in roles, from the same seeder the upgrade command uses, so a fresh
             // installation and an upgraded one cannot end up with different sets.
             if (di(SystemUpdateCommand::class)->run(new ArrayInput([]), new NullOutput()) !== 0) {
@@ -195,11 +204,15 @@ if ($request->getMethod() === 'POST') {
             // Drop cached counters so freshly seeded data is reflected right away.
             (new CacheClearCommand())->run(new ArrayInput([]), new NullOutput());
 
-            // Opens the last step to this session only: on an installed site it stays closed.
-            $_SESSION['install_completed'] = true;
+            // This file closes the installer, so it is written last: an installation cut short
+            // before this line can be started over.
+            if (file_put_contents($configPath, $configFile) !== false) {
+                // Opens the last step to this session only: on an installed site it stays closed.
+                $_SESSION['install_completed'] = true;
 
-            header('Location: /install/?step=5');
-            exit;
+                header('Location: /install/?step=5');
+                exit;
+            }
         }
 
         $errors['unknown'][] = __("ERROR: Can't write system.local.php");
