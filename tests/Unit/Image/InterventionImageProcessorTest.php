@@ -315,6 +315,36 @@ final class InterventionImageProcessorTest extends TestCase
         self::assertSame([400, 300], $this->sizeOf($target));
     }
 
+    /**
+     * Shared hostings receive uploads into a directory whose files PHP opens but which it cannot
+     * list. The picture has to come out as from any other place, turned the way it was shot.
+     */
+    public function testASourceInADirectoryThatCannotBeListedIsProcessed(): void
+    {
+        $source = $this->createImage('source.jpg', 80, 40);
+        // An EXIF block with nothing but the orientation: turned by 90 degrees.
+        $exif = "Exif\0\0II*\0" . pack('VvvvVvvV', 8, 1, 0x0112, 3, 1, 6, 0, 0);
+        $jpeg = (string) file_get_contents($source);
+        file_put_contents($source, substr($jpeg, 0, 2) . "\xFF\xE1" . pack('n', strlen($exif) + 2) . $exif . substr($jpeg, 2));
+        $target = $this->path('out.webp');
+        chmod($this->directory, 0311);
+
+        try {
+            clearstatcache();
+
+            if (is_readable($this->directory)) {
+                self::markTestSkipped('This user reads any directory, whatever its permissions.');
+            }
+
+            $this->processor->saveScaledDown($source, $target, 100, 100);
+        } finally {
+            chmod($this->directory, 0777);
+            clearstatcache();
+        }
+
+        self::assertSame(extension_loaded('exif') ? [40, 80] : [80, 40], $this->sizeOf($target));
+    }
+
     public function testAFileThatIsNotAPictureRaisesTheDomainException(): void
     {
         $source = $this->path('not-an-image.jpg');

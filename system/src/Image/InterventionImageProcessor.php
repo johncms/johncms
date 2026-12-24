@@ -56,7 +56,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
 
         try {
             $this->save(
-                $this->manager()->decodePath($source)->scaleDown($width, $height),
+                $this->decode($this->manager(), $source)->scaleDown($width, $height),
                 $target,
                 $quality
             );
@@ -78,7 +78,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
 
         try {
             $this->save(
-                $this->animationManager()->decodePath($source)->scaleDown($width, $height),
+                $this->decode($this->animationManager(), $source)->scaleDown($width, $height),
                 $target,
                 $quality
             );
@@ -90,7 +90,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
     public function saveConverted(string $source, string $target, int $quality = self::DEFAULT_QUALITY): void
     {
         try {
-            $this->save($this->manager()->decodePath($source), $target, $quality);
+            $this->save($this->decode($this->manager(), $source), $target, $quality);
         } catch (InterventionException $exception) {
             throw $this->failure($source, $exception);
         }
@@ -106,7 +106,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
     ): void {
         try {
             $this->save(
-                $this->manager()->decodePath($source)->cover($width, $height, $this->alignment($position)),
+                $this->decode($this->manager(), $source)->cover($width, $height, $this->alignment($position)),
                 $target,
                 $quality
             );
@@ -125,7 +125,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
     ): void {
         try {
             $this->save(
-                $this->manager()->decodePath($source)->coverDown($width, $height, $this->alignment($position)),
+                $this->decode($this->manager(), $source)->coverDown($width, $height, $this->alignment($position)),
                 $target,
                 $quality
             );
@@ -144,7 +144,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
     ): void {
         try {
             $this->save(
-                $this->manager()->decodePath($source)->contain(
+                $this->decode($this->manager(), $source)->contain(
                     $width,
                     $height,
                     // The library dropped the string "transparent" in v4; the CMS keeps a name
@@ -174,7 +174,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
 
         try {
             $this->save(
-                $this->manager()->decodePath($source)
+                $this->decode($this->manager(), $source)
                     ->fillTransparentAreas($background)
                     ->contain($width - $margin * 2, $height - $margin * 2, $background)
                     ->resizeCanvas($width, $height, $background),
@@ -195,7 +195,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
     ): void {
         try {
             $this->save(
-                $this->manager()->decodePath($source)->resize($width, $height),
+                $this->decode($this->manager(), $source)->resize($width, $height),
                 $target,
                 $quality
             );
@@ -219,7 +219,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
 
         try {
             $this->save(
-                $this->manager()->decodePath($source)->insert(
+                $this->decode($this->manager(), $source)->insert(
                     $watermark,
                     $offset,
                     $offset,
@@ -243,7 +243,7 @@ final class InterventionImageProcessor implements ImageProcessorInterface
         int $quality = self::DEFAULT_QUALITY,
     ): void {
         try {
-            $image = $this->manager()->decodePath($source);
+            $image = $this->decode($this->manager(), $source);
 
             // The foreground is built first, from a copy: the modifiers of the library change
             // the image in place, so cropping the backdrop would take the foreground with it.
@@ -260,6 +260,19 @@ final class InterventionImageProcessor implements ImageProcessorInterface
         } catch (InterventionException $exception) {
             throw $this->failure($source, $exception);
         }
+    }
+
+    /**
+     * The library insists on listing the directory of the file. Shared hostings keep uploads in a
+     * directory PHP may only open files in, so a picture from there is handed over as its contents.
+     */
+    private function decode(ImageManager $manager, string $source): ImageInterface
+    {
+        if (is_readable($source) && ! is_readable(dirname($source))) {
+            return $manager->decodeBinary((string) file_get_contents($source));
+        }
+
+        return $manager->decodePath($source);
     }
 
     /**
