@@ -17,6 +17,10 @@ assets, `vendor/` without the development packages, `DEBUG` off and `CACHE_CONTA
 when the version differs from `CMS_VERSION`, a required file is missing or the installer does not
 open. A new development file in the root of the repository goes into its list of removed files.
 
+The archive carries its own `AGENTS.md` and `CLAUDE.md`, for the agents of those who build sites:
+`.github/release/*.site.md`, with the English documentation they refer to (`docs/en`). When a new
+extension point appears, add it to the table there. The build stops on a link to a missing page.
+
 To try the archive without releasing: `make release-build VERSION=10.0.0` (the last commit, into
 `dist/`), or run the workflow by hand on GitHub and take the artifact.
 

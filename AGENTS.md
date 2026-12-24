@@ -1,5 +1,9 @@
 # AGENTS.md
 
+> This file is about developing JohnCMS itself. If you are building a site on top of it, follow
+> [`.github/release/AGENTS.site.md`](.github/release/AGENTS.site.md) instead: your code goes into a
+> module or a theme of your own, not into the core.
+
 ## Purpose
 
 This document guides contributors and automated agents when working in this codebase. Follow these rules to keep architecture and refactoring consistent.

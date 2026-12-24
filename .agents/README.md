@@ -8,6 +8,9 @@ same rules and the same review quality.
 **`AGENTS.md`** in the repository root is the entry point. Most agent tools read it
 automatically; `CLAUDE.md` is a symlink to it for Claude Code.
 
+**`.github/release/AGENTS.site.md`** is a different file: the instructions for agents working on a
+site built with the CMS. The release archive ships it as its `AGENTS.md` (see `releasing.md`).
+
 **`.agents/`** holds the actual rules — plain Markdown, not tied to any tool, read on demand:
 
 | File | Topic |

@@ -83,6 +83,17 @@ echo "==> development files"
     AGENTS.md CLAUDE.md crowdin.yml docker-compose.yml eslint.config.js ide-twig.json makefile \
     phpcs.xml.dist phpstan-baseline.neon phpstan.neon.dist phpunit.xml.dist vitest.config.js)
 
+echo "==> instructions for the agents of the site"
+# AGENTS.md of the repository is about developing the CMS. A site gets one about building on top of
+# it, and the documentation of its version that this file refers to. /docs is export-ignore, so the
+# first archive lacks it: a subtree is read past that attribute.
+(cd "$STAGE" && git -C "$ROOT" archive --prefix=docs/en/ "$REF:docs/en" | tar -x)
+git show "$REF:.github/release/AGENTS.site.md" > "$STAGE/AGENTS.md"
+git show "$REF:.github/release/CLAUDE.site.md" > "$STAGE/CLAUDE.md"
+for page in $(grep -oE 'docs/en/[a-z0-9/-]+\.md|docs/en/SUMMARY\.md' "$STAGE/AGENTS.md" | sort -u); do
+    [[ -f $STAGE/$page ]] || fail "AGENTS.site.md refers to $page, which does not exist."
+done
+
 echo "==> checks"
 for file in .htaccess data/.htaccess modules/.htaccess system/.htaccess public/.htaccess \
     public/index.php public/install/index.php public/build/manifest.json vendor/autoload.php \
