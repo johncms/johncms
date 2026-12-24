@@ -69,6 +69,7 @@ use Johncms\Files\FileRepositoryInterface;
 use Johncms\Database\EloquentTransactionManager;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\Comments\CommentSubjects;
+use Johncms\Http\HttpClientFactory;
 use Johncms\RateLimit\Domain\RateLimitRepositoryInterface;
 use Johncms\RateLimit\Infrastructure\EloquentRateLimitRepository;
 use Johncms\Reactions\Application\ReactionBarsInterface;
@@ -176,7 +177,6 @@ use Psr\Log\LoggerInterface;
 use Symfony\Component\Console\Application;
 use Symfony\Component\Routing\Matcher\UrlMatcherInterface;
 use Symfony\Component\Routing\RequestContext;
-use Symfony\Component\HttpClient\HttpClient;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Component\Routing\RouteCollection;
@@ -528,7 +528,7 @@ return static function (ContainerConfigurator $container): void {
         ->arg('$providers', tagged_iterator('johncms.auth.external_provider'));
     // The HTTP client the OAuth providers talk through. Registered under the interface so a test
     // or a module can put a different one in its place.
-    $services->set(HttpClientInterface::class)->factory([HttpClient::class, 'create']);
+    $services->set(HttpClientInterface::class)->factory([HttpClientFactory::class, 'create']);
 
     // A module adds a captcha of its own by implementing CaptchaProviderInterface; the tag is put
     // on it by PSRContainerFactory, so its services.php needs nothing special. The registry is

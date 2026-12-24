@@ -36,8 +36,8 @@ final class InstallerTest extends TestCase
 
     /** What free and shared hostings take away. Calling a disabled function is an Error in PHP 8. */
     private const array DISABLED_FUNCTIONS = [
-        'checkdnsrr', 'disk_free_space', 'disk_total_space', 'exec', 'passthru', 'popen', 'proc_open',
-        'set_time_limit', 'shell_exec', 'symlink', 'system',
+        'checkdnsrr', 'curl_multi_exec', 'disk_free_space', 'disk_total_space', 'exec', 'passthru', 'popen',
+        'proc_open', 'set_time_limit', 'shell_exec', 'symlink', 'system',
     ];
 
     /** @var resource|null */
