@@ -82,6 +82,10 @@ php system/bin/console twig:lint
 The container of services is cached (`CACHE_CONTAINER` in `config/constants.php`), so a new service
 is not seen until `cache:clear`. Errors are written to `data/logs/`.
 
+To look at a value, use `dump()` or `dd()` in PHP: every visitor sees the output, whatever `DEBUG`
+says. `{{ dump() }}` in a template works only with `DEBUG` on and breaks the page otherwise. Remove
+all of them, and set `DEBUG` back to `false`, before you finish (`docs/en/basics/troubleshooting.md`).
+
 Before you finish: clear the cache, run `twig:lint` if you touched a template, open the changed page,
 and check that no file from the list above has changed.
 
