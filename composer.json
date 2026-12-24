@@ -42,7 +42,7 @@
         "dragonmantank/cron-expression": "^3.4",
         "ezyang/htmlpurifier": "^4.13",
         "gettext/translator": "^1.0",
-        "illuminate/database": "^12.41.1",
+        "illuminate/database": "^13.0",
         "intervention/image": "^4.2",
         "james-heinrich/getid3": "^1.9",
         "league/flysystem": "^3.35",

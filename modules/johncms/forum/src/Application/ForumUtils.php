@@ -109,7 +109,7 @@ class ForumUtils
         $totalMessages = (new ForumMessage())
             ->where('topic_id', '=', $topic_id)
             ->where('forum_messages.id', empty($upfp) ? '<=' : '>=', $post_id)
-            ->orderBy('id', empty($upfp) ? 'ASC' : 'DESC')
+            ->orderBy('id', empty($upfp) ? 'asc' : 'desc')
             ->count();
 
         $page = max(1, (int) ceil($totalMessages / $perPage));

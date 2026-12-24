@@ -95,7 +95,7 @@ final class RecordingMysqlConnection extends MySqlConnection
         return true;
     }
 
-    public function select($query, $bindings = [], $useReadPdo = true): array
+    public function select($query, $bindings = [], $useReadPdo = true, array $fetchUsing = []): array
     {
         return [];
     }

@@ -9,6 +9,10 @@ Detailed change can see in the [repository log](https://github.com/johncms/johnc
 
 #### Breaking changes
 
+- Компоненты Laravel (`illuminate/database` и связанные) обновлены с 12-й до 13-й версии. Сторонним
+  модулям, которые наследуют классы Eloquent или используют их напрямую, стоит свериться с
+  [руководством по обновлению](https://laravel.com/docs/13.x/upgrade).
+
 - Скрипты темы и админки больше не публикуют jQuery и lodash: сторонним модулям и темам, которые
   обращались к глобальным `$`, `jQuery` и `_`, нужно подключить библиотеки самим. Плагин Magnific
   Popup убран: картинки открывает собственный просмотрщик темы. Классы ссылок `image-preview`,
