@@ -6,10 +6,11 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
+use Johncms\Modules\Forum\Application\Services\ForumAttachmentCleaner;
 use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Uploads\ForumMessagePictures;
-use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
+use Johncms\Modules\Forum\Domain\Models\ForumFile;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
@@ -27,7 +28,7 @@ final readonly class DeleteTopicUseCase
         private ForumVoteRepositoryInterface $voteRepository,
         private ForumUnreadRepositoryInterface $unreadRepository,
         private ForumMessagePictures $pictures,
-        private ForumAttachmentStorageInterface $attachments,
+        private ForumAttachmentCleaner $attachments,
         private ForumMentions $mentions,
         private ReactionsService $reactions,
         private ForumAuthorPostCounter $authorPosts,
@@ -47,7 +48,10 @@ final readonly class DeleteTopicUseCase
      */
     public function deleteTopic(int $topicId): void
     {
-        $files = $this->fileRepository->getByTopicId($topicId);
+        $filenames = array_map(
+            static fn (ForumFile $file): string => (string) $file->filename,
+            array_values($this->fileRepository->getByTopicId($topicId))
+        );
 
         Capsule::connection()->transaction(function () use ($topicId): void {
             $postIds = $this->messageRepository->getIdsByTopicIds([$topicId]);
@@ -64,8 +68,6 @@ final readonly class DeleteTopicUseCase
             $this->authorPosts->recalculate($authorIds);
         });
 
-        foreach ($files as $file) {
-            $this->attachments->delete((string) $file->filename);
-        }
+        $this->attachments->deleteUnused($filenames);
     }
 }

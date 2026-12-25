@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumAttachmentCleaner;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
-use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
 
 final readonly class DeletePostFileUseCase
 {
     public function __construct(
         private ForumFileRepositoryInterface $fileRepository,
-        private ForumAttachmentStorageInterface $attachments,
+        private ForumAttachmentCleaner $attachments,
     ) {
     }
 
@@ -19,6 +19,6 @@ final readonly class DeletePostFileUseCase
     {
         $this->fileRepository->deleteById($fileId);
 
-        $this->attachments->delete($filename);
+        $this->attachments->deleteUnused([$filename]);
     }
 }

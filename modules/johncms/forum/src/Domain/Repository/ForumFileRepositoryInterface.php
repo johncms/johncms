@@ -47,6 +47,8 @@ interface ForumFileRepositoryInterface
     public function getByPostId(int $postId): array;
 
     /**
+     * The files of the topic, hidden ones included.
+     *
      * @return ForumFile[]
      */
     public function getByTopicId(int $topicId): array;
@@ -57,6 +59,9 @@ interface ForumFileRepositoryInterface
     public function restoreOfVisiblePostsByTopicId(int $topicId): void;
 
     public function deleteByTopicId(int $topicId): void;
+
+    /** The files of the topic, hidden ones included, follow it to the section. */
+    public function moveTopicFiles(int $topicId, int $categoryId, int $sectionId): void;
 
     public function countForListing(ForumFileCountQuery $query): int;
 

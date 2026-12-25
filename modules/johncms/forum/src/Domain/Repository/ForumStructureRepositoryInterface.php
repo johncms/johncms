@@ -52,7 +52,7 @@ interface ForumStructureRepositoryInterface
     public function deleteSection(int $id): void;
 
     /**
-     * The names of the files attached inside a section, so they can be taken off the disk.
+     * The names of the files attached in the topics of a section, so they can be taken off the disk.
      *
      * @return list<string>
      */

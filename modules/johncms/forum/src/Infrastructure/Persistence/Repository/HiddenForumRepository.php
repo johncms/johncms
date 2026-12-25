@@ -87,16 +87,16 @@ final class HiddenForumRepository implements HiddenForumRepositoryInterface
 
     public function attachmentFilenames(HiddenListFilter $filter): array
     {
-        $ids = $this->query($filter)->pluck('id')->all();
-        if ($ids === []) {
-            return [];
+        $filenames = [];
+        foreach (array_chunk($this->query($filter)->pluck('id')->all(), self::BATCH) as $chunk) {
+            $files = ForumFile::query()->withoutGlobalScope('access');
+            $files->whereIn($filter->tab === HiddenListTab::POSTS ? 'post' : 'topic', $chunk);
+            foreach ($files->pluck('filename')->all() as $filename) {
+                $filenames[] = (string) $filename;
+            }
         }
 
-        return ForumFile::query()
-            ->withoutGlobalScope('access')
-            ->whereIn($filter->tab === HiddenListTab::POSTS ? 'post' : 'topic', $ids)
-            ->pluck('filename')
-            ->all();
+        return $filenames;
     }
 
     public function delete(HiddenListFilter $filter): array

@@ -25,6 +25,7 @@ final class ForumFileRepository implements ForumFileRepositoryInterface
     public function getByTopicId(int $topicId): array
     {
         return ForumFile::query()
+            ->withoutGlobalScope('access')
             ->where('topic', $topicId)
             ->get()
             ->all();
@@ -140,8 +141,17 @@ final class ForumFileRepository implements ForumFileRepositoryInterface
     public function deleteByTopicId(int $topicId): void
     {
         ForumFile::query()
+            ->withoutGlobalScope('access')
             ->where('topic', $topicId)
             ->delete();
+    }
+
+    public function moveTopicFiles(int $topicId, int $categoryId, int $sectionId): void
+    {
+        ForumFile::query()
+            ->withoutGlobalScope('access')
+            ->where('topic', $topicId)
+            ->update(['cat' => $categoryId, 'subcat' => $sectionId]);
     }
 
     public function countForListing(ForumFileCountQuery $query): int

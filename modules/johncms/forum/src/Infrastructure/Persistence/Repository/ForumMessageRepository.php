@@ -72,6 +72,7 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
     public function deleteByTopicId(int $topicId): void
     {
         ForumMessage::query()
+            ->withoutGlobalScope('access')
             ->where('topic_id', $topicId)
             ->delete();
     }

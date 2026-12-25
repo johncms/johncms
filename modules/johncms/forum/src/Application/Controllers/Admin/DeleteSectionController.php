@@ -9,11 +9,11 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Forum\Application\Exceptions\SectionDeletionException;
+use Johncms\Modules\Forum\Application\Services\ForumAttachmentCleaner;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\UseCases\DeleteForumSectionUseCase;
 use Johncms\Modules\Forum\Domain\Models\ForumSection;
 use Johncms\Modules\Forum\Domain\Repository\ForumStructureRepositoryInterface;
-use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
 use Johncms\NavChain;
 
 /**
@@ -30,7 +30,7 @@ final readonly class DeleteSectionController
         private AccessCheckerInterface $accessChecker,
         private ForumStructureRepositoryInterface $repository,
         private DeleteForumSectionUseCase $deleteSection,
-        private ForumAttachmentStorageInterface $attachments,
+        private ForumAttachmentCleaner $attachments,
         private Session $session,
     ) {
     }
@@ -63,9 +63,7 @@ final readonly class DeleteSectionController
             return $this->page($section, $this->dialog($section, $e->getMessage()));
         }
 
-        foreach ($filenames as $filename) {
-            $this->attachments->delete($filename);
-        }
+        $this->attachments->deleteUnused($filenames);
 
         $this->session->flash('success_message', __('The section was deleted'));
         redirect(self::LIST_URL);

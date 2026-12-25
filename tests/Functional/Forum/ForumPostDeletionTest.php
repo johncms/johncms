@@ -8,6 +8,7 @@ use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
 use Johncms\Modules\Forum\Domain\Models\ForumFile;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
 use Johncms\Modules\Forum\Domain\Models\ForumTopic;
+use Johncms\Users\User;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -87,6 +88,60 @@ final class ForumPostDeletionTest extends FunctionalTestCase
         $this->postForm('/forum/delete-post/' . $post . '/', ['confirmed' => '1'], FunctionalUserFactory::createSupervisor());
 
         self::assertTrue((bool) ForumTopic::query()->withoutGlobalScopes()->findOrFail($this->topic)->deleted);
+    }
+
+    public function testDeletingAHiddenPostForGoodKeepsTheTopicOfTheOnlyPostInSight(): void
+    {
+        $visible = $this->post('in sight');
+        $hidden = $this->post('hidden', ['deleted' => 1]);
+
+        $this->deleteForGood($hidden);
+
+        self::assertFalse(ForumMessage::query()->whereKey($hidden)->exists());
+        self::assertFalse($this->isHidden($visible));
+        self::assertFalse((bool) $this->topicOnRecord()?->deleted);
+        self::assertSame(1, (int) User::query()->findOrFail($this->author)->postforum);
+    }
+
+    public function testATopicLeftWithHiddenPostsAloneIsHidden(): void
+    {
+        $visible = $this->post('in sight');
+        $hidden = $this->post('hidden', ['deleted' => 1]);
+
+        $this->deleteForGood($visible);
+
+        self::assertFalse(ForumMessage::query()->whereKey($visible)->exists());
+        self::assertTrue($this->isHidden($hidden), 'It may still be restored.');
+        self::assertTrue((bool) $this->topicOnRecord()?->deleted);
+    }
+
+    public function testATopicGoesWithItsVeryLastPost(): void
+    {
+        $this->deleteForGood($this->post('the only one'));
+
+        self::assertNull($this->topicOnRecord());
+    }
+
+    public function testAHiddenTopicGoesWithItsVeryLastPostToo(): void
+    {
+        $post = $this->post('the only one');
+        ForumTopic::query()->whereKey($this->topic)->update(['deleted' => 1]);
+
+        $this->deleteForGood($post);
+
+        self::assertNull($this->topicOnRecord());
+    }
+
+    public function testHidingAPostHiddenAlreadyChangesNothing(): void
+    {
+        $visible = $this->post('in sight');
+        $hidden = $this->post('hidden', ['deleted' => 1, 'deleted_by' => 'Alex']);
+
+        $this->postForm('/forum/delete-post/' . $hidden . '/', ['confirmed' => '1'], FunctionalUserFactory::createSupervisor());
+
+        self::assertFalse($this->isHidden($visible));
+        self::assertFalse((bool) $this->topicOnRecord()?->deleted);
+        self::assertSame('Alex', ForumMessage::query()->findOrFail($hidden)->deleted_by);
     }
 
     public function testAPostIsRestoredOnlyByAForm(): void
@@ -193,6 +248,16 @@ final class ForumPostDeletionTest extends FunctionalTestCase
         $this->container()->get(ForumTopicStatsRecalculator::class)->recalculate($this->topic);
 
         return $id;
+    }
+
+    private function deleteForGood(int $post): void
+    {
+        $this->postForm('/forum/delete-post/' . $post . '/', ['confirmed' => '1', 'action' => 'delete'], FunctionalUserFactory::createSupervisor());
+    }
+
+    private function topicOnRecord(): ?ForumTopic
+    {
+        return ForumTopic::query()->withoutGlobalScopes()->find($this->topic);
     }
 
     private function isHidden(int $post): bool

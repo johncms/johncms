@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumAttachmentCleaner;
 use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
@@ -11,7 +12,6 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
-use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
 use Johncms\Modules\Forum\Application\DTO\DeletePostOutcome;
 use Johncms\Modules\Forum\Application\DTO\DeletePostResultDTO;
 use Johncms\Modules\Forum\Application\DTO\EditPostContextDTO;
@@ -19,6 +19,7 @@ use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicPathService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
 use Johncms\Modules\Forum\Application\Uploads\ForumMessagePictures;
+use Johncms\Modules\Forum\Domain\Models\ForumFile;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
@@ -40,7 +41,7 @@ final readonly class DeletePostUseCase
         private CurrentUser $currentUser,
         private ForumMessagePictures $pictures,
         private AccessCheckerInterface $accessChecker,
-        private ForumAttachmentStorageInterface $attachments,
+        private ForumAttachmentCleaner $attachments,
         private ForumUserSettings $userSettings,
         private ForumMentions $mentions,
         private ReactionsService $reactions,
@@ -54,18 +55,12 @@ final readonly class DeletePostUseCase
         $topic = $context->topic;
         $shouldRecountTopic = true;
 
-        // Its last post takes the topic with it, and what others wrote there is seen no more.
-        $authorIds = $context->posts < 2
-            ? $this->messageRepository->getAuthorIdsByTopicIds([$topic->id])
-            : [(int) $message->user_id];
-
         $redirectUrl = $context->backUrl;
         if ($hardDelete && $this->accessChecker->allows(ForumPermissions::POST_DESTROY)) {
-            $files = $this->fileRepository->getByPostId($message->id);
-            foreach ($files as $file) {
-                $this->attachments->delete((string) $file->filename);
-            }
-
+            $filenames = array_map(
+                static fn (ForumFile $file): string => (string) $file->filename,
+                array_values($this->fileRepository->getByPostId($message->id))
+            );
             $this->fileRepository->deleteByPostId($message->id);
             $this->pictures->detach([$message->id]);
 
@@ -82,8 +77,20 @@ final readonly class DeletePostUseCase
 
             $this->messageRepository->deleteById($message->id);
             $this->reactions->deleteForSubjects(ForumPostReactionSubject::TYPE, [$message->id]);
+            $this->attachments->deleteUnused($filenames);
 
-            if ($context->posts < 2) {
+            // What becomes of the topic is decided by what is left in it, not by the post deleted:
+            // that one may have been hidden already.
+            $left = $this->messageRepository->getIdsByTopicIds([$topic->id]);
+            if ($left !== [] && ($topic->deleted || $this->messageRepository->countByTopicId($topic->id, false) > 0)) {
+                $redirectUrl = $this->topicPathService->getTopicUrl($topic, $page > 1 ? $page : null);
+                $outcome = DeletePostOutcome::PostDeleted;
+            } elseif ($left !== []) {
+                // The hidden posts left may still be restored, so the topic is kept for them.
+                $this->topicRepository->markDeleted($topic->id, $this->currentUser->user()->name);
+                $redirectUrl = $this->sectionPathService->getSectionUrlById($topic->section_id) ?? '/forum/';
+                $outcome = DeletePostOutcome::TopicHidden;
+            } else {
                 $this->voteRepository->deleteVotesByTopic($topic->id);
                 $this->voteRepository->deleteVoteUsersByTopic($topic->id);
                 $this->unreadRepository->deleteByTopicId($topic->id);
@@ -92,10 +99,10 @@ final readonly class DeletePostUseCase
                 $redirectUrl = $this->sectionPathService->getSectionUrlById($topic->section_id) ?? '/forum/';
                 $shouldRecountTopic = false;
                 $outcome = DeletePostOutcome::TopicDeleted;
-            } else {
-                $redirectUrl = $this->topicPathService->getTopicUrl($topic, $page > 1 ? $page : null);
-                $outcome = DeletePostOutcome::PostDeleted;
             }
+        } elseif ($message->deleted) {
+            // Hidden meanwhile from another page: there is nothing left to do.
+            $outcome = DeletePostOutcome::PostHidden;
         } else {
             $this->fileRepository->markDeletedByPostId($message->id);
 
@@ -117,7 +124,7 @@ final readonly class DeletePostUseCase
         if ($shouldRecountTopic) {
             $this->topicStatsRecalculator->recalculate($topic->id);
         }
-        $this->authorPosts->recalculate($authorIds);
+        $this->authorPosts->recalculate([(int) $message->user_id]);
 
         return new DeletePostResultDTO($redirectUrl, $outcome);
     }

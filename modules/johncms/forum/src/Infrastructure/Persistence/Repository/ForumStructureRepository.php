@@ -104,7 +104,12 @@ final class ForumStructureRepository implements ForumStructureRepositoryInterfac
     public function moveTopicsToSection(int $fromSectionId, int $toSectionId): void
     {
         ForumTopic::query()->withoutGlobalScope('access')->where('section_id', $fromSectionId)->update(['section_id' => $toSectionId]);
-        ForumFile::query()->withoutGlobalScope('access')->where('subcat', $fromSectionId)->update(['subcat' => $toSectionId]);
+        // By the topics rather than by the section the files name: these are the files that move.
+        $files = ForumFile::query()->withoutGlobalScope('access');
+        $files->whereIn('topic', $this->topicIds($toSectionId))->update([
+            'cat'    => (int) ForumSection::query()->whereKey($toSectionId)->value('parent'),
+            'subcat' => $toSectionId,
+        ]);
         $this->deleteSection($fromSectionId);
     }
 
@@ -115,12 +120,16 @@ final class ForumStructureRepository implements ForumStructureRepositoryInterfac
 
     public function attachedFilenames(int $sectionId): array
     {
-        return ForumFile::query()->withoutGlobalScope('access')->where('subcat', $sectionId)->pluck('filename')->all();
+        $files = ForumFile::query()->withoutGlobalScope('access');
+        $files->whereIn('topic', $this->topicIds($sectionId));
+
+        return array_map(strval(...), array_values($files->pluck('filename')->all()));
     }
 
     public function deleteSectionCascade(int $id): array
     {
-        ForumFile::query()->withoutGlobalScope('access')->where('subcat', $id)->delete();
+        $files = ForumFile::query()->withoutGlobalScope('access');
+        $files->whereIn('topic', $this->topicIds($id))->delete();
 
         $messageIds = [];
         $topicIds = ForumTopic::query()->withoutGlobalScope('access')->where('section_id', $id)->pluck('id')->all();
@@ -139,5 +148,18 @@ final class ForumStructureRepository implements ForumStructureRepositoryInterfac
         $this->deleteSection($id);
 
         return $messageIds;
+    }
+
+    /**
+     * The topics of the section, hidden ones included, as a subquery.
+     *
+     * @return Builder<ForumTopic>
+     */
+    private function topicIds(int $sectionId): Builder
+    {
+        $topics = ForumTopic::query()->withoutGlobalScope('access');
+        $topics->where('section_id', $sectionId)->select('id');
+
+        return $topics;
     }
 }
