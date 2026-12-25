@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\CurrentUser;
@@ -27,6 +28,7 @@ final readonly class PostMessageUseCase
         private AccessCheckerInterface $accessChecker,
         private ForumUserSettings $userSettings,
         private ForumMentions $mentions,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -51,12 +53,8 @@ final readonly class PostMessageUseCase
 
         $this->topicStatsRecalculator->recalculate($topic->id);
 
-        $this->currentUser->user()->update(
-            [
-                'postforum' => ($this->currentUser->user()->postforum + 1),
-                'lastpost'  => time(),
-            ]
-        );
+        $this->authorPosts->recalculate([$this->currentUser->id()]);
+        $this->currentUser->user()->update(['lastpost' => time()]);
 
         $page = $this->resolveMessagePage($topic->id);
 

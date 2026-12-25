@@ -10,7 +10,6 @@ use Johncms\Auth\Authorization\RoleLevels;
 use Johncms\Auth\Authorization\UserOriginVisibility;
 use DateTimeImmutable;
 use Johncms\Auth\CurrentUser;
-use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Users\Bans\BanAccess;
 use Johncms\Modules\Profile\Application\DTO\ProfileViewDTO;
@@ -83,9 +82,11 @@ final readonly class GetProfileViewUseCase
             $profileUser->makeHidden(['ip', 'ip_via_proxy', 'browser']);
         }
 
+        $sections = $this->sections->execute($profileUser);
+
         $userData = $profileUser->toArray();
         $userData['gender'] = $profileUser->gender?->title() ?? '';
-        $userData += $this->buildIdentityData($profileUser);
+        $userData += $this->buildIdentityData($profileUser, $sections->activity?->messages);
 
         if ($showIp) {
             $userData['ip_history_count'] = $profileUser->ipHistory()->count();
@@ -106,8 +107,6 @@ final readonly class GetProfileViewUseCase
             $activeBan = $lastBan->is_active;
             $activeBanReason = $lastBan->ban_reason;
         }
-
-        $sections = $this->sections->execute($profileUser);
 
         return new ProfileViewDTO(
             title: $isOwner ? __('My Profile') : __('User Profile'),
@@ -131,9 +130,10 @@ final readonly class GetProfileViewUseCase
     /**
      * The registration, the age and the short figures under the name of the member.
      *
+     * @param ?int $forumPosts The figure of the statistics below; null when the forum is closed to the visitor.
      * @return array{registered: string, age: ?int, years_on_site: int, days_on_site: int, forum_posts: ?int, reactions_received: ?int}
      */
-    private function buildIdentityData(User $profileUser): array
+    private function buildIdentityData(User $profileUser, ?int $forumPosts): array
     {
         $now = new DateTimeImmutable();
         $onSite = (new DateTimeImmutable('@' . $profileUser->datereg))->diff($now);
@@ -148,8 +148,8 @@ final readonly class GetProfileViewUseCase
             'age'                => $age,
             'years_on_site'      => $onSite->y,
             'days_on_site'       => max(1, (int) $onSite->days),
-            // The forum counts its posts only for those who may read it
-            'forum_posts'        => $this->accessChecker->allows(ForumPermissions::VIEW) ? $profileUser->postforum : null,
+            // Not users.postforum: a moderator counts the hidden posts too, as in the statistics
+            'forum_posts'        => $forumPosts,
             // Null while the reactions of the site are off
             'reactions_received' => $this->reactions->receivedBy($profileUser->id),
         ];

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Admin\Infrastructure\Persistence\Repository;
 
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Query\Builder as QueryBuilder;
 use Johncms\Auth\Authorization\UserRole;
 use Johncms\Modules\Admin\Domain\Repository\InactiveUsersRepositoryInterface;
 use Johncms\Users\User;
@@ -46,6 +47,12 @@ final class EloquentInactiveUsersRepository implements InactiveUsersRepositoryIn
             ->where('postguest', '<', 10)
             ->where('komm', '<', 10);
         $query->whereNotIn('id', $staff);
+        // The counter leaves out what is hidden, and hidden posts and topics may still be restored.
+        foreach (['forum_messages', 'forum_topic'] as $table) {
+            $query->whereNotExists(static function (QueryBuilder $written) use ($table): void {
+                $written->from($table)->whereColumn($table . '.user_id', 'users.id');
+            });
+        }
 
         return $query;
     }

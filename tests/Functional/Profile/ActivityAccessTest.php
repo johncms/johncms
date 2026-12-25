@@ -92,6 +92,43 @@ final class ActivityAccessTest extends FunctionalTestCase
         self::assertStringContainsString('site-profile-entry--hidden', (string) $moderatorPage->getContent());
     }
 
+    public function testTheProfileCountsForumPostsAsItsStatisticsDo(): void
+    {
+        $owner = FunctionalUserFactory::create(['postforum' => 50]);
+        $section = Fixture::insert('forum_sections', ['name' => 'Discussion', 'slug' => 'discussion']);
+        $topic = Fixture::insert('forum_topic', ['section_id' => $section, 'name' => 'Topic', 'slug' => 'topic']);
+        foreach ([0, 0, 1] as $deleted) {
+            Fixture::insert('forum_messages', [
+                'topic_id' => $topic,
+                'user_id'  => $owner->id,
+                'date'     => time(),
+                'text'     => 'Message',
+                'deleted'  => $deleted,
+            ]);
+        }
+
+        self::assertSame(['2', '2'], $this->forumFigures($owner->id, $this->actingAs($owner)));
+
+        $moderator = FunctionalUserFactory::createWithPermissions([ForumPermissions::DELETED_VIEW]);
+        self::assertSame(['3', '3'], $this->forumFigures($owner->id, $this->actingAs($moderator)));
+    }
+
+    /**
+     * @param array<string, string> $cookies
+     * @return array<int, string> The figure under the name and the one of the statistics.
+     */
+    private function forumFigures(int $userId, array $cookies): array
+    {
+        $response = $this->handleRequest('/profile/' . $userId, cookies: $cookies);
+        self::assertSame(200, $response->getStatusCode());
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+
+        return array_map(static fn (?string $figure): string => trim((string) $figure), [
+            $page->querySelector('.site-profile__figures > div:nth-child(2) dd')?->textContent,
+            $page->querySelector('.site-profile__sections .site-profile__figure-link[href="/profile/' . $userId . '/activity"]')?->lastChild?->textContent,
+        ]);
+    }
+
     public function testActivityLinksToTheCanonicalForumPaths(): void
     {
         $owner = FunctionalUserFactory::create();

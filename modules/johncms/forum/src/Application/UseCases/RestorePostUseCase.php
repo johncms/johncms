@@ -6,10 +6,10 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\DTO\EditPostContextDTO;
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
-use Johncms\Users\User;
 
 final readonly class RestorePostUseCase
 {
@@ -18,6 +18,7 @@ final readonly class RestorePostUseCase
         private ForumTopicStatsRecalculator $topicStatsRecalculator,
         private ForumFileRepositoryInterface $fileRepository,
         private CurrentUser $currentUser,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -25,13 +26,9 @@ final readonly class RestorePostUseCase
     {
         $message = $context->message;
 
-        $author = User::query()->find($message->user_id);
-        if ($author !== null) {
-            $author->update(['postforum' => $author->postforum + 1]);
-        }
-
         $this->messageRepository->restoreById($message->id, $this->currentUser->user()->name);
         $this->fileRepository->restoreByPostId($message->id);
         $this->topicStatsRecalculator->recalculate($message->topic_id);
+        $this->authorPosts->recalculate([(int) $message->user_id]);
     }
 }

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
 use Johncms\Modules\Forum\Domain\Repository\ForumAdminRepositoryInterface;
+use Johncms\Modules\Forum\Domain\Repository\ForumAuthorRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumConfigRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
@@ -20,6 +21,7 @@ use Johncms\Modules\Forum\Domain\Repository\HiddenForumRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
 use Johncms\Modules\Forum\Infrastructure\Config\FileSystemForumConfigRepository;
 use Johncms\Modules\Forum\Infrastructure\Persistence\Repository\ForumAdminRepository;
+use Johncms\Modules\Forum\Infrastructure\Persistence\Repository\ForumAuthorRepository;
 use Johncms\Modules\Forum\Infrastructure\Persistence\Repository\ForumFileRepository;
 use Johncms\Modules\Forum\Infrastructure\Persistence\Repository\ForumMessageRepository;
 use Johncms\Modules\Forum\Infrastructure\Persistence\Repository\ForumSectionRepository;
@@ -64,6 +66,7 @@ return static function (ContainerConfigurator $container): void {
     $services->set(ForumAttachmentStorage::class)->autowire()->public();
     $services->alias(ForumAttachmentStorageInterface::class, ForumAttachmentStorage::class)->public();
 
+    $services->set(ForumAuthorRepositoryInterface::class, ForumAuthorRepository::class)->public();
     $services->set(ForumMessageRepositoryInterface::class, ForumMessageRepository::class)->public();
     $services->set(ForumFileRepositoryInterface::class, ForumFileRepository::class)->public();
     $services->set(ForumSectionRepositoryInterface::class, ForumSectionRepository::class)->public();

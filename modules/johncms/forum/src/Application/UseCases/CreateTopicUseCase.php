@@ -7,6 +7,7 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 use Carbon\Carbon;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\DTO\NewTopicResultDTO;
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumTopicSlugService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
@@ -25,6 +26,7 @@ final readonly class CreateTopicUseCase
         private ForumTopicSlugService $topicSlugService,
         private CurrentUser $currentUser,
         private ForumMentions $mentions,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -66,12 +68,8 @@ final readonly class CreateTopicUseCase
 
         $this->topicStatsRecalculator->recalculate($topic->id);
 
-        $this->currentUser->user()->update(
-            [
-                'postforum' => ($this->currentUser->user()->postforum + 1),
-                'lastpost'  => time(),
-            ]
-        );
+        $this->authorPosts->recalculate([$this->currentUser->id()]);
+        $this->currentUser->user()->update(['lastpost' => time()]);
 
         $unread = new ForumUnread();
         $unread->topic_id = $topic->id;

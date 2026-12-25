@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\Authorization\CorePermissions;
@@ -30,6 +31,7 @@ final readonly class ReplyMessageUseCase
         private AccessCheckerInterface $accessChecker,
         private ForumUserSettings $userSettings,
         private ForumMentions $mentions,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -53,12 +55,8 @@ final readonly class ReplyMessageUseCase
         $message->reply_to_id = $this->messageRepository->lockExisting($sourceMessage->id) ? $sourceMessage->id : null;
         $this->messageRepository->save($message);
 
-        $this->currentUser->user()->update(
-            [
-                'postforum' => ($this->currentUser->user()->postforum + 1),
-                'lastpost'  => time(),
-            ]
-        );
+        $this->authorPosts->recalculate([$this->currentUser->id()]);
+        $this->currentUser->user()->update(['lastpost' => time()]);
 
         $this->topicStatsRecalculator->recalculate($topic->id);
 

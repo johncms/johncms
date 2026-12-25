@@ -160,6 +160,20 @@ class UserClean
         $this->db->exec(
             "UPDATE `forum_messages` SET `deleted` = '1', `deleted_by` = 'SYSTEM' WHERE `user_id` = '" . $cleanId . "'"
         );
+        // What others wrote in the topics just hidden is seen no more: their counters follow.
+        $this->db->exec(
+            'UPDATE `users` SET `postforum` = (
+                SELECT COUNT(*) FROM `forum_messages`
+                INNER JOIN `forum_topic` ON `forum_topic`.`id` = `forum_messages`.`topic_id`
+                WHERE `forum_messages`.`user_id` = `users`.`id`
+                    AND (`forum_messages`.`deleted` IS NULL OR `forum_messages`.`deleted` <> 1)
+                    AND (`forum_topic`.`deleted` IS NULL OR `forum_topic`.`deleted` <> 1)
+            ) WHERE `id` IN (
+                SELECT `forum_messages`.`user_id` FROM `forum_messages`
+                INNER JOIN `forum_topic` ON `forum_topic`.`id` = `forum_messages`.`topic_id`
+                WHERE `forum_topic`.`user_id` = ' . $cleanId . '
+            )'
+        );
         // Удаляем метки прочтения на Форуме
         $this->db->exec("DELETE FROM `cms_forum_rdm` WHERE `user_id` = '" . $cleanId . "'");
     }

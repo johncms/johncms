@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
+use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 
 /**
@@ -16,6 +18,8 @@ final readonly class RestoreTopicUseCase
     public function __construct(
         private ForumTopicRepositoryInterface $topicRepository,
         private ForumFileRepositoryInterface $fileRepository,
+        private ForumMessageRepositoryInterface $messageRepository,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -23,5 +27,6 @@ final readonly class RestoreTopicUseCase
     {
         $this->topicRepository->restoreById($topicId, $restoredBy);
         $this->fileRepository->restoreOfVisiblePostsByTopicId($topicId);
+        $this->authorPosts->recalculate($this->messageRepository->getAuthorIdsByTopicIds([$topicId]));
     }
 }

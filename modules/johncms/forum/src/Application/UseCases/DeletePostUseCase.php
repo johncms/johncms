@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
@@ -24,7 +25,6 @@ use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumUnreadRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumVoteRepositoryInterface;
 use Johncms\Reactions\Application\ReactionsService;
-use Johncms\Users\User;
 
 final readonly class DeletePostUseCase
 {
@@ -44,6 +44,7 @@ final readonly class DeletePostUseCase
         private ForumUserSettings $userSettings,
         private ForumMentions $mentions,
         private ReactionsService $reactions,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -53,13 +54,10 @@ final readonly class DeletePostUseCase
         $topic = $context->topic;
         $shouldRecountTopic = true;
 
-        if (! $message->deleted) {
-            $author = User::query()->find($message->user_id);
-            if ($author !== null) {
-                $postForum = max(0, $author->postforum - 1);
-                $author->update(['postforum' => $postForum]);
-            }
-        }
+        // Its last post takes the topic with it, and what others wrote there is seen no more.
+        $authorIds = $context->posts < 2
+            ? $this->messageRepository->getAuthorIdsByTopicIds([$topic->id])
+            : [(int) $message->user_id];
 
         $redirectUrl = $context->backUrl;
         if ($hardDelete && $this->accessChecker->allows(ForumPermissions::POST_DESTROY)) {
@@ -119,6 +117,7 @@ final readonly class DeletePostUseCase
         if ($shouldRecountTopic) {
             $this->topicStatsRecalculator->recalculate($topic->id);
         }
+        $this->authorPosts->recalculate($authorIds);
 
         return new DeletePostResultDTO($redirectUrl, $outcome);
     }

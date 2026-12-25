@@ -165,11 +165,10 @@ final readonly class EloquentReactionRepository implements ReactionRepositoryInt
 
     public function deleteForSubjects(string $subjectType, array $subjectIds): void
     {
-        if ($subjectIds === []) {
-            return;
+        // A section of the forum goes with more posts than one query may name.
+        foreach (array_chunk($subjectIds, 500) as $chunk) {
+            Reaction::query()->where('subject_type', $subjectType)->whereIn('subject_id', $chunk)->delete();
         }
-
-        Reaction::query()->where('subject_type', $subjectType)->whereIn('subject_id', $subjectIds)->delete();
     }
 
     public function deleteForUser(int $userId): void

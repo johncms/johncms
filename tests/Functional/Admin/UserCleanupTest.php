@@ -63,6 +63,9 @@ final class UserCleanupTest extends FunctionalTestCase
         Fixture::insert('cms_forum_rdm', ['topic_id' => 1, 'user_id' => $forgotten->id, 'time' => time() - self::MONTH * 6]);
         $wroteInTheForum = $this->forgotten(['postforum' => 1]);
         Fixture::insert('cms_forum_rdm', ['topic_id' => 1, 'user_id' => $wroteInTheForum->id, 'time' => time() - self::MONTH * 6]);
+        // Hidden posts are not counted, yet they may be restored.
+        $hiddenPosts = $this->forgotten();
+        Fixture::insert('forum_messages', ['topic_id' => 1, 'user_id' => $hiddenPosts->id, 'text' => 'Hidden', 'deleted' => 1]);
         $registeredLately = $this->forgotten(['datereg' => time() - self::MONTH]);
         $seenLately = $this->forgotten(['lastdate' => time() - self::MONTH]);
         // Staff that has kept quiet is staff all the same.
@@ -75,7 +78,7 @@ final class UserCleanupTest extends FunctionalTestCase
         self::assertNull(User::query()->find($forgotten->id));
         self::assertSame(0, IpHistory::query()->where('user_id', $forgotten->id)->count());
         self::assertSame([$wroteInTheForum->id], $this->readersOfTheForum(), 'The read marks of the forum go with the account.');
-        foreach ([$wroteInTheForum, $registeredLately, $seenLately, $quietModerator] as $kept) {
+        foreach ([$wroteInTheForum, $hiddenPosts, $registeredLately, $seenLately, $quietModerator] as $kept) {
             self::assertNotNull(User::query()->find($kept->id), $kept->name . ' is not one the cleanup removes.');
         }
     }

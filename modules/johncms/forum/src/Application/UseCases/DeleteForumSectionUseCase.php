@@ -8,9 +8,11 @@ use Johncms\Database\TransactionManagerInterface;
 use Johncms\Modules\Forum\Application\DTO\SectionDeletionContextDTO;
 use Johncms\Modules\Forum\Application\Exceptions\SectionDeletionException;
 use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
+use Johncms\Modules\Forum\Application\Services\ForumAuthorPostCounter;
 use Johncms\Modules\Forum\Application\Services\ForumTreeOptions;
 use Johncms\Modules\Forum\Application\Uploads\ForumMessagePictures;
 use Johncms\Modules\Forum\Domain\Models\ForumSection;
+use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumStructureRepositoryInterface;
 use Johncms\Reactions\Application\ReactionsService;
 
@@ -29,6 +31,8 @@ final readonly class DeleteForumSectionUseCase
         private ForumMessagePictures $pictures,
         private TransactionManagerInterface $transactions,
         private ReactionsService $reactions,
+        private ForumMessageRepositoryInterface $messages,
+        private ForumAuthorPostCounter $authorPosts,
     ) {
     }
 
@@ -74,9 +78,11 @@ final readonly class DeleteForumSectionUseCase
 
             $filenames = $this->repository->attachedFilenames($section->id);
             $this->transactions->run(function () use ($section): void {
+                $authorIds = $this->messages->getAuthorIdsBySection($section->id);
                 $postIds = $this->repository->deleteSectionCascade($section->id);
                 $this->pictures->detach($postIds);
                 $this->reactions->deleteForSubjects(ForumPostReactionSubject::TYPE, $postIds);
+                $this->authorPosts->recalculate($authorIds);
             });
 
             return $filenames;

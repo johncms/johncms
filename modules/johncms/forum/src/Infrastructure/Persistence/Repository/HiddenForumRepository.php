@@ -21,6 +21,8 @@ use Johncms\Users\User;
  */
 final class HiddenForumRepository implements HiddenForumRepositoryInterface
 {
+    private const int BATCH = 500;
+
     public function count(HiddenListFilter $filter): int
     {
         return $this->query($filter)->count();
@@ -104,22 +106,28 @@ final class HiddenForumRepository implements HiddenForumRepositoryInterface
             return [];
         }
 
+        // In parts: a query may name only so many ids, and years of hidden posts are more.
         if ($filter->tab === HiddenListTab::POSTS) {
-            ForumFile::query()->withoutGlobalScope('access')->whereIn('post', $ids)->delete();
-            // The answers outlive the posts and lose only the link to them.
-            ForumMessage::query()->withoutGlobalScope('access')->whereIn('reply_to_id', $ids)->update(['reply_to_id' => null]);
-            ForumMessage::query()->withoutGlobalScope('access')->whereIn('id', $ids)->delete();
+            foreach (array_chunk($ids, self::BATCH) as $chunk) {
+                ForumFile::query()->withoutGlobalScope('access')->whereIn('post', $chunk)->delete();
+                // The answers outlive the posts and lose only the link to them.
+                ForumMessage::query()->withoutGlobalScope('access')->whereIn('reply_to_id', $chunk)->update(['reply_to_id' => null]);
+                ForumMessage::query()->withoutGlobalScope('access')->whereIn('id', $chunk)->delete();
+            }
 
             return $ids;
         }
 
-        $messageIds = array_map(
-            intval(...),
-            ForumMessage::query()->withoutGlobalScope('access')->whereIn('topic_id', $ids)->pluck('id')->all()
-        );
-        ForumFile::query()->withoutGlobalScope('access')->whereIn('topic', $ids)->delete();
-        ForumMessage::query()->withoutGlobalScope('access')->whereIn('topic_id', $ids)->delete();
-        ForumTopic::query()->withoutGlobalScope('access')->whereIn('id', $ids)->delete();
+        $messageIds = [];
+        foreach (array_chunk($ids, self::BATCH) as $chunk) {
+            $posts = ForumMessage::query()->withoutGlobalScope('access')->whereIn('topic_id', $chunk)->pluck('id')->all();
+            foreach ($posts as $id) {
+                $messageIds[] = (int) $id;
+            }
+            ForumFile::query()->withoutGlobalScope('access')->whereIn('topic', $chunk)->delete();
+            ForumMessage::query()->withoutGlobalScope('access')->whereIn('topic_id', $chunk)->delete();
+            ForumTopic::query()->withoutGlobalScope('access')->whereIn('id', $chunk)->delete();
+        }
 
         return $messageIds;
     }

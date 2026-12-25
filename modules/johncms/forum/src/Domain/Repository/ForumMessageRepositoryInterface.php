@@ -55,6 +55,37 @@ interface ForumMessageRepositoryInterface
     public function countVisibleByAuthor(int $userId): int;
 
     /**
+     * The same for several accounts at once; those without such posts are absent.
+     *
+     * @param list<int> $userIds
+     * @return array<int, int> By the id of the account.
+     */
+    public function countVisibleByAuthors(array $userIds): array;
+
+    /**
+     * Who wrote in the topics, hidden posts included.
+     *
+     * @param list<int> $topicIds
+     * @return list<int>
+     */
+    public function getAuthorIdsByTopicIds(array $topicIds): array;
+
+    /**
+     * Who wrote in the topics of the section, hidden ones included.
+     *
+     * @return list<int>
+     */
+    public function getAuthorIdsBySection(int $sectionId): array;
+
+    /**
+     * Who wrote the posts, hidden or not.
+     *
+     * @param int[] $ids
+     * @return list<int>
+     */
+    public function getAuthorIdsByIds(array $ids): array;
+
+    /**
      * The latest of these posts in each topic, the newest first, with their topics.
      *
      * @return iterable<ForumMessage>

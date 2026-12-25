@@ -1,5 +1,5 @@
 ---
-source: 1833211779
+source: 8c76818aa3
 ---
 
 # Upgrading from version 9.9
@@ -419,6 +419,20 @@ The old public URLs have been removed without redirects: `/library/premod`, the 
 The admin section opens to users who have both `admin.access` and `library.moderate`; the “Library moderator” role gets `admin.access` by default. `library.moderate` alone is no longer enough to edit the articles of others either.
 
 The library comments switch has moved from the system settings to `/admin/library/settings`; the value is stored under the same `mod_lib_comm` key. Before, it was saved but had no effect. Now, when it is off, articles take no new comments, and those already written stay. Check its value after the upgrade.
+
+## The forum post counter counts visible posts
+
+The number of posts in a profile, in the top list and on the card of a user (`users.postforum`) is
+now the number of posts visible in the forum. It used to stay the same when posts were deleted with
+their topic or several at once, and grew too high over time. A migration counts it anew for every
+user.
+
+After the update the number gets smaller for some users, and not only the top list shows it:
+
+* voting for karma and photos takes a certain number of posts, so somebody may fall below the
+  threshold;
+* the cleanup of inactive users (`/admin/users/cleanup`) may offer those whose posts were deleted for
+  good. It leaves alone those who still have hidden posts or topics.
 
 ## Chinese: two codes instead of `zh`
 

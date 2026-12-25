@@ -10,6 +10,7 @@ use Johncms\Auth\Authorization\UserRole;
 use Johncms\Auth\AuthTables;
 use Johncms\Database\Query\DailyCounts;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
+use Johncms\Modules\Forum\Domain\Models\ForumTopic;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 
 class ForumMessageRepository implements ForumMessageRepositoryInterface
@@ -149,6 +150,50 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
     public function countVisibleByAuthor(int $userId): int
     {
         return $this->visibleQuery()->where('user_id', $userId)->count();
+    }
+
+    public function countVisibleByAuthors(array $userIds): array
+    {
+        return array_map(
+            intval(...),
+            $this->visibleQuery()
+                ->whereIn('user_id', $userIds)
+                ->groupBy('user_id')
+                ->selectRaw('user_id, COUNT(*) AS posts')
+                ->pluck('posts', 'user_id')
+                ->all()
+        );
+    }
+
+    public function getAuthorIdsByTopicIds(array $topicIds): array
+    {
+        $query = ForumMessage::query()->withoutGlobalScope('access');
+        $query->whereIn('topic_id', $topicIds);
+
+        return $this->authorIds($query);
+    }
+
+    public function getAuthorIdsBySection(int $sectionId): array
+    {
+        $topics = ForumTopic::query()->withoutGlobalScope('access')->where('section_id', $sectionId)->select('id');
+        $query = ForumMessage::query()->withoutGlobalScope('access');
+        $query->whereIn('topic_id', $topics);
+
+        return $this->authorIds($query);
+    }
+
+    public function getAuthorIdsByIds(array $ids): array
+    {
+        return $this->authorIds(ForumMessage::query()->withoutGlobalScope('access')->whereKey($ids));
+    }
+
+    /**
+     * @param Builder<ForumMessage> $messages
+     * @return list<int>
+     */
+    private function authorIds(Builder $messages): array
+    {
+        return array_map(intval(...), array_values($messages->distinct()->pluck('user_id')->all()));
     }
 
     public function getLatestVisibleByAuthor(int $userId, int $limit): iterable
