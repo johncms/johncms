@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "af3f4cab91454af32482eb4451c46dd3",
+    "content-hash": "cfac3b72b5b99e1d921c6236284296d0",
     "packages": [
         {
             "name": "brick/math",
@@ -573,20 +573,20 @@
         },
         {
             "name": "ezyang/htmlpurifier",
-            "version": "v4.19.1",
+            "version": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ezyang/htmlpurifier.git",
-                "reference": "5e0539132d934f936fbae2c88b55d58f9438623f"
+                "reference": "4a7c7b82544c5afe5d36b87807c15ce277190495"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ezyang/htmlpurifier/zipball/5e0539132d934f936fbae2c88b55d58f9438623f",
-                "reference": "5e0539132d934f936fbae2c88b55d58f9438623f",
+                "url": "https://api.github.com/repos/ezyang/htmlpurifier/zipball/4a7c7b82544c5afe5d36b87807c15ce277190495",
+                "reference": "4a7c7b82544c5afe5d36b87807c15ce277190495",
                 "shasum": ""
             },
             "require": {
-                "php": "~5.6.0 || ~7.0.0 || ~7.1.0 || ~7.2.0 || ~7.3.0 || ~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~5.6.0 || ~7.0.0 || ~7.1.0 || ~7.2.0 || ~7.3.0 || ~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "require-dev": {
                 "cerdic/css-tidy": "^1.7 || ^2.0",
@@ -598,6 +598,7 @@
                 "ext-iconv": "Converts text to and from non-UTF-8 encodings",
                 "ext-tidy": "Used for pretty-printing HTML"
             },
+            "default-branch": true,
             "type": "library",
             "autoload": {
                 "files": [
@@ -628,10 +629,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ezyang/htmlpurifier/issues",
-                "source": "https://github.com/ezyang/htmlpurifier/tree/v4.19.1"
+                "source": "https://github.com/ezyang/htmlpurifier/tree/master"
             },
-            "time": "2026-09-15T15:42:51+00:00",
-            "published-time": "2026-09-15T15:42:56+00:00"
+            "time": "2026-11-11T02:52:42+00:00",
+            "published-time": "2026-11-11T02:52:47+00:00"
         },
         {
             "name": "gettext/gettext",
@@ -2026,16 +2027,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.16.1",
+            "version": "3.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766"
+                "reference": "05dde16e4a413e72ac500454b4890fb5e4c27057"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/c4507bf22f272f3d632e77322a5e17a86f1de766",
-                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/05dde16e4a413e72ac500454b4890fb5e4c27057",
+                "reference": "05dde16e4a413e72ac500454b4890fb5e4c27057",
                 "shasum": ""
             },
             "require": {
@@ -2124,8 +2125,8 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-12-21T21:25:25+00:00",
-            "published-time": "2026-12-21T21:38:54+00:00"
+            "time": "2026-12-26T11:48:04+00:00",
+            "published-time": "2026-12-26T11:58:22+00:00"
         },
         {
             "name": "nikic/php-parser",
@@ -6802,12 +6803,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/Roave/SecurityAdvisories.git",
-                "reference": "dc1f04fd1fd9e62ecdd3a194a7ea94d3dc4e5666"
+                "reference": "c199c3ef061baebecbe40ec4859657d79258bbb6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/dc1f04fd1fd9e62ecdd3a194a7ea94d3dc4e5666",
-                "reference": "dc1f04fd1fd9e62ecdd3a194a7ea94d3dc4e5666",
+                "url": "https://api.github.com/repos/Roave/SecurityAdvisories/zipball/c199c3ef061baebecbe40ec4859657d79258bbb6",
+                "reference": "c199c3ef061baebecbe40ec4859657d79258bbb6",
                 "shasum": ""
             },
             "conflict": {
@@ -6950,7 +6951,7 @@
                 "ckeditor/ckeditor": "<4.25",
                 "clickstorm/cs-seo": ">=6,<6.8|>=7,<7.5|>=8,<8.4|>=9,<9.3",
                 "co-stack/fal_sftp": "<0.2.6",
-                "cockpit-hq/cockpit": "<=2.14",
+                "cockpit-hq/cockpit": "<2.14.1",
                 "code16/sharp": "<9.23|>=10.0.0.0-beta1,<10.0.0.0-beta4",
                 "codeception/codeception": "<3.1.3|>=4,<4.1.22",
                 "codeigniter/framework": "<3.1.10",
@@ -7853,7 +7854,7 @@
                 "tastyigniter/ti-theme-orange": "<4.3",
                 "tcg/voyager": "<=1.8",
                 "tecnickcom/tc-lib-pdf-font": "<2.6.4",
-                "tecnickcom/tcpdf": "<6.8",
+                "tecnickcom/tcpdf": "<6.9.3",
                 "terminal42/contao-tablelookupwizard": "<3.3.5",
                 "thelia/backoffice-default-template": ">=2.1,<2.1.2",
                 "thelia/thelia": ">=2.0.0.0-beta1,<2.1.3",
@@ -8092,8 +8093,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-23T18:42:57+00:00",
-            "published-time": "2026-12-23T18:43:03+00:00"
+            "time": "2026-12-23T23:40:18+00:00",
+            "published-time": "2026-12-23T23:40:23+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -9349,6 +9350,7 @@
     "aliases": [],
     "minimum-stability": "dev",
     "stability-flags": {
+        "ezyang/htmlpurifier": 20,
         "roave/security-advisories": 20
     },
     "prefer-stable": true,

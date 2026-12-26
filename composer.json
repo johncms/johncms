@@ -40,7 +40,7 @@
         "compolomus/pagination": "^1.2",
         "composer/semver": "^3.4",
         "dragonmantank/cron-expression": "^3.4",
-        "ezyang/htmlpurifier": "^4.13",
+        "ezyang/htmlpurifier": "dev-master#4a7c7b82544c5afe5d36b87807c15ce277190495",
         "gettext/gettext": "^5.5",
         "gettext/php-scanner": "^2.0",
         "gettext/translator": "^1.0",
