@@ -54,7 +54,7 @@ msgstr ""
 msgid "Changes saved. The banner is shown to every visitor again."
 msgstr ""
 
-#: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:67
+#: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:68
 msgid "Cookie banner"
 msgstr ""
 
@@ -62,56 +62,64 @@ msgstr ""
 msgid "Manage the consents and the cookie banner"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:31
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:32
 msgid "Banner text"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:39
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:40
 #: modules/johncms/consent/templates/admin/form.twig:56
 msgid "Text"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:43
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:44
 msgid "Leave empty to use the default text with a link to the Privacy Policy."
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:44
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:45
 msgid "You can use simple HTML tags in the text, for example links:"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:49
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:50
 msgid "Visitors with this language see now"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:55
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:56
 msgid "The default text of the site with a link to the Privacy Policy."
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:60
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:68
 msgid "The preview shows the saved text."
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:71
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:79
 msgid "Showing"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:76
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:84
 msgid "Enable banner"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:77
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:85
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:81
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr ""
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr ""
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:97
 msgid "Ask every visitor again"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:82
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:98
 msgid "Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more."
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:84
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:100
 msgid "Version of the consent: %d"
 msgstr ""
 

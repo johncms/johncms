@@ -215,6 +215,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:142
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:166
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:208
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:92
 msgid "Counters"
 msgstr ""
 

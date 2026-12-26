@@ -233,8 +233,15 @@ figure {
     }
   }
 
-  &__accept {
-    width: 100%;
+  // The choices are equal in size; a language with long words puts one under another.
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+
+    .btn {
+      flex: 1 1 auto;
+    }
   }
 }
 

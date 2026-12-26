@@ -8,6 +8,7 @@
     @var array  default_language code, name.
     @var string languages_url
     @var bool   enabled
+    @var bool   offer_necessary  Whether a visitor may refuse everything but the necessary cookies.
     @var int    version          What a visitor's acceptance is remembered for.
     @var array  texts            Text of the banner, keyed by language code.
     @var array  previews         What a visitor of each language sees now: sanitized markup, or
@@ -55,7 +56,14 @@
                                         <span class="text-body-secondary">{{ __('The default text of the site with a link to the Privacy Policy.') }}</span>
                                     {% endif %}
                                 </div>
-                                <span class="btn btn-primary btn-sm" aria-hidden="true">{{ d__('system', 'Accept') }}</span>
+                                {% if offer_necessary %}
+                                    <div class="d-flex flex-wrap gap-2" aria-hidden="true">
+                                        <span class="btn btn-primary btn-sm">{{ d__('system', 'Accept all') }}</span>
+                                        <span class="btn btn-outline-secondary btn-sm">{{ d__('system', 'Only necessary') }}</span>
+                                    </div>
+                                {% else %}
+                                    <span class="btn btn-primary btn-sm" aria-hidden="true">{{ d__('system', 'Accept') }}</span>
+                                {% endif %}
                             </div>
                             <div class="form-text">{{ __('The preview shows the saved text.') }}</div>
                         </div>
@@ -75,6 +83,14 @@
                         <input type="checkbox" class="form-check-input" role="switch" name="cookie_banner_enabled" value="1" id="cookie_banner_enabled"{% if enabled %} checked{% endif %}>
                         <label class="form-check-label" for="cookie_banner_enabled">{{ __('Enable banner') }}</label>
                         <div class="form-text mt-0">{{ __('The banner asks a visitor once and remembers the answer in the browser.') }}</div>
+                    </div>
+                    <div class="form-check form-switch">
+                        <input type="checkbox" class="form-check-input" role="switch" name="cookie_banner_necessary" value="1" id="cookie_banner_necessary"{% if offer_necessary %} checked{% endif %}>
+                        <label class="form-check-label" for="cookie_banner_necessary">{{ __('Show the “Only necessary” button') }}</label>
+                        <div class="form-text mt-0">
+                            {{ __('A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.') }}
+                            <a href="/admin/counters">{{ d__('admin', 'Counters') }}</a>
+                        </div>
                     </div>
                     <div class="form-check form-switch">
                         <input type="checkbox" class="form-check-input" role="switch" name="cookie_banner_reshow" value="1" id="cookie_banner_reshow">

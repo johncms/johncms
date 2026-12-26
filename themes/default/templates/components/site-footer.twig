@@ -5,6 +5,8 @@
     (d__('system', 'Personal Data Processing Policy')): config('johncms.personal_data_policy_url')|default(''),
     (d__('system', 'Cookie Policy')): config('johncms.cookie_policy_url')|default('')
 }|filter(url => url is not empty) %}
+{# Opens the cookie banner again (site-cookie-consent.twig), to change the choice made in it. #}
+{% set cookie_settings = config('johncms.cookie_banner_enabled') and config('johncms.cookie_banner_necessary') %}
 {% set counters = analytics() %}
 {#
     Counters come first and alone: their height is unknown and many of them draw nothing, so no
@@ -18,9 +20,10 @@
             </div>
         {% endif %}
         <div class="site-footer__site">
-            {% if legal_links %}
+            {% if legal_links or cookie_settings %}
                 <nav class="site-footer__links" aria-label="{{ d__('system', 'Information') }}">
                     {% for label, url in legal_links %}<a href="{{ url }}">{{ label }}</a>{% endfor %}
+                    {% if cookie_settings %}<button type="button" class="site-footer__button" data-cookie-settings>{{ d__('system', 'Cookie settings') }}</button>{% endif %}
                 </nav>
             {% endif %}
             <p class="site-footer__copyright">

@@ -40,4 +40,16 @@ final class UpdateCookieBannerSettingsUseCaseTest extends TestCase
 
         self::assertSame(2, $config->saved['cookie_banner_version']);
     }
+
+    public function testTheChoiceOfTheNecessaryCookiesIsSaved(): void
+    {
+        $config = new FakeSystemConfigRepository();
+        $useCase = new UpdateCookieBannerSettingsUseCase($config);
+
+        $useCase->execute(new CookieBannerSettingsDTO(1, [], offerNecessary: true));
+        self::assertSame(1, $config->saved['cookie_banner_necessary']);
+
+        $useCase->execute(new CookieBannerSettingsDTO(1, []));
+        self::assertSame(0, $config->saved['cookie_banner_necessary']);
+    }
 }

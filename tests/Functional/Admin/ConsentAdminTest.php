@@ -127,6 +127,25 @@ final class ConsentAdminTest extends FunctionalTestCase
         self::assertStringContainsString('&lt;a href=&quot;/consent/cookie-policy/&quot;&gt;', $content);
     }
 
+    public function testTheBannerOffersTheNecessaryCookiesOnlyWhenTheSiteAsksForIt(): void
+    {
+        $page = fn (int $necessary): string => $this->withConfig(
+            ['johncms' => ['cookie_banner_enabled' => 1, 'cookie_banner_necessary' => $necessary]],
+            fn (): string => (string) $this->handleRequest('/')->getContent()
+        );
+
+        $plain = $page(0);
+        self::assertStringContainsString('id="cookie-consent-accept"', $plain);
+        self::assertStringNotContainsString('id="cookie-consent-necessary"', $plain);
+        self::assertStringNotContainsString('class="site-footer__button"', $plain);
+
+        $choice = $page(1);
+        self::assertStringContainsString('id="cookie-consent-accept"', $choice);
+        self::assertStringContainsString('id="cookie-consent-necessary"', $choice);
+        // The way back to the choice, once it is made.
+        self::assertStringContainsString('class="site-footer__button" data-cookie-settings', $choice);
+    }
+
     public function testDeleteConfirmationSupportsModalAndPlainPage(): void
     {
         $consent = Consent::query()->create([

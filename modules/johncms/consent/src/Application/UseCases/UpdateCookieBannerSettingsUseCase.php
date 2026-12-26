@@ -26,6 +26,7 @@ final readonly class UpdateCookieBannerSettingsUseCase
 
         $config['cookie_banner_enabled'] = $dto->enabled;
         $config['cookie_banner_version'] = $dto->reshow ? $version + 1 : $version;
+        $config['cookie_banner_necessary'] = $dto->offerNecessary ? 1 : 0;
         $config['cookie_banner_text'] = $dto->texts;
 
         $this->configRepository->saveJohncms($config);

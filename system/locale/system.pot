@@ -1844,13 +1844,27 @@ msgstr ""
 msgid "Log In"
 msgstr ""
 
-#: themes/default/templates/components/site-cookie-consent.twig:13
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr ""
+
+#: themes/default/templates/components/site-cookie-consent.twig:21
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr ""
 
-#: themes/default/templates/components/site-cookie-consent.twig:16
-#: modules/johncms/consent/templates/admin/cookie-banner.twig:58
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr ""
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:65
 msgid "Accept"
+msgstr ""
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
 msgstr ""
 
 #: themes/default/templates/components/site-footer.twig:3
@@ -1869,13 +1883,17 @@ msgstr ""
 msgid "Cookie Policy"
 msgstr ""
 
-#: themes/default/templates/components/site-footer.twig:22
+#: themes/default/templates/components/site-footer.twig:24
 #: themes/default/templates/components/style-guide/examples/badges.twig:10
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr ""
 
-#: themes/default/templates/components/site-footer.twig:28
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr ""
+
+#: themes/default/templates/components/site-footer.twig:31
 msgid "Powered by %s"
 msgstr ""
 

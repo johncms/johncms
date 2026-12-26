@@ -1,4 +1,9 @@
-{# The consent version and persistence contract remain shared with analytics. #}
+{#
+    The cookie banner. The browser remembers the version of the consent the visitor answered:
+    cookie_consent_accepted for everything, cookie_consent_necessary for the necessary cookies only.
+    The version, the first key and the event are shared with the counters (Counters.php), which load
+    on the acceptance alone.
+#}
 {% set banner = cookie_banner() %}
 {% if banner %}
     <div id="cookie-consent-banner" class="cookie-consent-banner" style="display: none;">
@@ -10,35 +15,72 @@
                 {% set privacy_url = config('johncms.privacy_policy_url')|default('') %}
                 {% set open_tag = privacy_url ? '<a href="' ~ privacy_url|e('html_attr') ~ '">' : '' %}
                 {% set close_tag = privacy_url ? '</a>' : '' %}
-                {{ d__('system', 'We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s.', open_tag, close_tag)|raw }}
+                {% if banner.offer_necessary %}
+                    {{ d__('system', 'We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s.', open_tag, close_tag)|raw }}
+                {% else %}
+                    {{ d__('system', 'We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s.', open_tag, close_tag)|raw }}
+                {% endif %}
             {% endif %}
         </div>
-        <button type="button" id="cookie-consent-accept" class="btn btn-primary btn-sm cookie-consent-banner__accept">{{ d__('system', 'Accept') }}</button>
+        <div class="cookie-consent-banner__actions">
+            <button type="button" id="cookie-consent-accept" class="btn btn-primary btn-sm">{{ banner.offer_necessary ? d__('system', 'Accept all') : d__('system', 'Accept') }}</button>
+            {% if banner.offer_necessary %}
+                <button type="button" id="cookie-consent-necessary" class="btn btn-outline-secondary btn-sm">{{ d__('system', 'Only necessary') }}</button>
+            {% endif %}
+        </div>
     </div>
     <script>
         (function () {
             var version = '{{ banner.version|e('js') }}';
             var banner = document.getElementById('cookie-consent-banner');
-            var button = document.getElementById('cookie-consent-accept');
-            if (!banner || !button) {
+            var accept = document.getElementById('cookie-consent-accept');
+            var necessary = document.getElementById('cookie-consent-necessary');
+            if (!banner || !accept) {
                 return;
             }
-            var accepted = null;
-            try {
-                accepted = localStorage.getItem('cookie_consent_accepted');
-            } catch (e) {
-                accepted = null;
-            }
-            if (accepted !== version) {
-                banner.style.display = 'block';
-            }
-            button.addEventListener('click', function () {
+
+            function answered(key) {
                 try {
-                    localStorage.setItem('cookie_consent_accepted', version);
+                    return localStorage.getItem(key) === version;
+                } catch (e) {
+                    return false;
+                }
+            }
+
+            function remember(key, otherKey) {
+                try {
+                    localStorage.setItem(key, version);
+                    localStorage.removeItem(otherKey);
                 } catch (e) {
                 }
                 banner.style.display = 'none';
+            }
+
+            if (!answered('cookie_consent_accepted') && !answered('cookie_consent_necessary')) {
+                banner.style.display = 'block';
+            }
+
+            accept.addEventListener('click', function () {
+                remember('cookie_consent_accepted', 'cookie_consent_necessary');
                 document.dispatchEvent(new CustomEvent('cookie-consent-accepted'));
+            });
+
+            if (necessary) {
+                necessary.addEventListener('click', function () {
+                    var withdrawn = answered('cookie_consent_accepted');
+                    remember('cookie_consent_necessary', 'cookie_consent_accepted');
+                    // The counters are running already: only a page without them stops them.
+                    if (withdrawn) {
+                        location.reload();
+                    }
+                });
+            }
+
+            document.addEventListener('click', function (event) {
+                if (event.target.closest('[data-cookie-settings]')) {
+                    banner.style.display = 'block';
+                    accept.focus();
+                }
             });
         })();
     </script>

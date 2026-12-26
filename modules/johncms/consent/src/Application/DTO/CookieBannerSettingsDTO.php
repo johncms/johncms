@@ -11,11 +11,14 @@ final readonly class CookieBannerSettingsDTO
      * @param bool                  $reshow Ask every visitor again: the version of the consent
      *                                      goes up, and an acceptance of the old one no longer
      *                                      counts.
+     * @param bool                  $offerNecessary Let a visitor refuse everything but the
+     *                                      necessary cookies.
      */
     public function __construct(
         public int $enabled,
         public array $texts,
         public bool $reshow = false,
+        public bool $offerNecessary = false,
     ) {
     }
 }

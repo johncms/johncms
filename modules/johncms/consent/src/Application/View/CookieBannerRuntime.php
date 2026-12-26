@@ -26,7 +26,7 @@ final readonly class CookieBannerRuntime implements RuntimeExtensionInterface
     }
 
     /**
-     * @return null|array{text: ?Markup, version: int}
+     * @return null|array{text: ?Markup, version: int, offer_necessary: bool}
      */
     public function banner(): ?array
     {
@@ -40,8 +40,9 @@ final readonly class CookieBannerRuntime implements RuntimeExtensionInterface
         );
 
         return [
-            'text'    => $text === '' ? null : new Markup($this->formatter->toHtml($text), 'UTF-8'),
-            'version' => (int) config('johncms.cookie_banner_version', 1),
+            'text'            => $text === '' ? null : new Markup($this->formatter->toHtml($text), 'UTF-8'),
+            'version'         => (int) config('johncms.cookie_banner_version', 1),
+            'offer_necessary' => ! empty(config('johncms.cookie_banner_necessary')),
         ];
     }
 }

@@ -1,5 +1,5 @@
 ---
-source: dd6f392be5
+source: 97b74ddf40
 description: How to display consents in forms and log their acceptance
 ---
 
@@ -208,3 +208,7 @@ Consents without text are simply a title with its own links. Use them when the r
 ## Cookie banner
 
 The module also handles the cookie banner. Configure it separately in the admin panel (**Cookie banner**): enable it and set the text and version for each language. Modules do not need to connect anything in code; the banner is displayed automatically.
+
+By default, the banner has a single “Accept” button. The **Show the “Only necessary” button** switch lets a visitor refuse all other cookies and adds a “Cookie settings” link to the footer of the site, where the choice can be changed.
+
+The choice is kept in the `localStorage` of the browser together with the version of the banner: `cookie_consent_accepted` means everything is accepted, `cookie_consent_necessary` means the necessary cookies only. Counters with “Load only after cookie consent” turned on wait for the consent. A script of your own that needs the consent checks the first key and listens for the `cookie-consent-accepted` event on `document`.

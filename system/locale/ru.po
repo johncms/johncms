@@ -1818,6 +1818,22 @@ msgstr "Авторизоваться"
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "Мы используем файлы cookie для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с нашей %sПолитикой конфиденциальности%s."
 
+#: themes/default/templates/components/site-cookie-consent.twig
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "Мы используем файлы cookie для улучшения работы сайта. Вы можете принять все или только обязательные. Подробнее — в нашей %sПолитике конфиденциальности%s."
+
+#: themes/default/templates/components/site-cookie-consent.twig
+msgid "Accept all"
+msgstr "Принять все"
+
+#: themes/default/templates/components/site-cookie-consent.twig
+msgid "Only necessary"
+msgstr "Только обязательные"
+
+#: themes/default/templates/components/site-footer.twig
+msgid "Cookie settings"
+msgstr "Настройки cookie"
+
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"

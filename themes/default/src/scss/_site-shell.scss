@@ -627,6 +627,17 @@
 // Beside the links the copyright keeps to the end; alone on a line it starts at the edge.
 .site-footer__site { justify-content: space-between; }
 .site-footer__copyright { gap: .25rem .5rem; margin: 0; }
+// Reads as the links beside it, though it opens the cookie banner instead of a page.
+.site-footer__button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+
+  &:hover { color: var(--fg); text-decoration: underline; }
+}
 .site-footer__powered::before {
   content: '·';
   margin-inline-end: .5rem;

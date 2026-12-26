@@ -30,6 +30,8 @@
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Баннер спрашивает посетителя один раз и запоминает ответ в браузере.',
       'Ask every visitor again' => 'Спросить всех заново',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Включите, если изменился текст или cookie сайта: все, кто уже принял баннер, увидят его ещё раз.',
+      'Show the “Only necessary” button' => 'Показывать кнопку «Только обязательные»',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Посетитель сможет отказаться от остальных cookie: тогда счётчики, которые ждут согласия на cookie, не загрузятся. Изменить выбор можно по ссылке в подвале сайта.',
       'Version of the consent: %d' => 'Версия согласия: %d',
       'Are you sure you want to delete this consent?' => 'Вы уверены, что хотите удалить это согласие?',
       'Version' => 'Версия',

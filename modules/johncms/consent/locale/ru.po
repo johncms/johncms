@@ -122,6 +122,14 @@ msgstr "Спросить всех заново"
 msgid "Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more."
 msgstr "Включите, если изменился текст или cookie сайта: все, кто уже принял баннер, увидят его ещё раз."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig
+msgid "Show the “Only necessary” button"
+msgstr "Показывать кнопку «Только обязательные»"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Посетитель сможет отказаться от остальных cookie: тогда счётчики, которые ждут согласия на cookie, не загрузятся. Изменить выбор можно по ссылке в подвале сайта."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:84
 msgid "Version of the consent: %d"
 msgstr "Версия согласия: %d"

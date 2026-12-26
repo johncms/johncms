@@ -51,6 +51,8 @@ return [
         'cookie_policy_url'       => '',
         'cookie_banner_enabled'   => 0,
         'cookie_banner_version'   => 1,
+        // Offer the visitor to refuse everything but the necessary cookies.
+        'cookie_banner_necessary' => 0,
         'cookie_banner_text'      => [],
         'karma'                   => [
             'karma_points' => 5,

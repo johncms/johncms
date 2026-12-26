@@ -59,6 +59,7 @@ final readonly class CookieBannerController
             enabled: $request->hasBody('cookie_banner_enabled') ? 1 : 0,
             texts: $texts,
             reshow: $request->hasBody('cookie_banner_reshow'),
+            offerNecessary: $request->hasBody('cookie_banner_necessary'),
         );
     }
 
@@ -90,6 +91,7 @@ final readonly class CookieBannerController
             'default_language' => $this->languageOptions->defaultLanguage(),
             'languages_url'    => AdminLanguageOptions::LANGUAGES_URL,
             'enabled'          => ! empty($config['cookie_banner_enabled']),
+            'offer_necessary'  => ! empty($config['cookie_banner_necessary']),
             'version'          => $this->currentVersion(),
             'texts'            => $texts,
             'previews'         => $previews,
