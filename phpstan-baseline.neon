@@ -655,7 +655,7 @@ parameters:
 			path: modules/johncms/redirect/src/Infrastructure/Persistence/Repository/EloquentAdsRepository.php
 
 		-
-			message: '#^Comparison operation "\<" between int\<80400, 80699\> and 80400 is always false\.$#'
+			message: '#^Comparison operation "\<" between int\<80401, 80699\> and 80401 is always false\.$#'
 			identifier: smaller.alwaysFalse
 			count: 1
 			path: public/install/index.php

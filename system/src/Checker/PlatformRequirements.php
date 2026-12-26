@@ -7,7 +7,7 @@ namespace Johncms\Checker;
 /** Shared by the installer and the running site; a test keeps the Composer requirements aligned. */
 final class PlatformRequirements
 {
-    public const string PHP = '^8.4';
+    public const string PHP = '^8.4.1';
 
     public const array EXTENSIONS = ['dom', 'gd', 'json', 'libxml', 'mbstring', 'pdo', 'simplexml', 'zip'];
 

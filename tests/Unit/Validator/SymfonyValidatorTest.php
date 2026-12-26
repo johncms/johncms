@@ -49,7 +49,7 @@ final class SymfonyValidatorTest extends TestCase
 
         self::assertFalse($result->isValid());
         self::assertSame(['name'], array_keys($result->getErrors()));
-        self::assertContainsOnly('string', $result->getErrors()['name']);
+        self::assertContainsOnlyString($result->getErrors()['name']);
     }
 
     public function testAFieldStopsAtItsFirstFailingRule(): void

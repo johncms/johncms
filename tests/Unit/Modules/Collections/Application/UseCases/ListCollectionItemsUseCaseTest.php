@@ -48,7 +48,7 @@ final class ListCollectionItemsUseCaseTest extends TestCase
         $listed = new ContentCollectionField(['code' => 'price', 'in_list' => true]);
         $hidden = new ContentCollectionField(['code' => 'body', 'in_list' => false]);
         $fields = $this->createMock(ContentCollectionFieldRepositoryInterface::class);
-        $fields->method('getByCollection')->with(1)->willReturn(new Collection([$listed, $hidden]));
+        $fields->expects(self::atLeastOnce())->method('getByCollection')->with(1)->willReturn(new Collection([$listed, $hidden]));
 
         $useCase = new ListCollectionItemsUseCase(
             $this->createMock(ContentCollectionItemRepositoryInterface::class),

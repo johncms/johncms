@@ -46,7 +46,7 @@ final class PhpChecksTest extends TestCase
     public static function versions(): iterable
     {
         yield ['8.3.30', CheckStatus::Failed];
-        yield ['8.4.0', CheckStatus::Passed];
+        yield ['8.4.1', CheckStatus::Passed];
         yield ['8.5.1', CheckStatus::Passed];
         yield ['9.0.0', CheckStatus::Failed];
     }
@@ -123,7 +123,7 @@ final class PhpChecksTest extends TestCase
     }
 
     /** @param list<string> $missing @param array<string, string> $ini */
-    private function php(string $version = '8.4.0', array $missing = [], array $ini = [], string $sapi = 'fpm-fcgi'): PhpEnvironmentInterface
+    private function php(string $version = '8.4.1', array $missing = [], array $ini = [], string $sapi = 'fpm-fcgi'): PhpEnvironmentInterface
     {
         $php = $this->createMock(PhpEnvironmentInterface::class);
         $php->method('version')->willReturn($version);

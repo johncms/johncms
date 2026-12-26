@@ -60,7 +60,7 @@ JohnCMS is a multilingual CMS with a long-lived codebase that is gradually being
 
 Tech stack:
 
-* PHP 8.4
+* PHP 8.4.1+
 * MySQL
 * Bootstrap
 * selective Vue components

@@ -19,8 +19,8 @@ use Johncms\View\Twig\TwigRenderer;
 use Symfony\Component\HttpFoundation\RequestStack;
 
 // Check the current PHP version
-if (PHP_VERSION_ID < 80400) {
-    die('<div style="text-align: center; font-size: xx-large"><strong>ERROR!</strong><br>Your needs PHP 8.4 or higher</div>');
+if (PHP_VERSION_ID < 80401) {
+    die('<div style="text-align: center; font-size: xx-large"><strong>ERROR!</strong><br>Your needs PHP 8.4.1 or higher</div>');
 }
 
 // Resolved from __DIR__: this line runs before the constants are defined.

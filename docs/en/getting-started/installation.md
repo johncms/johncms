@@ -1,5 +1,5 @@
 ---
-source: d10886bcfe
+source: 97c87d8231
 ---
 
 # Installation and requirements
@@ -9,7 +9,7 @@ source: d10886bcfe
 To run JohnCMS, your hosting needs the following software:
 
 * Apache or nginx web server
-* PHP 8.4 or later
+* PHP 8.4.1 or later
 * MySQL 5.7 or later, or MariaDB 10.2 or later
 * The built-in [MySQL Native Driver (mysqlnd)](https://www.php.net/manual/en/book.mysqlnd.php) to work with MySQL
 

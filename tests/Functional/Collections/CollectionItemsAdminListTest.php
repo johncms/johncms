@@ -182,7 +182,6 @@ final class CollectionItemsAdminListTest extends FunctionalTestCase
         $html = $this->page('');
         self::assertGreaterThanOrEqual(2, substr_count($html, 'Linked record'));
         self::assertStringContainsString('#999999', $html);
-        self::assertStringContainsString('#999999', $html);
     }
 
     private function field(string $code, string $name, string $type, bool $inList): int

@@ -18,8 +18,8 @@ final class DeleteCollectionFieldUseCaseTest extends TestCase
     {
         $repository = $this->createMock(ContentCollectionFieldRepositoryInterface::class);
         $field = new ContentCollectionField(['collection_id' => 1, 'code' => 'field']);
-        $repository->method('findById')->with(4)->willReturn($field);
-        $repository->method('findForUpdate')->with(4)->willReturn($field);
+        $repository->expects(self::atLeastOnce())->method('findById')->with(4)->willReturn($field);
+        $repository->expects(self::atLeastOnce())->method('findForUpdate')->with(4)->willReturn($field);
         $repository->expects(self::once())->method('delete')->with(4);
 
         (new DeleteCollectionFieldUseCase($repository, CollectionItemWriterFactory::immediateTransaction(), $this->collections()))->execute(4);

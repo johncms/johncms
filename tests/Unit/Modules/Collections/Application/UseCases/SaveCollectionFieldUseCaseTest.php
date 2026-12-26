@@ -33,7 +33,7 @@ final class SaveCollectionFieldUseCaseTest extends TestCase
     public function testCreatesNewFieldWhenCodeIsFreeInCollection(): void
     {
         $repository = $this->createMock(ContentCollectionFieldRepositoryInterface::class);
-        $repository->method('findByCode')->with(1, 'author')->willReturn(null);
+        $repository->expects(self::atLeastOnce())->method('findByCode')->with(1, 'author')->willReturn(null);
         $created = new ContentCollectionField();
         $created->id = 1;
         $repository->expects(self::once())
@@ -56,7 +56,7 @@ final class SaveCollectionFieldUseCaseTest extends TestCase
 
         $repository = $this->createMock(ContentCollectionFieldRepositoryInterface::class);
         $repository->method('findByCode')->willReturn($existing);
-        $repository->method('findForUpdate')->with(7)->willReturn($existing);
+        $repository->expects(self::atLeastOnce())->method('findForUpdate')->with(7)->willReturn($existing);
         $repository->expects(self::once())->method('update')->with(7, self::anything());
         $repository->expects(self::never())->method('create');
 

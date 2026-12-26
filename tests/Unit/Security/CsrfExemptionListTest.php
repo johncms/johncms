@@ -42,8 +42,8 @@ final class CsrfExemptionListTest extends TestCase
     public function testNoRouteIsExemptBeyondTheAllowedList(): void
     {
         $user = new User();
-        $container = $this->createMock(ContainerInterface::class);
-        $container->method('get')->with(User::class)->willReturn($user);
+        $container = $this->createStub(ContainerInterface::class);
+        $container->method('get')->willReturnMap([[User::class, $user]]);
 
         $exempt = [];
 

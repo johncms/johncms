@@ -78,7 +78,7 @@ final class SaveCollectionUseCaseTest extends TestCase
 
         $repository = $this->createMock(ContentCollectionRepositoryInterface::class);
         $repository->method('findByCode')->willReturn($existing);
-        $repository->method('findForUpdate')->with(7)->willReturn($existing);
+        $repository->expects(self::atLeastOnce())->method('findForUpdate')->with(7)->willReturn($existing);
         $repository->expects(self::once())->method('update')->with(7, self::anything());
         $repository->expects(self::never())->method('create');
 

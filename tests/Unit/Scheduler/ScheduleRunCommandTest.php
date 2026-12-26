@@ -28,8 +28,8 @@ final class ScheduleRunCommandTest extends TestCase
 
         $command = new ScheduleRunCommand($runner, new TestScheduleHeartbeat());
         $application = new Application();
-        $application->add($failingCommand);
-        $application->add($command);
+        $application->addCommand($failingCommand);
+        $application->addCommand($command);
 
         $tester = new CommandTester($application->find('schedule:run'));
         $exitCode = $tester->execute([]);
@@ -45,7 +45,7 @@ final class ScheduleRunCommandTest extends TestCase
             $heartbeat,
         );
         $application = new Application();
-        $application->add($command);
+        $application->addCommand($command);
 
         $before = time();
         (new CommandTester($application->find('schedule:run')))->execute([]);
