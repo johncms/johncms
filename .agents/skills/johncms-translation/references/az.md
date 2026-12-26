@@ -30,6 +30,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | keywords | açar sözlər | |
 | message | mesaj | private messages, the guestbook |
 | nickname | nik | |
+| only necessary | yalnız zəruri olanlar | the button of the cookie banner |
+| page title | səhifənin başlığı | the `<title>` tag, not the heading on the page |
 | permission | icazə | |
 | post (noun) | mesaj | the forum, where the source also says `message` |
 | reaction | reaksiya | |

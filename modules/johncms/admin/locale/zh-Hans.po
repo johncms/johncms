@@ -3364,6 +3364,20 @@ msgstr "显示在首页站点名称下方的可选纯文本，与搜索引擎描
 msgid "Search engines"
 msgstr "搜索引擎"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "网页标题"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "页面上显示的标题不会改变。"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "元描述"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "关键词"

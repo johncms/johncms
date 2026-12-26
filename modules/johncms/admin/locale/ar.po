@@ -3414,6 +3414,20 @@ msgstr "نص عادي اختياري يظهر أسفل اسم الموقع في 
 msgid "Search engines"
 msgstr "محركات البحث"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "عنوان الصفحة"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "لا يتغير العنوان الظاهر في الصفحة نفسها."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "الوصف التعريفي"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "الكلمات الرئيسية"

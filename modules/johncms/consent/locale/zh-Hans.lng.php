@@ -28,6 +28,8 @@
       'Showing' => '当前显示',
       'Enable banner' => '启用提示条',
       'The banner asks a visitor once and remembers the answer in the browser.' => '提示条只会询问访客一次，并在浏览器中记住答复。',
+      'Show the “Only necessary” button' => '显示“仅必要 Cookie”按钮',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => '访客可以拒绝其他所有 Cookie：此时，等待 Cookie 同意的统计代码不会加载。访客可通过页脚中的链接更改选择。',
       'Ask every visitor again' => '重新询问所有访客',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => '站点文案或 Cookie 有变动时启用此选项，已接受提示条的访客也会再次看到它。',
       'Version of the consent: %d' => '同意条款版本：%d',

@@ -31,6 +31,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | keywords | słowa kluczowe | |
 | library | biblioteka | |
 | message | wiadomość | private messages, the guestbook |
+| only necessary | tylko niezbędne | the button of the cookie banner |
+| page title | tytuł strony | the `<title>` tag, not the heading on the page |
 | permission | uprawnienie | |
 | poll | ankieta | the forum |
 | post (noun) | post | the forum, where the source also says `message` |

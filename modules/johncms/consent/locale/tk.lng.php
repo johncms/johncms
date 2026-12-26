@@ -28,6 +28,8 @@
       'Showing' => 'Görkezilişi',
       'Enable banner' => 'Banneri işjeňleşdir',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Banner myhmandan bir gezek soraýar we jogabyny brauzerde ýatda saklaýar.',
+      'Show the “Only necessary” button' => '«Diňe zerurlar» düwmesini görkez',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Myhman galan cookie faýllaryndan ýüz öwrüp bilýär: şonda cookie faýllaryna razylyga garaşýan hasaplaýjylar ýüklenmeýär. Saýtyň aşagyndaky salgylanma arkaly saýlawy üýtgedip bolýar.',
       'Ask every visitor again' => 'Ähli myhmanlardan täzeden sora',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Saýtyň teksti ýa-da cookie faýllary üýtgände bu sazlamany işjeňleşdiriň. Öň razylyk berenleriň ählisine banner täzeden görkeziler.',
       'Version of the consent: %d' => 'Razylygyň wersiýasy: %d',

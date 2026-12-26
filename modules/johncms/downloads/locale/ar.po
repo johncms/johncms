@@ -1042,6 +1042,12 @@ msgid "Description"
 msgstr "الوصف"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "عند ترك الحقلين فارغين، يُنشأ العنوان والوصف التعريفي من الاسم والوصف."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "الملفات التي يرفعها الأعضاء"
 
@@ -1471,6 +1477,10 @@ msgstr "التعليقات في التنزيلات"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "عند تعطيل التعليقات، لا تظهر تعليقات الملفات إلا لمن يمنحهم دورهم صلاحية الاطلاع عليها رغم التعطيل."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "يخص هذان الحقلان الصفحة الرئيسية للتنزيلات. عند تركهما فارغين، يُستخدم اسمها عنوانا لها، ولا يكون لها وصف."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

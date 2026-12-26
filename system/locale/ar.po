@@ -1868,14 +1868,28 @@ msgstr "القائمة"
 msgid "Log In"
 msgstr "تسجيل الدخول"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "نستخدم ملفات تعريف الارتباط لتحسين الموقع. يمكنك قبولها كلها أو قبول الضرورية منها فقط. لمعرفة المزيد، راجع %sسياسة الخصوصية%s."
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "نستخدم ملفات تعريف الارتباط لتحسين الموقع. بمواصلة استخدامه، فإنك توافق على %sسياسة الخصوصية%s."
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "قبول الكل"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "موافق"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "الضرورية فقط"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1898,6 +1912,10 @@ msgstr "سياسة ملفات تعريف الارتباط"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "المعلومات"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "إعدادات ملفات تعريف الارتباط"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

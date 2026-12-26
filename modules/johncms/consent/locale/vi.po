@@ -114,6 +114,14 @@ msgstr "Bật thông báo"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Thông báo hỏi mỗi khách một lần và lưu câu trả lời trong trình duyệt."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Hiện nút «Chỉ cookie cần thiết»"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Khách có thể từ chối mọi cookie khác: khi đó các bộ đếm đang chờ sự đồng ý về cookie sẽ không được tải. Khách có thể đổi lựa chọn qua liên kết ở chân trang."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Hỏi lại tất cả khách truy cập"

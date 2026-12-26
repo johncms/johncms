@@ -3374,6 +3374,20 @@ msgstr "Baş sahypada saýtyň adynyň aşagynda ýerleşýän hökmany däl ý�
 msgid "Search engines"
 msgstr "Gözleg ulgamlary"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Sahypanyň ady"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Sahypanyň özünde görünýän sözbaşy üýtgemeýär."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Meta düşündiriş"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Açar sözler"

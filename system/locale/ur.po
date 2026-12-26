@@ -1832,14 +1832,28 @@ msgstr "مینو"
 msgid "Log In"
 msgstr "سائن ان کریں"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "ہم سائٹ بہتر بنانے کے لیے کوکیز استعمال کرتے ہیں۔ آپ تمام کوکیز یا صرف ضروری کوکیز قبول کر سکتے ہیں۔ مزید معلومات ہماری %sرازداری کی پالیسی%s میں ہیں۔"
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "ہم سائٹ بہتر بنانے کے لیے کوکیز استعمال کرتے ہیں۔ سائٹ کا استعمال جاری رکھ کر آپ ہماری %sرازداری کی پالیسی%s سے اتفاق کرتے ہیں۔"
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "سب قبول کریں"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "قبول کریں"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "صرف ضروری"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1862,6 +1876,10 @@ msgstr "کوکی پالیسی"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "معلومات"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "کوکی کی ترتیبات"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

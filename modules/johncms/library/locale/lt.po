@@ -653,6 +653,10 @@ msgstr ".txt failas pakeičia pirmiau pateiktą tekstą."
 msgid "Separated by commas."
 msgstr "Atskirkite kableliais."
 
+#: modules/johncms/library/templates/admin/article-form.twig:102
+msgid "Left empty, they are made from the title and the text."
+msgstr "Palikus tuščius laukus, jie sudaromi iš straipsnio pavadinimo ir teksto."
+
 #: modules/johncms/library/templates/admin/article-form.twig:122
 msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
 msgstr "Straipsnis laukia moderavimo. Jis liks eilėje, kol įjungsite šią parinktį."
@@ -1086,6 +1090,10 @@ msgstr "Bibliotekos komentarai"
 msgid "Turned off, the articles take no new comments. Those already written stay under them."
 msgstr "Išjungus šį nustatymą naujų straipsnių komentarų rašyti negalima. Jau parašyti komentarai lieka po straipsniais."
 
+#: modules/johncms/library/templates/admin/settings.twig:43
+msgid "They are for the main page of the library. Left empty, it is titled with its name and has no description."
+msgstr "Skirta pagrindiniam bibliotekos puslapiui. Palikus tuščius laukus, bus naudojamas jo paties pavadinimas, o aprašymo nebus."
+
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
 msgstr "naujas bibliotekos skyrius"
@@ -1180,6 +1188,10 @@ msgstr "Skyriaus aprašymas"
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Rodomas po pavadinimu sąraše ir po skyriaus antrašte."
+
+#: modules/johncms/library/templates/admin/section-form.twig:78
+msgid "Left empty, the section is titled with its name and has no description."
+msgstr "Palikus tuščius laukus, puslapis vadinsis taip pat kaip skyrius, o aprašymo nebus."
 
 #: modules/johncms/library/templates/admin/section-form.twig:79
 msgid "Place in the tree"

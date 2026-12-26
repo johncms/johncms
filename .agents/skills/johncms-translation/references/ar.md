@@ -36,6 +36,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | المكتبة | |
 | message | رسالة | private messages, the guestbook |
 | nickname | الكنية | |
+| only necessary | الضرورية فقط | the button of the cookie banner |
+| page title | عنوان الصفحة | the `<title>` tag, not the heading on the page |
 | poll | استطلاع | the forum |
 | post (noun) | مشاركة | the forum, where the source also says `message` |
 | reaction | تفاعل | |

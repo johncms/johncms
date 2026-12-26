@@ -1002,6 +1002,12 @@ msgid "Description"
 msgstr "აღწერა"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "თუ ცარიელს დატოვებთ, ისინი სახელისა და აღწერისგან შედგება."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "წევრების ატვირთვები"
 
@@ -1411,6 +1417,10 @@ msgstr "ჩამოტვირთვების კომენტარე�
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "გათიშვისას ფაილების კომენტარებს მხოლოდ ის მომხმარებლები დაინახავენ, რომელთა როლსაც გათიშული კომენტარების ნახვის უფლება აქვს."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "განკუთვნილია ჩამოტვირთვების მთავარი გვერდისთვის. თუ ცარიელს დატოვებთ, სათაური მისი სახელი იქნება, აღწერა კი არ ექნება."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

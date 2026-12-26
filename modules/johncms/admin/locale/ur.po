@@ -3374,6 +3374,20 @@ msgstr "صفحۂ اول پر سائٹ کے نام کے نیچے اختیاری �
 msgid "Search engines"
 msgstr "سرچ انجن"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "صفحے کا عنوان"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "صفحے پر نظر آنے والی سرخی تبدیل نہیں ہوتی۔"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "میٹا وضاحت"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "کلیدی الفاظ"

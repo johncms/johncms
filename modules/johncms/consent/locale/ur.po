@@ -114,6 +114,14 @@ msgstr "بینر فعال کریں"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "بینر ہر وزیٹر سے ایک بار پوچھتا ہے اور اس کا جواب براؤزر میں یاد رکھتا ہے۔"
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "«صرف ضروری» کا بٹن دکھائیں"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "وزیٹر باقی تمام کوکیز مسترد کر سکتا ہے: تب کوکی کی رضامندی کے منتظر کاؤنٹرز لوڈ نہیں ہوتے۔ فوٹر میں موجود لنک سے یہ انتخاب بدلا جا سکتا ہے۔"
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "ہر وزیٹر سے دوبارہ پوچھیں"

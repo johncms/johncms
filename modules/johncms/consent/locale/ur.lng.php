@@ -28,6 +28,8 @@
       'Showing' => 'دکھایا جا رہا ہے',
       'Enable banner' => 'بینر فعال کریں',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'بینر ہر وزیٹر سے ایک بار پوچھتا ہے اور اس کا جواب براؤزر میں یاد رکھتا ہے۔',
+      'Show the “Only necessary” button' => '«صرف ضروری» کا بٹن دکھائیں',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'وزیٹر باقی تمام کوکیز مسترد کر سکتا ہے: تب کوکی کی رضامندی کے منتظر کاؤنٹرز لوڈ نہیں ہوتے۔ فوٹر میں موجود لنک سے یہ انتخاب بدلا جا سکتا ہے۔',
       'Ask every visitor again' => 'ہر وزیٹر سے دوبارہ پوچھیں',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'سائٹ کا متن یا کوکیز بدلنے پر اسے فعال کریں۔ جن لوگوں نے پہلے بینر قبول کیا تھا انہیں بھی یہ دوبارہ دکھائی دے گا۔',
       'Version of the consent: %d' => 'رضامندی کا ورژن: %d',

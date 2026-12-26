@@ -28,6 +28,8 @@
       'Showing' => 'ნაჩვენებია',
       'Enable banner' => 'ბანერის ჩართვა',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'ბანერი ვიზიტორს ერთხელ ეკითხება და პასუხს ბრაუზერში იმახსოვრებს.',
+      'Show the “Only necessary” button' => 'ღილაკის „მხოლოდ აუცილებელი“ ჩვენება',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'ვიზიტორს შეუძლია უარი თქვას დანარჩენ ქუქი-ფაილებზე: მაშინ მრიცხველები, რომლებიც ქუქი-ფაილებზე თანხმობას ელოდება, არ ჩაიტვირთება. არჩევანის შეცვლა საიტის ქვედა ნაწილში მოთავსებული ბმულით შეიძლება.',
       'Ask every visitor again' => 'ყველა ვიზიტორისთვის ხელახლა კითხვა',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'ჩართეთ, როდესაც საიტის ტექსტი ან ქუქი-ფაილები შეიცვლება. ბანერს ხელახლა ნახავს ყველა, ვინც მას ადრე დაეთანხმა.',
       'Version of the consent: %d' => 'თანხმობის ვერსია: %d',

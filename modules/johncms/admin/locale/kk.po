@@ -3374,6 +3374,20 @@ msgstr "Басты бетте сайт атауының астында көрс�
 msgid "Search engines"
 msgstr "Іздеу жүйелері"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Бет тақырыбы"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Беттің өзінде көрінетін тақырып өзгермейді."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Мета-сипаттама"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Түйін сөздер"

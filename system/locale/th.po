@@ -1823,14 +1823,28 @@ msgstr "เมนู"
 msgid "Log In"
 msgstr "เข้าสู่ระบบ"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "เราใช้คุกกี้เพื่อปรับปรุงเว็บไซต์ คุณสามารถยอมรับทั้งหมดหรือเฉพาะที่จำเป็น อ่านเพิ่มเติมได้ใน %sนโยบายความเป็นส่วนตัว%s ของเรา"
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "เราใช้คุกกี้เพื่อปรับปรุงเว็บไซต์ การใช้เว็บไซต์ต่อถือว่าคุณยอมรับ %sนโยบายความเป็นส่วนตัว%s ของเรา"
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "ยอมรับทั้งหมด"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "ยอมรับ"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "เฉพาะที่จำเป็น"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1853,6 +1867,10 @@ msgstr "นโยบายคุกกี้"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "ข้อมูล"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "การตั้งค่าคุกกี้"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

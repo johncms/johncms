@@ -32,6 +32,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | китепкана | |
 | message | билдирүү | private messages, the guestbook |
 | nickname | ник | |
+| only necessary | зарылдары гана | the button of the cookie banner |
+| page title | барактын аталышы | the `<title>` tag, not the heading on the page |
 | permission | уруксат | |
 | poll | сурамжылоо | the forum |
 | post (noun) | билдирүү | the forum, where the source also says `message` |

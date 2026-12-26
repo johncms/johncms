@@ -36,6 +36,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | light, dark theme | ашық, қараңғы режим | not `күңгірт`, which is dim |
 | message | хабарлама | private messages, the guestbook |
 | nickname | лақап ат | |
+| only necessary | тек қажеттілері | the button of the cookie banner |
+| page title | бет тақырыбы | the `<title>` tag, not the heading on the page |
 | permission | рұқсат | |
 | poll | сауалнама | the forum |
 | post (noun) | хабарлама | the forum, where the source also says `message` |

@@ -20,6 +20,8 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | comment | ความคิดเห็น | |
 | consent | ความยินยอม | |
 | delete | ลบ | for good |
+| only necessary | เฉพาะที่จำเป็น | the button of the cookie banner |
+| page title | ชื่อหน้าเว็บ | the `<title>` tag, not the heading on the page |
 | remove | นำออก | take out of a list or off the site |
 | download (verb) | ดาวน์โหลด | |
 | Downloads | ดาวน์โหลด | the section of the site |

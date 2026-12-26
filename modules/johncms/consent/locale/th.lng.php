@@ -28,6 +28,8 @@
       'Showing' => 'กำลังแสดง',
       'Enable banner' => 'เปิดใช้แบนเนอร์',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'แบนเนอร์จะถามผู้เยี่ยมชมหนึ่งครั้งและจดจำคำตอบไว้ในเบราว์เซอร์',
+      'Show the “Only necessary” button' => 'แสดงปุ่ม “เฉพาะที่จำเป็น”',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'ผู้เยี่ยมชมสามารถปฏิเสธคุกกี้อื่นทั้งหมดได้ ตัวนับที่รอความยินยอมเกี่ยวกับคุกกี้จะไม่โหลดในกรณีนี้ และเปลี่ยนตัวเลือกได้จากลิงก์ที่ส่วนท้ายของเว็บไซต์',
       'Ask every visitor again' => 'ถามผู้เยี่ยมชมทุกคนอีกครั้ง',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'เปิดใช้เมื่อเปลี่ยนข้อความหรือคุกกี้ของเว็บไซต์ ผู้ที่เคยยอมรับแบนเนอร์แล้วจะเห็นแบนเนอร์อีกครั้ง',
       'Version of the consent: %d' => 'เวอร์ชันของความยินยอม: %d',

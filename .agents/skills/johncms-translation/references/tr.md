@@ -24,6 +24,8 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | comment | yorum | |
 | consent | rıza | |
 | delete | silmek | for good |
+| only necessary | yalnızca gerekli olanlar | the button of the cookie banner |
+| page title | sayfa başlığı | the `<title>` tag, not the heading on the page |
 | remove | kaldırmak | take out of a list or off the site |
 | download (verb) | indirmek | |
 | Downloads | İndirmeler | the section of the site |

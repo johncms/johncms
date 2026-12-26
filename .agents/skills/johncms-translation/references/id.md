@@ -32,6 +32,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | keywords | kata kunci | |
 | library | perpustakaan | |
 | message | pesan | private messages, the guestbook |
+| only necessary | hanya yang diperlukan | the button of the cookie banner |
+| page title | judul halaman | the `<title>` tag, not the heading on the page |
 | permission | izin | |
 | poll | jajak pendapat | the forum |
 | post (noun) | kiriman | the forum, where the source also says `message` |

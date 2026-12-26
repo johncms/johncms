@@ -28,6 +28,8 @@
       'Showing' => '顯示設定',
       'Enable banner' => '啟用橫幅',
       'The banner asks a visitor once and remembers the answer in the browser.' => '橫幅會詢問訪客一次，並在瀏覽器中記住其回答。',
+      'Show the “Only necessary” button' => '顯示「僅必要 Cookie」按鈕',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => '訪客可以拒絕其他所有 Cookie：此時，等待 Cookie 同意的計數器不會載入。訪客可透過頁尾的連結變更選擇。',
       'Ask every visitor again' => '再次詢問所有訪客',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => '橫幅文字或網站的 Cookie 變更時，可開啟此選項，讓先前已在橫幅上表示同意的訪客再次看到橫幅。',
       'Version of the consent: %d' => '同意版本：%d',

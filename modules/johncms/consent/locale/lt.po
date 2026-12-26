@@ -114,6 +114,14 @@ msgstr "Įjungti pranešimą"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Pranešime lankytojo sutikimo prašoma vieną kartą, o atsakymas įsimenamas naršyklėje."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Rodyti mygtuką „Tik būtinieji“"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Lankytojas gali atsisakyti visų kitų slapukų: tada skaitikliai, laukiantys sutikimo dėl slapukų, neįkeliami. Pasirinkimą galima pakeisti per nuorodą svetainės poraštėje."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Dar kartą paklausti visų lankytojų"

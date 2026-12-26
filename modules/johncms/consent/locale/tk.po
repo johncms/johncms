@@ -114,6 +114,14 @@ msgstr "Banneri işjeňleşdir"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Banner myhmandan bir gezek soraýar we jogabyny brauzerde ýatda saklaýar."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "«Diňe zerurlar» düwmesini görkez"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Myhman galan cookie faýllaryndan ýüz öwrüp bilýär: şonda cookie faýllaryna razylyga garaşýan hasaplaýjylar ýüklenmeýär. Saýtyň aşagyndaky salgylanma arkaly saýlawy üýtgedip bolýar."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Ähli myhmanlardan täzeden sora"

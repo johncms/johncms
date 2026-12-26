@@ -20,6 +20,8 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | comment | 评论 | |
 | consent | 同意 | |
 | delete | 删除 | for good |
+| only necessary | 仅必要 Cookie | the button of the cookie banner |
+| page title | 网页标题 | the `<title>` tag, not the heading on the page |
 | remove | 移除 | take out of a list or off the site |
 | download (verb) | 下载 | |
 | Downloads | 下载 | the section of the site |

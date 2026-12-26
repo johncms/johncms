@@ -114,6 +114,14 @@ msgstr "تفعيل الإشعار"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "يطلب الإشعار الموافقة مرة واحدة من كل زائر ويحفظ الإجابة في المتصفح."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "إظهار زر «الضرورية فقط»"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "يمكن للزائر رفض بقية ملفات تعريف الارتباط، وعندها لا تُحمّل العدادات التي تنتظر الموافقة عليها. ويتيح رابط في تذييل الموقع تغيير هذا الاختيار."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "طلب الموافقة مجددا من جميع الزوار"

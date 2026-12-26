@@ -3394,6 +3394,20 @@ msgstr "Neprivalomas paprastas tekstas po svetainės pavadinimu pradžios puslap
 msgid "Search engines"
 msgstr "Paieškos sistemos"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Puslapio pavadinimas"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Pačiame puslapyje rodoma antraštė nesikeičia."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Metaaprašymas"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Raktiniai žodžiai"

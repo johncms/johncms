@@ -28,6 +28,8 @@
       'Showing' => 'Показ',
       'Enable banner' => 'Увімкнути банер',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Банер запитує відвідувача один раз і запам\'ятовує відповідь у браузері.',
+      'Show the “Only necessary” button' => 'Показувати кнопку «Лише необхідні»',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Відвідувач може відмовитися від решти cookie: тоді лічильники, які чекають згоди на cookie, не завантажуються. Змінити вибір можна за посиланням унизу сайту.',
       'Ask every visitor again' => 'Запитати всіх знову',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Увімкніть, якщо змінився текст або cookie сайту: усі, хто вже прийняв банер, побачать його ще раз.',
       'Version of the consent: %d' => 'Версія згоди: %d',

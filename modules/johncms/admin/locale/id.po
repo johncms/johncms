@@ -3364,6 +3364,20 @@ msgstr "Teks biasa opsional di bawah nama situs pada beranda. Pengaturan ini ter
 msgid "Search engines"
 msgstr "Mesin pencari"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Judul halaman"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Judul yang tampil di halaman itu sendiri tidak berubah."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Deskripsi meta"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Kata kunci"

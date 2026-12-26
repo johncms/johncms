@@ -33,6 +33,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | biblioteka | |
 | message | poruka | private messages, the guestbook |
 | nickname | nadimak | |
+| only necessary | samo neophodni | the button of the cookie banner |
+| page title | naslov stranice | the `<title>` tag, not the heading on the page |
 | permission | dozvola | |
 | poll | anketa | the forum |
 | post (noun) | objava | the forum, where the source also says `message` |

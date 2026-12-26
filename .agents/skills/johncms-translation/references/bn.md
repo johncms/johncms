@@ -26,6 +26,8 @@ These terms have not been reviewed by a native speaker: check them against the c
 | cookie banner | কুকি ব্যানার | |
 | database | ডেটাবেস | |
 | delete | মুছে ফেলা | for good |
+| only necessary | শুধু প্রয়োজনীয় | the button of the cookie banner |
+| page title | পৃষ্ঠার শিরোনাম | the `<title>` tag, not the heading on the page |
 | remove | সরানো | take out of a list or off the site |
 | download (verb) | ডাউনলোড করা | |
 | Downloads | ডাউনলোড | the section of the site |

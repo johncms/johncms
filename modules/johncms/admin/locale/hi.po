@@ -3374,6 +3374,20 @@ msgstr "मुख्य पेज पर साइट के नाम के �
 msgid "Search engines"
 msgstr "सर्च इंजन"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "पेज का शीर्षक"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "पेज पर दिखने वाला शीर्षक नहीं बदलता।"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "मेटा विवरण"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "कीवर्ड"

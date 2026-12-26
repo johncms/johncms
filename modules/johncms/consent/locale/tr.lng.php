@@ -28,6 +28,8 @@
       'Showing' => 'Gösterim',
       'Enable banner' => 'Bildirimi etkinleştir',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Bildirim her ziyaretçiye bir kez gösterilir ve yanıtı tarayıcıda saklanır.',
+      'Show the “Only necessary” button' => '“Yalnızca gerekli olanlar” düğmesini göster',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Ziyaretçi diğer tüm çerezleri reddedebilir: bu durumda çerez iznini bekleyen sayaçlar yüklenmez. Seçim, sitenin alt kısmındaki bağlantıdan değiştirilebilir.',
       'Ask every visitor again' => 'Tüm ziyaretçilere yeniden sor',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Metin veya sitedeki çerezler değiştiğinde bu seçeneği etkinleştirin. Bildirimi kabul etmiş herkes bildirimi yeniden görür.',
       'Version of the consent: %d' => 'Rıza sürümü: %d',

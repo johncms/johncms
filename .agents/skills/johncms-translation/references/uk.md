@@ -32,6 +32,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | бібліотека | |
 | message | повідомлення | private messages, the guestbook |
 | nickname | нікнейм | |
+| only necessary | лише необхідні | the button of the cookie banner |
+| page title | заголовок сторінки | the `<title>` tag, not the heading on the page |
 | permission | дозвіл | |
 | poll | опитування | the forum |
 | post (noun) | повідомлення | the forum, where the source also says `message` |

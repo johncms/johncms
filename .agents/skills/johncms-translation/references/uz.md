@@ -32,6 +32,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | kutubxona | |
 | message | xabar | private messages, the guestbook; a letter of the mail is `xat` |
 | nickname | taxallus | |
+| only necessary | faqat zarurlari | the button of the cookie banner |
+| page title | sahifa sarlavhasi | the `<title>` tag, not the heading on the page |
 | password | parol | |
 | permission | ruxsat | |
 | poll | soʻrovnoma | the forum |

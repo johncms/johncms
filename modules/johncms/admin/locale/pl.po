@@ -3394,6 +3394,20 @@ msgstr "Opcjonalny zwykły tekst pod nazwą serwisu na stronie głównej. Jest n
 msgid "Search engines"
 msgstr "Wyszukiwarki"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Tytuł strony"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Nagłówek widoczny na samej stronie się nie zmienia."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Metaopis"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Słowa kluczowe"

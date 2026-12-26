@@ -3364,6 +3364,20 @@ msgstr "Văn bản thuần tùy chọn dưới tên trang web trên trang chủ.
 msgid "Search engines"
 msgstr "Công cụ tìm kiếm"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Tiêu đề trang"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Tiêu đề hiển thị trên chính trang đó không thay đổi."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Mô tả meta"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Từ khóa"

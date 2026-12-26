@@ -3374,6 +3374,20 @@ msgstr "متن سادهٔ اختیاری زیر نام سایت در صفحهٔ 
 msgid "Search engines"
 msgstr "موتورهای جستجو"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "عنوان صفحه"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "عنوانی که در خود صفحه دیده می‌شود تغییر نمی‌کند."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "توضیحات متا"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "کلیدواژه‌ها"

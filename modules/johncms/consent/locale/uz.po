@@ -114,6 +114,14 @@ msgstr "Bannerni yoqish"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Banner tashrif buyuruvchidan bir marta soʻraydi va javobni brauzerda saqlaydi."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "«Faqat zarurlari» tugmasini koʻrsatish"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Tashrif buyuruvchi qolgan cookie fayllarini rad etishi mumkin: bunda cookie fayllariga rozilikni kutayotgan hisoblagichlar yuklanmaydi. Tanlovni saytning pastki qismidagi havola orqali oʻzgartirish mumkin."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Barcha tashrif buyuruvchilardan qayta soʻrash"

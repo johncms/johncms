@@ -28,6 +28,8 @@
       'Showing' => 'Kuvatakse',
       'Enable banner' => 'Lülita riba sisse',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Riba küsib külastajalt nõusolekut üks kord ja jätab vastuse brauseris meelde.',
+      'Show the “Only necessary” button' => 'Näita nuppu „Ainult vajalikud“',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Külastaja võib kõigist muudest küpsistest keelduda: siis ei laadita loendureid, mis ootavad küpsiste nõusolekut. Valikut saab muuta saidi jaluses oleva lingi kaudu.',
       'Ask every visitor again' => 'Küsi kõigilt külastajatelt uuesti',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Lülita see sisse, kui saidi tekst või küpsised muutuvad. Kõigile, kes juba nõusoleku andsid, kuvatakse riba uuesti.',
       'Version of the consent: %d' => 'Nõusoleku versioon: %d',

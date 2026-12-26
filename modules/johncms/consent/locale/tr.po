@@ -114,6 +114,14 @@ msgstr "Bildirimi etkinleştir"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Bildirim her ziyaretçiye bir kez gösterilir ve yanıtı tarayıcıda saklanır."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "“Yalnızca gerekli olanlar” düğmesini göster"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Ziyaretçi diğer tüm çerezleri reddedebilir: bu durumda çerez iznini bekleyen sayaçlar yüklenmez. Seçim, sitenin alt kısmındaki bağlantıdan değiştirilebilir."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Tüm ziyaretçilere yeniden sor"

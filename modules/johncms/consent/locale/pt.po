@@ -114,6 +114,14 @@ msgstr "Ativar o banner"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "O banner pergunta uma vez ao visitante e memoriza a resposta no navegador."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Mostrar o botão “Somente os necessários”"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "O visitante pode recusar todos os outros cookies: nesse caso, os contadores que aguardam o consentimento não são carregados. Um link no rodapé permite mudar a escolha."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Perguntar novamente a todos os visitantes"

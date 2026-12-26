@@ -992,6 +992,12 @@ msgid "Description"
 msgstr "คำอธิบาย"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "หากเว้นว่าง ระบบจะสร้างจากชื่อและคำอธิบาย"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "การอัปโหลดของสมาชิก"
 
@@ -1396,6 +1402,10 @@ msgstr "ความคิดเห็นในส่วนดาวน์โห
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "เมื่อปิด เฉพาะผู้ที่มีบทบาทซึ่งอนุญาตให้เห็นความคิดเห็นได้อยู่แล้วเท่านั้นที่จะเห็นความคิดเห็นของไฟล์"
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "สำหรับหน้าหลักของดาวน์โหลด หากเว้นว่าง ระบบจะใช้ชื่อของหน้านั้นและไม่มีคำอธิบาย"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

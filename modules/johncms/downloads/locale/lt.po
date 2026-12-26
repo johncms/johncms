@@ -1022,6 +1022,12 @@ msgid "Description"
 msgstr "Aprašymas"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "Palikus tuščius laukus, jie sudaromi iš pavadinimo ir aprašymo."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "Vartotojų įkėlimai"
 
@@ -1441,6 +1447,10 @@ msgstr "Atsisiuntimų komentarai"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Išjungus šį nustatymą failų komentarus mato tik vartotojai, kurių vaidmuo tai leidžia."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "Skirta pagrindiniam atsisiuntimų puslapiui. Palikus tuščius laukus, bus naudojamas jo paties pavadinimas, o aprašymo nebus."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

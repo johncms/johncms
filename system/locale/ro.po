@@ -1841,14 +1841,28 @@ msgstr "Meniu"
 msgid "Log In"
 msgstr "Autentifică-te"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "Folosim cookie-uri pentru a îmbunătăți site-ul. Le puteți accepta pe toate sau doar pe cele necesare. Aflați mai multe din %sPolitica de confidențialitate%s."
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "Folosim cookie-uri pentru a îmbunătăți site-ul. Dacă folosiți în continuare site-ul, acceptați %sPolitica de confidențialitate%s."
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "Acceptă toate"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "Acceptă"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "Doar cele necesare"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1871,6 +1885,10 @@ msgstr "Politica privind cookie-urile"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "Informații"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "Setări cookie-uri"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

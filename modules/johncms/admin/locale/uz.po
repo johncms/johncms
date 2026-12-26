@@ -3374,6 +3374,20 @@ msgstr "Bosh sahifada sayt nomi ostida koʻrsatiladigan ixtiyoriy oddiy matn. Qi
 msgid "Search engines"
 msgstr "Qidiruv tizimlari"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "Sahifa sarlavhasi"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "Sahifaning oʻzida koʻrinadigan sarlavha oʻzgarmaydi."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "Meta tavsif"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "Kalit soʻzlar"

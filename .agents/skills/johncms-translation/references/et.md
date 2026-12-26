@@ -32,6 +32,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | keywords | märksõnad | |
 | message | sõnum | private messages, the guestbook |
 | nickname | hüüdnimi | |
+| only necessary | ainult vajalikud | the button of the cookie banner |
+| page title | lehe tiitel | the `<title>` tag, not the heading on the page |
 | permission | õigus | |
 | poll | küsitlus | the forum |
 | post (noun) | postitus | the forum, where the source also says `message` |

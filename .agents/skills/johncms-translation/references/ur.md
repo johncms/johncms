@@ -22,6 +22,8 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | comment | تبصرہ | |
 | consent | رضامندی | |
 | delete | حذف کرنا | for good |
+| only necessary | صرف ضروری | the button of the cookie banner |
+| page title | صفحے کا عنوان | the `<title>` tag, not the heading on the page |
 | remove | ہٹانا | take out of a list or off the site |
 | download (verb) | ڈاؤن لوڈ کرنا | |
 | Downloads | ڈاؤن لوڈز | the section of the site |

@@ -1832,14 +1832,28 @@ msgstr "মেনু"
 msgid "Log In"
 msgstr "সাইন ইন করুন"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "সাইটটি আরও ভালো করতে আমরা কুকি ব্যবহার করি। আপনি সব কুকি অথবা শুধু প্রয়োজনীয়গুলো গ্রহণ করতে পারেন। বিস্তারিত জানতে আমাদের %sগোপনীয়তা নীতি%s পড়ুন।"
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "সাইটটি আরও ভালো করতে আমরা কুকি ব্যবহার করি। সাইটটি ব্যবহার করতে থাকলে ধরে নেওয়া হবে আপনি আমাদের %sগোপনীয়তা নীতি%s মেনে নিয়েছেন।"
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "সব গ্রহণ করুন"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "গ্রহণ করুন"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "শুধু প্রয়োজনীয়"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1862,6 +1876,10 @@ msgstr "কুকি নীতি"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "তথ্য"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "কুকি সেটিংস"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

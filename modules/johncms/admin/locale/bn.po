@@ -3374,6 +3374,20 @@ msgstr "প্রথম পৃষ্ঠায় সাইটের নামে
 msgid "Search engines"
 msgstr "সার্চ ইঞ্জিন"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "পৃষ্ঠার শিরোনাম"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "পৃষ্ঠায় যে শিরোনাম দেখা যায়, তা বদলায় না।"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "মেটা বিবরণ"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "কীওয়ার্ড"

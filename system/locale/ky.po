@@ -1832,14 +1832,28 @@ msgstr "Меню"
 msgid "Log In"
 msgstr "Кирүү"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "Биз сайтты жакшыртуу үчүн куки-файлдарды колдонобуз. Баарын же зарылдарын гана кабыл алсаңыз болот. Кеңири маалымат %sКупуялык саясатыбызда%s."
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "Биз сайтты жакшыртуу үчүн куки-файлдарды колдонобуз. Сайтты колдонууну улантуу менен, сиз %sКупуялык саясатыбызга%s макул болосуз."
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "Баарын кабыл алуу"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "Кабыл алуу"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "Зарылдары гана"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1862,6 +1876,10 @@ msgstr "Куки-файлдар саясаты"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "Маалымат"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "Куки-файлдардын жөндөөлөрү"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

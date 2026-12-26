@@ -639,6 +639,10 @@ msgstr ".txt faylı yuxarıdakı mətni əvəz edəcək."
 msgid "Separated by commas."
 msgstr "Vergüllə ayırın."
 
+#: modules/johncms/library/templates/admin/article-form.twig:102
+msgid "Left empty, they are made from the title and the text."
+msgstr "Boş saxlanılsa, məqalənin başlığından və mətnindən yaradılır."
+
 #: modules/johncms/library/templates/admin/article-form.twig:122
 msgid "The article is waiting for moderation. It stays in the queue until you turn this on."
 msgstr "Məqalə yoxlama gözləyir. Bu seçimi yandırana qədər növbədə qalacaq."
@@ -1058,6 +1062,10 @@ msgstr "Kitabxanada şərhlər"
 msgid "Turned off, the articles take no new comments. Those already written stay under them."
 msgstr "Söndürüldükdə məqalələrə yeni şərh yazmaq olmur. Əvvəl yazılmış şərhlər məqalələrin altında qalır."
 
+#: modules/johncms/library/templates/admin/settings.twig:43
+msgid "They are for the main page of the library. Left empty, it is titled with its name and has no description."
+msgstr "Kitabxananın əsas səhifəsi üçündür. Boş saxlanılsa, səhifənin başlığı onun adı olur, təsviri isə olmur."
+
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
 msgstr "Kitabxananın yeni bölməsi"
@@ -1152,6 +1160,10 @@ msgstr "Bölmənin təsviri"
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Siyahıda adın, bölmə səhifəsində isə başlığın altında göstərilir."
+
+#: modules/johncms/library/templates/admin/section-form.twig:78
+msgid "Left empty, the section is titled with its name and has no description."
+msgstr "Boş saxlanılsa, səhifənin başlığı bölmənin adı olur, təsviri isə olmur."
 
 #: modules/johncms/library/templates/admin/section-form.twig:79
 msgid "Place in the tree"

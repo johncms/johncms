@@ -28,6 +28,8 @@
       'Showing' => 'Hiển thị',
       'Enable banner' => 'Bật thông báo',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Thông báo hỏi mỗi khách một lần và lưu câu trả lời trong trình duyệt.',
+      'Show the “Only necessary” button' => 'Hiện nút «Chỉ cookie cần thiết»',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Khách có thể từ chối mọi cookie khác: khi đó các bộ đếm đang chờ sự đồng ý về cookie sẽ không được tải. Khách có thể đổi lựa chọn qua liên kết ở chân trang.',
       'Ask every visitor again' => 'Hỏi lại tất cả khách truy cập',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Bật tùy chọn này khi nội dung hoặc cookie của trang web thay đổi. Những người đã đồng ý sẽ thấy lại thông báo.',
       'Version of the consent: %d' => 'Phiên bản yêu cầu đồng ý: %d',

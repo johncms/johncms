@@ -20,6 +20,8 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | comment | टिप्पणी | |
 | consent | सहमति | |
 | delete | मिटाना | for good |
+| only necessary | सिर्फ़ ज़रूरी | the button of the cookie banner |
+| page title | पेज का शीर्षक | the `<title>` tag, not the heading on the page |
 | remove | हटाना | take out of a list or off the site |
 | download (verb) | डाउनलोड करना | |
 | Downloads | डाउनलोड | the section of the site |

@@ -39,6 +39,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | news | täzelik | not `habar`, which is a message or a post; the section is `Täzelikler` |
 | nickname | lakam | |
 | notifications | bildirişler | |
+| only necessary | diňe zerurlar | the button of the cookie banner |
+| page title | sahypanyň ady | the `<title>` tag, not the heading on the page |
 | password | parol | |
 | permission | rugsat | |
 | poll | ses beriş | the forum |

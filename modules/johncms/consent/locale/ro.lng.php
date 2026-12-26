@@ -28,6 +28,8 @@
       'Showing' => 'Se afișează',
       'Enable banner' => 'Activează bannerul',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Bannerul cere o singură dată acordul vizitatorului și reține răspunsul în browser.',
+      'Show the “Only necessary” button' => 'Afișează butonul „Doar cele necesare”',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Vizitatorul poate refuza toate celelalte cookie-uri: în acest caz, contoarele care așteaptă acordul nu se încarcă. Alegerea poate fi schimbată printr-un link din subsolul site-ului.',
       'Ask every visitor again' => 'Cere din nou acordul tuturor vizitatorilor',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Activați opțiunea când se schimbă textul sau cookie-urile site-ului. Toți vizitatorii care au acceptat bannerul îl vor vedea din nou.',
       'Version of the consent: %d' => 'Versiunea consimțământului: %d',

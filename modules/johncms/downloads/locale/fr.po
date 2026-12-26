@@ -1002,6 +1002,12 @@ msgid "Description"
 msgstr "Description"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "Si vous laissez ces champs vides, ils sont remplis à partir du nom et de la description."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "Téléversements des membres"
 
@@ -1411,6 +1417,10 @@ msgstr "Commentaires dans les téléchargements"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Si l’option est désactivée, seuls les utilisateurs dont le rôle autorise la lecture des commentaires peuvent encore les voir."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "Pour la page principale des téléchargements. Si vous laissez ces champs vides, elle prend son nom pour titre et n’a pas de description."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

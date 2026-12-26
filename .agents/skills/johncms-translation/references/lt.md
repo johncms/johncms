@@ -32,6 +32,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | biblioteka | |
 | message | žinutė | private messages, the guestbook |
 | nickname | slapyvardis | |
+| only necessary | tik būtinieji | the button of the cookie banner |
+| page title | puslapio pavadinimas | the `<title>` tag, not the heading on the page |
 | permission | leidimas | |
 | poll | apklausa | the forum |
 | post (noun) | pranešimas | the forum, where the source also says `message` |

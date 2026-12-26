@@ -28,6 +28,8 @@
       'Showing' => 'إعدادات العرض',
       'Enable banner' => 'تفعيل الإشعار',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'يطلب الإشعار الموافقة مرة واحدة من كل زائر ويحفظ الإجابة في المتصفح.',
+      'Show the “Only necessary” button' => 'إظهار زر «الضرورية فقط»',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'يمكن للزائر رفض بقية ملفات تعريف الارتباط، وعندها لا تُحمّل العدادات التي تنتظر الموافقة عليها. ويتيح رابط في تذييل الموقع تغيير هذا الاختيار.',
       'Ask every visitor again' => 'طلب الموافقة مجددا من جميع الزوار',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'عند تغيير النص أو ملفات تعريف الارتباط في الموقع، يتيح هذا الخيار عرض الإشعار مجددا لكل من وافق عليه.',
       'Version of the consent: %d' => 'إصدار الموافقة: %d',

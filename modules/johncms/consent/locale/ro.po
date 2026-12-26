@@ -114,6 +114,14 @@ msgstr "Activează bannerul"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Bannerul cere o singură dată acordul vizitatorului și reține răspunsul în browser."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Afișează butonul „Doar cele necesare”"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Vizitatorul poate refuza toate celelalte cookie-uri: în acest caz, contoarele care așteaptă acordul nu se încarcă. Alegerea poate fi schimbată printr-un link din subsolul site-ului."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Cere din nou acordul tuturor vizitatorilor"

@@ -28,6 +28,8 @@
       'Showing' => 'Wyświetlane',
       'Enable banner' => 'Włącz baner',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Baner pyta odwiedzającego raz i zapamiętuje odpowiedź w przeglądarce.',
+      'Show the “Only necessary” button' => 'Pokazuj przycisk „Tylko niezbędne”',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Odwiedzający może odrzucić wszystkie pozostałe pliki cookie: liczniki czekające na zgodę nie zostaną wtedy załadowane. Link w stopce pozwala zmienić wybór.',
       'Ask every visitor again' => 'Zapytaj ponownie wszystkich odwiedzających',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Włącz po zmianie treści lub plików cookie serwisu. Każdy, kto już zaakceptował baner, zobaczy go ponownie.',
       'Version of the consent: %d' => 'Wersja zgody: %d',

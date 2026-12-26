@@ -33,6 +33,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | biblioteca | |
 | message | messaggio | private messages, the guestbook |
 | nickname | nickname | |
+| only necessary | solo necessari | the button of the cookie banner |
+| page title | titolo della pagina | the `<title>` tag, not the heading on the page |
 | permission | autorizzazione | the files say `permessi` |
 | poll | sondaggio | the forum |
 | post (noun) | messaggio | the forum, where the source also says `message`; the files say `post` |

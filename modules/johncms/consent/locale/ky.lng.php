@@ -28,6 +28,8 @@
       'Showing' => 'Көрсөтүү',
       'Enable banner' => 'Баннерди күйгүзүү',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Баннер ар бир коноктон бир жолу сурап, жообун браузерде сактайт.',
+      'Show the “Only necessary” button' => '«Зарылдары гана» баскычын көрсөтүү',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Конок калган куки-файлдардан баш тарта алат: анда куки-файлдарга макулдукту күткөн эсептегичтер жүктөлбөйт. Тандоону сайттын ылдый жагындагы шилтеме аркылуу өзгөртүүгө болот.',
       'Ask every visitor again' => 'Ар бир коноктон кайра суроо',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Сайттын тексти же куки файлдары өзгөргөндө бул параметрди күйгүзүңүз. Мурда макулдук бергендердин баары баннерди кайра көрүшөт.',
       'Version of the consent: %d' => 'Макулдуктун версиясы: %d',

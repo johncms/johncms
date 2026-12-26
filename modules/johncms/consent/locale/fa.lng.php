@@ -28,6 +28,8 @@
       'Showing' => 'وضعیت نمایش',
       'Enable banner' => 'فعال کردن نوار',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'نوار فقط یک بار از هر بازدیدکننده سؤال می‌کند و پاسخ او را در مرورگر به خاطر می‌سپارد.',
+      'Show the “Only necessary” button' => 'نمایش دکمهٔ «فقط ضروری‌ها»',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'بازدیدکننده می‌تواند بقیهٔ کوکی‌ها را رد کند؛ در این صورت شمارنده‌هایی که منتظر رضایت به کوکی‌ها هستند بارگیری نمی‌شوند. با پیوندی در پایین سایت می‌توان این انتخاب را تغییر داد.',
       'Ask every visitor again' => 'درخواست دوباره از همهٔ بازدیدکنندگان',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'اگر متن یا کوکی‌های سایت تغییر کرد، این گزینه را فعال کنید. نوار برای کسانی که پیش‌تر آن را پذیرفته‌اند دوباره نمایش داده می‌شود.',
       'Version of the consent: %d' => 'نسخهٔ رضایت‌نامه: %d',

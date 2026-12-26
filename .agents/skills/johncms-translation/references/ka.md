@@ -34,6 +34,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | ბიბლიოთეკა | |
 | nickname | მეტსახელი | |
 | notifications | შეტყობინებები | |
+| only necessary | მხოლოდ აუცილებელი | the button of the cookie banner |
+| page title | გვერდის სათაური | the `<title>` tag, not the heading on the page |
 | password | პაროლი | |
 | permission | ნებართვა | |
 | poll | გამოკითხვა | the forum |

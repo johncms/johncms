@@ -1850,14 +1850,28 @@ msgstr "Meniu"
 msgid "Log In"
 msgstr "Prisijungti"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "Naudojame slapukus svetainei gerinti. Galite sutikti su visais arba tik su būtinaisiais. Daugiau skaitykite mūsų %sprivatumo politikoje%s."
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "Naudojame slapukus svetainei gerinti. Toliau naudodamiesi svetaine sutinkate su mūsų %sprivatumo politika%s."
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "Sutikti su visais"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "Sutikti"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "Tik būtinieji"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1880,6 +1894,10 @@ msgstr "Slapukų politika"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "Informacija"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "Slapukų nustatymai"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

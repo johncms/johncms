@@ -28,6 +28,8 @@
       'Showing' => 'Prikazuje se',
       'Enable banner' => 'Uključi obaveštenje',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Obaveštenje se prikazuje posetiocu jednom, a odgovor se pamti u pregledaču.',
+      'Show the “Only necessary” button' => 'Prikaži dugme „Samo neophodni“',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Posetilac može da odbije sve ostale kolačiće: tada se brojači koji čekaju saglasnost za kolačiće ne učitavaju. Izbor se može promeniti preko veze u podnožju sajta.',
       'Ask every visitor again' => 'Ponovo pitaj sve posetioce',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Uključite kada se promene tekst ili kolačići sajta. Obaveštenje će se ponovo prikazati svima koji su ga već prihvatili.',
       'Version of the consent: %d' => 'Verzija saglasnosti: %d',

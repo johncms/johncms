@@ -28,6 +28,8 @@
       'Showing' => 'अभी दिख रहा है',
       'Enable banner' => 'बैनर चालू करें',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'बैनर हर विज़िटर से एक बार पूछता है और उसका जवाब ब्राउज़र में याद रखता है।',
+      'Show the “Only necessary” button' => '“सिर्फ़ ज़रूरी” बटन दिखाएँ',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'विज़िटर बाकी सभी कुकी अस्वीकार कर सकता है: तब कुकी की सहमति का इंतज़ार करने वाले काउंटर लोड नहीं होते। फ़ुटर में मौजूद लिंक से यह विकल्प बदला जा सकता है।',
       'Ask every visitor again' => 'हर विज़िटर से फिर पूछें',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'साइट का टेक्स्ट या कुकी बदलने पर इसे चालू करें। बैनर पर पहले सहमति दे चुके सभी विज़िटर उसे फिर देखेंगे।',
       'Version of the consent: %d' => 'सहमति का संस्करण: %d',

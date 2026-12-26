@@ -114,6 +114,14 @@ msgstr "Uključi obaveštenje"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Obaveštenje se prikazuje posetiocu jednom, a odgovor se pamti u pregledaču."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Prikaži dugme „Samo neophodni“"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Posetilac može da odbije sve ostale kolačiće: tada se brojači koji čekaju saglasnost za kolačiće ne učitavaju. Izbor se može promeniti preko veze u podnožju sajta."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Ponovo pitaj sve posetioce"

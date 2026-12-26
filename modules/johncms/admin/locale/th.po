@@ -3364,6 +3364,20 @@ msgstr "ข้อความธรรมดาที่แสดงใต้ช
 msgid "Search engines"
 msgstr "เครื่องมือค้นหา"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "ชื่อหน้าเว็บ"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "หัวข้อที่แสดงบนหน้าเว็บจะไม่เปลี่ยน"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "คำอธิบายเมตา"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "คำสำคัญ"

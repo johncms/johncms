@@ -25,6 +25,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | consent form | رضایت‌نامه | a configured request for consent |
 | dashboard | پیشخوان | the admin panel |
 | delete | حذف | for good |
+| only necessary | فقط ضروری‌ها | the button of the cookie banner |
+| page title | عنوان صفحه | the `<title>` tag, not the heading on the page |
 | remove | برداشتن | take out of a list or off the site |
 | download (verb) | دانلود | |
 | Downloads | دانلودها | the section of the site |

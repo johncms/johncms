@@ -30,6 +30,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | karma | karma | |
 | keywords | cuvinte cheie | |
 | message | mesaj | private messages, the guestbook |
+| only necessary | doar cele necesare | the button of the cookie banner |
+| page title | titlul paginii | the `<title>` tag, not the heading on the page |
 | permission | permisiune | |
 | poll | sondaj | the forum |
 | post (noun) | mesaj | the forum, where the source also says `message` |

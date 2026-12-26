@@ -1002,6 +1002,12 @@ msgid "Description"
 msgstr "Açıklama"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "Boş bırakılırsa addan ve açıklamadan oluşturulur."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "Kullanıcı yüklemeleri"
 
@@ -1411,6 +1417,10 @@ msgstr "İndirmelerde yorumlar"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Bu ayar kapalıyken dosya yorumları yalnızca rolü yorumları görme izni veren kullanıcılara gösterilir."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "İndirmelerin ana sayfası içindir. Boş bırakılırsa başlık olarak sayfanın adı kullanılır ve açıklama olmaz."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

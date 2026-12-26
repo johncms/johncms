@@ -1002,6 +1002,12 @@ msgid "Description"
 msgstr "विवरण"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "खाली छोड़ने पर ये नाम और विवरण से बनाए जाते हैं।"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "सदस्यों के अपलोड"
 
@@ -1411,6 +1417,10 @@ msgstr "डाउनलोड में टिप्पणियाँ"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "टिप्पणियाँ बंद रखने पर फ़ाइलों की टिप्पणियाँ सिर्फ़ उन लोगों को दिखेंगी जिनकी भूमिका उन्हें फिर भी देखने देती है।"
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "ये डाउनलोड के मुख्य पेज के लिए हैं। खाली छोड़ने पर उसका नाम ही पेज का शीर्षक होता है और कोई विवरण नहीं होता।"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

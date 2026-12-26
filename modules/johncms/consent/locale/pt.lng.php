@@ -28,6 +28,8 @@
       'Showing' => 'Exibição',
       'Enable banner' => 'Ativar o banner',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'O banner pergunta uma vez ao visitante e memoriza a resposta no navegador.',
+      'Show the “Only necessary” button' => 'Mostrar o botão “Somente os necessários”',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'O visitante pode recusar todos os outros cookies: nesse caso, os contadores que aguardam o consentimento não são carregados. Um link no rodapé permite mudar a escolha.',
       'Ask every visitor again' => 'Perguntar novamente a todos os visitantes',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Ative esta opção quando o texto ou os cookies do site mudarem: todos que aceitaram o banner o verão novamente.',
       'Version of the consent: %d' => 'Versão do consentimento: %d',

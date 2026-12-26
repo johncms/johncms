@@ -1832,14 +1832,28 @@ msgstr "Menyu"
 msgid "Log In"
 msgstr "Tizimga kirish"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "Saytni yaxshilash uchun cookie fayllaridan foydalanamiz. Barchasini yoki faqat zarurlarini qabul qilishingiz mumkin. Batafsil maʼlumot %sMaxfiylik siyosatimizda%s."
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "Saytni yaxshilash uchun cookie fayllaridan foydalanamiz. Saytdan foydalanishda davom etsangiz, %sMaxfiylik siyosatimizga%s rozilik bildirgan boʻlasiz."
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "Barchasini qabul qilish"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "Roziman"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "Faqat zarurlari"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1862,6 +1876,10 @@ msgstr "Cookie fayllaridan foydalanish siyosati"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "Maʼlumot"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "Cookie sozlamalari"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"

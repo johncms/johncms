@@ -3374,6 +3374,20 @@ msgstr "არასავალდებულო ჩვეულებრი�
 msgid "Search engines"
 msgstr "საძიებო სისტემები"
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr "გვერდის სათაური"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr "თავად გვერდზე ნაჩვენები სათაური არ იცვლება."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr "მეტა-აღწერა"
+
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
 msgstr "საკვანძო სიტყვები"

@@ -992,6 +992,12 @@ msgid "Description"
 msgstr "Deskripsi"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "Jika dikosongkan, keduanya dibuat dari nama dan deskripsi."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "Unggahan anggota"
 
@@ -1396,6 +1402,10 @@ msgstr "Komentar di Unduhan"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Jika dinonaktifkan, komentar pada berkas hanya ditampilkan kepada pengguna yang perannya memberi izin untuk melihatnya."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "Untuk halaman utama unduhan. Jika dikosongkan, namanya menjadi judul halaman dan deskripsinya tidak ada."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

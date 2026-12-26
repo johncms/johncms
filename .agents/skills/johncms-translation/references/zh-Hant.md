@@ -34,6 +34,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | 圖書館 | |
 | message | 訊息 | private messages, the guestbook |
 | nickname | 暱稱 | |
+| only necessary | 僅必要 Cookie | the button of the cookie banner |
+| page title | 網頁標題 | the `<title>` tag, not the heading on the page |
 | permission | 權限 | |
 | poll | 投票 | the forum |
 | post (noun) | 文章 | the forum, where the source also says `message` |

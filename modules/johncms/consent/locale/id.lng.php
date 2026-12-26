@@ -28,6 +28,8 @@
       'Showing' => 'Penayangan',
       'Enable banner' => 'Aktifkan banner',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Banner akan meminta persetujuan pengunjung satu kali dan mengingat jawabannya di browser.',
+      'Show the “Only necessary” button' => 'Tampilkan tombol “Hanya yang diperlukan”',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Pengunjung dapat menolak semua kuki lainnya: penghitung yang menunggu persetujuan kuki tidak akan dimuat. Pilihan ini dapat diubah melalui tautan di bagian bawah situs.',
       'Ask every visitor again' => 'Minta persetujuan lagi kepada setiap pengunjung',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Aktifkan opsi ini saat teks atau cookie situs berubah. Banner akan ditampilkan kembali kepada semua orang yang sebelumnya telah menyetujuinya.',
       'Version of the consent: %d' => 'Versi persetujuan: %d',

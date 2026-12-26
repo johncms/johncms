@@ -28,6 +28,8 @@
       'Showing' => 'Көрсету',
       'Enable banner' => 'Баннерді қосу',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Баннер келушіден бір рет сұрап, жауабын браузерде сақтайды.',
+      'Show the “Only necessary” button' => '«Тек қажеттілері» түймесін көрсету',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Келуші қалған cookie файлдарынан бас тарта алады: ондайда cookie келісімін күтетін санауыштар жүктелмейді. Таңдауды сайттың төменгі жағындағы сілтеме арқылы өзгертуге болады.',
       'Ask every visitor again' => 'Әр келушіден қайта сұрау',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Сайт мәтіні немесе cookie файлдары өзгергенде қосыңыз: баннерді қабылдағандардың бәрі оны тағы бір рет көреді.',
       'Version of the consent: %d' => 'Келісім нұсқасы: %d',

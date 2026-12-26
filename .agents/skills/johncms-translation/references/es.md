@@ -33,6 +33,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | library | biblioteca | |
 | message | mensaje | private messages, the guestbook |
 | nickname | apodo | |
+| only necessary | solo las necesarias | the button of the cookie banner |
+| page title | título de la página | the `<title>` tag, not the heading on the page |
 | permission | permiso | |
 | poll | encuesta | the forum |
 | post (noun) | publicación | the forum, where the source also says `message` |

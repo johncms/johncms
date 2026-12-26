@@ -34,6 +34,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | message | recado | the guestbook and the admin club |
 | nickname | apelido | |
 | online | online | |
+| only necessary | somente os necessários | the button of the cookie banner |
+| page title | título da página | the `<title>` tag, not the heading on the page |
 | permission | permissão | |
 | picture, image | imagem | `foto` only in the photo album |
 | poll | enquete | the forum |

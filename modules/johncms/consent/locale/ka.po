@@ -114,6 +114,14 @@ msgstr "ბანერის ჩართვა"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "ბანერი ვიზიტორს ერთხელ ეკითხება და პასუხს ბრაუზერში იმახსოვრებს."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "ღილაკის „მხოლოდ აუცილებელი“ ჩვენება"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "ვიზიტორს შეუძლია უარი თქვას დანარჩენ ქუქი-ფაილებზე: მაშინ მრიცხველები, რომლებიც ქუქი-ფაილებზე თანხმობას ელოდება, არ ჩაიტვირთება. არჩევანის შეცვლა საიტის ქვედა ნაწილში მოთავსებული ბმულით შეიძლება."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "ყველა ვიზიტორისთვის ხელახლა კითხვა"

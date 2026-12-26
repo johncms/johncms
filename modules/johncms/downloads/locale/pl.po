@@ -1022,6 +1022,12 @@ msgid "Description"
 msgstr "Opis"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "Jeśli pola pozostaną puste, zostaną utworzone z nazwy i opisu."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "Pliki przesyłane przez użytkowników"
 
@@ -1441,6 +1447,10 @@ msgstr "Komentarze w plikach do pobrania"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Po wyłączeniu komentarze będą widoczne tylko dla osób, których rola pozwala czytać komentarze mimo wyłączenia."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "Dotyczy strony głównej plików do pobrania. Jeśli pola pozostaną puste, tytułem będzie jej nazwa, a opisu nie będzie."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

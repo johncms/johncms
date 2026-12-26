@@ -114,6 +114,14 @@ msgstr "فعال کردن نوار"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "نوار فقط یک بار از هر بازدیدکننده سؤال می‌کند و پاسخ او را در مرورگر به خاطر می‌سپارد."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "نمایش دکمهٔ «فقط ضروری‌ها»"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "بازدیدکننده می‌تواند بقیهٔ کوکی‌ها را رد کند؛ در این صورت شمارنده‌هایی که منتظر رضایت به کوکی‌ها هستند بارگیری نمی‌شوند. با پیوندی در پایین سایت می‌توان این انتخاب را تغییر داد."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "درخواست دوباره از همهٔ بازدیدکنندگان"

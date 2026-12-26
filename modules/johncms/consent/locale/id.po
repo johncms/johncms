@@ -114,6 +114,14 @@ msgstr "Aktifkan banner"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Banner akan meminta persetujuan pengunjung satu kali dan mengingat jawabannya di browser."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Tampilkan tombol “Hanya yang diperlukan”"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Pengunjung dapat menolak semua kuki lainnya: penghitung yang menunggu persetujuan kuki tidak akan dimuat. Pilihan ini dapat diubah melalui tautan di bagian bawah situs."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Minta persetujuan lagi kepada setiap pengunjung"

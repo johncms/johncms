@@ -28,6 +28,8 @@
       'Showing' => 'Anzeige',
       'Enable banner' => 'Banner aktivieren',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Das Banner fragt Besucher einmalig nach ihrer Einwilligung und merkt sich die Antwort im Browser.',
+      'Show the “Only necessary” button' => 'Schaltfläche „Nur notwendige“ anzeigen',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Besucher können alle anderen Cookies ablehnen: Zähler, die auf die Cookie-Einwilligung warten, werden dann nicht geladen. Über einen Link in der Fußzeile lässt sich die Auswahl ändern.',
       'Ask every visitor again' => 'Alle Besucher erneut fragen',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Aktiviere diese Option, wenn sich der Text oder die Cookies der Website ändern. Alle, die das Banner bereits akzeptiert haben, sehen es dann erneut.',
       'Version of the consent: %d' => 'Version der Einwilligung: %d',

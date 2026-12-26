@@ -28,6 +28,8 @@
       'Showing' => 'Göstərilir',
       'Enable banner' => 'Banneri aktiv et',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Banner hər ziyarətçidən bir dəfə soruşur və cavabı brauzerdə yadda saxlayır.',
+      'Show the “Only necessary” button' => '«Yalnız zəruri olanlar» düyməsini göstər',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Ziyarətçi qalan kukilərdən imtina edə bilər: bu halda kuki razılığını gözləyən sayğaclar yüklənmir. Saytın aşağı hissəsindəki keçid seçimi dəyişməyə imkan verir.',
       'Ask every visitor again' => 'Bütün ziyarətçilərdən yenidən soruş',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Saytın mətni və ya kukiləri dəyişdikdə bu seçimi aktiv edin. Banneri qəbul etmiş hər kəs onu yenidən görəcək.',
       'Version of the consent: %d' => 'Razılığın versiyası: %d',

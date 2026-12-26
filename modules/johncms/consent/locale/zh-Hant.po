@@ -114,6 +114,14 @@ msgstr "啟用橫幅"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "橫幅會詢問訪客一次，並在瀏覽器中記住其回答。"
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "顯示「僅必要 Cookie」按鈕"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "訪客可以拒絕其他所有 Cookie：此時，等待 Cookie 同意的計數器不會載入。訪客可透過頁尾的連結變更選擇。"
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "再次詢問所有訪客"

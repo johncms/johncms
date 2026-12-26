@@ -114,6 +114,14 @@ msgstr "Lülita riba sisse"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Riba küsib külastajalt nõusolekut üks kord ja jätab vastuse brauseris meelde."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "Näita nuppu „Ainult vajalikud“"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "Külastaja võib kõigist muudest küpsistest keelduda: siis ei laadita loendureid, mis ootavad küpsiste nõusolekut. Valikut saab muuta saidi jaluses oleva lingi kaudu."
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Küsi kõigilt külastajatelt uuesti"

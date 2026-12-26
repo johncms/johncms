@@ -28,6 +28,8 @@
       'Showing' => 'Affichage',
       'Enable banner' => 'Activer la bannière',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'La bannière s’affiche une fois par visiteur et mémorise sa réponse dans le navigateur.',
+      'Show the “Only necessary” button' => 'Afficher le bouton « Nécessaires uniquement »',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Le visiteur peut refuser tous les autres cookies : les compteurs qui attendent le consentement ne sont alors pas chargés. Un lien en pied de page lui permet de modifier son choix.',
       'Ask every visitor again' => 'Demander de nouveau à tous les visiteurs',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Activez cette option si le texte ou les cookies du site changent. La bannière s’affichera de nouveau pour les visiteurs qui l’ont déjà acceptée.',
       'Version of the consent: %d' => 'Version du consentement : %d',

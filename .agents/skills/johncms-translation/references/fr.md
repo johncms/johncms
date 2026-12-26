@@ -21,6 +21,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | consent | consentement | |
 | dashboard | tableau de bord | the admin panel |
 | delete | supprimer | for good |
+| only necessary | nécessaires uniquement | the button of the cookie banner |
+| page title | titre de la page | the `<title>` tag, not the heading on the page |
 | remove | retirer | take out of a list or off the site |
 | download (verb) | télécharger | |
 | Downloads | Téléchargements | the section of the site |

@@ -992,6 +992,12 @@ msgid "Description"
 msgstr "Mô tả"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
+#: modules/johncms/downloads/templates/admin/file-new.twig:87
+#: modules/johncms/downloads/templates/admin/file.twig:151
+msgid "Left empty, they are made from the name and the description."
+msgstr "Nếu để trống, chúng được tạo từ tên và mô tả."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "Tập tin thành viên tải lên"
 
@@ -1396,6 +1402,10 @@ msgstr "Bình luận trong mục Tải xuống"
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Khi tắt, bình luận về tập tin chỉ hiện với những người có vai trò được phép luôn xem bình luận."
+
+#: modules/johncms/downloads/templates/admin/settings.twig:43
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "Dành cho trang chính của mục Tải xuống. Nếu để trống, tiêu đề là tên của trang và không có mô tả."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"

@@ -28,6 +28,8 @@
       'Showing' => 'প্রদর্শন',
       'Enable banner' => 'ব্যানার চালু করুন',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'ব্যানারটি প্রতি দর্শনার্থীকে একবার জিজ্ঞেস করে এবং উত্তরটি ব্রাউজারে মনে রাখে।',
+      'Show the “Only necessary” button' => '“শুধু প্রয়োজনীয়” বোতামটি দেখান',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'দর্শনার্থী বাকি সব কুকি প্রত্যাখ্যান করতে পারেন: তখন কুকির সম্মতির অপেক্ষায় থাকা কাউন্টারগুলো লোড হয় না। সাইটের ফুটারের একটি লিংক থেকে এই পছন্দ বদলানো যায়।',
       'Ask every visitor again' => 'সব দর্শনার্থীকে আবার জিজ্ঞেস করুন',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'ব্যানারের লেখা বা সাইটের কুকি বদলালে এটি চালু করুন। যাঁরা আগে সম্মতি দিয়েছেন, তাঁরাও ব্যানারটি আবার দেখবেন।',
       'Version of the consent: %d' => 'সম্মতির অনুরোধের সংস্করণ: %d',

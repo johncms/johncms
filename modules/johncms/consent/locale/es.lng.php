@@ -28,6 +28,8 @@
       'Showing' => 'Visibilidad',
       'Enable banner' => 'Activar el aviso',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'El aviso se muestra una sola vez a cada visitante y la respuesta se guarda en el navegador.',
+      'Show the “Only necessary” button' => 'Mostrar el botón «Solo las necesarias»',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'El visitante puede rechazar las demás cookies: en ese caso no se cargan los contadores que esperan el consentimiento. Un enlace en el pie de página permite cambiar la elección.',
       'Ask every visitor again' => 'Volver a preguntar a todos los visitantes',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Activa esta opción si cambia el texto o las cookies del sitio. Quienes ya aceptaron el aviso lo verán de nuevo.',
       'Version of the consent: %d' => 'Versión del consentimiento: %d',

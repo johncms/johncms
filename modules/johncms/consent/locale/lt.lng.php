@@ -28,6 +28,8 @@
       'Showing' => 'Rodoma',
       'Enable banner' => 'Įjungti pranešimą',
       'The banner asks a visitor once and remembers the answer in the browser.' => 'Pranešime lankytojo sutikimo prašoma vieną kartą, o atsakymas įsimenamas naršyklėje.',
+      'Show the “Only necessary” button' => 'Rodyti mygtuką „Tik būtinieji“',
+      'A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice.' => 'Lankytojas gali atsisakyti visų kitų slapukų: tada skaitikliai, laukiantys sutikimo dėl slapukų, neįkeliami. Pasirinkimą galima pakeisti per nuorodą svetainės poraštėje.',
       'Ask every visitor again' => 'Dar kartą paklausti visų lankytojų',
       'Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more.' => 'Įjunkite, kai pasikeičia svetainės tekstas arba slapukai. Visi, kas jau davė sutikimą, vėl pamatys pranešimą.',
       'Version of the consent: %d' => 'Sutikimo versija: %d',

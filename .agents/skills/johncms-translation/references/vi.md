@@ -29,6 +29,8 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | keywords | từ khóa | |
 | library | thư viện | |
 | message | tin nhắn | private messages, the guestbook |
+| only necessary | chỉ cookie cần thiết | the button of the cookie banner |
+| page title | tiêu đề trang | the `<title>` tag, not the heading on the page |
 | permission | quyền | |
 | poll | thăm dò ý kiến | the forum |
 | post (noun) | bài đăng | the forum, where the source also says `message` |

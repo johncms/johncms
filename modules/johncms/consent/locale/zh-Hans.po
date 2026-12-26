@@ -114,6 +114,14 @@ msgstr "启用提示条"
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "提示条只会询问访客一次，并在浏览器中记住答复。"
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:89
+msgid "Show the “Only necessary” button"
+msgstr "显示“仅必要 Cookie”按钮"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:91
+msgid "A visitor may refuse all other cookies: the counters that wait for the cookie consent then do not load. A link in the footer lets them change the choice."
+msgstr "访客可以拒绝其他所有 Cookie：此时，等待 Cookie 同意的统计代码不会加载。访客可通过页脚中的链接更改选择。"
+
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "重新询问所有访客"

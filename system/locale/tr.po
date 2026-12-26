@@ -1832,14 +1832,28 @@ msgstr "Menü"
 msgid "Log In"
 msgstr "Giriş yap"
 
+#: themes/default/templates/components/site-cookie-consent.twig:19
+msgid "We use cookies to improve the site. You can accept all of them or only the necessary ones. Read more in our %sPrivacy Policy%s."
+msgstr "Siteyi iyileştirmek için çerezler kullanıyoruz. Tümünü veya yalnızca gerekli olanları kabul edebilirsiniz. Ayrıntılı bilgi için %sGizlilik Politikamızı%s okuyun."
+
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
 msgstr "Siteyi iyileştirmek için çerezler kullanıyoruz. Siteyi kullanmaya devam ederek %sGizlilik Politikamızı%s kabul etmiş olursunuz."
+
+#: themes/default/templates/components/site-cookie-consent.twig:26
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:61
+msgid "Accept all"
+msgstr "Tümünü kabul et"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
 msgstr "Kabul et"
+
+#: themes/default/templates/components/site-cookie-consent.twig:28
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:62
+msgid "Only necessary"
+msgstr "Yalnızca gerekli olanlar"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
@@ -1862,6 +1876,10 @@ msgstr "Çerez Politikası"
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
 msgstr "Bilgi"
+
+#: themes/default/templates/components/site-footer.twig:26
+msgid "Cookie settings"
+msgstr "Çerez ayarları"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"
