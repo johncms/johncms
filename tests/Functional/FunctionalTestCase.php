@@ -16,6 +16,7 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\Csrf;
+use Johncms\System\i18n\Translator;
 use Johncms\Users\User;
 use PDO;
 use PHPUnit\Framework\TestCase;
@@ -64,6 +65,10 @@ abstract class FunctionalTestCase extends TestCase
         // in the class. Under CONSOLE_MODE it holds in-memory storage (SessionFactory), and
         // clearing it keeps one test from seeing what another one wrote.
         $this->container()->get(Session::class)->clear();
+
+        // The kernel leaves the translator in the language of the last visitor. A test that
+        // translates what it expects before its first request would get the language of another test.
+        $this->container()->get(Translator::class)->setLocale((string) config('johncms.lng', 'en'));
     }
 
     protected function tearDown(): void
