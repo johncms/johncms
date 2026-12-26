@@ -25,7 +25,7 @@ final readonly class ArticleStructuredData
 
     /**
      * @param string $url         Absolute address of the article without a part.
-     * @param string $description What the article says first, as its meta description.
+     * @param string $description What the article says first, as plain text.
      * @param string $cover       Absolute address of its cover; empty when it has none.
      */
     public function describe(LibraryText $article, string $url, string $description, string $cover): void

@@ -27,6 +27,10 @@ Rules:
 * A description taken from what a user wrote (a post, an article, the description of a file) goes
   through `Johncms\Content\DescriptionExcerpt` first: it keeps the words, drops code, quotes,
   video and links, and cuts at a word.
+* A title and a description an administrator writes by hand are `Johncms\Seo\MetaTags`: nullable
+  columns `meta_title` and `meta_description`, checked by `MetaTagsValidator`, edited with
+  `@admin/components/ui/meta-tags.twig`. They stand in for the arguments of `PageMeta` only; the
+  heading, the breadcrumbs and JSON-LD keep the name and the text of the page.
 * The separator is ` — ` (em dash with spaces), followed by the translated word "Page" from `d__('system', 'Page')`.
 
 ## Canonical URL

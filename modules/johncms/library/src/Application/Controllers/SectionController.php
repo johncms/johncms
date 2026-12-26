@@ -85,23 +85,24 @@ final readonly class SectionController
             redirect($pageRedirect->url, $pageRedirect->status);
         }
 
-        $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
+        $meta = $this->pageMeta($category, $pagination->getCurrentPage());
         $page = array_slice($children, $pagination->getOffset(), $pagination->getPerPage());
         $canonical = $this->canonicalUrls->buildPaginated($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
         return new ViewResponse('@library/public/sections.twig', [
-            'title'      => $meta->title,
-            'canonical'  => $canonical,
-            'page_title' => $category->name,
-            'summary'    => (string) $category->description,
-            'stat'       => [
+            'title'       => $meta->title,
+            'description' => $meta->description,
+            'canonical'   => $canonical,
+            'page_title'  => $category->name,
+            'summary'     => (string) $category->description,
+            'stat'        => [
                 'sections' => count($children),
                 'articles' => $tree->articlesWithin($id),
             ],
-            'sections'   => $this->sectionCards->under($tree, $id, $page),
-            'manage_url' => $this->manageUrl($id),
-            'pagination' => $pagination->hasPages() ? $pagination->render() : null,
-            'message'    => $this->messages->pull(),
+            'sections'    => $this->sectionCards->under($tree, $id, $page),
+            'manage_url'  => $this->manageUrl($id),
+            'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
+            'message'     => $this->messages->pull(),
         ]);
     }
 
@@ -116,7 +117,7 @@ final readonly class SectionController
             redirect($pageRedirect->url, $pageRedirect->status);
         }
 
-        $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
+        $meta = $this->pageMeta($category, $pagination->getCurrentPage());
         $openToMembers = (int) $category->user_add > 0;
         $writeUrl = $this->formLinks->create($id, $openToMembers);
         $canonical = $this->canonicalUrls->buildPaginated($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
@@ -131,20 +132,28 @@ final readonly class SectionController
             ->get();
 
         return new ViewResponse('@library/public/articles.twig', [
-            'title'      => $meta->title,
-            'canonical'  => $canonical,
-            'page_title' => $category->name,
-            'summary'    => (string) $category->description,
-            'total'      => $total,
-            'articles'   => $this->articleCards->present($articles),
-            'id'         => $id,
-            'write_url'  => $writeUrl,
+            'title'       => $meta->title,
+            'description' => $meta->description,
+            'canonical'   => $canonical,
+            'page_title'  => $category->name,
+            'summary'     => (string) $category->description,
+            'total'       => $total,
+            'articles'    => $this->articleCards->present($articles),
+            'id'          => $id,
+            'write_url'   => $writeUrl,
             // A member is told why they may not write here; a guest is not, since signing in goes without saying.
-            'closed'     => $writeUrl === '' && ! $openToMembers && $this->libraryAccess->mayWrite(),
-            'manage_url' => $this->manageUrl($id),
-            'pagination' => $pagination->hasPages() ? $pagination->render() : null,
-            'message'    => $this->messages->pull(),
+            'closed'      => $writeUrl === '' && ! $openToMembers && $this->libraryAccess->mayWrite(),
+            'manage_url'  => $this->manageUrl($id),
+            'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
+            'message'     => $this->messages->pull(),
         ]);
+    }
+
+    private function pageMeta(LibraryCategory $category, int $page): PageMeta
+    {
+        $own = $category->metaTags();
+
+        return new PageMeta($own->title ?: $category->name . ' — ' . __('Library'), $page, $own->description);
     }
 
     /** The section in the panel; empty for those who do not manage it there. */

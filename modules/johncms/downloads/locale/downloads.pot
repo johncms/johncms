@@ -698,7 +698,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:61
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:153
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:152
 msgid "You can write only the following extensions"
 msgstr ""
 
@@ -742,18 +742,8 @@ msgstr ""
 msgid "Another section in the same place already has this address."
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:155
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:154
 msgid "List the extensions the members may upload"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
-#: modules/johncms/downloads/templates/admin/components/meta-tags.twig:15
-msgid "Page title"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
-#: modules/johncms/downloads/templates/admin/components/meta-tags.twig:21
-msgid "Meta description"
 msgstr ""
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
@@ -1035,14 +1025,6 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/components/meta-tags.twig:11
-msgid "Search engines"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/components/meta-tags.twig:18
-msgid "The heading on the page itself does not change."
 msgstr ""
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13

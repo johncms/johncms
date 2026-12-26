@@ -13,6 +13,7 @@ use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
+use Johncms\Seo\MetaTagsValidator;
 use Johncms\Validator\Rules\NotEmpty;
 use Johncms\Validator\ValidatorInterface;
 use Throwable;
@@ -36,6 +37,7 @@ final readonly class SaveArticleUseCase
         private LibrarySlugService $slugs,
         private ArticleCoversInterface $covers,
         private ValidatorInterface $validator,
+        private MetaTagsValidator $metaValidator,
     ) {
     }
 
@@ -99,6 +101,9 @@ final readonly class SaveArticleUseCase
         if ($form->views !== null) {
             $fields['count_views'] = max(0, $form->views);
         }
+        if ($form->meta !== null) {
+            $fields = [...$fields, ...$form->meta->toColumns()];
+        }
 
         return $fields;
     }
@@ -118,6 +123,9 @@ final readonly class SaveArticleUseCase
             $rules['text'] = [new NotEmpty(__('You have not entered text'))];
         }
         $result = $this->validator->validate($data, $rules);
+        if ($form->meta !== null) {
+            $result = $result->merge($this->metaValidator->validate($form->meta));
+        }
 
         // An article left where it was is saved even if its section is gone: its author cannot choose another.
         $moved = $article === null || $form->sectionId !== (int) $article->getAttribute('cat_id');

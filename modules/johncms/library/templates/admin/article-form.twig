@@ -5,7 +5,7 @@
     @var string  form_action
     @var bool    is_new
     @var array   fields           ArticleFormDTO: name, slug, slugLinked, announce, text, tags,
-                                  sectionId, published, comments, views.
+                                  sectionId, published, comments, views, meta.
     @var bool    text_editable    Very long texts are not offered to the editor.
     @var array   limits           name, announce, slug — the longest of each.
     @var array   errors           Field => messages, from the last attempt.
@@ -95,6 +95,12 @@
                         </div>
                     </div>
                 </div>
+
+                {% include '@admin/components/ui/meta-tags.twig' with {
+                    meta: fields.meta,
+                    errors: errors,
+                    hint: __('Left empty, they are made from the title and the text.'),
+                } only %}
             </div>
 
             <div class="col-xl-4 d-flex flex-column gap-3">

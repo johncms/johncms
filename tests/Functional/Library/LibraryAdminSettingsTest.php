@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Library;
 
+use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Symfony\Component\HttpFoundation\Response;
@@ -32,6 +33,28 @@ final class LibraryAdminSettingsTest extends FunctionalTestCase
 
             self::assertSame($enabled, (bool) preg_match('~id="library-comments" checked~', $content));
         }
+    }
+
+    public function testTheTagsOfTheMainPageAreShownAndRefusedWhenTooLong(): void
+    {
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::ADMIN_SETTINGS_MANAGE]);
+        $content = $this->withConfig(
+            ['johncms' => ['library_meta_title' => 'Free programs', 'library_meta_description' => 'Programs and music']],
+            fn (): string => (string) $this->handleRequest('/admin/library/settings', cookies: $this->actingAs($owner))->getContent()
+        );
+        $page = HTMLDocument::createFromString($content, LIBXML_NOERROR);
+        self::assertSame('Free programs', $page->querySelector('#meta-title')?->getAttribute('value'));
+        self::assertSame('Programs and music', $page->querySelector('#meta-description')?->textContent);
+
+        // Refused before anything is written into the configuration.
+        $refused = $this->handleRequest(
+            '/admin/library/settings',
+            'POST',
+            $this->withCsrfToken(['meta_title' => str_repeat('a', 256)]),
+            cookies: $this->actingAs($owner),
+        );
+        $page = HTMLDocument::createFromString((string) $refused->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($page->querySelector('#meta-title.is-invalid'));
     }
 
     public function testAModeratorOfTheLibraryDoesNotChangeTheSettings(): void

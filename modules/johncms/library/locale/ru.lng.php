@@ -342,6 +342,9 @@
         2 => 'статей',
         3 => 'статей',
       ),
+      'Left empty, they are made from the title and the text.' => 'Если не заполнять, они составляются из названия и текста.',
+      'Left empty, the section is titled with its name and has no description.' => 'Если не заполнять, заголовком будет название раздела, а описания не будет.',
+      'They are for the main page of the library. Left empty, it is titled with its name and has no description.' => 'Для главной страницы библиотеки. Если не заполнять, заголовком будет её название, а описания не будет.',
     ),
   ),
 );

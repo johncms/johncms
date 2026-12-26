@@ -28,7 +28,7 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Services\ScreenService;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 

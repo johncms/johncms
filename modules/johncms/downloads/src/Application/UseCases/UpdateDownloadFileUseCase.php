@@ -7,7 +7,7 @@ namespace Johncms\Modules\Downloads\Application\UseCases;
 use Johncms\Modules\Downloads\Application\DTO\FileEditDTO;
 use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
 use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
-use Johncms\Modules\Downloads\Application\Services\MetaTagsValidator;
+use Johncms\Seo\MetaTagsValidator;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 
 /**
@@ -43,7 +43,7 @@ final readonly class UpdateDownloadFileUseCase
         $meta = $this->metaValidator->validate($form->meta);
         if (! $meta->isValid()) {
             // The form lists its errors at the top, so each one names its field.
-            $labels = ['meta_title' => __('Page title'), 'meta_description' => __('Meta description')];
+            $labels = ['meta_title' => d__('admin', 'Page title'), 'meta_description' => d__('admin', 'Meta description')];
             $errors = [];
             foreach ($meta->getErrors() as $field => $messages) {
                 foreach ($messages as $message) {
@@ -55,12 +55,11 @@ final readonly class UpdateDownloadFileUseCase
         }
 
         $file->update([
-            'rus_name'         => $title,
-            'slug'             => $slug !== '' ? $slug : $this->slugs->generateUniqueFileSlug($title, (int) $file->refid, $file->id),
-            'text'             => $linkText,
-            'about'            => trim($form->description),
-            'meta_title'       => $form->meta->title !== '' ? $form->meta->title : null,
-            'meta_description' => $form->meta->description !== '' ? $form->meta->description : null,
+            'rus_name' => $title,
+            'slug'     => $slug !== '' ? $slug : $this->slugs->generateUniqueFileSlug($title, (int) $file->refid, $file->id),
+            'text'     => $linkText,
+            'about'    => trim($form->description),
+            ...$form->meta->toColumns(),
         ]);
     }
 }

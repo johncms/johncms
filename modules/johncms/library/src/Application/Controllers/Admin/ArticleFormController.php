@@ -20,6 +20,7 @@ use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\Modules\Library\Domain\Storage\ArticleCoversInterface;
 use Johncms\NavChain;
+use Johncms\Seo\MetaTags;
 use Johncms\Utils\DateFormatterInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 
@@ -45,7 +46,7 @@ final readonly class ArticleFormController
 
     public function create(Request $request): ViewResponse
     {
-        $form = new ArticleFormDTO(sectionId: $request->queryInt('section'), published: true, views: 0);
+        $form = new ArticleFormDTO(sectionId: $request->queryInt('section'), published: true, views: 0, meta: new MetaTags());
 
         return $this->renderCreate($form, [], $request->queryParam('back'));
     }
@@ -84,6 +85,7 @@ final readonly class ArticleFormController
             slug: $this->articlePaths->getArticleSlug($article),
             // A saved article keeps its address when it is renamed.
             slugLinked: false,
+            meta: $article->metaTags(),
         ), [], $request->queryParam('back'));
     }
 
@@ -140,6 +142,7 @@ final readonly class ArticleFormController
             slug: $request->body('slug'),
             slugLinked: $request->hasBody('slug_binding_present') ? $request->hasBody('slug_linked') : $linkedByDefault,
             coverPath: $cover instanceof UploadedFile ? $cover->getPathname() : null,
+            meta: new MetaTags($request->body('meta_title'), $request->body('meta_description')),
         );
     }
 

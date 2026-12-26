@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\DTO;
 
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 
 /** What the form of a file in the panel sends. The address follows the title only while linked to it. */
 final readonly class FileEditDTO

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\DTO;
 
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 
 /**
  * A file to be added to a section: the upload waiting on the disk and what the record says of it.

@@ -6,6 +6,8 @@ namespace Tests\Functional\Library;
 
 use Dom\HTMLDocument;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
+use Johncms\Modules\Library\Domain\Models\LibraryCategory;
+use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -57,6 +59,46 @@ final class LibraryArticleMetaTest extends FunctionalTestCase
         self::assertSame($page->querySelector('link[rel="canonical"]')?->getAttribute('href'), $node['url']);
     }
 
+    public function testTheTagsWrittenForAnArticleLeaveItsHeadingAndStructuredDataAlone(): void
+    {
+        $article = $this->article(text: '<p>Arrays hold values.</p>', announce: '');
+        LibraryText::query()->whereKey($article)->update(['meta_title' => 'Learn arrays', 'meta_description' => 'A lesson on "arrays"']);
+
+        $page = $this->page($article);
+
+        self::assertStringStartsWith('Learn arrays | ', $this->text($page, 'title'));
+        self::assertSame('Arrays', $this->text($page, 'h1'));
+        self::assertSame('A lesson on "arrays"', $this->description($article));
+        self::assertSame('Learn arrays', $page->querySelector('meta[property="og:title"]')?->getAttribute('content'));
+        $node = $this->node($page);
+        self::assertSame('Arrays', $node['headline'] ?? null);
+        self::assertSame('Arrays hold values.', $node['description'] ?? null);
+    }
+
+    public function testASectionAndTheMainPageTakeTheirTags(): void
+    {
+        $this->article(text: 'Body', announce: '');
+        $folder = Fixture::insert('library_cats', ['name' => 'Folder', 'slug' => 'folder', 'dir' => 1]);
+
+        foreach (['/library/lessons/' => 'Lessons', '/library/folder/' => 'Folder'] as $url => $name) {
+            $page = $this->open($url);
+            self::assertStringStartsWith($name . ' — ', $this->text($page, 'title'));
+            self::assertNull($page->querySelector('meta[name="description"]'), $url);
+        }
+
+        LibraryCategory::query()->update(['meta_title' => 'Free lessons', 'meta_description' => 'For everybody']);
+        foreach (['/library/lessons/' => 'Lessons', '/library/folder/' => 'Folder'] as $url => $name) {
+            $this->assertTags($this->open($url), 'Free lessons', 'For everybody', $name);
+        }
+
+        self::assertNull($this->open('/library/')->querySelector('meta[name="description"]'));
+        $main = $this->withConfig(
+            ['johncms' => ['library_meta_title' => 'Read free', 'library_meta_description' => 'Lessons and books']],
+            fn (): HTMLDocument => $this->open('/library/')
+        );
+        $this->assertTags($main, 'Read free', 'Lessons and books', 'Библиотека');
+    }
+
     public function testAnArticleWaitingForModerationIsNotDescribed(): void
     {
         $article = $this->article(text: '<p>Arrays hold values.</p>', announce: '', published: false);
@@ -100,7 +142,23 @@ final class LibraryArticleMetaTest extends FunctionalTestCase
 
     private function page(int $article): HTMLDocument
     {
-        $url = (string) $this->container()->get(LibraryArticlePathService::class)->getArticleUrlById($article);
+        return $this->open((string) $this->container()->get(LibraryArticlePathService::class)->getArticleUrlById($article));
+    }
+
+    private function assertTags(HTMLDocument $page, string $title, string $description, string $heading): void
+    {
+        self::assertStringStartsWith($title . ' | ', $this->text($page, 'title'));
+        self::assertSame($description, $page->querySelector('meta[name="description"]')?->getAttribute('content'));
+        self::assertSame($heading, $this->text($page, 'h1'));
+    }
+
+    private function text(HTMLDocument $page, string $selector): string
+    {
+        return trim((string) $page->querySelector($selector)?->textContent);
+    }
+
+    private function open(string $url): HTMLDocument
+    {
         $response = $this->handleRequest($url);
         self::assertSame(200, $response->getStatusCode(), $url);
 

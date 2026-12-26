@@ -11,7 +11,7 @@ use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
 use Johncms\Modules\Downloads\Application\Exceptions\NewFileFormException;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
 use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
-use Johncms\Modules\Downloads\Application\Services\MetaTagsValidator;
+use Johncms\Seo\MetaTagsValidator;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Validator\Rules\StringLength;

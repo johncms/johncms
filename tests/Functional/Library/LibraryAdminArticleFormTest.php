@@ -58,6 +58,29 @@ final class LibraryAdminArticleFormTest extends FunctionalTestCase
         self::assertSame(['Renamed', 'my-address', $other, 1, 0, 40], [$row->name, $row->slug, (int) $row->cat_id, (int) $row->premod, (int) $row->comments, (int) $row->count_views]);
     }
 
+    public function testTheTagsForTheSearchEnginesAreSavedClearedAndRefusedWhenTooLong(): void
+    {
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
+        $this->postForm('/admin/library/articles/new', $this->fields($section, ['meta_title' => ' Read "it" ', 'meta_description' => "One\r\ntwo"]), $moderator);
+        $article = (int) Capsule::table('library_texts')->max('id');
+        $url = '/admin/library/articles/' . $article . '/edit';
+        $tags = static function () use ($article): array {
+            $row = Capsule::table('library_texts')->where('id', $article)->first();
+
+            return [$row->name, $row->meta_title, $row->meta_description];
+        };
+        self::assertSame(['An article', 'Read "it"', 'One two'], $tags());
+        self::assertStringContainsString('name="meta_title" value="Read &quot;it&quot;"', (string) $this->handleRequest($url, cookies: $this->actingAs($moderator))->getContent());
+
+        $refused = (string) $this->postForm($url, $this->fields($section, ['meta_title' => str_repeat('a', 256)]), $moderator)->getContent();
+        self::assertStringContainsString('is-invalid" id="meta-title"', $refused);
+        self::assertSame(['An article', 'Read "it"', 'One two'], $tags());
+
+        $this->postForm($url, $this->fields($section, ['meta_title' => '', 'meta_description' => '']), $moderator);
+        self::assertSame(['An article', null, null], $tags());
+    }
+
     public function testTheSwitchHidesAnArticleAndLeavesAWaitingOneInTheQueue(): void
     {
         $moderator = FunctionalUserFactory::createSupervisor();

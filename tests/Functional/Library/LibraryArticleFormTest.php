@@ -57,9 +57,9 @@ final class LibraryArticleFormTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create();
         $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
         $other = Fixture::insert('library_cats', ['name' => 'Other', 'slug' => 'other']);
-        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'slug' => 'chosen', 'text' => '<p>Old</p>', 'premod' => 1, 'count_views' => 7, 'uploader_id' => $author->id]);
+        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'slug' => 'chosen', 'text' => '<p>Old</p>', 'premod' => 1, 'count_views' => 7, 'uploader_id' => $author->id, 'meta_title' => 'Set by a moderator']);
 
-        $sent = $this->postForm('/library/article/' . $article . '/edit', ['name' => 'New', 'text' => '<p>New</p>', 'section' => $other, 'slug' => 'mine', 'views' => '900'], $author);
+        $sent = $this->postForm('/library/article/' . $article . '/edit', ['name' => 'New', 'text' => '<p>New</p>', 'section' => $other, 'slug' => 'mine', 'views' => '900', 'meta_title' => 'Mine'], $author);
 
         $row = Capsule::table('library_texts')->where('id', $article)->first();
         self::assertSame('New', $row->name);
@@ -68,6 +68,7 @@ final class LibraryArticleFormTest extends FunctionalTestCase
         self::assertSame(1, (int) $row->premod);
         self::assertSame('chosen', $row->slug, 'The address stays with the article.');
         self::assertSame(7, (int) $row->count_views);
+        self::assertSame('Set by a moderator', $row->meta_title);
         self::assertStringStartsWith('/library/shelf/', (string) $sent->headers->get('Location'));
     }
 

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\DTO;
 
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 
 /**
  * What the form of a new file in the panel sends. The upload is its path on the disk; a file that

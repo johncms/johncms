@@ -6,6 +6,7 @@ namespace Johncms\Modules\Library\Infrastructure\Config;
 
 use Johncms\Modules\Admin\Infrastructure\Config\LocalConfigWriter;
 use Johncms\Modules\Library\Domain\Repository\LibrarySettingsRepositoryInterface;
+use Johncms\Seo\MetaTags;
 
 /**
  * The settings of the library in the configuration. The switch of the comments keeps the key it
@@ -24,8 +25,20 @@ final readonly class LocalLibrarySettingsRepository implements LibrarySettingsRe
         return (bool) config('johncms.mod_lib_comm', false);
     }
 
-    public function saveCommentsEnabled(bool $enabled): void
+    public function indexMeta(): MetaTags
     {
-        $this->writer->write('system.local.php', 'johncms', ['mod_lib_comm' => $enabled]);
+        return new MetaTags(
+            (string) config('johncms.library_meta_title', ''),
+            (string) config('johncms.library_meta_description', ''),
+        );
+    }
+
+    public function save(bool $commentsEnabled, MetaTags $indexMeta): void
+    {
+        $this->writer->write('system.local.php', 'johncms', [
+            'mod_lib_comm'             => $commentsEnabled,
+            'library_meta_title'       => $indexMeta->title,
+            'library_meta_description' => $indexMeta->description,
+        ]);
     }
 }

@@ -399,6 +399,24 @@ msgstr ""
 msgid "default"
 msgstr ""
 
+#: themes/default/templates/admin/components/ui/meta-tags.twig:11
+msgid "Search engines"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:15
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Page title"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:18
+msgid "The heading on the page itself does not change."
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig:21
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:46
+msgid "Meta description"
+msgstr ""
+
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
 #: themes/default/templates/admin/layouts/default.twig:47
@@ -1653,7 +1671,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:63
 #: modules/johncms/library/templates/admin/article-form.twig:30
 #: modules/johncms/library/templates/admin/articles.twig:27
-#: modules/johncms/library/templates/admin/section-form.twig:25
+#: modules/johncms/library/templates/admin/section-form.twig:26
 #: modules/johncms/library/templates/admin/sections.twig:17
 msgid "Open on the site"
 msgstr ""

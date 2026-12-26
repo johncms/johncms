@@ -12,7 +12,7 @@ use Johncms\Modules\Downloads\Application\Exceptions\SettingsFormException;
 use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\UseCases\UpdateDownloadsSettingsUseCase;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadsSettingsRepositoryInterface;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 use Johncms\NavChain;
 
 /**

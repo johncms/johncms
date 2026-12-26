@@ -6,9 +6,9 @@ namespace Johncms\Modules\Downloads\Application\UseCases;
 
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
 use Johncms\Modules\Downloads\Application\Exceptions\SettingsFormException;
-use Johncms\Modules\Downloads\Application\Services\MetaTagsValidator;
+use Johncms\Seo\MetaTagsValidator;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadsSettingsRepositoryInterface;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 
 /**
  * Saves the settings of the downloads.

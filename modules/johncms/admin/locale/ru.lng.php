@@ -985,6 +985,10 @@
       'Member profiles' => 'Профили участников',
       'Show guests a short card of a member' => 'Показывать гостям карточку участника',
       'Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card.' => 'Гости и поисковики видят ник, аватар, статус, должность, дату регистрации, карму и то, что участник написал. Добавить город и другие сведения или скрыть карточку участник решает в личных настройках.',
+      'Search engines' => 'Поисковые системы',
+      'Page title' => 'Заголовок страницы',
+      'The heading on the page itself does not change.' => 'Заголовок на самой странице не меняется.',
+      'Meta description' => 'Описание страницы',
     ),
     'birthday' => 
     array (

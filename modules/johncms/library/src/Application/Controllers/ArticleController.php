@@ -105,10 +105,13 @@ final readonly class ArticleController
 
         $pageTitle = (string) $article->name;
         $description = $this->metaDescription->of($article, $pages[0]);
+        // What is written for the search engines stands in for these two alone: the heading and the
+        // structured data tell what the page shows.
+        $ownMeta = $article->metaTags();
         $meta = new PageMeta(
-            $pageTitle . ' — ' . __('Library'),
+            $ownMeta->title ?: $pageTitle . ' — ' . __('Library'),
             $isLastPart ? max($part, $comments->getCurrentPage()) : $part,
-            $description,
+            $ownMeta->description ?: $description,
         );
         $discussion = $isLastPart ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 

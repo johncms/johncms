@@ -10,6 +10,7 @@ use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Repository\LibrarySectionRepositoryInterface;
+use Johncms\Seo\MetaTagsValidator;
 use Johncms\Validator\Rules\NotEmpty;
 use Johncms\Validator\Rules\StringLength;
 use Johncms\Validator\ValidationResult;
@@ -30,6 +31,7 @@ final readonly class SaveSectionUseCase
         private LibrarySectionTreeReader $tree,
         private LibrarySlugService $slugs,
         private ValidatorInterface $validator,
+        private MetaTagsValidator $metaValidator,
     ) {
     }
 
@@ -48,6 +50,7 @@ final readonly class SaveSectionUseCase
             'dir'         => $form->holdsSections ? 1 : 0,
             'user_add'    => ! $form->holdsSections && $form->openToMembers ? 1 : 0,
             'pos'         => $this->sections->nextPosition($form->parentId),
+            ...$form->meta->toColumns(),
         ]);
     }
 
@@ -67,6 +70,7 @@ final readonly class SaveSectionUseCase
             'description' => trim($form->description),
             'dir'         => $holdsSections ? 1 : 0,
             'user_add'    => ! $holdsSections && $form->openToMembers ? 1 : 0,
+            ...$form->meta->toColumns(),
         ];
         if ($form->parentId !== (int) $section->getAttribute('parent')) {
             $fields['pos'] = $this->sections->nextPosition($form->parentId);
@@ -90,7 +94,7 @@ final readonly class SaveSectionUseCase
                 'title'       => [new NotEmpty(__('You have not entered the name')), new StringLength(max: self::MAX_TITLE)],
                 'description' => [new StringLength(max: self::MAX_DESCRIPTION, allowEmpty: true)],
             ]
-        );
+        )->merge($this->metaValidator->validate($form->meta));
 
         $id = $section !== null ? (int) $section->getKey() : null;
         if (! $this->tree->read()->mayHold($form->parentId, $id)) {

@@ -17,6 +17,7 @@ use Johncms\Modules\Library\Application\UseCases\SaveSectionUseCase;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Repository\LibrarySectionRepositoryInterface;
 use Johncms\NavChain;
+use Johncms\Seo\MetaTags;
 
 /**
  * A section of the library in the panel: a new one or a saved one, on the same form.
@@ -64,6 +65,7 @@ final readonly class SectionFormController
             slug: (string) $section->getAttribute('slug'),
             // A saved section keeps its address when it is renamed.
             slugLinked: false,
+            meta: $section->metaTags(),
         ), []);
     }
 
@@ -97,6 +99,7 @@ final readonly class SectionFormController
             openToMembers: $request->hasBody('user_add'),
             slug: $request->body('slug'),
             slugLinked: $request->hasBody('slug_binding_present') ? $request->hasBody('slug_linked') : $linkedByDefault,
+            meta: new MetaTags($request->body('meta_title'), $request->body('meta_description')),
         );
     }
 
@@ -164,6 +167,7 @@ final readonly class SectionFormController
                 'slug'        => $form->slug,
                 'slug_linked' => $form->slugLinked,
             ],
+            'meta'            => $form->meta,
             'limits'          => [
                 'title'       => SaveSectionUseCase::MAX_TITLE,
                 'description' => SaveSectionUseCase::MAX_DESCRIPTION,

@@ -4261,3 +4261,19 @@ msgstr "Показывать гостям карточку участника"
 #: modules/johncms/admin/templates/settings.twig
 msgid "Guests and search engines see the nickname, avatar, status, role, registration date, karma and what the member wrote. Members decide in their settings whether to add the city and other details or to hide the card."
 msgstr "Гости и поисковики видят ник, аватар, статус, должность, дату регистрации, карму и то, что участник написал. Добавить город и другие сведения или скрыть карточку участник решает в личных настройках."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig
+msgid "Search engines"
+msgstr "Поисковые системы"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig
+msgid "Page title"
+msgstr "Заголовок страницы"
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig
+msgid "The heading on the page itself does not change."
+msgstr "Заголовок на самой странице не меняется."
+
+#: themes/default/templates/admin/components/ui/meta-tags.twig
+msgid "Meta description"
+msgstr "Описание страницы"

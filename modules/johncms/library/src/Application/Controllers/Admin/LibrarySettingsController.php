@@ -9,10 +9,12 @@ use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
 use Johncms\Modules\Library\Application\Articles\ArticleListControls;
+use Johncms\Modules\Library\Application\Exceptions\SettingsFormException;
 use Johncms\Modules\Library\Application\UseCases\UpdateLibrarySettingsUseCase;
 use Johncms\Modules\Library\Application\View\LibraryAdminTabs;
 use Johncms\Modules\Library\Domain\Repository\LibrarySettingsRepositoryInterface;
 use Johncms\NavChain;
+use Johncms\Seo\MetaTags;
 
 /**
  * The settings of the library in the panel. They change the site as a whole, so they are for
@@ -33,22 +35,30 @@ final readonly class LibrarySettingsController
 
     public function form(): ViewResponse
     {
-        return $this->render('');
+        return $this->render($this->settings->commentsEnabled(), $this->settings->indexMeta());
     }
 
     public function save(Request $request): ViewResponse
     {
+        $comments = $request->hasBody('comments');
+        $meta = new MetaTags($request->body('meta_title'), $request->body('meta_description'));
+
         try {
-            $this->updateSettings->execute($request->hasBody('comments'));
+            $this->updateSettings->execute($comments, $meta);
+        } catch (SettingsFormException $e) {
+            return $this->render($comments, $meta, '', $e->errors);
         } catch (ConfigWriteException) {
-            return $this->render(__('ERROR: Can not write file `system.local.php`'));
+            return $this->render($comments, $meta, __('ERROR: Can not write file `system.local.php`'));
         }
 
         $this->session->flash('success_message', __('Settings are saved successfully'));
         redirect(self::URL);
     }
 
-    private function render(string $errorMessage): ViewResponse
+    /**
+     * @param array<string, list<string>> $errors
+     */
+    private function render(bool $comments, MetaTags $meta, string $errorMessage = '', array $errors = []): ViewResponse
     {
         $heading = __('Library');
         $title = __('Settings');
@@ -60,7 +70,9 @@ final readonly class LibrarySettingsController
             'page_title'      => $heading,
             'module_menu'     => [ArticleListControls::PATH => true],
             'tabs'            => $this->tabs->build(LibraryAdminTabs::SETTINGS),
-            'comments'        => $this->settings->commentsEnabled(),
+            'comments'        => $comments,
+            'meta'            => $meta,
+            'errors'          => $errors,
             'form_action'     => self::URL,
             'list_url'        => ArticleListControls::PATH,
             'error_message'   => $errorMessage,

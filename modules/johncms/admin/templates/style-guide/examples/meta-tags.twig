@@ -1,0 +1,6 @@
+{# The fields are meta_title and meta_description; Johncms\Seo\MetaTags holds them, MetaTagsValidator checks them. #}
+{% include '@admin/components/ui/meta-tags.twig' with {
+    meta: {title: '', description: ''},
+    errors: {},
+    hint: 'Left empty, they are made from the title and the text.',
+} only %}

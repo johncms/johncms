@@ -44,6 +44,25 @@ final class LibrarySectionFormTest extends FunctionalTestCase
         self::assertSame(0, Capsule::table('library_cats')->count());
     }
 
+    public function testTheTagsForTheSearchEnginesAreSavedClearedAndRefusedWhenTooLong(): void
+    {
+        $this->postForm('/admin/library/sections/new', ['parent' => '0', 'title' => 'Shelf', 'meta_title' => 'Free books', 'meta_description' => 'To read'], FunctionalUserFactory::createSupervisor());
+        $section = (int) Capsule::table('library_cats')->max('id');
+        $tags = static function () use ($section): array {
+            $row = Capsule::table('library_cats')->where('id', $section)->first();
+
+            return [$row->name, $row->meta_title, $row->meta_description];
+        };
+        self::assertSame(['Shelf', 'Free books', 'To read'], $tags());
+
+        $refused = $this->save($section, ['title' => 'Shelf', 'slug' => 'shelf', 'meta_description' => str_repeat('a', 501)]);
+        self::assertStringContainsString('is-invalid" id="meta-description"', $refused);
+        self::assertSame(['Shelf', 'Free books', 'To read'], $tags());
+
+        $this->save($section, ['title' => 'Shelf', 'slug' => 'shelf', 'meta_title' => '', 'meta_description' => '']);
+        self::assertSame(['Shelf', null, null], $tags());
+    }
+
     public function testASectionMovesToTheTopButNotUnderItself(): void
     {
         $moderator = FunctionalUserFactory::createSupervisor();

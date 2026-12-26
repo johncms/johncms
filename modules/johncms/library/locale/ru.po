@@ -1101,3 +1101,15 @@ msgstr[0] "статья"
 msgstr[1] "статьи"
 msgstr[2] "статей"
 msgstr[3] "статей"
+
+#: modules/johncms/library/templates/admin/article-form.twig
+msgid "Left empty, they are made from the title and the text."
+msgstr "Если не заполнять, они составляются из названия и текста."
+
+#: modules/johncms/library/templates/admin/section-form.twig
+msgid "Left empty, the section is titled with its name and has no description."
+msgstr "Если не заполнять, заголовком будет название раздела, а описания не будет."
+
+#: modules/johncms/library/templates/admin/settings.twig
+msgid "They are for the main page of the library. Left empty, it is titled with its name and has no description."
+msgstr "Для главной страницы библиотеки. Если не заполнять, заголовком будет её название, а описания не будет."

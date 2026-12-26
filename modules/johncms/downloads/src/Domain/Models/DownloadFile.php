@@ -7,7 +7,7 @@ namespace Johncms\Modules\Downloads\Domain\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Johncms\Content\ContentRendererInterface;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 use Twig\Markup;
 
 /**

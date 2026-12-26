@@ -7,6 +7,7 @@
     @var bool    kind_fixed      The section holds something, so what it holds stays.
     @var bool    holds_sections  Whether it holds sections, not articles.
     @var array   fields          parent, title, description, user_add, slug, slug_linked.
+    @var object  meta            title, description — for the search engines.
     @var array   limits          title, description, slug — the longest of each.
     @var array   errors          Field => messages, from the last attempt.
     @var array[] parents         id, name — the sections it may be put into, besides the top level.
@@ -70,6 +71,12 @@
                         </div>
                     </div>
                 </div>
+
+                {% include '@admin/components/ui/meta-tags.twig' with {
+                    meta: meta,
+                    errors: errors,
+                    hint: __('Left empty, the section is titled with its name and has no description.'),
+                } only %}
             </div>
 
             <div class="col-xl-4 d-flex flex-column gap-3">

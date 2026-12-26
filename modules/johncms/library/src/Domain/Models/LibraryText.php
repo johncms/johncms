@@ -6,6 +6,7 @@ namespace Johncms\Modules\Library\Domain\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
+use Johncms\Seo\MetaTags;
 
 /**
  * An article of the library. It is in one of three states: it waits for a moderator (premod is not
@@ -33,7 +34,14 @@ class LibraryText extends Model
         'active',
         'comments',
         'time',
+        'meta_title',
+        'meta_description',
     ];
+
+    public function metaTags(): MetaTags
+    {
+        return new MetaTags((string) $this->getAttribute('meta_title'), (string) $this->getAttribute('meta_description'));
+    }
 
     public function isPublished(): bool
     {

@@ -8,7 +8,7 @@ use Johncms\Modules\Downloads\Application\DTO\CategoryFormDTO;
 use Johncms\Modules\Downloads\Application\Exceptions\CategoryFormException;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
 use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
-use Johncms\Modules\Downloads\Application\Services\MetaTagsValidator;
+use Johncms\Seo\MetaTagsValidator;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Validator\Rules\Pattern;
@@ -139,10 +139,9 @@ final readonly class SaveDownloadCategoryUseCase
         ]))->merge($this->metaValidator->validate($form->meta));
 
         $fields = [
-            'rus_name'         => $title,
-            'desc'             => $description,
-            'meta_title'       => $form->meta->title !== '' ? $form->meta->title : null,
-            'meta_description' => $form->meta->description !== '' ? $form->meta->description : null,
+            'rus_name' => $title,
+            'desc'     => $description,
+            ...$form->meta->toColumns(),
         ];
 
         if ($maySetRules) {

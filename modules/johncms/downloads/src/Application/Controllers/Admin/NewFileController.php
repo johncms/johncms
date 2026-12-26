@@ -16,7 +16,7 @@ use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\PanelUploadLimit;
 use Johncms\Modules\Downloads\Application\UseCases\AddPanelFileUseCase;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Response;

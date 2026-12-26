@@ -40,19 +40,18 @@ final readonly class CreateDownloadFileUseCase
         @chmod($target, 0666 & ~umask());
 
         $file = DownloadFile::query()->create([
-            'refid'            => $new->categoryId,
-            'dir'              => $new->directory,
-            'time'             => time(),
-            'name'             => $name,
-            'slug'             => $new->slug !== '' ? $new->slug : $this->slugs->generateUniqueFileSlug($new->title, $new->categoryId),
-            'text'             => $new->linkText,
-            'rus_name'         => $new->title,
-            'type'             => $new->published ? 2 : 3,
-            'user_id'          => $new->authorId,
-            'about'            => $new->description,
-            'desc'             => '',
-            'meta_title'       => $new->meta->title !== '' ? $new->meta->title : null,
-            'meta_description' => $new->meta->description !== '' ? $new->meta->description : null,
+            'refid'    => $new->categoryId,
+            'dir'      => $new->directory,
+            'time'     => time(),
+            'name'     => $name,
+            'slug'     => $new->slug !== '' ? $new->slug : $this->slugs->generateUniqueFileSlug($new->title, $new->categoryId),
+            'text'     => $new->linkText,
+            'rus_name' => $new->title,
+            'type'     => $new->published ? 2 : 3,
+            'user_id'  => $new->authorId,
+            'about'    => $new->description,
+            'desc'     => '',
+            ...$new->meta->toColumns(),
         ]);
 
         if ($new->published) {

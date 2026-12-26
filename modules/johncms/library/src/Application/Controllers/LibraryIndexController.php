@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Controllers;
 
 use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\PageMeta;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryPanelAccess;
@@ -14,6 +15,7 @@ use Johncms\Modules\Library\Application\LegacyRedirectHandler;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionCards;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\View\LibraryToolbar;
+use Johncms\Modules\Library\Domain\Repository\LibrarySettingsRepositoryInterface;
 use Johncms\NavChain;
 
 final readonly class LibraryIndexController
@@ -27,6 +29,7 @@ final readonly class LibraryIndexController
         private LibraryToolbar $toolbar,
         private CanonicalUrlBuilder $canonicalUrls,
         private LibraryPanelAccess $panelAccess,
+        private LibrarySettingsRepositoryInterface $settings,
     ) {
     }
 
@@ -39,18 +42,22 @@ final readonly class LibraryIndexController
         $tree = $this->sectionTree->read();
         $sections = $this->sectionCards->under($tree, 0);
 
+        $ownMeta = $this->settings->indexMeta();
+        $meta = new PageMeta($ownMeta->title ?: __('Library'), 1, $ownMeta->description);
+
         return new ViewResponse('@library/public/index.twig', [
-            'title'      => __('Library'),
-            'canonical'  => $this->canonicalUrls->build($request, '/library/'),
-            'page_title' => __('Library'),
-            'sections'   => $sections,
-            'stat'       => [
+            'title'       => $meta->title,
+            'description' => $meta->description,
+            'canonical'   => $this->canonicalUrls->build($request, '/library/'),
+            'page_title'  => __('Library'),
+            'sections'    => $sections,
+            'stat'        => [
                 'sections' => count($sections),
                 'articles' => $tree->articlesWithin(0),
             ],
-            'toolbar'    => $this->toolbar->data(),
-            'manage_url' => $this->panelAccess->allows() ? ArticleListControls::PATH : '',
-            'message'    => $this->messages->pull(),
+            'toolbar'     => $this->toolbar->data(),
+            'manage_url'  => $this->panelAccess->allows() ? ArticleListControls::PATH : '',
+            'message'     => $this->messages->pull(),
         ]);
     }
 }

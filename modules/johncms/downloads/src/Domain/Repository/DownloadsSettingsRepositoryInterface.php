@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Domain\Repository;
 
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 
 /**
  * The settings of the downloads.

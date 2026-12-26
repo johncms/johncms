@@ -6,6 +6,7 @@ namespace Johncms\Modules\Library\Domain\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
+use Johncms\Seo\MetaTags;
 
 class LibraryCategory extends Model
 {
@@ -21,7 +22,14 @@ class LibraryCategory extends Model
         'dir',
         'pos',
         'user_add',
+        'meta_title',
+        'meta_description',
     ];
+
+    public function metaTags(): MetaTags
+    {
+        return new MetaTags((string) $this->getAttribute('meta_title'), (string) $this->getAttribute('meta_description'));
+    }
 
     public function getUrlAttribute(): string
     {

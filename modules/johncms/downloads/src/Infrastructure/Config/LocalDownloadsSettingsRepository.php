@@ -6,7 +6,7 @@ namespace Johncms\Modules\Downloads\Infrastructure\Config;
 
 use Johncms\Modules\Admin\Infrastructure\Config\LocalConfigWriter;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadsSettingsRepositoryInterface;
-use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
+use Johncms\Seo\MetaTags;
 
 /**
  * The settings of the downloads in the configuration. The switch of the comments keeps the key it

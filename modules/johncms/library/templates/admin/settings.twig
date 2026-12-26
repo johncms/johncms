@@ -2,6 +2,8 @@
     The settings of the library.
 
     @var bool   comments        Whether the articles take new comments.
+    @var object meta            title, description — of the main page, for the search engines.
+    @var array  errors          Field => messages, from the last attempt.
     @var string form_action
     @var string list_url        The list of the articles, where the library opens.
     @var string error_message   Empty unless the configuration could not be written.
@@ -34,6 +36,12 @@
                         </div>
                     </div>
                 </div>
+
+                {% include '@admin/components/ui/meta-tags.twig' with {
+                    meta: meta,
+                    errors: errors,
+                    hint: __('They are for the main page of the library. Left empty, it is titled with its name and has no description.'),
+                } only %}
 
                 {% include '@admin/components/ui/form-footer.twig' with {cancel_url: list_url} only %}
             </form>
