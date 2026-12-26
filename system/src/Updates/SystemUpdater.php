@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Updates;
 
+use Johncms\Auth\Authorization\LegacyAccessMigration;
 use Johncms\Database\Migrations\ConsoleMigrationReporter;
 use Johncms\Database\Migrations\MigrationRunnerInterface;
 use Johncms\Database\Migrations\PendingMigrations;
@@ -35,6 +36,8 @@ final class SystemUpdater
         private readonly iterable $synchronizers,
         private readonly SystemOperationContext $systemContext = new SystemOperationContext(),
         private readonly ?\Johncms\Sitemap\SitemapGenerator $sitemap = null,
+        private readonly ?LegacyAccessMigration $legacyAccess = null,
+        private readonly ?LegacyUploads $legacyUploads = null,
     ) {
     }
 
@@ -46,6 +49,7 @@ final class SystemUpdater
                 throw new RuntimeException('Module is not loaded: ' . $module);
             }
             $io = new SymfonyStyle($input, $output);
+            $this->requireMovedUploads();
             $step = 'migrations';
             try {
                 $this->completion->begin($module);
@@ -66,6 +70,10 @@ final class SystemUpdater
                             $synchronizer->synchronize();
                         }
                     }
+                }
+                if ($module === null) {
+                    $step = 'move access rights';
+                    $this->moveLegacyAccess($io);
                 }
                 foreach (array_slice($owners, 1) as $key) {
                     $step = 'update hook ' . $key;
@@ -95,5 +103,53 @@ final class SystemUpdater
             }
             $this->completion->complete($module);
         });
+    }
+
+    /**
+     * Asked before the first update only: later the folders differ for good reasons, since the
+     * update itself takes the attachments and the album photos out of public/upload/.
+     */
+    private function requireMovedUploads(): void
+    {
+        if ($this->legacyUploads === null || $this->completion->hasStarted()) {
+            return;
+        }
+
+        $missing = $this->legacyUploads->notMoved();
+
+        if ($missing !== []) {
+            throw new RuntimeException(sprintf(
+                'The files of upload/ have not been copied to public/upload/, for example: %s. Copy them and run the update '
+                . 'again; if you do not need them, rename or delete the old upload/ folder.',
+                implode(', ', $missing)
+            ));
+        }
+    }
+
+    private function moveLegacyAccess(SymfonyStyle $io): void
+    {
+        if ($this->legacyAccess === null || ! $this->legacyAccess->isPending()) {
+            return;
+        }
+
+        $report = $this->legacyAccess->migrate((array) config('johncms'));
+        $io->text(sprintf('move access rights: %d account(s) were given a role', $report->accounts->granted));
+
+        foreach ($report->accounts->unrecognised as $rights => $userIds) {
+            $io->text(sprintf(
+                'access level %d is unknown, the nearest role below it was given to: %s',
+                $rights,
+                implode(', ', $userIds)
+            ));
+        }
+
+        foreach ($report->permissionChanges as $role => $change) {
+            $io->text(sprintf(
+                'role %s: granted %s; revoked %s',
+                $role,
+                implode(', ', $change['granted']) ?: '-',
+                implode(', ', $change['revoked']) ?: '-'
+            ));
+        }
     }
 }

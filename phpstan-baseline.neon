@@ -727,6 +727,12 @@ parameters:
 			path: public/install/steps/step_5.php
 
 		-
+			message: '#^Comparison operation "\<" between int\<80401, 80699\> and 80401 is always false\.$#'
+			identifier: smaller.alwaysFalse
+			count: 1
+			path: public/install/update.php
+
+		-
 			message: '#^Method Johncms\\Casts\\DateHuman\:\:get\(\) should return Carbon\\Carbon\|int but returns string\.$#'
 			identifier: return.type
 			count: 1

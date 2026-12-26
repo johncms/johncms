@@ -4,10 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Console\Commands;
 
-use Johncms\Auth\Authorization\LegacyRightsMigration;
-use Johncms\Auth\Authorization\ModuleAccessMigration;
-use Johncms\Auth\Authorization\RoleSeeder;
-use Johncms\Database\Schema\SchemaInterface;
+use Johncms\Auth\Authorization\LegacyAccessMigration;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
@@ -20,9 +17,8 @@ use Throwable;
  * Carries a site coming from 9.9 over to roles: the numeric users.rights becomes role
  * assignments, and the mod_* settings become permissions of the built-in roles.
  *
- * The three steps are one command because they only make sense together and in this order — the
- * roles have to exist before an account can be given one, and the settings only mean something
- * while the numbers they lived alongside are still there.
+ * system:update does the same by itself while no account has a role yet. This command is for doing
+ * it by hand, and for doing it over with --reset.
  *
  * Whether there is anything to do is read off the database rather than remembered in a file: as
  * long as users.rights is there the conversion has not been finished, and once the column has
@@ -36,13 +32,8 @@ use Throwable;
 )]
 final class AuthMigrateLegacyAccessCommand extends Command
 {
-    private const string LEGACY_COLUMN = 'rights';
-
     public function __construct(
-        private readonly RoleSeeder $seeder,
-        private readonly LegacyRightsMigration $rights,
-        private readonly ModuleAccessMigration $moduleAccess,
-        private readonly SchemaInterface $schema,
+        private readonly LegacyAccessMigration $migration,
     ) {
         parent::__construct();
     }
@@ -60,26 +51,25 @@ final class AuthMigrateLegacyAccessCommand extends Command
     {
         $io = new SymfonyStyle($input, $output);
 
-        if (! $this->schema->hasColumn('users', self::LEGACY_COLUMN)) {
+        if (! $this->migration->hasLegacyLevels()) {
             $io->success('There is nothing to convert: this site has no numeric access levels left.');
 
             return self::SUCCESS;
         }
 
         try {
-            // The roles have to be there before an account can be given one. A site that already
-            // has them keeps what it has.
-            $created = $this->seeder->seed();
-            $report = $this->rights->migrate((bool) $input->getOption('reset'));
-            $changes = $this->moduleAccess->apply((array) config('johncms'));
+            $result = $this->migration->migrate((array) config('johncms'), (bool) $input->getOption('reset'));
         } catch (Throwable $exception) {
             $io->error('Could not convert the old access system: ' . $exception->getMessage());
 
             return self::FAILURE;
         }
 
-        if ($created !== []) {
-            $io->writeln(sprintf(' <info>Roles created</info>: %s', implode(', ', $created)));
+        $report = $result->accounts;
+        $changes = $result->permissionChanges;
+
+        if ($result->createdRoles !== []) {
+            $io->writeln(sprintf(' <info>Roles created</info>: %s', implode(', ', $result->createdRoles)));
         }
 
         $io->writeln(sprintf(' <info>Accounts given a role</info>: %d', $report->granted));

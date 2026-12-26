@@ -1,5 +1,5 @@
 ---
-source: 5f9009d78f
+source: cdcf3af325
 ---
 
 # Console commands
@@ -47,7 +47,7 @@ Commands available in the current version:
 * `module:publish-assets` — copy assets from installed modules to `public/modules`
 * `system:update` — run migrations, synchronize declarations and permissions, run module update hooks, and check and clear the cache (see [Permissions](../modules/permissions.md))
 * `auth:cleanup` — remove invalid sessions, expired password recovery links, and old login audit records (see [Login audit](../users/login-audit.md))
-* `auth:migrate-legacy-access`, `auth:drop-legacy-columns` — one-time steps for migrating from 9.9 to roles (see [Upgrade from version 9.9](../getting-started/upgrade-from-9-9.md))
+* `auth:migrate-legacy-access`, `auth:drop-legacy-columns` — repeat the migration of 9.9 access rights by hand (`system:update` does it the first time) and remove the old columns (see [Upgrade from version 9.9](../getting-started/upgrade-from-9-9.md))
 * `forum:cleanup-orphan-files` — clean up orphaned forum files
 * `forum:convert-profile-links` — rewrite old links to profiles in the forum posts (see [Upgrade from version 9.9](../getting-started/upgrade-from-9-9.md))
 * `sitemap:generate` — generate a sitemap

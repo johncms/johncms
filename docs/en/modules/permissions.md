@@ -1,5 +1,5 @@
 ---
-source: 0ce904bcb5
+source: 410b69706f
 ---
 
 # Access permissions
@@ -135,10 +135,10 @@ final readonly class TopicCuratorVoter implements AccessVoterInterface
 
 ## Migrating access settings on an existing site
 
-Old access setting values are migrated to role permissions with one command — the same command that migrates ranks to roles:
+`system:update` migrates the old access settings to role permissions, together with ranks, during the first update from 9.9. This command does the same by hand:
 
 ```bash
 php system/bin/console auth:migrate-legacy-access
 ```
 
-It reads `mod_forum`, `mod_guest`, `mod_lib`, `mod_down`, `mod_reg` and `active`, then grants or removes the corresponding permissions for the `guest` and `user` roles. This is the only place in the system that **removes** permissions: “forum for signed-in users only” means the `guest` role has no `forum.view`. That is why the command is intended to run once: another run would reset roles to match the old settings, undoing changes made in `/admin/roles` after migration. While the `users.rights` column exists, migration is considered unfinished; after the column is removed, the command does nothing.
+It reads `mod_forum`, `mod_guest`, `mod_lib`, `mod_down`, `mod_reg` and `active`, then grants or removes the corresponding permissions for the `guest` and `user` roles. This is the only place in the system that **removes** permissions: “forum for signed-in users only” means the `guest` role has no `forum.view`. That is why `system:update` does it once, while no account has a role: running the command again would reset roles to match the old settings, undoing changes made in `/admin/roles` after migration. The command works while the `users.rights` column exists; after the column is removed, it does nothing.

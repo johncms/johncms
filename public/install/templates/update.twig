@@ -1,0 +1,69 @@
+{#
+    The update of a site in the browser, public/install/update.php.
+
+    @var array data state (key, blocked, ready, failed, done), key_file, key_name, not_confirmed,
+                    not_writable, not_moved, error, output.
+#}
+{% extends '@install/layout.twig' %}
+
+{% block content %}
+    {% if data.state == 'key' %}
+        <p class="install__lead">{{ __('Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting.') }}</p>
+        {% if data.not_confirmed %}
+            <div class="alert alert-danger">{{ __('The file was not found. Check its name and folder.') }}</div>
+        {% endif %}
+        <p><code class="text-break user-select-all">{{ data.key_file }}</code></p>
+        <p>{{ __('The data folder lies next to public, not inside it. The file is deleted after the update.') }}</p>
+        <div class="install__actions">
+            <a href="/install/update.php?check=1" class="btn btn-primary">{{ __('I have created the file') }}</a>
+        </div>
+    {% elseif data.state == 'done' %}
+        <div class="alert alert-success">{{ __('The site is up to date.') }}</div>
+        <p>{{ __('Sign in again, check the site, and delete the public/install folder.') }}</p>
+        <div class="install__actions">
+            <a href="/login" class="btn btn-primary">{{ __('Go to website') }}</a>
+        </div>
+    {% elseif data.state == 'blocked' %}
+        {% if data.not_writable is not empty %}
+            <div class="alert alert-danger">
+                {{ __('For the specified directories, you must set the permissions to allow writing (777).') }}
+                <ul class="install-paths">
+                    {% for folder in data.not_writable %}<li><code>{{ folder }}</code></li>{% endfor %}
+                </ul>
+            </div>
+        {% endif %}
+        {% if data.not_moved is not empty %}
+            <div class="alert alert-danger">
+                {{ __('The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:') }}
+                <ul class="install-paths">
+                    {% for file in data.not_moved %}<li><code class="text-break">upload/{{ file }}</code></li>{% endfor %}
+                </ul>
+            </div>
+        {% endif %}
+        <div class="install__actions">
+            <a href="/install/update.php" class="btn btn-primary">{{ __('Check again') }}</a>
+        </div>
+    {% else %}
+        {% if data.state == 'failed' %}
+            <div class="alert alert-danger text-break">
+                <p>{{ __('The update stopped with an error. Fix the cause and run it again: it continues from where it stopped.') }}</p>
+                <code>{{ data.error }}</code>
+            </div>
+        {% endif %}
+        <p class="install__lead">{{ __('Make sure that you have a backup of the database and the files: the update cannot be undone without it.') }}</p>
+        <p>{{ __('On a large site the update takes several minutes. If the page stops responding, wait a little and open it again.') }}</p>
+        <form action="/install/update.php" method="post">
+            <input type="hidden" name="key" value="{{ data.key_name }}">
+            <div class="install__actions">
+                <button type="submit" class="btn btn-primary">{{ __('Update the site') }}</button>
+            </div>
+        </form>
+    {% endif %}
+
+    {% if data.output %}
+        <details class="mt-4">
+            <summary>{{ __('Update report') }}</summary>
+            <pre class="mt-2 small">{{ data.output }}</pre>
+        </details>
+    {% endif %}
+{% endblock %}

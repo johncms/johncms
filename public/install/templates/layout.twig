@@ -7,7 +7,7 @@
     @var string title
     @var string page_title
     @var string cms_version
-    @var array  steps Steps of the installation: name, active (finished), current.
+    @var array  steps Steps of the installation: name, active (finished), current. Empty for a page with none.
 #}
 <!DOCTYPE html>
 <html lang="{{ locale }}" dir="{{ is_rtl ? 'rtl' : 'ltr' }}">
@@ -34,18 +34,20 @@
         <span class="install__version">{{ cms_version }}</span>
     </header>
 
-    <ol class="install-steps">
-        {% for step in steps %}
-            <li class="install-steps__item{{ step.active ? ' is-done' }}{{ step.current ? ' is-current' }}"{% if step.current %} aria-current="step"{% endif %}>
-                <span class="install-steps__marker">
-                    {% if step.active %}
-                        {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %}
-                    {% endif %}
-                </span>
-                <span class="install-steps__name">{{ step.name }}</span>
-            </li>
-        {% endfor %}
-    </ol>
+    {% if steps is not empty %}
+        <ol class="install-steps">
+            {% for step in steps %}
+                <li class="install-steps__item{{ step.active ? ' is-done' }}{{ step.current ? ' is-current' }}"{% if step.current %} aria-current="step"{% endif %}>
+                    <span class="install-steps__marker">
+                        {% if step.active %}
+                            {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %}
+                        {% endif %}
+                    </span>
+                    <span class="install-steps__name">{{ step.name }}</span>
+                </li>
+            {% endfor %}
+        </ol>
+    {% endif %}
 
     <main class="card install__card">
         <div class="card-body">

@@ -32,6 +32,11 @@ final readonly class SystemUpdateState implements SystemUpdateStateInterface
         return $this->migrations->count() > 0;
     }
 
+    public function hasStarted(): bool
+    {
+        return is_file($this->path);
+    }
+
     public function isRequiredFor(string ...$modules): bool
     {
         $state = $this->read();

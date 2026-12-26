@@ -43,7 +43,7 @@ php system/bin/console help schedule:run
 * `module:publish-assets` — копирование ассетов установленных модулей в `public/modules`
 * `system:update` — миграции, синхронизация деклараций и прав, хуки обновления модулей, проверка и очистка кэша (см. [Права доступа](../modules/permissions.md))
 * `auth:cleanup` — удаление недействительных сессий, истёкших ссылок восстановления пароля и старых записей журнала входов (см. [Журнал входов](../users/login-audit.md))
-* `auth:migrate-legacy-access`, `auth:drop-legacy-columns` — одноразовые шаги перехода с 9.9 на роли (см. [Обновление с версии 9.9](../getting-started/upgrade-from-9-9.md))
+* `auth:migrate-legacy-access`, `auth:drop-legacy-columns` — повторный перенос прав 9.9 вручную (первый раз его делает `system:update`) и удаление старых колонок (см. [Обновление с версии 9.9](../getting-started/upgrade-from-9-9.md))
 * `forum:cleanup-orphan-files` — очистка orphan-файлов форума
 * `forum:convert-profile-links` — замена старых ссылок на профили в сообщениях форума (см. [Обновление с версии 9.9](../getting-started/upgrade-from-9-9.md))
 * `sitemap:generate` — генерация sitemap

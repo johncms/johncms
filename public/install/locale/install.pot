@@ -109,6 +109,7 @@ msgid "Everything is good"
 msgstr ""
 
 #: public/install/templates/step-2.twig:34
+#: public/install/templates/update.twig:29
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
 msgstr ""
 
@@ -193,5 +194,67 @@ msgid "Also, if necessary, you can familiarize yourself with %sthe documentation
 msgstr ""
 
 #: public/install/templates/step-5.twig:26
+#: public/install/templates/update.twig:24
 msgid "Go to website"
+msgstr ""
+
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr ""
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr ""
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr ""
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr ""
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr ""
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr ""
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr ""
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr ""
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr ""
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr ""
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr ""
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr ""
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr ""
+
+#: public/install/update.php:162
+msgid "Site update"
+msgstr ""
+
+#: public/install/update.php:163
+#, php-format
+msgid "Update to JohnCMS %s"
 msgstr ""
