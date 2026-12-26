@@ -206,3 +206,63 @@ msgstr "Zarur boʻlsa, %sqoʻllanma%s bilan ham tanishishingiz mumkin"
 msgid "Go to website"
 msgstr "Saytga kirish"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Sayt sizniki ekanini tasdiqlang: FTP orqali yoki xosting fayl menejerida shu nomli boʻsh fayl yarating."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "Fayl topilmadi. Uning nomi va jildini tekshiring."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "data jildi public ichida emas, uning yonida joylashgan. Yangilanishdan keyin fayl oʻchiriladi."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "Faylni yaratdim"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Sayt yangilangan."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Qaytadan kiring, saytni tekshiring va public/install jildini oʻchiring."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "Yuklangan fayllar hali ham eski upload jildida. upload ichidagi hamma narsani public/upload jildiga nusxalang, aks holda yangilash paytida shaxsiy xabarlarning ilovalari yoʻqoladi. Bu fayllar kerak boʻlmasa, eski jild nomini oʻzgartiring. Masalan, quyidagi fayllar yetishmayapti:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Qayta tekshirish"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "Yangilash xato tufayli toʻxtadi. Sababini bartaraf etib, qayta ishga tushiring: u toʻxtagan joyidan davom etadi."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Maʼlumotlar bazasi va fayllarning zaxira nusxasi borligiga ishonch hosil qiling: usiz yangilanishni bekor qilib boʻlmaydi."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "Katta saytda yangilash bir necha daqiqa davom etadi. Sahifa javob bermay qolsa, biroz kutib, uni qayta oching."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Saytni yangilash"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Yangilash hisoboti"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Saytni yangilash"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "JohnCMS %s versiyasiga yangilash"

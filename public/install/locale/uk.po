@@ -206,3 +206,63 @@ msgstr "Також за потреби ви можете ознайомитис�
 msgid "Go to website"
 msgstr "Перейти на веб-сайт"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Підтвердьте, що сайт ваш: створіть порожній файл із таким ім’ям через FTP або у файловому менеджері хостингу."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "Файл не знайдено. Перевірте його ім’я та теку."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "Тека data розташована поруч із public, а не всередині неї. Після оновлення файл буде видалено."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "Файл створено"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Сайт оновлено."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Увійдіть знову, перевірте сайт і видаліть теку public/install."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "Завантажені файли залишилися у старій теці upload. Скопіюйте все з upload до public/upload, інакше під час оновлення буде втрачено вкладення приватних повідомлень. Якщо ці файли не потрібні, перейменуйте стару теку. Наприклад, бракує таких файлів:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Перевірити знову"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "Оновлення зупинилося через помилку. Усуньте причину й запустіть його знову: воно продовжиться з місця зупинки."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Переконайтеся, що маєте резервну копію бази даних і файлів: без неї скасувати оновлення неможливо."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "На великому сайті оновлення триває кілька хвилин. Якщо сторінка перестала відповідати, трохи зачекайте й відкрийте її знову."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Оновити сайт"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Звіт про оновлення"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Оновлення сайту"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "Оновлення до JohnCMS %s"

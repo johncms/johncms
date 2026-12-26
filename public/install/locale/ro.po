@@ -206,3 +206,63 @@ msgstr "Dacă este necesar, puteți consulta și %sdocumentația JohnCMS%s"
 msgid "Go to website"
 msgstr "Deschide site-ul"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Confirmați că site-ul vă aparține: creați un fișier gol cu acest nume prin FTP sau în managerul de fișiere al găzduirii."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "Fișierul nu a fost găsit. Verificați numele și dosarul."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "Dosarul data se află lângă public, nu în interiorul lui. Fișierul este șters după actualizare."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "Am creat fișierul"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Site-ul este actualizat."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Autentificați-vă din nou, verificați site-ul și ștergeți dosarul public/install."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "Fișierele încărcate sunt încă în vechiul dosar upload. Copiați tot conținutul din upload în public/upload, altfel atașamentele mesajelor private se vor pierde la actualizare. Dacă nu aveți nevoie de aceste fișiere, redenumiți vechiul dosar. De exemplu, lipsesc aceste fișiere:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Verifică din nou"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "Actualizarea s-a oprit din cauza unei erori. Remediați cauza și porniți-o din nou: va continua de unde s-a oprit."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Asigurați-vă că aveți o copie de rezervă a bazei de date și a fișierelor: fără ea, actualizarea nu poate fi anulată."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "Pe un site mare, actualizarea durează câteva minute. Dacă pagina nu mai răspunde, așteptați puțin și deschideți-o din nou."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Actualizează site-ul"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Raportul actualizării"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Actualizarea site-ului"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "Actualizare la JohnCMS %s"

@@ -206,3 +206,63 @@ msgstr "ज़रूरत पड़ने पर आप %sदस्तावे
 msgid "Go to website"
 msgstr "वेबसाइट पर जाएँ"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "पुष्टि करें कि साइट आपकी है: FTP से या अपनी होस्टिंग के फ़ाइल मैनेजर में इस नाम की एक खाली फ़ाइल बनाएँ।"
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "फ़ाइल नहीं मिली। उसका नाम और फ़ोल्डर जाँचें।"
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "data फ़ोल्डर public के अंदर नहीं, उसके बगल में है। अपडेट के बाद फ़ाइल मिटा दी जाती है।"
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "मैंने फ़ाइल बना दी है"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "साइट अप-टू-डेट है।"
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "फिर से लॉग इन करें, साइट जाँचें और public/install फ़ोल्डर मिटा दें।"
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "अपलोड की गई फ़ाइलें अब भी पुराने upload फ़ोल्डर में हैं। upload की सारी सामग्री public/upload में कॉपी करें, नहीं तो अपडेट में निजी संदेशों के अटैचमेंट खो जाएँगे। अगर इन फ़ाइलों की ज़रूरत नहीं है, तो पुराने फ़ोल्डर का नाम बदल दें। उदाहरण के लिए, ये फ़ाइलें मौजूद नहीं हैं:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "फिर से जाँचें"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "गड़बड़ी के कारण अपडेट रुक गया। कारण ठीक करके उसे फिर से चलाएँ: वह जहाँ रुका था, वहीं से आगे बढ़ेगा।"
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "पक्का करें कि आपके पास डेटाबेस और फ़ाइलों का बैकअप है: उसके बिना अपडेट वापस नहीं लिया जा सकता।"
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "बड़ी साइट पर अपडेट में कई मिनट लगते हैं। अगर पेज जवाब न दे, तो थोड़ा रुककर उसे फिर से खोलें।"
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "साइट अपडेट करें"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "अपडेट रिपोर्ट"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "साइट अपडेट"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "JohnCMS %s पर अपडेट"

@@ -206,3 +206,63 @@ msgstr "Po potrebi možete pročitati i %szvaničnu dokumentaciju%s"
 msgid "Go to website"
 msgstr "Otvori sajt"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Potvrdite da je sajt vaš: napravite praznu datoteku sa ovim imenom preko FTP-a ili u upravljaču datotekama na hostingu."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "Datoteka nije pronađena. Proverite njeno ime i fasciklu."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "Fascikla data nalazi se pored fascikle public, a ne u njoj. Datoteka se briše posle ažuriranja."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "Datoteka je napravljena"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Sajt je ažuriran."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Prijavite se ponovo, proverite sajt i obrišite fasciklu public/install."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "Otpremljene datoteke su još u staroj fascikli upload. Kopirajte sve iz upload u public/upload, inače će se pri ažuriranju izgubiti prilozi privatnih poruka. Ako vam ove datoteke nisu potrebne, preimenujte staru fasciklu. Na primer, nedostaju ove datoteke:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Proveri ponovo"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "Ažuriranje je zaustavljeno zbog greške. Otklonite uzrok i pokrenite ga ponovo: nastaviće se od mesta na kom je stalo."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Proverite da li imate rezervnu kopiju baze podataka i datoteka: bez nje se ažuriranje ne može poništiti."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "Na velikom sajtu ažuriranje traje nekoliko minuta. Ako stranica prestane da reaguje, sačekajte malo i otvorite je ponovo."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Ažuriraj sajt"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Izveštaj o ažuriranju"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Ažuriranje sajta"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "Ažuriranje na JohnCMS %s"

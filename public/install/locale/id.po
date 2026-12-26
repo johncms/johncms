@@ -206,3 +206,63 @@ msgstr "Jika perlu, Anda juga dapat membaca %1$sdokumentasi%2$s."
 msgid "Go to website"
 msgstr "Buka situs"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Konfirmasikan bahwa situs ini milik Anda: buat file kosong dengan nama ini melalui FTP atau pengelola file di hosting Anda."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "File tidak ditemukan. Periksa nama dan foldernya."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "Folder data berada di samping public, bukan di dalamnya. File akan dihapus setelah pembaruan."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "File sudah dibuat"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Situs sudah diperbarui."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Masuk kembali, periksa situs, lalu hapus folder public/install."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "File yang diunggah masih berada di folder lama upload. Salin semua isi upload ke public/upload. Jika tidak, lampiran pesan pribadi akan hilang saat pembaruan. Jika file ini tidak diperlukan, ganti nama folder lama. Contoh file yang belum ada:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Periksa lagi"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "Pembaruan berhenti karena terjadi kesalahan. Perbaiki penyebabnya dan jalankan lagi: pembaruan akan dilanjutkan dari titik terakhir."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Pastikan Anda memiliki cadangan database dan file: tanpa cadangan, pembaruan tidak dapat dibatalkan."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "Di situs besar, pembaruan memerlukan beberapa menit. Jika halaman tidak merespons, tunggu sebentar lalu buka kembali."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Perbarui situs"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Laporan pembaruan"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Pembaruan situs"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "Pembaruan ke JohnCMS %s"

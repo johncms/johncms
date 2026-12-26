@@ -206,3 +206,63 @@ msgstr "Gerekirse %1$sbelgeleri%2$s de inceleyebilirsiniz"
 msgid "Go to website"
 msgstr "Siteye git"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Sitenin size ait olduğunu doğrulayın: FTP ile veya barındırma hizmetinizin dosya yöneticisinde bu adla boş bir dosya oluşturun."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "Dosya bulunamadı. Adını ve klasörünü kontrol edin."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "data klasörü public klasörünün içinde değil, yanındadır. Dosya güncellemeden sonra silinir."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "Dosyayı oluşturdum"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Site güncel."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Yeniden giriş yapın, siteyi kontrol edin ve public/install klasörünü silin."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "Yüklenen dosyalar hâlâ eski upload klasöründe. upload içindeki her şeyi public/upload klasörüne kopyalayın, yoksa güncelleme sırasında özel mesajların ekleri kaybolur. Bu dosyalara ihtiyacınız yoksa eski klasörün adını değiştirin. Örneğin, şu dosyalar eksik:"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Yeniden kontrol et"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "Güncelleme bir hata nedeniyle durdu. Nedeni giderip yeniden çalıştırın: kaldığı yerden devam eder."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Veritabanının ve dosyaların yedeğinin olduğundan emin olun: yedek olmadan güncelleme geri alınamaz."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "Büyük bir sitede güncelleme birkaç dakika sürer. Sayfa yanıt vermezse biraz bekleyip yeniden açın."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Siteyi güncelle"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Güncelleme raporu"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Site güncellemesi"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "JohnCMS %s sürümüne güncelleme"

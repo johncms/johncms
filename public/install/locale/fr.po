@@ -206,3 +206,63 @@ msgstr "Vous pouvez également consulter %sla documentation%s si nécessaire"
 msgid "Go to website"
 msgstr "Accéder au site"
 
+#: public/install/templates/update.twig:11
+msgid "Confirm that the site is yours: create an empty file with this name over FTP or in the file manager of your hosting."
+msgstr "Confirmez que le site vous appartient : créez un fichier vide portant ce nom par FTP ou dans le gestionnaire de fichiers de votre hébergement."
+
+#: public/install/templates/update.twig:13
+msgid "The file was not found. Check its name and folder."
+msgstr "Fichier introuvable. Vérifiez son nom et son dossier."
+
+#: public/install/templates/update.twig:16
+msgid "The data folder lies next to public, not inside it. The file is deleted after the update."
+msgstr "Le dossier data se trouve à côté de public, et non à l’intérieur. Le fichier est supprimé après la mise à jour."
+
+#: public/install/templates/update.twig:18
+msgid "I have created the file"
+msgstr "J’ai créé le fichier"
+
+#: public/install/templates/update.twig:21
+msgid "The site is up to date."
+msgstr "Le site est à jour."
+
+#: public/install/templates/update.twig:22
+msgid "Sign in again, check the site, and delete the public/install folder."
+msgstr "Reconnectez-vous, vérifiez le site et supprimez le dossier public/install."
+
+#: public/install/templates/update.twig:37
+msgid "The uploaded files are still in the old upload folder. Copy everything from upload to public/upload, or the update will lose the attachments of private messages. If you do not need these files, rename the old folder. For example, these files are missing:"
+msgstr "Les fichiers envoyés se trouvent encore dans l’ancien dossier upload. Copiez tout le contenu de upload dans public/upload, sinon les pièces jointes des messages privés seront perdues lors de la mise à jour. Si vous n’avez pas besoin de ces fichiers, renommez l’ancien dossier. Il manque par exemple ces fichiers :"
+
+#: public/install/templates/update.twig:44
+msgid "Check again"
+msgstr "Vérifier à nouveau"
+
+#: public/install/templates/update.twig:49
+msgid "The update stopped with an error. Fix the cause and run it again: it continues from where it stopped."
+msgstr "La mise à jour s’est arrêtée sur une erreur. Corrigez la cause et relancez-la : elle reprendra là où elle s’est arrêtée."
+
+#: public/install/templates/update.twig:53
+msgid "Make sure that you have a backup of the database and the files: the update cannot be undone without it."
+msgstr "Assurez-vous d’avoir une sauvegarde de la base de données et des fichiers : sans elle, la mise à jour ne peut pas être annulée."
+
+#: public/install/templates/update.twig:54
+msgid "On a large site the update takes several minutes. If the page stops responding, wait a little and open it again."
+msgstr "Sur un grand site, la mise à jour prend plusieurs minutes. Si la page ne répond plus, patientez un peu, puis rouvrez-la."
+
+#: public/install/templates/update.twig:58
+msgid "Update the site"
+msgstr "Mettre à jour le site"
+
+#: public/install/templates/update.twig:65
+msgid "Update report"
+msgstr "Rapport de mise à jour"
+
+#: public/install/update.php:163
+msgid "Site update"
+msgstr "Mise à jour du site"
+
+#: public/install/update.php:164
+#, php-format
+msgid "Update to JohnCMS %s"
+msgstr "Mise à jour vers JohnCMS %s"
