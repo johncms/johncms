@@ -92,11 +92,11 @@ msgstr ""
 msgid "Answer"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:68
 msgid "The section was deleted"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:105
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:61
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:78
@@ -134,11 +134,11 @@ msgstr ""
 msgid "Forum"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:118
 msgid "Delete category"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:118
 msgid "Delete section"
 msgstr ""
 
@@ -870,11 +870,11 @@ msgstr ""
 msgid "Files of this type cannot be attached: %s."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
+#: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:76
 msgid "Only the owner of the structure deletes topics with their section"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
+#: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:92
 msgid "Choose where what the section holds goes"
 msgstr ""
 

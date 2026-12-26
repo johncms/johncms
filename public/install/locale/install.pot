@@ -30,37 +30,37 @@ msgstr ""
 msgid "Welcome to JohnCMS installation wizard"
 msgstr ""
 
-#: public/install/steps/step_3.php:131
-#: public/install/steps/step_3.php:156
+#: public/install/steps/step_3.php:132
+#: public/install/steps/step_3.php:157
 msgid "ERROR: Can't write database.local.php"
 msgstr ""
 
-#: public/install/steps/step_3.php:138
+#: public/install/steps/step_3.php:139
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
 msgstr ""
 
-#: public/install/steps/step_3.php:140
+#: public/install/steps/step_3.php:141
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
 msgstr ""
 
-#: public/install/steps/step_3.php:151
+#: public/install/steps/step_3.php:152
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
 msgstr ""
 
-#: public/install/steps/step_3.php:152
+#: public/install/steps/step_3.php:153
 msgid "Please contact your hosting provider's technical support to resolve this issue."
 msgstr ""
 
-#: public/install/steps/step_3.php:162
+#: public/install/steps/step_3.php:163
 msgid "Invalid database host name"
 msgstr ""
 
-#: public/install/steps/step_3.php:164
+#: public/install/steps/step_3.php:165
 msgid "Invalid database user or password"
 msgstr ""
 
-#: public/install/steps/step_3.php:166
+#: public/install/steps/step_3.php:167
 msgid "Database does not exist"
 msgstr ""
 

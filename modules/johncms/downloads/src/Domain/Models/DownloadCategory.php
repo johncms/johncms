@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Domain\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
 
 /**
  * @property int         $id
@@ -18,10 +19,17 @@ use Illuminate\Database\Eloquent\Model;
  * @property string      $text     Extensions the members may upload.
  * @property string      $rus_name Title shown on the site.
  * @property int         $total    Files inside, its subcategories included.
+ * @property string|null $meta_title       Title for the search engines.
+ * @property string|null $meta_description Description for the search engines.
  */
 final class DownloadCategory extends Model
 {
     protected $table = 'download__category';
     public $timestamps = false;
-    protected $fillable = ['refid', 'dir', 'sort', 'name', 'slug', 'desc', 'field', 'text', 'rus_name', 'total'];
+    protected $fillable = ['refid', 'dir', 'sort', 'name', 'slug', 'desc', 'field', 'text', 'rus_name', 'total', 'meta_title', 'meta_description'];
+
+    public function metaTags(): MetaTags
+    {
+        return new MetaTags((string) $this->meta_title, (string) $this->meta_description);
+    }
 }

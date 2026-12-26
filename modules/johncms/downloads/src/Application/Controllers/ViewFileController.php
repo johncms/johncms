@@ -141,7 +141,14 @@ final readonly class ViewFileController
         $pageTitle = $file->rus_name;
         $page = $comments?->getCurrentPage() ?? 1;
         $description = $this->excerpt->of((string) $file->about);
-        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $page, $description);
+        // The title and the description written for the search engines stand in for these two alone:
+        // the heading and the structured data tell what the page shows.
+        $ownMeta = $file->metaTags();
+        $meta = new PageMeta(
+            title:       $ownMeta->title ?: $pageTitle . ' — ' . __('Downloads'),
+            page:        $page,
+            description: $ownMeta->description ?: $description,
+        );
         $fileUrl = $this->filePathService->getFileUrl($file);
         $discussion = $subject !== null && $comments !== null ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 

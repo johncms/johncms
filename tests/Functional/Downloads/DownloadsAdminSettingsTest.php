@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Downloads;
 
+use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Symfony\Component\HttpFoundation\Response;
@@ -32,6 +33,28 @@ final class DownloadsAdminSettingsTest extends FunctionalTestCase
 
             self::assertSame($enabled, (bool) preg_match('~id="downloads-comments" checked~', $content));
         }
+    }
+
+    public function testTheTagsOfTheMainPageAreShownAndRefusedWhenTooLong(): void
+    {
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::ADMIN_SETTINGS_MANAGE]);
+        $content = $this->withConfig(
+            ['johncms' => ['downloads_meta_title' => 'Free programs', 'downloads_meta_description' => 'Programs and music']],
+            fn (): string => (string) $this->handleRequest('/admin/downloads/settings', cookies: $this->actingAs($owner))->getContent()
+        );
+        $page = HTMLDocument::createFromString($content, LIBXML_NOERROR);
+        self::assertSame('Free programs', $page->querySelector('#meta-title')?->getAttribute('value'));
+        self::assertSame('Programs and music', $page->querySelector('#meta-description')?->textContent);
+
+        // Refused before anything is written into the configuration.
+        $refused = $this->handleRequest(
+            '/admin/downloads/settings',
+            'POST',
+            $this->withCsrfToken(['meta_title' => str_repeat('a', 256)]),
+            cookies: $this->actingAs($owner),
+        );
+        $page = HTMLDocument::createFromString((string) $refused->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($page->querySelector('#meta-title.is-invalid'));
     }
 
     public function testAModeratorOfTheDownloadsDoesNotChangeTheSettings(): void

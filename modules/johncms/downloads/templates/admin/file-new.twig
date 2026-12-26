@@ -2,6 +2,7 @@
     A new file added from the panel: the section, the file itself, what the page of the file says
     of it and its screenshots. It is published at once; a title left empty is the name of the file.
     @var array  fields       section, title, slug, slug_linked, link_text, description.
+    @var object meta         title, description — for the search engines.
     @var array  errors       Field => messages, from the last attempt.
     @var list   sections     id, title — every section, with the path to it.
     @var string extensions   What the file may be, joined into one line.
@@ -79,6 +80,12 @@
                         } only %}
                     </div>
                 </div>
+
+                {% include '@downloads/admin/components/meta-tags.twig' with {
+                    meta: meta,
+                    errors: errors,
+                    hint: __('Left empty, they are made from the name and the description.'),
+                } only %}
 
                 <div class="card">
                     <div class="card-header">{{ __('Screenshots') }}</div>

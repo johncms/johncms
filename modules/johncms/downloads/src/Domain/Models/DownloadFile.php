@@ -7,6 +7,7 @@ namespace Johncms\Modules\Downloads\Domain\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Johncms\Content\ContentRendererInterface;
+use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
 use Twig\Markup;
 
 /**
@@ -29,6 +30,8 @@ use Twig\Markup;
  * @property string      $about
  * @property string      $desc
  * @property int         $comm_count
+ * @property string|null $meta_title       Title for the search engines.
+ * @property string|null $meta_description Description for the search engines.
  * @property DownloadCategory|null $category
  */
 final class DownloadFile extends Model
@@ -52,6 +55,8 @@ final class DownloadFile extends Model
         'user_id',
         'about',
         'desc',
+        'meta_title',
+        'meta_description',
     ];
 
     protected $casts = ['active' => 'boolean'];
@@ -71,6 +76,11 @@ final class DownloadFile extends Model
     public function isAwaiting(): bool
     {
         return $this->type === 3 && $this->active;
+    }
+
+    public function metaTags(): MetaTags
+    {
+        return new MetaTags((string) $this->meta_title, (string) $this->meta_description);
     }
 
     public function category(): BelongsTo

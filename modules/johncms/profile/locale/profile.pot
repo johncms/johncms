@@ -20,7 +20,7 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:51
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:113
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:112
 msgid "My Profile"
 msgstr ""
 
@@ -259,7 +259,7 @@ msgid "Upload Photo"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php:48
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:113
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:112
 msgid "User Profile"
 msgstr ""
 

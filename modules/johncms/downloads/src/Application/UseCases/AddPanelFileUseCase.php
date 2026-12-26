@@ -11,6 +11,7 @@ use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
 use Johncms\Modules\Downloads\Application\Exceptions\NewFileFormException;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
 use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
+use Johncms\Modules\Downloads\Application\Services\MetaTagsValidator;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Validator\Rules\StringLength;
@@ -28,6 +29,7 @@ final readonly class AddPanelFileUseCase
         private DownloadSlugService $slugs,
         private CreateDownloadFileUseCase $createFile,
         private ValidatorInterface $validator,
+        private MetaTagsValidator $metaValidator,
     ) {
     }
 
@@ -45,7 +47,7 @@ final readonly class AddPanelFileUseCase
         $result = $this->validator->validate(['title' => $title, 'link_text' => $linkText], [
             'title'     => [new StringLength(min: 1, max: 200)],
             'link_text' => [new StringLength(max: 200, allowEmpty: true)],
-        ]);
+        ])->merge($this->metaValidator->validate($form->meta));
 
         $section = $this->categories->findById($form->sectionId);
         if ($section === null || ! is_dir($section->dir)) {
@@ -81,6 +83,7 @@ final readonly class AddPanelFileUseCase
                 authorId: $authorId,
                 published: true,
                 slug: $slug,
+                meta: $form->meta,
             ));
         } catch (FileFormException $e) {
             throw new NewFileFormException(['file' => $e->errors]);

@@ -115,6 +115,25 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         self::assertTrue(DownloadCategory::query()->where('name', 'old_games-2')->exists());
     }
 
+    public function testTheTagsForTheSearchEnginesAreSavedClearedAndRefusedWhenTooLong(): void
+    {
+        $id = $this->category('Music', 'music', 0, $this->directory);
+        $url = '/admin/downloads/categories/' . $id . '/edit';
+
+        $this->postForm($url, ['title' => 'Music', 'meta_title' => 'Free music', 'meta_description' => 'Songs'], $this->moderator);
+        $category = DownloadCategory::query()->findOrFail($id);
+        self::assertSame(['Music', 'Free music', 'Songs'], [$category->rus_name, $category->meta_title, $category->meta_description]);
+
+        $refused = $this->postForm($url, ['title' => 'Music', 'meta_title' => str_repeat('a', 256)], $this->moderator);
+        $page = HTMLDocument::createFromString((string) $refused->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($page->querySelector('#meta-title.is-invalid'));
+        self::assertSame('Free music', DownloadCategory::query()->whereKey($id)->value('meta_title'));
+
+        $this->postForm($url, ['title' => 'Music', 'meta_title' => '', 'meta_description' => ''], $this->moderator);
+        self::assertNull(DownloadCategory::query()->whereKey($id)->value('meta_title'));
+        self::assertNull(DownloadCategory::query()->whereKey($id)->value('meta_description'));
+    }
+
     public function testTheUploadRulesAreSetByWhoeverMayDecideThem(): void
     {
         $category = $this->category('Music', 'music', 0, $this->directory);

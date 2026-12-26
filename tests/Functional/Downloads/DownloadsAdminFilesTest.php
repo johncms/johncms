@@ -183,6 +183,31 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame('<p>About</p>', $file->about, 'The description is kept as it was written; it is escaped when shown.');
     }
 
+    public function testTheTagsForTheSearchEnginesAreSavedClearedAndRefusedWhenTooLong(): void
+    {
+        $id = $this->file();
+        $url = '/admin/downloads/files/' . $id;
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $form = ['title' => 'A file', 'link_text' => '', 'description' => ''];
+
+        $this->postForm($url, $form + ['meta_title' => ' Get "it" ', 'meta_description' => "One\r\ntwo"], $moderator);
+        $file = DownloadFile::query()->findOrFail($id);
+        self::assertSame('Get "it"', $file->meta_title);
+        self::assertSame('One two', $file->meta_description, 'A tag is one line.');
+        self::assertSame('A file', $file->rus_name);
+        self::assertSame('Get "it"', $this->document($url, $moderator)->querySelector('#meta-title')?->getAttribute('value'));
+
+        $refused = $this->postForm($url, $form + ['meta_title' => str_repeat('я', 256), 'meta_description' => ''], $moderator);
+        self::assertSame(200, $refused->getStatusCode());
+        self::assertStringContainsString(str_repeat('я', 256), (string) $refused->getContent(), 'What was typed is kept.');
+        self::assertSame('Get "it"', DownloadFile::query()->whereKey($id)->value('meta_title'));
+
+        $this->postForm($url, $form + ['meta_title' => ' ', 'meta_description' => ''], $moderator);
+        $file = DownloadFile::query()->findOrFail($id);
+        self::assertNull($file->meta_title);
+        self::assertNull($file->meta_description);
+    }
+
     public function testTheDownloadButtonSaysTheTextOfTheLinkOrDownload(): void
     {
         $id = $this->file();

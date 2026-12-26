@@ -7,6 +7,7 @@
     @var bool   is_new
     @var array  fields          parent, title, folder, description, uploads_allowed, extensions, slug, slug_linked.
     @var array  errors          Field => messages, from the last attempt.
+    @var object meta            title, description — for the search engines.
     @var list   parents         id, title — the top level and every category; empty for a saved one.
     @var bool   can_set_rules   The visitor may decide who uploads into the category and what.
     @var string extensions      Every extension a category may allow, joined into one line.
@@ -70,6 +71,12 @@
                         </div>
                     </div>
                 </div>
+
+                {% include '@downloads/admin/components/meta-tags.twig' with {
+                    meta: meta,
+                    errors: errors,
+                    hint: __('Left empty, they are made from the name and the description.'),
+                } only %}
 
                 {% if can_set_rules %}
                     <div class="card">

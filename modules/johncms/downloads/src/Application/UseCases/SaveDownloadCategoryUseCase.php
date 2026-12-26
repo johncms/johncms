@@ -8,6 +8,7 @@ use Johncms\Modules\Downloads\Application\DTO\CategoryFormDTO;
 use Johncms\Modules\Downloads\Application\Exceptions\CategoryFormException;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
 use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
+use Johncms\Modules\Downloads\Application\Services\MetaTagsValidator;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Validator\Rules\Pattern;
@@ -35,6 +36,7 @@ final readonly class SaveDownloadCategoryUseCase
         private DownloadCategoryRepositoryInterface $categories,
         private DownloadSlugService $slugs,
         private ValidatorInterface $validator,
+        private MetaTagsValidator $metaValidator,
     ) {
     }
 
@@ -134,11 +136,13 @@ final readonly class SaveDownloadCategoryUseCase
         $result = $result->merge($this->validator->validate(['title' => $title, 'description' => $description], [
             'title'       => [new StringLength(min: 1, max: 200)],
             'description' => [new StringLength(max: 500, allowEmpty: true)],
-        ]));
+        ]))->merge($this->metaValidator->validate($form->meta));
 
         $fields = [
-            'rus_name' => $title,
-            'desc'     => $description,
+            'rus_name'         => $title,
+            'desc'             => $description,
+            'meta_title'       => $form->meta->title !== '' ? $form->meta->title : null,
+            'meta_description' => $form->meta->description !== '' ? $form->meta->description : null,
         ];
 
         if ($maySetRules) {

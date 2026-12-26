@@ -28,6 +28,7 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Services\ScreenService;
+use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 
@@ -66,6 +67,7 @@ final readonly class FileController
             linkText: (string) $file->text,
             description: (string) $file->about,
             slug: (string) $file->slug,
+            meta: $file->metaTags(),
         ), []);
     }
 
@@ -78,6 +80,7 @@ final readonly class FileController
             description: $request->body('description'),
             slug: $request->body('slug'),
             slugLinked: $request->hasBody('slug_linked'),
+            meta: new MetaTags($request->body('meta_title'), $request->body('meta_description')),
         );
 
         // The browser cannot give the files back to a refused form, so they are kept anyway.
@@ -213,6 +216,7 @@ final readonly class FileController
                 'slug'        => $form->slug,
                 'slug_linked' => $form->slugLinked,
             ],
+            'meta'            => $form->meta,
             'slug_url'        => '/admin/downloads/slug',
             'errors'          => $errors,
             'screenshots'     => $screenshots,

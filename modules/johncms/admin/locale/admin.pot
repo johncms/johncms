@@ -1646,8 +1646,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:57
-#: modules/johncms/downloads/templates/admin/category-form.twig:25
-#: modules/johncms/downloads/templates/admin/file.twig:48
+#: modules/johncms/downloads/templates/admin/category-form.twig:26
+#: modules/johncms/downloads/templates/admin/file.twig:49
 #: modules/johncms/downloads/templates/admin/files.twig:27
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:54
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:63

@@ -17,6 +17,7 @@ use Johncms\Modules\Downloads\Application\Services\CatalogPresenter;
 use Johncms\Modules\Downloads\Application\Services\DownloadLegacyRedirectResolver;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadsSettingsRepositoryInterface;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
@@ -28,6 +29,7 @@ final readonly class IndexController
         private NavChain $navChain,
         private DownloadLegacyRedirectResolver $legacyRedirectResolver,
         private CatalogPresenter $catalog,
+        private DownloadsSettingsRepositoryInterface $settings,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private CanonicalUrlBuilder $canonicalUrls,
@@ -53,7 +55,8 @@ final readonly class IndexController
         }
 
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));
-        $meta = new PageMeta(__('Downloads'), $pagination->getCurrentPage());
+        $ownMeta = $this->settings->indexMeta();
+        $meta = new PageMeta($ownMeta->title ?: __('Downloads'), $pagination->getCurrentPage(), $ownMeta->description);
         $config = config('johncms');
         $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/', $pagination->getCurrentPage(), $this->catalog->sortQuery($sort));
 

@@ -467,6 +467,12 @@
         2 => 'файлов',
         3 => 'файлов',
       ),
+      'Search engines' => 'Поисковые системы',
+      'Page title' => 'Заголовок страницы',
+      'The heading on the page itself does not change.' => 'Заголовок на самой странице не меняется.',
+      'Meta description' => 'Описание страницы',
+      'Left empty, they are made from the name and the description.' => 'Если не заполнять, они составляются из названия и описания.',
+      'They are for the main page of the downloads. Left empty, it is titled with its name and has no description.' => 'Для главной страницы загрузок. Если не заполнять, заголовком будет её название, а описания не будет.',
     ),
     'column' => 
     array (

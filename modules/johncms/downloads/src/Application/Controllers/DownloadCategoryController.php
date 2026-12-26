@@ -61,7 +61,12 @@ final readonly class DownloadCategoryController
         }
 
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));
-        $meta = new PageMeta($title, $pagination->getCurrentPage(), $this->excerpt->of((string) $category->desc));
+        $ownMeta = $category->metaTags();
+        $meta = new PageMeta(
+            title:       $ownMeta->title ?: $title,
+            page:        $pagination->getCurrentPage(),
+            description: $ownMeta->description ?: $this->excerpt->of((string) $category->desc),
+        );
         $config = config('johncms');
         $canonical = $this->canonicalUrls->buildPaginated($request, $categoryUrl, $pagination->getCurrentPage(), $this->catalog->sortQuery($sort));
         $totalNew = DownloadFile::query()

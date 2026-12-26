@@ -6,6 +6,7 @@ namespace Johncms\Modules\Downloads\Infrastructure\Config;
 
 use Johncms\Modules\Admin\Infrastructure\Config\LocalConfigWriter;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadsSettingsRepositoryInterface;
+use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
 
 /**
  * The settings of the downloads in the configuration. The switch of the comments keeps the key it
@@ -24,8 +25,20 @@ final readonly class LocalDownloadsSettingsRepository implements DownloadsSettin
         return (bool) config('johncms.mod_down_comm', false);
     }
 
-    public function saveCommentsEnabled(bool $enabled): void
+    public function indexMeta(): MetaTags
     {
-        $this->writer->write('system.local.php', 'johncms', ['mod_down_comm' => $enabled]);
+        return new MetaTags(
+            (string) config('johncms.downloads_meta_title', ''),
+            (string) config('johncms.downloads_meta_description', ''),
+        );
+    }
+
+    public function save(bool $commentsEnabled, MetaTags $indexMeta): void
+    {
+        $this->writer->write('system.local.php', 'johncms', [
+            'mod_down_comm'              => $commentsEnabled,
+            'downloads_meta_title'       => $indexMeta->title,
+            'downloads_meta_description' => $indexMeta->description,
+        ]);
     }
 }

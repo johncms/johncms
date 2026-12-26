@@ -18,6 +18,7 @@ use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\UseCases\SaveDownloadCategoryUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
+use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
 use Johncms\NavChain;
 
 /**
@@ -74,6 +75,7 @@ final readonly class CategoryFormController
             slug: (string) $category->slug,
             // A saved section keeps its address when it is renamed.
             slugLinked: false,
+            meta: $category->metaTags(),
         ), []);
     }
 
@@ -113,6 +115,7 @@ final readonly class CategoryFormController
             extensions: $request->body('extensions'),
             slug: $request->body('slug'),
             slugLinked: $request->hasBody('slug_binding_present') ? $request->hasBody('slug_linked') : $linkedByDefault,
+            meta: new MetaTags($request->body('meta_title'), $request->body('meta_description')),
         );
     }
 
@@ -183,6 +186,7 @@ final readonly class CategoryFormController
                 'slug'            => $form->slug,
                 'slug_linked'     => $form->slugLinked,
             ],
+            'meta'            => $form->meta,
             'errors'          => $errors,
             'can_set_rules'   => $this->maySetRules(),
             'extensions'      => CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS),

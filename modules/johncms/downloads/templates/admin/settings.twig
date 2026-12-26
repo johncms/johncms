@@ -2,6 +2,8 @@
     The settings of the downloads.
 
     @var bool   comments        Whether the members read and write comments on the files.
+    @var object meta            title, description — of the main page, for the search engines.
+    @var array  errors          Field => messages, from the last attempt.
     @var string form_action
     @var string list_url        The list of the files, where the downloads open.
     @var string error_message   Empty unless the configuration could not be written.
@@ -34,6 +36,12 @@
                         </div>
                     </div>
                 </div>
+
+                {% include '@downloads/admin/components/meta-tags.twig' with {
+                    meta: meta,
+                    errors: errors,
+                    hint: __('They are for the main page of the downloads. Left empty, it is titled with its name and has no description.'),
+                } only %}
 
                 {% include '@admin/components/ui/form-footer.twig' with {cancel_url: list_url} only %}
             </form>

@@ -1,0 +1,27 @@
+{#
+    The title and the description of a page for the search engines, as a card of a form.
+
+    @var object meta   title, description.
+    @var array  errors Field => messages, under meta_title and meta_description.
+    @var string hint   What the page says when they are left empty.
+#}
+<div class="card">
+    <div class="card-header">
+        {% include '@admin/components/ui/icon.twig' with {name: 'globe', size: 15, class: 'text-body-tertiary'} only %}
+        {{ __('Search engines') }}
+    </div>
+    <div class="card-body d-flex flex-column gap-3">
+        <div>
+            <label class="form-label" for="meta-title">{{ __('Page title') }} (&lt;title&gt;)</label>
+            <input type="text" class="form-control{{ errors.meta_title is defined ? ' is-invalid' }}" id="meta-title" name="meta_title" value="{{ meta.title }}" maxlength="255" aria-describedby="meta-title-hint">
+            {% include '@theme/components/field-errors.twig' with {errors: errors.meta_title|default([])} only %}
+            <div class="form-text" id="meta-title-hint">{{ __('The heading on the page itself does not change.') }}</div>
+        </div>
+        <div>
+            <label class="form-label" for="meta-description">{{ __('Meta description') }}</label>
+            <textarea class="form-control{{ errors.meta_description is defined ? ' is-invalid' }}" id="meta-description" name="meta_description" rows="3" maxlength="500" aria-describedby="meta-description-hint">{{ meta.description }}</textarea>
+            {% include '@theme/components/field-errors.twig' with {errors: errors.meta_description|default([])} only %}
+            <div class="form-text" id="meta-description-hint">{{ hint }}</div>
+        </div>
+    </div>
+</div>

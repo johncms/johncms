@@ -16,6 +16,7 @@ use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\PanelUploadLimit;
 use Johncms\Modules\Downloads\Application\UseCases\AddPanelFileUseCase;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
+use Johncms\Modules\Downloads\Domain\ValueObjects\MetaTags;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Response;
@@ -57,6 +58,7 @@ final readonly class NewFileController
             uploadPath: $valid ? $upload->getPathname() : '',
             uploadName: $upload instanceof UploadedFile ? $upload->getClientOriginalName() : '',
             uploadRefusal: $upload instanceof UploadedFile && ! $valid ? $this->uploadLimit->refusal($upload->getError()) : '',
+            meta: new MetaTags($request->body('meta_title'), $request->body('meta_description')),
         );
 
         try {
@@ -97,6 +99,7 @@ final readonly class NewFileController
                 'link_text'   => $form->linkText,
                 'description' => $form->description,
             ],
+            'meta'            => $form->meta,
             'errors'          => $errors,
             'sections'        => array_slice($this->tree->parentOptions($this->categories->tree()), 1),
             'extensions'      => CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS),

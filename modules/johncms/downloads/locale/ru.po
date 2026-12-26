@@ -1753,3 +1753,27 @@ msgstr[0] "файл"
 msgstr[1] "файла"
 msgstr[2] "файлов"
 msgstr[3] "файлов"
+
+#: modules/johncms/downloads/templates/admin/components/meta-tags.twig
+msgid "Search engines"
+msgstr "Поисковые системы"
+
+#: modules/johncms/downloads/templates/admin/components/meta-tags.twig
+msgid "Page title"
+msgstr "Заголовок страницы"
+
+#: modules/johncms/downloads/templates/admin/components/meta-tags.twig
+msgid "The heading on the page itself does not change."
+msgstr "Заголовок на самой странице не меняется."
+
+#: modules/johncms/downloads/templates/admin/components/meta-tags.twig
+msgid "Meta description"
+msgstr "Описание страницы"
+
+#: modules/johncms/downloads/templates/admin/file.twig
+msgid "Left empty, they are made from the name and the description."
+msgstr "Если не заполнять, они составляются из названия и описания."
+
+#: modules/johncms/downloads/templates/admin/settings.twig
+msgid "They are for the main page of the downloads. Left empty, it is titled with its name and has no description."
+msgstr "Для главной страницы загрузок. Если не заполнять, заголовком будет её название, а описания не будет."

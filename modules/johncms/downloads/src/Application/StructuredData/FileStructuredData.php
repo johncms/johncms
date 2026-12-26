@@ -22,7 +22,7 @@ final readonly class FileStructuredData
     }
 
     /**
-     * @param string $description Its meta description.
+     * @param string $description What is written about it, as plain text.
      * @param string $author      The name of who uploaded it; empty when unknown.
      * @param int    $addedAt     When it was added, a Unix time.
      */

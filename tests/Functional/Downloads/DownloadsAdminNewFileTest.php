@@ -101,6 +101,20 @@ final class DownloadsAdminNewFileTest extends FunctionalTestCase
         self::assertSame('my-player', $file->slug);
     }
 
+    public function testTheTagsForTheSearchEnginesComeWithANewFile(): void
+    {
+        $refused = $this->add(['meta_description' => str_repeat('a', 501)], 'setup.exe');
+        self::assertSame(Response::HTTP_UNPROCESSABLE_ENTITY, $refused->getStatusCode());
+        $page = HTMLDocument::createFromString((string) $refused->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($page->querySelector('#meta-description.is-invalid'));
+
+        $this->add(['meta_title' => 'Get the player', 'meta_description' => 'It plays'], 'setup.exe');
+        $file = DownloadFile::query()->firstOrFail();
+        self::assertSame('Get the player', $file->meta_title);
+        self::assertSame('It plays', $file->meta_description);
+        self::assertSame('setup', $file->rus_name);
+    }
+
     public function testWhatTheFormRefusesIsNamedBesideItsField(): void
     {
         Fixture::insert('download__files', ['type' => 2, 'refid' => $this->section, 'name' => 'old.exe', 'dir' => $this->directory . '/programs/players', 'rus_name' => 'Old', 'slug' => 'taken']);
