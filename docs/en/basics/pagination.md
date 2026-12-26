@@ -1,12 +1,12 @@
 ---
-source: f400e1dc31
+source: b43584c157
 ---
 
 # Pagination
 
 Since 9.9 JohnCMS has its own pagination component, **\Johncms\Http\Pagination**. It replaced the outdated fork `johncms/johncms-pagination` (Laravel `LengthAwarePaginator` / the `->paginate()` method) and the `Tools::displayPagination()` method — both were **removed** in 9.9. All code must use the new component only.
 
-> Upgrading from 9.8, and your modules have `->paginate()`, `LengthAwarePaginator` or `Tools::displayPagination()`? The move to the new component is described in the guide to upgrading from 9.8. It stayed in the [documentation of the 9.9 branch](https://github.com/johncms/documentation/blob/9.9/nachalo-raboty/obnovlenie-s-versii-9.8.md) (in Russian), since 10.0 is reached through 9.9.
+> Upgrading from 9.8, and your modules have `->paginate()`, `LengthAwarePaginator` or `Tools::displayPagination()`? The move to the new component is described in the guide to upgrading from 9.8. It stayed in the [9.9 documentation](https://johncms.com/docs/9.9/nachalo-raboty/obnovlenie-s-versii-9.8) (in Russian), since 10.0 is reached through 9.9.
 
 ## The parts of the component
 

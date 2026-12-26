@@ -1,12 +1,106 @@
 ---
-source: 8c76818aa3
+description: Upgrade JohnCMS from 9.9 to 10.0 step by step — backup, PHP 8.4, moving files to public, updating the database and moving access rights.
+source: 13817c2d1a
 ---
 
-# Upgrading from version 9.9
+# How to upgrade JohnCMS from 9.9 to 10.0
 
 ::: warning
-You can upgrade to 10.0 **only from version 9.9**. If you have an older version, first upgrade to 9.9 using the [9.9 branch documentation](https://github.com/johncms/documentation/tree/9.9), then return here.
+You can upgrade to 10.0 **only from version 9.9**. If you have 9.8, first [upgrade to 9.9](https://johncms.com/docs/9.9/nachalo-raboty/obnovlenie-s-versii-9.8) (in Russian), then return here.
 :::
+
+## What you need
+
+* PHP 8.4.1 or later and the extensions from the [requirements](installation.md). Version 9.9 also ran on PHP 8.2.
+* MySQL 5.7 or later, or MariaDB 10.2 or later.
+* The console (SSH), if you have it. Without it, [a page in the browser](#without-the-console) updates the database.
+* A way to change the site root. If you cannot change it, there is [a fallback for Apache](#if-you-cannot-change-the-site-root).
+
+Your own themes and modules for 9.9 will not work without changes: [themes](#templates-have-moved-to-twig) have to be rewritten in Twig, and [modules](#modules-have-moved-into-vendor-directories) moved into a vendor directory. Upgrade a copy of the site first and check them there.
+
+## Upgrade steps
+
+Run the commands from the site directory. Without the console, do the same over FTP or in the file manager of your hosting. Until you reach the end, the site will be unavailable or show errors.
+
+### 1. Make a backup
+
+Save the database and all the files of the site, including the `upload` directory. The only way to undo the upgrade is to restore the backup.
+
+### 2. Remove the old code and unpack the new version
+
+Remove the 9.9 files that 10.0 does not have or keeps elsewhere. Do not touch the `config` and `upload` directories. If you added files of your own to `assets`, such as smileys, save them first: you will need them later in `public/assets`.
+
+```bash
+rm -rf assets install system index.php favicon.ico data/cache/*
+rm -rf modules/admin modules/album modules/collections modules/community modules/consent \
+       modules/contacts modules/downloads modules/forum modules/guestbook modules/help \
+       modules/homepage modules/language modules/library modules/login modules/mail \
+       modules/news modules/notifications modules/online modules/profile modules/redirect \
+       modules/registration
+```
+
+Then unpack the 10.0 archive into the site directory, replacing the files. The settings in `config/autoload/*.local.php` are kept: the archive has no such files.
+
+### 3. Move the uploaded files to `public/upload`
+
+```bash
+cp -a upload/. public/upload/
+```
+
+::: danger
+Do this **before updating the database**: otherwise the attachments of private messages are lost. If the files have not been moved, the update does not start and names some of the missing ones.
+:::
+
+Remove the old `upload` directory once you are sure that the files open on the site.
+
+If you changed `robots.txt` or `.htaccess`, move your rules to `public/robots.txt` and `public/.htaccess`.
+
+### 4. Switch PHP and the site root
+
+Select PHP 8.4.1 or later for the site and set the site root to the `public` directory: [how to do it](#how-to-change-the-site-root). Check that the console uses the same version:
+
+```bash
+php -v
+```
+
+### 5. Update the database
+
+#### In the console
+
+```bash
+php system/bin/console system:update
+php system/bin/console album:migrate-files
+```
+
+The first command updates the database, turns positions into roles, and moves news and private messages. The second takes album photos out of public access. If `system:update` stops with an error, fix the cause and run it again.
+
+#### Without the console
+
+1. Open **your.site/install/update.php**.
+2. The page shows a file name. Create an empty file with this name in the `data` directory: this confirms that the site is yours. Click “I have created the file”.
+3. Click “Update the site” and wait for the report. If the page stops responding, wait a few minutes and open it again: the update continues.
+4. Log in to the admin panel and run the task that moves album photos to private storage under **Maintenance** (`/admin/maintenance`). The [scheduler](../console/scheduler.md) runs it, so cron has to be set up.
+
+::: tip
+If the site is large and the hosting cuts long requests short, create a one-off cron job in the hosting panel with the command `php /path/to/site/system/bin/console system:update`. Delete it once it has run. The job needs PHP 8.4.1 or later.
+:::
+
+### 6. Check the site
+
+* Log in again: old sessions do not work after the upgrade.
+* Open the home page, forum, news, downloads and albums, and check pictures and attachments.
+* Open `/admin/roles` and make sure that administrators and moderators have the right roles.
+* Look at “System → Diagnostics” in the admin panel.
+* Check that cron runs `schedule:run` every minute: without it no email is sent. See [Task scheduler](../console/scheduler.md).
+* Delete the `public/install` directory.
+
+When you have checked everything, you can remove what is left of the old access system. This command cannot be undone:
+
+```bash
+php system/bin/console auth:drop-legacy-columns
+```
+
+The rest of this page describes in detail what has changed in 10.0.
 
 ## Main change: the site root has moved to `public/`
 
@@ -16,11 +110,7 @@ Now only the **`public/`** directory is available over HTTP. Code, configuration
 
 **Page and file URLs have not changed.** The structure inside `public/` mirrors the previous one, so `/themes/default/assets/css/app.css`, `/upload/...` and `/install/` are available at the same URLs as before.
 
-### What to do when upgrading
-
-#### 1. Set the site root to the `public` directory
-
-This is the main required step.
+### How to change the site root
 
 * **Regular hosting with a control panel.** Find the “Site root directory” (or “Document root”) field in the site settings and set it to the `public` directory inside the site directory. For example, change `/var/www/mysite` to `/var/www/mysite/public`.
 * **Nginx.** Change the `root` directive in the server configuration:
@@ -43,18 +133,10 @@ This is the main required step.
   </Directory>
   ```
 
-#### 2. Restart PHP
-
-After the upgrade, restart **php-fpm** (or the web server if PHP runs as an Apache module). PHP caches file paths (the realpath cache), and without a restart the site may continue looking for files at their old paths.
+After changing the root, restart **php-fpm** (or the web server if PHP runs as an Apache module). PHP caches file paths (the realpath cache), and without a restart the site may continue looking for files at their old paths. The name of the service depends on the system and the PHP version, for example:
 
 ```bash
-sudo systemctl restart php8.2-fpm
-```
-
-#### 3. Update dependencies
-
-```bash
-composer install
+sudo systemctl restart php8.4-fpm
 ```
 
 ::: danger
@@ -98,7 +180,7 @@ An example theme consisting of one file is in `themes/example`. Enable it in the
 
 One-off upgrade scripts for versions below 9.9, data converters and scripts for installing 9.9 modules (`install_collections.php`, `install_consent.php`, `install_contacts.php`, `update_counters_cookie_consent.php`) have been removed from the `install` directory. It now contains only the web installer.
 
-If you are upgrading from a version below 9.9, these scripts and their instructions remain in the `9.x` branch and the [9.9 branch documentation](https://github.com/johncms/documentation/tree/9.9). Run them **before** upgrading to 10.0.
+If you are upgrading from a version below 9.9, these scripts and their instructions remain in the `9.x` branch and the [9.9 documentation](https://johncms.com/docs/9.9/) (in Russian). Run them **before** upgrading to 10.0.
 
 ## Modules have moved into vendor directories
 
@@ -118,11 +200,12 @@ The system does not load them because it searches for modules only two levels de
 
 Module names have not changed: the template namespace (`@forum/...`), translation domain (`d__('forum', ...)`) and migration source (`migrate --source=forum`) remain the same. The vendor affects only where files are stored. The only exception is login and registration, described in the next section.
 
-If you have your own modules, move them into a directory named for your vendor, such as `modules/mysite/mymodule/`, and update three things:
+If you have your own modules, move them into a directory named for your vendor, such as `modules/mysite/mymodule/`, and update four things:
 
 1. Add a `module.php` manifest to the module root. Without it, the directory is no longer considered a module. Its key must match the path (`mysite/mymodule`), and its alias must match the old module name used by its migrations and translations.
 2. Declare the namespace in the manifest with `'autoload' => ['psr-4' => ['Mysite\\MyModule\\' => 'src/']]` and remove your module from the root `composer.json`. That file belongs to the CMS distribution and is overwritten during upgrades.
 3. Update paths in the module such as `MODULES_PATH . '<module>/...'` (now `MODULES_PATH . 'mysite/<module>/...'`), or preferably replace them with paths relative to the file (`dirname(__DIR__)`).
+4. Move the routes from `config/routes.local.php` to `config/routes.php` inside the module: `config/routes.local.php` is no longer read.
 
 Then install the module: `php system/bin/console module:install mysite/mymodule`. See [Creating a module](../modules/creating-a-module.md) for details.
 
@@ -158,16 +241,11 @@ If your site was already running an early 10.0 build, remove the `johncms/login`
 
 ## Dependencies have moved to `vendor/`
 
-Composer dependencies that used to be in `system/vendor` are now installed in the standard `vendor/` directory in the root. When upgrading, remove the old directory and reinstall the dependencies:
-
-```bash
-rm -rf system/vendor
-composer install
-```
+Composer dependencies that used to be in `system/vendor` are now installed in the standard `vendor/` directory in the root. The release archive already includes them, so there is nothing to install. If you deploy the site from git, remove the `system/vendor` directory and run `composer install`.
 
 ## The database is updated with one command
 
-Database schema changes are described by migrations and applied with one command. Run it after `composer install`:
+Database schema changes are described by migrations and applied with one command:
 
 ```bash
 php system/bin/console system:update
@@ -175,7 +253,7 @@ php system/bin/console system:update
 
 The command applies pending migrations, synchronizes roles and other declarations, runs module update hooks and clears the cache. It is safe to run again. The old `auth:upgrade-schema` and `mail:upgrade-schema` commands have been removed; `migrate` now does their work.
 
-If you cannot use the console, run the “Update system” task in the admin panel under **Maintenance** (`/admin/maintenance`). Until the update is complete, the admin panel reminds you on every page.
+When upgrading from 9.9 without the console, open [the update page](#without-the-console): nobody can open the admin panel before the update. You can start later updates from the panel: run the “Update system” task in the admin panel under **Maintenance** (`/admin/maintenance`). Until the update is complete, the admin panel reminds you on every page.
 
 ::: warning
 Back up the database before upgrading. MySQL does not roll back schema changes, so an interrupted upgrade cannot be reverted automatically.
@@ -187,13 +265,7 @@ See [Database migrations](../database/migrations.md) for details.
 
 The numeric `users.rights` field (0 for a user, 3 for a forum moderator, 9 for a supervisor) and module access settings (`mod_forum`, `mod_guest`, `mod_lib`, `mod_down`, `mod_reg`, `active`) have been replaced by roles and permissions. See [Permissions](../modules/permissions.md) for details for module authors.
 
-`migrate` creates the role and session tables. Then move the existing data:
-
-```bash
-php system/bin/console auth:migrate-legacy-access
-```
-
-The command creates built-in roles, assigns each staff member the role matching their previous position, and converts `mod_*` settings into role permissions. It checks the database to determine whether anything needs to be done: while the `users.rights` column exists, migration is incomplete; after it is gone, the command reports that there is nothing to migrate.
+`system:update` creates built-in roles, assigns each staff member the role matching their previous position, and converts `mod_*` settings into role permissions. This happens once, while no account has a role: later updates do not change what you set up in the panel. To repeat it by hand, use the `auth:migrate-legacy-access` command; with `--reset` it also reassigns roles to those who already have them.
 
 Next, open `/admin/roles` and check that the roles look as expected. The site is already running. Once you are satisfied, remove what remains of the old system:
 
@@ -206,7 +278,7 @@ This command permanently deletes data and refuses to run while any user still ha
 ::: info
 After upgrading the CMS, run `system:update`: it applies migrations, synchronizes declarations (including roles and permissions), runs update hooks for loaded modules, checks declarations and clears the cache. It replaces `auth:sync-roles`. It is safe to run again; concurrent runs are rejected. If an error occurs, the output identifies the stage and module.
 
-The command is available in the console and as a background task under “Maintenance”. Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:migrate-legacy-access` and `auth:drop-legacy-columns` data migration commands are still run separately.
+The command is available in the console and as a background task under “Maintenance”. Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:drop-legacy-columns` command is run separately.
 :::
 
 The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to the settings, the “Registration and sign-in” tab (`/admin/settings/sign-in`), and the comment switches of the library, the downloads and the albums to the settings of these modules in the admin panel: `/admin/library/settings`, `/admin/downloads/settings` and `/admin/album/settings`.
@@ -363,7 +435,7 @@ links to other sites do not change.
 
 Incoming and outgoing mail have been replaced by conversations: each correspondence is one stream with read markers and updates without a page reload. The old `/mail/incoming`, `/mail/outgoing` and `/mail/write/{id}` URLs redirect to the new ones.
 
-`system:update` migrates 9.9 conversations and their attachments, either from the console or with the “Update system” task under **Maintenance** in the admin panel. There is no separate command. Until the mail module update is complete, mail reports that it is unavailable until the update finishes, so a new message cannot be inserted into the middle of the history being migrated. An interrupted migration resumes on the next `system:update` run without duplicates. The result appears in the update report.
+`system:update` migrates 9.9 conversations and their attachments. There is no separate command. Until the mail module update is complete, mail reports that it is unavailable until the update finishes, so a new message cannot be inserted into the middle of the history being migrated. An interrupted migration resumes on the next `system:update` run without duplicates. The result appears in the update report.
 
 What is migrated and how:
 
@@ -384,7 +456,7 @@ Before upgrading, back up the database and `public/upload/mail/` directory. The 
 
 ## News is migrated to collections
 
-Before upgrading, back up the **database and uploads directory**. After replacing the files, run `system:update` from the console or from “Maintenance” in the admin panel. This command also migrates news; no separate migration commands or manual ID changes are needed. Until the news and collections modules have been updated, public news displays a maintenance message and its collection cannot be populated. An incomplete update of other modules does not affect it. Until collection migrations have run, their own pages return 404 and their admin workspaces do not work; run the update first.
+Before upgrading, back up the **database and uploads directory**. After replacing the files, run `system:update`. This command also migrates news; no separate migration commands or manual ID changes are needed. Until the news and collections modules have been updated, public news displays a maintenance message and its collection cannot be populated. An incomplete update of other modules does not affect it. Until collection migrations have run, their own pages return 404 and their admin workspaces do not work; run the update first.
 
 The migration preserves the section tree, source texts and metadata, activity and publication window, historical dates, authors, views, SEO, tags and links to existing files without copying them. Comments and votes remain in the news tables with new `item_id` values. Soft-deleted articles, deleted sections with their descendants and articles in those branches are not migrated; their discussions and remaining files are removed after migration. Shared files are kept until their last reference is removed.
 

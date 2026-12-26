@@ -4,7 +4,7 @@
 
 ## Getting started
 
-* [Upgrading from version 9.9](getting-started/upgrade-from-9-9.md)
+* [Upgrading from 9.9 to 10.0](getting-started/upgrade-from-9-9.md)
 * [Installation and requirements](getting-started/installation.md)
 * [Setup](getting-started/setup.md)
 * [Directory structure](getting-started/directory-structure.md)

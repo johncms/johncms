@@ -4,7 +4,7 @@
 
 ## Начало работы
 
-* [Обновление с версии 9.9](getting-started/upgrade-from-9-9.md)
+* [Обновление с 9.9 до 10.0](getting-started/upgrade-from-9-9.md)
 * [Установка и системные требования](getting-started/installation.md)
 * [Настройка](getting-started/setup.md)
 * [Структура файлов/папок](getting-started/directory-structure.md)

@@ -1,8 +1,11 @@
 ---
-source: 97c87d8231
+description: How to install JohnCMS 10.0 on your hosting — PHP and MySQL requirements, unpacking the archive, setting the site root and running the installer.
+source: 71c2446bf0
 ---
 
-# Installation and requirements
+# Installing JohnCMS 10.0: requirements and steps
+
+Installing 9.9? It has [its own instructions](https://johncms.com/docs/9.9/nachalo-raboty/ustanovka-i-sistemnye-trebovaniya) (in Russian).
 
 ### Requirements
 
@@ -27,7 +30,7 @@ The imagick extension is optional. When it is installed, JohnCMS processes pictu
 
 ### Installation
 
-* Download the archive
+* Download the archive from the [downloads](https://johncms.com/downloads/)
 * Unpack it into the folder of your site on the hosting (usually a folder named after your site, or public\_html)
 * **Set the root directory (document root) of the site** to the `public` folder inside the unpacked archive. For example, if the archive is unpacked into `/var/www/mysite`, the root of the site is `/var/www/mysite/public`
 * Make sure the `data`, `public/upload`, `public` and `config/autoload` folders are writable
