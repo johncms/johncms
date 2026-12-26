@@ -8,8 +8,10 @@ beforeAll(async () => {
                 <input type="hidden" name="language" data-language-value>
                 <span data-language-label></span>
                 <template data-language-check><svg class="check"></svg></template>
+                <div class="dropdown-menu">
                 <button type="button" data-language-option data-language-code="en" data-language-label="English"><span class="admin-filter__check"></span></button>
                 <button type="button" class="active" data-language-option data-language-code="ru" data-language-label="Русский"><span class="admin-filter__check"></span></button>
+                </div>
             </div>
             <div data-language-panel="en">English text</div>
             <div data-language-panel="ru">Русский текст</div>
@@ -41,6 +43,19 @@ describe('the languages of a form', () => {
         expect(option('ru').querySelector('.check')).toBeNull();
         expect(option('en').querySelector('.check')).not.toBeNull();
         expect(document.querySelector('[data-language-value]').value).toBe('en');
+    });
+
+    it('open the list at the chosen one', () => {
+        const menu = document.querySelector('.dropdown-menu');
+        const chosen = document.querySelector('[data-language-option].active');
+        Object.defineProperty(menu, 'clientHeight', { value: 300 });
+        Object.defineProperty(chosen, 'offsetHeight', { value: 30 });
+        menu.getBoundingClientRect = () => ({ top: 100 });
+        chosen.getBoundingClientRect = () => ({ top: 700 });
+
+        document.querySelector('[data-language-switch]').dispatchEvent(new Event('shown.bs.dropdown'));
+
+        expect(menu.scrollTop).toBe(465);
     });
 
     it('leave the panels of another form alone', () => {

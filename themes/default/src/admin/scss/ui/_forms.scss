@@ -175,6 +175,13 @@ body.dark {
   .admin-filter {
     max-width: 100%;
   }
+
+  // Above the sticky footer of the form, which would cover the end of the list on a low screen.
+  .dropdown-menu {
+    z-index: $zindex-sticky + 1;
+    max-block-size: min(24rem, 60dvh);
+    overscroll-behavior: contain;
+  }
 }
 
 // A service of the settings (a captcha, a sign-in service): the one in use is framed by the accent.

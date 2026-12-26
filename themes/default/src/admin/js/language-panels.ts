@@ -48,6 +48,17 @@ document.querySelectorAll('[data-language-switch]').forEach(function (switcher) 
     });
   });
 
+  // The list scrolls inside itself: open it at the chosen language, without moving the page.
+  switcher.addEventListener('shown.bs.dropdown', function () {
+    const menu = switcher.querySelector<HTMLElement>('.dropdown-menu');
+    const chosen = menu?.querySelector<HTMLElement>('[data-language-option].active');
+
+    if (menu && chosen) {
+      const offset = chosen.getBoundingClientRect().top - menu.getBoundingClientRect().top;
+      menu.scrollTop += offset - (menu.clientHeight - chosen.offsetHeight) / 2;
+    }
+  });
+
   const active = Array.from(options).find(item => item.classList.contains('active'));
   if (active) {
     showLanguage(active.dataset.languageCode);
