@@ -59,7 +59,7 @@ final class TransferTest extends FunctionalTestCase
         $legacy = new FlysystemStorage(new Filesystem(new InMemoryFilesystemAdapter()));
         $private = new FlysystemStorage(new Filesystem(new InMemoryFilesystemAdapter()));
         $repository = $this->container()->get(AlbumPhotoRepositoryInterface::class);
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('defaultName')->willReturn('legacy');
         $storage = new AlbumPhotoStorage($legacy, $private, $registry, $repository);
         $root = 'users/album/' . $owner->id . '/';
@@ -108,7 +108,7 @@ final class TransferTest extends FunctionalTestCase
         $owner = FunctionalUserFactory::create();
         $album = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4]);
         $id = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id, 'img_name' => 'unreadable.jpg']);
-        $storage = $this->createMock(AlbumPhotoStorageInterface::class);
+        $storage = $this->createStub(AlbumPhotoStorageInterface::class);
         $storage->method('exists')->willThrowException(new StorageException('Disk unavailable'));
         $storage->method('legacyFiles')->willReturn([]);
         $migration = $this->migration($storage);
@@ -156,7 +156,7 @@ final class TransferTest extends FunctionalTestCase
         $directory = 'users/album/' . $owner->id;
         $legacy->store($directory . '/legacy.jpg', 'old photo');
         $private->store($directory . '/private.jpg', 'new photo');
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('defaultName')->willReturn('legacy');
         $registry->method('disk')->willReturnMap([['legacy', $legacy], ['albums', $private]]);
         $transactions = $this->createMock(TransactionManagerInterface::class);

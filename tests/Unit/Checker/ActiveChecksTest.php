@@ -84,7 +84,7 @@ final class ActiveChecksTest extends TestCase
         $working->expects(self::once())->method('delete')->willReturnCallback(static function (string $path) use (&$stored): void {
             unset($stored[$path]);
         });
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('disk')->willReturnMap([['broken', $broken], ['working', $working]]);
         $settings = new StorageSettings(default: 'broken', disks: [
             'broken' => new DiskSettings('broken', StorageDriver::Local, '/broken'),
@@ -100,10 +100,10 @@ final class ActiveChecksTest extends TestCase
 
     public function testAStorageCleanupFailureIsNotReportedAsSuccess(): void
     {
-        $disk = $this->createMock(StorageInterface::class);
+        $disk = $this->createStub(StorageInterface::class);
         $disk->method('read')->willReturn('anything');
         $disk->method('delete')->willThrowException(new RuntimeException('Cannot delete'));
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('disk')->willReturn($disk);
         $result = (new StorageCheck(new StorageSettings(), $registry, new NullLogger()))->run()[0];
         self::assertSame(CheckStatus::Unavailable, $result->status);

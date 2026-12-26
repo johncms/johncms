@@ -21,6 +21,7 @@ use Johncms\Modules\ModuleRegistry;
 use Johncms\Modules\ModuleRepositoryInterface;
 use Johncms\Modules\ModuleStateRecord;
 use Johncms\Modules\ModuleStateStore;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use RuntimeException;
 
@@ -226,8 +227,7 @@ final class ModuleInstallServiceTest extends TestCase
         self::assertStringContainsString('cannot change', (string) $result->error());
     }
 
-    /** @var MigrationRunnerInterface&\PHPUnit\Framework\MockObject\MockObject */
-    private $migrator;
+    private MigrationRunnerInterface&Stub $migrator;
 
     /** @var list<array{0: string, 1: string|null}> */
     private array $migratorCalls = [];
@@ -371,7 +371,7 @@ final class ModuleInstallServiceTest extends TestCase
         $roles = $this->createStub(RoleRepositoryInterface::class);
         $roles->method('all')->willReturn(new Collection());
 
-        $this->migrator = $this->createMock(MigrationRunnerInterface::class);
+        $this->migrator = $this->createStub(MigrationRunnerInterface::class);
         $this->migratorCalls = [];
         $this->migrator->method('run')->willReturnCallback(function (?string $source = null): array {
             $this->migratorCalls[] = ['run', $source];

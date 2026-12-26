@@ -39,7 +39,7 @@ final class DBCheckerTest extends TestCase
 
     public function testAnUnrecognisedVersionIsAnExplicitFailureToCheck(): void
     {
-        $connection = $this->createMock(Connection::class);
+        $connection = $this->createStub(Connection::class);
         $connection->method('select')->willReturn([(object) ['ver' => 'unknown']]);
 
         $this->expectException(DatabaseCheckException::class);

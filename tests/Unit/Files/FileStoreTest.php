@@ -15,7 +15,7 @@ use Johncms\Storage\StorageInterface;
 use Johncms\Storage\StorageRegistryInterface;
 use League\Flysystem\Filesystem;
 use League\Flysystem\InMemory\InMemoryFilesystemAdapter;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use RuntimeException;
@@ -29,7 +29,7 @@ final class FileStoreTest extends TestCase
 {
     private InMemoryFileRepository $files;
     private StorageInterface $disk;
-    private LoggerInterface&MockObject $logger;
+    private LoggerInterface $logger;
     private FileStore $store;
     private string $directory;
 
@@ -40,7 +40,7 @@ final class FileStoreTest extends TestCase
             filesystem: new Filesystem(new InMemoryFilesystemAdapter()),
             baseUrl: '/upload',
         );
-        $this->logger = $this->createMock(LoggerInterface::class);
+        $this->logger = $this->createStub(LoggerInterface::class);
         $this->store = new FileStore($this->registry($this->disk), $this->files, $this->logger);
 
         $this->directory = sys_get_temp_dir() . DIRECTORY_SEPARATOR . 'johncms-store-' . bin2hex(random_bytes(6));
@@ -173,7 +173,7 @@ final class FileStoreTest extends TestCase
 
     public function testTheDiskTheFileWentToIsRecorded(): void
     {
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('disk')->willReturn($this->disk);
         $registry->method('defaultName')->willReturn('archive');
         $store = new FileStore($registry, $this->files, $this->logger);
@@ -311,11 +311,12 @@ final class FileStoreTest extends TestCase
      */
     public function testADiskThatCannotDeleteIsLoggedRatherThanThrown(): void
     {
-        $failing = $this->createMock(StorageInterface::class);
+        $failing = $this->createStub(StorageInterface::class);
         $failing->method('delete')->willThrowException(new StorageException('permission denied'));
-        $this->logger->expects(self::once())->method('error');
+        $logger = $this->createMock(LoggerInterface::class);
+        $logger->expects(self::once())->method('error');
 
-        $store = new FileStore($this->registry($failing), $this->files, $this->logger);
+        $store = new FileStore($this->registry($failing), $this->files, $logger);
         $this->files->add(7, 'guestbook/aa/bb/cc/file.jpg');
 
         $store->delete(7);
@@ -364,9 +365,9 @@ final class FileStoreTest extends TestCase
         self::assertSame([1], $this->store->filterIdsInDirectory([1, 2, '3'], 'forum_files'));
     }
 
-    private function registry(StorageInterface $disk): StorageRegistryInterface&MockObject
+    private function registry(StorageInterface $disk): StorageRegistryInterface&Stub
     {
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('disk')->willReturn($disk);
         $registry->method('defaultName')->willReturn('local');
 

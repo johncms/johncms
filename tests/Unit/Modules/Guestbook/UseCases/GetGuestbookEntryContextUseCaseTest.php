@@ -26,7 +26,7 @@ final class GetGuestbookEntryContextUseCaseTest extends TestCase
 
     public function testThrowsWhenAnEntryBelongsToTheOtherFeed(): void
     {
-        $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $repository = $this->createStub(GuestbookEntryRepositoryInterface::class);
         $repository->method('find')->willReturn(new GuestbookEntry(['adm' => true]));
 
         $this->expectException(GuestbookEntryNotFoundException::class);
@@ -35,7 +35,7 @@ final class GetGuestbookEntryContextUseCaseTest extends TestCase
 
     public function testThrowsWhenEntryNotFound(): void
     {
-        $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $repository = $this->createStub(GuestbookEntryRepositoryInterface::class);
         $repository->method('find')->willReturn(null);
 
         $useCase = new GetGuestbookEntryContextUseCase($repository);

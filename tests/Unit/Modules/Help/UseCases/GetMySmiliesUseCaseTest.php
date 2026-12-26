@@ -6,7 +6,7 @@ namespace Tests\Unit\Modules\Help\UseCases;
 
 use Johncms\Modules\Help\Application\UseCases\GetMySmiliesUseCase;
 use Johncms\Smilies\SmiliesRendererInterface;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Tests\Support\FakeAccessChecker;
 use Tests\Support\CurrentUserFactory;
@@ -14,11 +14,11 @@ use Tests\Support\UserFactory;
 
 final class GetMySmiliesUseCaseTest extends TestCase
 {
-    private SmiliesRendererInterface&MockObject $smiliesRenderer;
+    private SmiliesRendererInterface&Stub $smiliesRenderer;
 
     protected function setUp(): void
     {
-        $this->smiliesRenderer = $this->createMock(SmiliesRendererInterface::class);
+        $this->smiliesRenderer = $this->createStub(SmiliesRendererInterface::class);
     }
 
     public function testCountReturnsNumberOfUserSmilies(): void

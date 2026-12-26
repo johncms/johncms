@@ -79,7 +79,7 @@ final class SaveCollectionFieldUseCaseTest extends TestCase
     }
     private function collections(): ContentCollectionRepositoryInterface
     {
-        $repository = $this->createMock(ContentCollectionRepositoryInterface::class);
+        $repository = $this->createStub(ContentCollectionRepositoryInterface::class);
         $repository->method('findForUpdate')->willReturn(new ContentCollection(['code' => 'schema', 'name' => 'Schema']));
         return $repository;
     }

@@ -38,7 +38,7 @@ final class CollectionItemWriteTransactionTest extends FunctionalTestCase
         $collection = Fixture::insert('collections', ['code' => 'atomic', 'name' => 'Atomic']);
         Fixture::insert('collection_fields', ['collection_id' => $collection, 'code' => 'author', 'name' => 'Author', 'type' => 'string']);
         $id = $this->container()->get(SaveCollectionItemUseCase::class)->execute(null, $this->form($collection, 'original'));
-        $values = $this->createMock(ContentCollectionItemValueRepositoryInterface::class);
+        $values = $this->createStub(ContentCollectionItemValueRepositoryInterface::class);
         $values->method('deleteByItem')->willReturnCallback(static function (int $id): void {
             (new ContentCollectionItemValueRepository())->deleteByItem($id);
         });

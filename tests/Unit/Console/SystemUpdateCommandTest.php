@@ -84,16 +84,16 @@ final class SystemUpdateCommandTest extends TestCase
         $runner = $this->createMock(MigrationRunnerInterface::class);
         $runner->expects($locked ? self::never() : self::atLeastOnce())->method('run')->willReturn([]);
         $migrator = new Migrator(
-            new MigrationLocator([]), $this->createMock(MigrationRepositoryInterface::class),
-            $this->createMock(SchemaInterface::class), $this->createMock(ConnectionInterface::class), $mutex
+            new MigrationLocator([]), $this->createStub(MigrationRepositoryInterface::class),
+            $this->createStub(SchemaInterface::class), $this->createStub(ConnectionInterface::class), $mutex
         );
         $state = new ModuleStateStore(sys_get_temp_dir() . '/absent-update-state-' . uniqid() . '.php');
-        $repo = $this->createMock(ModuleRepositoryInterface::class);
+        $repo = $this->createStub(ModuleRepositoryInterface::class);
         $repo->method('all')->willReturn($modules);
         return new CommandTester(new SystemUpdateCommand(new \Johncms\Updates\SystemUpdater(
-            $runner, new PendingMigrations($migrator, $this->createMock(CacheInterface::class), new NullLogger()),
+            $runner, new PendingMigrations($migrator, $this->createStub(CacheInterface::class), new NullLogger()),
             new ModuleRegistry($repo, $state, array_keys($modules)), $state, new ModuleInstallerFactory(), new \Johncms\Updates\SystemUpdateLock($mutex),
-            $this->createMock(\Johncms\Updates\SystemUpdateStateInterface::class),
+            $this->createStub(\Johncms\Updates\SystemUpdateStateInterface::class),
             new CacheClearCommand(sys_get_temp_dir() . '/absent-update-cache-' . uniqid()), $sync === null ? [] : [$sync]
         )));
     }

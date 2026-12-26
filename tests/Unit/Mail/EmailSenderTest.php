@@ -56,7 +56,7 @@ final class EmailSenderTest extends TestCase
 
     private function sender(?MailQueueSettings $settings = null, ?\Throwable $sendFailure = null): EmailSender
     {
-        $mailFactory = $this->createMock(MailFactory::class);
+        $mailFactory = $this->createStub(MailFactory::class);
         $mailFactory->method('createEmail')->willReturnCallback(
             static fn(): Email => (new Email())->from('site@example.com')
         );

@@ -24,7 +24,7 @@ final class CollectionsPreviewApiTest extends TestCase
         $this->expectException(CollectionPreviewAccessDeniedException::class);
         $guard = new EnsureCollectionContentAccessUseCase(
             $access,
-            $this->createMock(ContentCollectionRepositoryInterface::class)
+            $this->createStub(ContentCollectionRepositoryInterface::class)
         );
         (new CollectionsPreviewApi($api, $guard))->findItem(1, 2);
     }

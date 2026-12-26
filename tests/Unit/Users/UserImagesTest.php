@@ -120,7 +120,7 @@ final class UserImagesTest extends TestCase
         $before = ['users/photo/7.jpg' => 'old original', 'users/photo/7_small.jpg' => 'old preview'];
         $files = $before;
         $writes = 0;
-        $disk = $this->createMock(StorageInterface::class);
+        $disk = $this->createStub(StorageInterface::class);
         $disk->method('exists')->willReturn(true);
         $disk->method('read')->willReturnCallback(static fn (string $path): string => $before[$path]);
         $disk->method('storeFile')->willReturnCallback(

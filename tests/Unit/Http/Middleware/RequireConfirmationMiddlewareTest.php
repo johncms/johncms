@@ -72,7 +72,7 @@ final class RequireConfirmationMiddlewareTest extends TestCase
     private function handle(Request $request): Response
     {
         // The factory is final, so the real one is used with a renderer that returns a marker.
-        $renderer = $this->createMock(RendererInterface::class);
+        $renderer = $this->createStub(RendererInterface::class);
         $renderer->method('render')->willReturn('refused');
 
         $middleware = new RequireConfirmationMiddleware(new ExceptionResponseFactory($renderer, new NullLogger()));

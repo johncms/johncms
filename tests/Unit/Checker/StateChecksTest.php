@@ -31,7 +31,7 @@ final class StateChecksTest extends TestCase
 
     public function testPendingMigrationsAreCritical(): void
     {
-        $provider = $this->createMock(PendingMigrationsProviderInterface::class);
+        $provider = $this->createStub(PendingMigrationsProviderInterface::class);
         $provider->method('pending')->willReturn([new MigrationFile('system', '2026_01_01_000000', 'example', '/example.php')]);
         $result = (new PendingMigrationsCheck($provider))->run()[0];
 
@@ -42,7 +42,7 @@ final class StateChecksTest extends TestCase
 
     public function testMigrationReadFailuresPropagateToTheRunner(): void
     {
-        $provider = $this->createMock(PendingMigrationsProviderInterface::class);
+        $provider = $this->createStub(PendingMigrationsProviderInterface::class);
         $provider->method('pending')->willThrowException(new RuntimeException('Unreadable migration'));
         $this->expectException(RuntimeException::class);
         (new PendingMigrationsCheck($provider))->run();
@@ -51,7 +51,7 @@ final class StateChecksTest extends TestCase
     #[DataProvider('heartbeats')]
     public function testCronUsesTheDashboardHealthRule(?int $age, CheckStatus $expected): void
     {
-        $heartbeat = $this->createMock(ScheduleHeartbeatInterface::class);
+        $heartbeat = $this->createStub(ScheduleHeartbeatInterface::class);
         $heartbeat->method('lastBeat')->willReturn($age === null ? null : time() - $age);
         self::assertSame($expected, (new SchedulerCheck($heartbeat, new ServerHealth()))->run()[0]->status);
     }
@@ -65,7 +65,7 @@ final class StateChecksTest extends TestCase
 
     public function testLegacyPasswordsRemainInformational(): void
     {
-        $audit = $this->createMock(LegacyPasswordAuditInterface::class);
+        $audit = $this->createStub(LegacyPasswordAuditInterface::class);
         $audit->method('countAccountsOnLegacyHash')->willReturn(3);
         $audit->method('countAccounts')->willReturn(10);
         $result = (new LegacyPasswordsCheck($audit))->run()[0];

@@ -20,7 +20,7 @@ final class ListPublicItemsUseCaseTest extends TestCase
     private function useCase(ContentCollectionItemRepositoryInterface $repository): ListPublicItemsUseCase
     {
         // Passthrough renderer: these tests assert mapping, not sanitization.
-        $sanitizer = $this->createMock(ContentRendererInterface::class);
+        $sanitizer = $this->createStub(ContentRendererInterface::class);
         $sanitizer->method('renderOrNull')->willReturnCallback(static fn (string $html): ?Markup => $html !== '' ? new Markup($html, 'UTF-8') : null);
         $sanitizer->method('toPlainText')->willReturnCallback(static fn (string $html): string => trim(strip_tags($html)));
 

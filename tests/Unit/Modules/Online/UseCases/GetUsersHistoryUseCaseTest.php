@@ -18,7 +18,7 @@ use Johncms\Modules\Online\Domain\Repository\OnlineUserRepositoryInterface;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\Users\UserPlaceFormatterInterface;
 use Johncms\Users\User;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Tests\Support\FakeProfileLinks;
@@ -28,31 +28,35 @@ use Twig\Markup;
 
 final class GetUsersHistoryUseCaseTest extends TestCase
 {
-    private OnlineUserRepositoryInterface&MockObject $repository;
-    private DateFormatterInterface&MockObject $dateFormatter;
-    private UserPlaceFormatterInterface&MockObject $placeFormatter;
+    private OnlineUserRepositoryInterface&Stub $repository;
+    private DateFormatterInterface&Stub $dateFormatter;
+    private UserPlaceFormatterInterface&Stub $placeFormatter;
 
     protected function setUp(): void
     {
-        $this->repository = $this->createMock(OnlineUserRepositoryInterface::class);
-        $this->dateFormatter = $this->createMock(DateFormatterInterface::class);
-        $this->placeFormatter = $this->createMock(UserPlaceFormatterInterface::class);
+        $this->repository = $this->createStub(OnlineUserRepositoryInterface::class);
+        $this->dateFormatter = $this->createStub(DateFormatterInterface::class);
+        $this->placeFormatter = $this->createStub(UserPlaceFormatterInterface::class);
     }
 
     public function testCountDelegatesToHistory(): void
     {
-        $this->repository->expects(self::once())->method('countHistory')->willReturn(3);
+        $repository = $this->createMock(OnlineUserRepositoryInterface::class);
+        $repository->expects(self::once())->method('countHistory')->willReturn(3);
+        $this->repository = $repository;
 
         self::assertSame(3, $this->makeUseCase()->count());
     }
 
     public function testGetPagePassesSlicingToHistory(): void
     {
-        $this->repository
+        $repository = $this->createMock(OnlineUserRepositoryInterface::class);
+        $repository
             ->expects(self::once())
             ->method('getHistory')
             ->with(10, 20)
             ->willReturn(new Collection());
+        $this->repository = $repository;
 
         self::assertCount(0, $this->makeUseCase()->getPage(10, 20));
     }
@@ -64,7 +68,9 @@ final class GetUsersHistoryUseCaseTest extends TestCase
         $this->repository->method('getHistory')->willReturn(new Collection([$user]));
         $this->placeFormatter->method('format')
             ->willReturnCallback(static fn (?string $place): Markup => new Markup((string) $place, 'UTF-8'));
-        $this->dateFormatter->expects(self::once())->method('format')->with(200)->willReturn('DD');
+        $dateFormatter = $this->createMock(DateFormatterInterface::class);
+        $dateFormatter->expects(self::once())->method('format')->with(200)->willReturn('DD');
+        $this->dateFormatter = $dateFormatter;
 
         $result = $this->makeUseCase()->getPage(10, 0);
 

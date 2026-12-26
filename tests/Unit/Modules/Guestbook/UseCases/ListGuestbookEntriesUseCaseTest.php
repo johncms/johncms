@@ -28,7 +28,7 @@ use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterfac
 use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\Reactions\Application\ReactionBarsInterface;
 use Johncms\Users\User;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Tests\Support\FakeAccessChecker;
@@ -42,7 +42,7 @@ use Twig\Markup;
 
 final class ListGuestbookEntriesUseCaseTest extends TestCase
 {
-    private GuestbookEntryRepositoryInterface&MockObject $repository;
+    private GuestbookEntryRepositoryInterface&Stub $repository;
 
 
     private FakeRoleRepository $roles;
@@ -52,7 +52,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
         ConfigRepository::init([]);
         // Register a translator so the formatter can look up staff titles.
         TranslatorFunctions::register(new Translator());
-        $this->repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $this->repository = $this->createStub(GuestbookEntryRepositoryInterface::class);
         $this->roles = new FakeRoleRepository();
         $this->roles->add('user', level: 10, isDefault: true);
         $this->roles->add('moderator', level: 30);
@@ -61,7 +61,9 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
     public function testCountPassesAdminClubModeToRepository(): void
     {
-        $this->repository->expects(self::once())->method('countEntries')->with(true)->willReturn(42);
+        $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $repository->expects(self::once())->method('countEntries')->with(true)->willReturn(42);
+        $this->repository = $repository;
 
         $useCase = $this->makeUseCase();
 
@@ -70,11 +72,13 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
     public function testGetPagePassesModeAndSlicingToRepository(): void
     {
-        $this->repository
+        $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $repository
             ->expects(self::once())
             ->method('getEntries')
             ->with(false, 10, 20)
             ->willReturn(new Collection());
+        $this->repository = $repository;
 
         $useCase = $this->makeUseCase();
 
@@ -153,7 +157,9 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
     public function testClubEntriesUseClubModerationUrls(): void
     {
         $entry = $this->makeEntry(['adm' => true], null);
-        $this->repository->expects(self::once())->method('getEntries')->with(true, 10, 0)->willReturn(new Collection([$entry]));
+        $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $repository->expects(self::once())->method('getEntries')->with(true, 10, 0)->willReturn(new Collection([$entry]));
+        $this->repository = $repository;
 
         $dto = $this->makeUseCase(granted: [GuestbookPermissions::ENTRY_MANAGE])->getPage(true, 10, 0)[0];
 
@@ -196,7 +202,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
     {
         // GuestbookEntryTextFormatter is final, so the real one is built over a pipeline that
         // does nothing but hand the text back: this test is about the listing, not the markup.
-        $content = $this->createMock(ContentRendererInterface::class);
+        $content = $this->createStub(ContentRendererInterface::class);
         $content->method('render')->willReturnCallback(
             static fn (string $html): Markup => new Markup($html, 'UTF-8')
         );

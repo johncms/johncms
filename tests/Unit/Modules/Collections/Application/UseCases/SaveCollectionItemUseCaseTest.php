@@ -238,7 +238,7 @@ final class SaveCollectionItemUseCaseTest extends TestCase
     public function testValueWriteFailureRollsBackItemAndValuesOnlyToTheSavepoint(): void
     {
         $id = $this->useCase->execute(null, $this->dto('hello', ['author' => 'Alice']));
-        $values = $this->createMock(ContentCollectionItemValueRepositoryInterface::class);
+        $values = $this->createStub(ContentCollectionItemValueRepositoryInterface::class);
         $values->method('deleteByItem')->willReturnCallback(static function (int $id): void {
             (new ContentCollectionItemValueRepository())->deleteByItem($id);
         });

@@ -115,7 +115,7 @@ final class PaginationGuardTest extends TestCase
     {
         return new Pagination(
             queryStringBuilder: new QueryStringBuilder(),
-            renderer:           $this->createMock(RendererInterface::class),
+            renderer:           $this->createStub(RendererInterface::class),
             currentPath:        '/guestbook/',
             currentQuery:       $request->query->all(),
             total:              $total,

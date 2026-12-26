@@ -12,26 +12,28 @@ use Johncms\Modules\Online\Application\UseCases\GetOnlineGuestsUseCase;
 use Johncms\Modules\Online\Domain\Repository\OnlineGuestRepositoryInterface;
 use Johncms\Users\UserPlaceFormatterInterface;
 use Johncms\Users\GuestSession;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Twig\Markup;
 
 final class GetOnlineGuestsUseCaseTest extends TestCase
 {
-    private OnlineGuestRepositoryInterface&MockObject $repository;
-    private UserPlaceFormatterInterface&MockObject $placeFormatter;
+    private OnlineGuestRepositoryInterface&Stub $repository;
+    private UserPlaceFormatterInterface&Stub $placeFormatter;
 
     protected function setUp(): void
     {
         // __('Guest') нуждается в зарегистрированном переводчике (возвращает оригиналы)
         TranslatorFunctions::register(new Translator());
-        $this->repository = $this->createMock(OnlineGuestRepositoryInterface::class);
-        $this->placeFormatter = $this->createMock(UserPlaceFormatterInterface::class);
+        $this->repository = $this->createStub(OnlineGuestRepositoryInterface::class);
+        $this->placeFormatter = $this->createStub(UserPlaceFormatterInterface::class);
     }
 
     public function testCountDelegatesToRepository(): void
     {
-        $this->repository->expects(self::once())->method('countOnline')->willReturn(4);
+        $repository = $this->createMock(OnlineGuestRepositoryInterface::class);
+        $repository->expects(self::once())->method('countOnline')->willReturn(4);
+        $this->repository = $repository;
 
         self::assertSame(4, $this->makeUseCase()->count());
     }

@@ -19,7 +19,7 @@ use Johncms\Modules\Online\Application\UseCases\GetOnlineUsersUseCase;
 use Johncms\Modules\Online\Domain\Repository\OnlineUserRepositoryInterface;
 use Johncms\Users\UserPlaceFormatterInterface;
 use Johncms\Users\User;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Tests\Support\FakeProfileLinks;
@@ -29,13 +29,13 @@ use Twig\Markup;
 
 final class GetOnlineUsersUseCaseTest extends TestCase
 {
-    private OnlineUserRepositoryInterface&MockObject $repository;
-    private UserPlaceFormatterInterface&MockObject $placeFormatter;
+    private OnlineUserRepositoryInterface&Stub $repository;
+    private UserPlaceFormatterInterface&Stub $placeFormatter;
 
     protected function setUp(): void
     {
-        $this->repository = $this->createMock(OnlineUserRepositoryInterface::class);
-        $this->placeFormatter = $this->createMock(UserPlaceFormatterInterface::class);
+        $this->repository = $this->createStub(OnlineUserRepositoryInterface::class);
+        $this->placeFormatter = $this->createStub(UserPlaceFormatterInterface::class);
         // The time on the site is written out through the gettext helpers, which nothing has
         // registered in an isolated unit test.
         TranslatorFunctions::register(new Translator());
@@ -43,18 +43,22 @@ final class GetOnlineUsersUseCaseTest extends TestCase
 
     public function testCountDelegatesToRepository(): void
     {
-        $this->repository->expects(self::once())->method('countOnline')->willReturn(7);
+        $repository = $this->createMock(OnlineUserRepositoryInterface::class);
+        $repository->expects(self::once())->method('countOnline')->willReturn(7);
+        $this->repository = $repository;
 
         self::assertSame(7, $this->makeUseCase()->count());
     }
 
     public function testGetPagePassesSlicingToRepository(): void
     {
-        $this->repository
+        $repository = $this->createMock(OnlineUserRepositoryInterface::class);
+        $repository
             ->expects(self::once())
             ->method('getOnline')
             ->with(10, 20)
             ->willReturn(new Collection());
+        $this->repository = $repository;
 
         self::assertCount(0, $this->makeUseCase()->getPage(10, 20));
     }

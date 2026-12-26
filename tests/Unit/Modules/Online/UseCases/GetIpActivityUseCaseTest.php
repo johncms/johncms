@@ -6,16 +6,16 @@ namespace Tests\Unit\Modules\Online\UseCases;
 
 use Johncms\Modules\Online\Application\UseCases\GetIpActivityUseCase;
 use Johncms\Security\RequestRateLogInterface;
-use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 
 final class GetIpActivityUseCaseTest extends TestCase
 {
-    private RequestRateLogInterface&MockObject $requestRateLog;
+    private RequestRateLogInterface&Stub $requestRateLog;
 
     protected function setUp(): void
     {
-        $this->requestRateLog = $this->createMock(RequestRateLogInterface::class);
+        $this->requestRateLog = $this->createStub(RequestRateLogInterface::class);
     }
 
     public function testCountReturnsNumberOfDistinctIps(): void
@@ -48,14 +48,16 @@ final class GetIpActivityUseCaseTest extends TestCase
 
     public function testGetPageAppliesOffsetAndLimit(): void
     {
-        $this->requestRateLog->method('recentAddresses')->willReturn(
+        $requestRateLog = $this->createMock(RequestRateLogInterface::class);
+        $requestRateLog->method('recentAddresses')->willReturn(
             ['10.0.0.1', '10.0.0.1', '10.0.0.2', '10.0.0.3', '10.0.0.3', '10.0.0.3']
         );
 
-        $this->requestRateLog->expects(self::once())
+        $requestRateLog->expects(self::once())
             ->method('recentUserAgentCounts')
             ->with(['10.0.0.1'])
             ->willReturn(['10.0.0.1' => 3]);
+        $this->requestRateLog = $requestRateLog;
 
         $items = $this->makeUseCase()->getPage(1, 1, '');
 

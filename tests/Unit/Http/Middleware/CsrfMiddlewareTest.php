@@ -145,7 +145,7 @@ final class CsrfMiddlewareTest extends TestCase
         ?LoggerInterface $logger = null,
     ): Response {
         // The factory is final, so the real one is used with a renderer that returns a marker.
-        $renderer = $this->createMock(RendererInterface::class);
+        $renderer = $this->createStub(RendererInterface::class);
         $renderer->method('render')->willReturn('rejected');
 
         $middleware = new CsrfMiddleware(

@@ -15,7 +15,7 @@ final class MiddlewareDispatcherTest extends TestCase
 {
     public function testDispatchRunsMiddlewaresInExpectedOrder(): void
     {
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
         $dispatcher = new MiddlewareDispatcher($container);
         $request = Request::create('/forum', 'GET');
         $executionLog = [];
@@ -79,7 +79,7 @@ final class MiddlewareDispatcherTest extends TestCase
 
     public function testDispatchSupportsShortCircuitMiddleware(): void
     {
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
         $dispatcher = new MiddlewareDispatcher($container);
         $request = Request::create('/', 'GET');
         $nextWasCalled = false;
@@ -103,7 +103,7 @@ final class MiddlewareDispatcherTest extends TestCase
 
     public function testDispatchThrowsForInvalidMiddleware(): void
     {
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
         $dispatcher = new MiddlewareDispatcher($container);
         $request = Request::create('/', 'GET');
 

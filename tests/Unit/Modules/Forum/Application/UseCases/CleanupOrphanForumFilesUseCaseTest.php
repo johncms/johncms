@@ -26,7 +26,7 @@ final class CleanupOrphanForumFilesUseCaseTest extends TestCase
             'index.php'   => time() - 30 * $day,
             '.htaccess'   => time() - 30 * $day,
         ]);
-        $files = $this->createMock(ForumFileRepositoryInterface::class);
+        $files = $this->createStub(ForumFileRepositoryInterface::class);
         $files->method('filterKnownNames')->willReturnCallback(
             static fn (array $names): array => array_values(array_intersect($names, ['known.zip']))
         );

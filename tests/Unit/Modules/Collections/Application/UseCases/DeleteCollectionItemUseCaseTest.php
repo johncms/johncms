@@ -54,7 +54,7 @@ final class DeleteCollectionItemUseCaseTest extends TestCase
         $id = Fixture::insert('collection_items', ['collection_id' => $collection, 'code' => 'item', 'name' => 'Item']);
         $field = Fixture::insert('collection_fields', ['collection_id' => $collection, 'code' => 'text', 'name' => 'Text', 'type' => 'string']);
         Fixture::insert('collection_item_values', ['item_id' => $id, 'field_id' => $field, 'value_string' => 'Value']);
-        $items = $this->createMock(ContentCollectionItemRepositoryInterface::class);
+        $items = $this->createStub(ContentCollectionItemRepositoryInterface::class);
         $items->method('findForUpdate')->willReturn(ContentCollectionItem::query()->find($id));
         $items->method('delete')->willThrowException(new RuntimeException('Simulated deletion failure'));
         $delete = new DeleteCollectionItemUseCase(

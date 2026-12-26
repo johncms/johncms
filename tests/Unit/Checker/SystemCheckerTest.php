@@ -35,7 +35,7 @@ final class SystemCheckerTest extends TestCase
     #[DataProvider('lightProfiles')]
     public function testLightProfilesDoNotConstructDatabaseOrWriteChecks(CheckProfile $profile): void
     {
-        $php = $this->createMock(SystemCheckInterface::class);
+        $php = $this->createStub(SystemCheckInterface::class);
         $php->method('run')->willReturn([$this->checkResult('php', CheckStatus::Passed)]);
         $locator = $this->createMock(ServiceProviderInterface::class);
         $locator->method('getProvidedServices')->willReturn([
@@ -59,9 +59,9 @@ final class SystemCheckerTest extends TestCase
     {
         $locator = $this->createMock(ServiceProviderInterface::class);
         $locator->method('getProvidedServices')->willReturn([PhpRequirementsCheck::class => '?', CacheCheck::class => '?']);
-        $php = $this->createMock(SystemCheckInterface::class);
+        $php = $this->createStub(SystemCheckInterface::class);
         $php->method('run')->willReturn([$this->checkResult('php', CheckStatus::Passed)]);
-        $cache = $this->createMock(SystemCheckInterface::class);
+        $cache = $this->createStub(SystemCheckInterface::class);
         $cache->method('run')->willReturn([$this->checkResult('cache', CheckStatus::Passed)]);
         $locator->expects(self::exactly(2))->method('get')->willReturnMap([[PhpRequirementsCheck::class, $php], [CacheCheck::class, $cache]]);
 
@@ -70,9 +70,9 @@ final class SystemCheckerTest extends TestCase
 
     public function testAFailedDependencyIsReportedAndOtherChecksStillRun(): void
     {
-        $php = $this->createMock(SystemCheckInterface::class);
+        $php = $this->createStub(SystemCheckInterface::class);
         $php->method('run')->willReturn([$this->checkResult('php', CheckStatus::Passed)]);
-        $locator = $this->createMock(ServiceProviderInterface::class);
+        $locator = $this->createStub(ServiceProviderInterface::class);
         $locator->method('getProvidedServices')->willReturn([
             DatabaseVersionCheck::class => '?', PhpRequirementsCheck::class => '?',
         ]);
@@ -97,9 +97,9 @@ final class SystemCheckerTest extends TestCase
 
     public function testAnExceptionDuringARunDoesNotBecomeAPassedCheck(): void
     {
-        $check = $this->createMock(SystemCheckInterface::class);
+        $check = $this->createStub(SystemCheckInterface::class);
         $check->method('run')->willThrowException(new RuntimeException('Unreadable migrations'));
-        $locator = $this->createMock(ServiceProviderInterface::class);
+        $locator = $this->createStub(ServiceProviderInterface::class);
         $locator->method('getProvidedServices')->willReturn([DatabaseVersionCheck::class => '?']);
         $locator->method('get')->willReturn($check);
 

@@ -272,7 +272,7 @@ final class CollectionDeclarationsTest extends TestCase
         $this->sync->synchronize();
         $item = CollectionItemWriterFactory::api()->getItem($this->item());
         $collection = CollectionItemWriterFactory::api()->findDeclaredCollection('example/blog', 'articles');
-        $provider = $this->createMock(CollectionOwnerUrlProviderInterface::class);
+        $provider = $this->createStub(CollectionOwnerUrlProviderInterface::class);
         $provider->method('owner')->willReturn('example/blog');
         $provider->method('itemUrl')->willReturn('/owner/entry.html');
         $provider->method('previewUrl')->willReturn('/admin/owner/preview');
@@ -289,7 +289,7 @@ final class CollectionDeclarationsTest extends TestCase
     {
         $this->sync->synchronize();
         $api = CollectionItemWriterFactory::api();
-        $provider = $this->createMock(CollectionOwnerUrlProviderInterface::class);
+        $provider = $this->createStub(CollectionOwnerUrlProviderInterface::class);
         $provider->method('owner')->willReturn('example/blog');
         $provider->method('itemUrl')->willReturn('javascript:alert(1)');
         $this->expectException(InvalidArgumentException::class);

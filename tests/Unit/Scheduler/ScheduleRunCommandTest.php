@@ -24,7 +24,7 @@ final class ScheduleRunCommandTest extends TestCase
     {
         $failingCommand = new TestScheduleRunFailingCommand();
         $registry = new ScheduledTaskRegistry([$failingCommand]);
-        $runner = new ScheduleRunner($registry, new TestNoopScheduleMutex(), $this->createMock(LoggerInterface::class));
+        $runner = new ScheduleRunner($registry, new TestNoopScheduleMutex(), $this->createStub(LoggerInterface::class));
 
         $command = new ScheduleRunCommand($runner, new TestScheduleHeartbeat());
         $application = new Application();
@@ -41,7 +41,7 @@ final class ScheduleRunCommandTest extends TestCase
     {
         $heartbeat = new TestScheduleHeartbeat();
         $command = new ScheduleRunCommand(
-            new ScheduleRunner(new ScheduledTaskRegistry([]), new TestNoopScheduleMutex(), $this->createMock(LoggerInterface::class)),
+            new ScheduleRunner(new ScheduledTaskRegistry([]), new TestNoopScheduleMutex(), $this->createStub(LoggerInterface::class)),
             $heartbeat,
         );
         $application = new Application();
@@ -57,7 +57,7 @@ final class ScheduleRunCommandTest extends TestCase
     public function testExecuteFailsWhenApplicationIsUnavailable(): void
     {
         $registry = new ScheduledTaskRegistry([]);
-        $runner = new ScheduleRunner($registry, new TestNoopScheduleMutex(), $this->createMock(LoggerInterface::class));
+        $runner = new ScheduleRunner($registry, new TestNoopScheduleMutex(), $this->createStub(LoggerInterface::class));
 
         $command = new ScheduleRunCommand($runner, new TestScheduleHeartbeat());
         $tester = new CommandTester($command);

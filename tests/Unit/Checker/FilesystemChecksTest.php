@@ -46,7 +46,7 @@ final class FilesystemChecksTest extends TestCase
 
     public function testConfiguredCacheAndLocalDisksAreChecked(): void
     {
-        $filesystem = $this->createMock(FilesystemProbeInterface::class);
+        $filesystem = $this->createStub(FilesystemProbeInterface::class);
         $filesystem->method('canWriteDirectory')->willReturnCallback(static fn (string $path): bool => $path !== '/media');
 
         $results = (new DirectoriesCheck($this->directories(), $filesystem))->run();
@@ -77,7 +77,7 @@ final class FilesystemChecksTest extends TestCase
 
     public function testUnmeasurableDiskSpaceIsNotReportedAsHealthy(): void
     {
-        $filesystem = $this->createMock(FilesystemProbeInterface::class);
+        $filesystem = $this->createStub(FilesystemProbeInterface::class);
         $filesystem->method('diskSpace')->willReturn(null);
         $results = (new DiskSpaceCheck($this->directories(), $filesystem, new ServerHealth()))->run();
 
@@ -87,7 +87,7 @@ final class FilesystemChecksTest extends TestCase
 
     public function testTheDiskThresholdMatchesTheDashboard(): void
     {
-        $filesystem = $this->createMock(FilesystemProbeInterface::class);
+        $filesystem = $this->createStub(FilesystemProbeInterface::class);
         $filesystem->method('diskSpace')->willReturn(['free' => 9, 'total' => 100]);
         $results = (new DiskSpaceCheck($this->directories(), $filesystem, new ServerHealth()))->run();
         self::assertSame(CheckStatus::Failed, $results[0]->status);
@@ -95,7 +95,7 @@ final class FilesystemChecksTest extends TestCase
 
     private function directories(): WorkingDirectories
     {
-        $php = $this->createMock(PhpEnvironmentInterface::class);
+        $php = $this->createStub(PhpEnvironmentInterface::class);
         $php->method('ini')->willReturn('/upload-tmp');
 
         return new WorkingDirectories(

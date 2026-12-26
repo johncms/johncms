@@ -112,7 +112,7 @@ final class RequirePermissionMiddlewareTest extends TestCase
      */
     private function handle(Request $request, array $granted, ?Identity $identity = null): Response
     {
-        $renderer = $this->createMock(RendererInterface::class);
+        $renderer = $this->createStub(RendererInterface::class);
         $renderer->method('render')->willReturn('refused');
 
         $stack = new RequestStack();

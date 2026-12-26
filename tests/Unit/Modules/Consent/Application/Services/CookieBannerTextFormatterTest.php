@@ -41,7 +41,7 @@ final class CookieBannerTextFormatterTest extends TestCase
 
     public function testTheTextFallsBackToTheDefaultLanguageOfTheSiteBeforeEnglish(): void
     {
-        $formatter = new CookieBannerTextFormatter($this->createMock(HtmlSanitizerInterface::class));
+        $formatter = new CookieBannerTextFormatter($this->createStub(HtmlSanitizerInterface::class));
         $texts = ['ru' => 'Мы используем cookie', 'en' => 'We use cookies', 'kk' => '  '];
 
         self::assertSame('Мы используем cookie', $formatter->pick($texts, ['kk', 'ru', 'en']));

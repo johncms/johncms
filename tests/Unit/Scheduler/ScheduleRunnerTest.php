@@ -35,7 +35,7 @@ final class ScheduleRunnerTest extends TestCase
         $mutex->expects(self::never())->method('acquire');
         $mutex->expects(self::never())->method('release');
 
-        $logger = $this->createMock(LoggerInterface::class);
+        $logger = $this->createStub(LoggerInterface::class);
         $runner = new ScheduleRunner($registry, $mutex, $logger);
 
         $output = new BufferedOutput();
@@ -62,7 +62,7 @@ final class ScheduleRunnerTest extends TestCase
         $mutex = $this->createMock(ScheduleMutexInterface::class);
         $mutex->expects(self::once())->method('acquire')->willReturn(null);
 
-        $logger = $this->createMock(LoggerInterface::class);
+        $logger = $this->createStub(LoggerInterface::class);
         $runner = new ScheduleRunner($registry, $mutex, $logger);
 
         $output = new BufferedOutput();
@@ -118,7 +118,7 @@ final class ScheduleRunnerTest extends TestCase
         $application->addCommand($command);
         $registry = new ScheduledTaskRegistry([$command]);
 
-        $mutex = $this->createMock(ScheduleMutexInterface::class);
+        $mutex = $this->createStub(ScheduleMutexInterface::class);
 
         $logger = $this->createMock(LoggerInterface::class);
         $logger->expects(self::once())
@@ -149,8 +149,8 @@ final class ScheduleRunnerTest extends TestCase
         $application->addCommand($command);
         $registry = new ScheduledTaskRegistry([$command]);
 
-        $mutex = $this->createMock(ScheduleMutexInterface::class);
-        $logger = $this->createMock(LoggerInterface::class);
+        $mutex = $this->createStub(ScheduleMutexInterface::class);
+        $logger = $this->createStub(LoggerInterface::class);
         $runner = new ScheduleRunner($registry, $mutex, $logger);
 
         $output = new BufferedOutput();
@@ -212,8 +212,8 @@ final class ScheduleRunnerTest extends TestCase
         $application->addCommand($utcNotDue);
         $registry = new ScheduledTaskRegistry([$moscowDue, $utcNotDue]);
 
-        $mutex = $this->createMock(ScheduleMutexInterface::class);
-        $logger = $this->createMock(LoggerInterface::class);
+        $mutex = $this->createStub(ScheduleMutexInterface::class);
+        $logger = $this->createStub(LoggerInterface::class);
         $runner = new ScheduleRunner($registry, $mutex, $logger);
 
         $output = new BufferedOutput();

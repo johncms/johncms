@@ -174,7 +174,7 @@ final class PaginationTest extends TestCase
     ): Pagination {
         return new Pagination(
             queryStringBuilder: new QueryStringBuilder(),
-            renderer:           $renderer ?? $this->createMock(RendererInterface::class),
+            renderer:           $renderer ?? $this->createStub(RendererInterface::class),
             currentPath:        '/guestbook/',
             currentQuery:       [],
             total:              $total,

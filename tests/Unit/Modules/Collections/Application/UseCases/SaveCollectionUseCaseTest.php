@@ -13,6 +13,7 @@ use Johncms\Modules\Collections\Application\UseCases\SaveCollectionUseCase;
 use Johncms\Modules\Collections\Domain\Models\ContentCollection;
 use Johncms\Modules\Collections\Domain\Repository\ContentCollectionRepositoryInterface;
 use PHPUnit\Framework\MockObject\MockObject;
+use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 use Tests\Support\CollectionItemWriterFactory;
 
@@ -26,9 +27,9 @@ final class SaveCollectionUseCaseTest extends TestCase
         return $cache;
     }
 
-    private function checker(bool $reserved): ReservedCodeCheckerInterface&MockObject
+    private function checker(bool $reserved): ReservedCodeCheckerInterface&Stub
     {
-        $checker = $this->createMock(ReservedCodeCheckerInterface::class);
+        $checker = $this->createStub(ReservedCodeCheckerInterface::class);
         $checker->method('isReserved')->willReturn($reserved);
 
         return $checker;

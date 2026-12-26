@@ -29,7 +29,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testRedirectExceptionBecomesARedirectResponse(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
 
         $response = $factory->fromRedirect(new HttpRedirectException('/forum/', 301));
 
@@ -40,7 +40,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testMethodNotAllowedExceptionBecomesA405WithAnAllowHeader(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
 
         $response = $factory->fromMethodNotAllowed(new MethodNotAllowedException(['GET', 'HEAD']));
 
@@ -52,7 +52,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testMethodNotAllowedWithoutKnownMethodsSendsNoAllowHeader(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
 
         $response = $factory->fromMethodNotAllowed(new MethodNotAllowedException());
 
@@ -62,7 +62,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testBadRequestResponse(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
 
         $response = $factory->badRequest();
 
@@ -72,7 +72,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testInternalServerErrorHidesTheDetailsUnlessTheyAreAllowed(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
 
         $response = $factory->internalServerError(new RuntimeException('secret failure'), false);
 
@@ -83,7 +83,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testInternalServerErrorEscapesTheDetailsWhenTheyAreAllowed(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
 
         $response = $factory->internalServerError(new RuntimeException('<script>alert(1)</script>'), true);
 
@@ -94,7 +94,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testPostCommitFailureExplainsThatTheOriginalOperationMustNotBeRepeated(): void
     {
-        $factory = new ExceptionResponseFactory($this->createMock(RendererInterface::class), $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($this->createStub(RendererInterface::class), $this->createStub(LoggerInterface::class));
         $response = $factory->internalServerError(new \Johncms\Database\AfterCommitException([new RuntimeException('secret details')]), false);
         self::assertSame(500, $response->getStatusCode());
         self::assertStringContainsString('was committed', (string) $response->getContent());
@@ -116,7 +116,7 @@ final class ExceptionResponseFactoryTest extends TestCase
             ])
             ->willReturn('rendered 404');
 
-        $factory = new ExceptionResponseFactory($render, $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($render, $this->createStub(LoggerInterface::class));
 
         $response = $factory->fromPageNotFound(
             (new PageNotFoundException('Custom message'))->setTitle('Custom title')->setBackLink('/downloads/', 'Downloads')
@@ -143,7 +143,7 @@ final class ExceptionResponseFactoryTest extends TestCase
             )
             ->willReturn('rendered 404');
 
-        $factory = new ExceptionResponseFactory($render, $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($render, $this->createStub(LoggerInterface::class));
 
         $response = $factory->fromPageNotFound(new PageNotFoundException());
 
@@ -158,7 +158,7 @@ final class ExceptionResponseFactoryTest extends TestCase
             ->with('@theme/pages/result.twig', self::anything())
             ->willReturn('rendered page');
 
-        $factory = new ExceptionResponseFactory($render, $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($render, $this->createStub(LoggerInterface::class));
 
         $response = $factory->fromPageNotFound(
             (new PageNotFoundException())->setTemplate('@theme/pages/result.twig')
@@ -172,7 +172,7 @@ final class ExceptionResponseFactoryTest extends TestCase
      */
     public function testABrokenErrorTemplateStillAnswers404(): void
     {
-        $render = $this->createMock(RendererInterface::class);
+        $render = $this->createStub(RendererInterface::class);
         $render->method('render')->willThrowException(new RuntimeException('broken template'));
 
         $logger = $this->createMock(LoggerInterface::class);
@@ -200,7 +200,7 @@ final class ExceptionResponseFactoryTest extends TestCase
             ->with('@theme/pages/errors/403.twig', self::anything())
             ->willReturn('rendered 403');
 
-        $factory = new ExceptionResponseFactory($render, $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($render, $this->createStub(LoggerInterface::class));
 
         $response = $factory->csrfTokenMismatch(wantsJson: false);
 
@@ -216,7 +216,7 @@ final class ExceptionResponseFactoryTest extends TestCase
         $render = $this->createMock(RendererInterface::class);
         $render->expects(self::never())->method('render');
 
-        $factory = new ExceptionResponseFactory($render, $this->createMock(LoggerInterface::class));
+        $factory = new ExceptionResponseFactory($render, $this->createStub(LoggerInterface::class));
 
         $response = $factory->csrfTokenMismatch(wantsJson: true);
 
@@ -232,7 +232,7 @@ final class ExceptionResponseFactoryTest extends TestCase
 
     public function testABroken403TemplateStillAnswers403(): void
     {
-        $render = $this->createMock(RendererInterface::class);
+        $render = $this->createStub(RendererInterface::class);
         $render->method('render')->willThrowException(new RuntimeException('broken template'));
 
         $logger = $this->createMock(LoggerInterface::class);

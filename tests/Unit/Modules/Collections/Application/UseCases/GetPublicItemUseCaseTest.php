@@ -34,7 +34,7 @@ final class GetPublicItemUseCaseTest extends TestCase
         $itemRepository = new ContentCollectionItemRepository($fieldRepository, new ContentCollectionItemQueryCompiler());
 
         // Passthrough renderer: this test asserts value mapping, not sanitization.
-        $sanitizer = $this->createMock(ContentRendererInterface::class);
+        $sanitizer = $this->createStub(ContentRendererInterface::class);
         $sanitizer->method('renderOrNull')->willReturnCallback(static fn (string $html): ?Markup => $html !== '' ? new Markup($html, 'UTF-8') : null);
         $sanitizer->method('toPlainText')->willReturnCallback(static fn (string $html): string => trim(strip_tags($html)));
         $formatter = new ItemContentFormatter($sanitizer);

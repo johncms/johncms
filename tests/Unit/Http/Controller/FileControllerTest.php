@@ -34,11 +34,11 @@ final class FileControllerTest extends TestCase
         // No base URL: the disk is private, which is what puts the file on this route at all.
         $this->disk = new FlysystemStorage(new Filesystem(new InMemoryFilesystemAdapter()));
 
-        $registry = $this->createMock(StorageRegistryInterface::class);
+        $registry = $this->createStub(StorageRegistryInterface::class);
         $registry->method('disk')->willReturn($this->disk);
         $registry->method('defaultName')->willReturn('attachments');
 
-        $store = new FileStore($registry, $this->files, $this->createMock(LoggerInterface::class));
+        $store = new FileStore($registry, $this->files, $this->createStub(LoggerInterface::class));
         $this->controller = new FileController($store);
     }
 

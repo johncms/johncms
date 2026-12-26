@@ -51,8 +51,8 @@ final class ListCollectionItemsUseCaseTest extends TestCase
         $fields->expects(self::atLeastOnce())->method('getByCollection')->with(1)->willReturn(new Collection([$listed, $hidden]));
 
         $useCase = new ListCollectionItemsUseCase(
-            $this->createMock(ContentCollectionItemRepositoryInterface::class),
-            $this->createMock(ContentCollectionSectionRepositoryInterface::class),
+            $this->createStub(ContentCollectionItemRepositoryInterface::class),
+            $this->createStub(ContentCollectionSectionRepositoryInterface::class),
             $fields,
         );
 
@@ -63,8 +63,8 @@ final class ListCollectionItemsUseCaseTest extends TestCase
     {
         return new ListCollectionItemsUseCase(
             $repository,
-            $this->createMock(ContentCollectionSectionRepositoryInterface::class),
-            $this->createMock(ContentCollectionFieldRepositoryInterface::class),
+            $this->createStub(ContentCollectionSectionRepositoryInterface::class),
+            $this->createStub(ContentCollectionFieldRepositoryInterface::class),
         );
     }
 }

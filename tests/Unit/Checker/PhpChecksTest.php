@@ -125,7 +125,7 @@ final class PhpChecksTest extends TestCase
     /** @param list<string> $missing @param array<string, string> $ini */
     private function php(string $version = '8.4.1', array $missing = [], array $ini = [], string $sapi = 'fpm-fcgi'): PhpEnvironmentInterface
     {
-        $php = $this->createMock(PhpEnvironmentInterface::class);
+        $php = $this->createStub(PhpEnvironmentInterface::class);
         $php->method('version')->willReturn($version);
         $php->method('extensionLoaded')->willReturnCallback(static fn (string $extension): bool => ! in_array($extension, $missing, true));
         $php->method('ini')->willReturnCallback(static fn (string $name): string => $ini[$name] ?? '');
