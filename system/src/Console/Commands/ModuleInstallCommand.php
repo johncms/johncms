@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Console\Commands;
 
 use Johncms\Modules\ModuleInstallService;
+use Johncms\Modules\ModuleMessage;
 use Johncms\Modules\ModuleOperationResult;
 use Johncms\Modules\ModuleRegistry;
 use Johncms\Modules\ModuleStatus;
@@ -65,12 +66,12 @@ final class ModuleInstallCommand extends ModuleLifecycleCommand
                 $wasInstalled = $known !== null && $known->status !== ModuleStatus::Discovered;
 
                 $key = $this->packages->extract($archive);
-                $result->done('unpack the archive', sprintf('"%s" is now in the modules directory', $key));
+                $result->done(ModuleMessage::translatable('unpack the archive'), ModuleMessage::translatable('"%s" is now in the modules directory', $key));
 
                 // The files appeared after the registry had already worked out what is on disk.
                 $this->registry->forget();
             } catch (ModulePackageException $exception) {
-                return $this->report($input, $output, $result->failed('unpack the archive', $exception->getMessage()));
+                return $this->report($input, $output, $result->failed(ModuleMessage::translatable('unpack the archive'), $exception->reason));
             }
         }
 
@@ -78,7 +79,10 @@ final class ModuleInstallCommand extends ModuleLifecycleCommand
             return $this->report(
                 $input,
                 $output,
-                $result->failed('install', 'Name the module to install, or point at an archive with --from.')
+                $result->failed(
+                    ModuleMessage::translatable('install the module'),
+                    ModuleMessage::verbatim('Name the module to install, or point at an archive with --from.')
+                )
             );
         }
 
@@ -88,14 +92,6 @@ final class ModuleInstallCommand extends ModuleLifecycleCommand
             ? $this->service->update($key)
             : $this->service->install($key, $input->getOption('demo') === true);
 
-        foreach ($operation->steps() as $step) {
-            $step['outcome'] === 'failed'
-                ? $result->failed($step['step'], (string) $step['detail'])
-                : ($step['outcome'] === 'skipped'
-                    ? $result->skipped($step['step'], $step['detail'])
-                    : $result->done($step['step'], $step['detail']));
-        }
-
-        return $this->report($input, $output, $result);
+        return $this->report($input, $output, $result->append($operation));
     }
 }

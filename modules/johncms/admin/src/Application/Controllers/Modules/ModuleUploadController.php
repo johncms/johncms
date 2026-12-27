@@ -90,12 +90,12 @@ final readonly class ModuleUploadController
                 ['module' => $key, 'steps' => $result->steps()]
             );
 
-            $this->session->flash('operation_steps', $result->steps());
+            $this->session->flash('operation_steps', $result->translatedSteps());
             $result->isSuccessful()
                 ? $this->session->flash('success_message', __('Done'))
-                : $this->session->flash('error_message', (string) $result->error());
+                : $this->session->flash('error_message', (string) $result->error()?->translated());
         } catch (ModulePackageException $exception) {
-            return $this->refuse($exception->getMessage());
+            return $this->refuse($exception->reason->translated());
         } catch (Throwable $exception) {
             $this->logger->error('Module upload failed.', ['exception' => $exception]);
 

@@ -32,8 +32,8 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/SortAlbumController.php:68
 #: modules/johncms/album/src/Application/Controllers/TopController.php:32
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:76
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:37
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:85
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:39
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:87
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
 msgid "Albums"
@@ -47,8 +47,8 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:70
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:103
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:85
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:88
 msgid "Your albums"
 msgstr ""
 
@@ -60,7 +60,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:70
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:103
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:88
 msgid "User albums"
 msgstr ""
 
@@ -229,7 +229,7 @@ msgstr ""
 msgid "Upload image"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:85
 msgid "User albums:"
 msgstr ""
 

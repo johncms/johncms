@@ -2,9 +2,9 @@ msgid ""
 msgstr ""
 "X-Domain: profile\n"
 
-#: themes/default/templates/components/site-topbar.twig:20
-#: themes/default/templates/components/site-topbar.twig:39
-#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:39
+#: themes/default/templates/components/site-topbar.twig:25
+#: themes/default/templates/components/site-topbar.twig:45
+#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:42
 #: modules/johncms/profile/src/Application/Controllers/AccountController.php:28
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:67
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:35
@@ -13,7 +13,7 @@ msgstr ""
 msgid "My Account"
 msgstr ""
 
-#: themes/default/templates/components/site-topbar.twig:31
+#: themes/default/templates/components/site-topbar.twig:37
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
 msgstr ""

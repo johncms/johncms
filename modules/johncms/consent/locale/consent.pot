@@ -242,7 +242,7 @@ msgid "Edit"
 msgstr ""
 
 #: modules/johncms/consent/templates/admin/list.twig:73
-#: modules/johncms/consent/templates/admin/log.twig:75
+#: modules/johncms/consent/templates/admin/log.twig:81
 msgid "Total:"
 msgstr ""
 
@@ -270,6 +270,6 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
-#: modules/johncms/consent/templates/admin/log.twig:59
+#: modules/johncms/consent/templates/admin/log.twig:65
 msgid "Guest"
 msgstr ""

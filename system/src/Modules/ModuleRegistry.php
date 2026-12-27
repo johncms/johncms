@@ -47,7 +47,7 @@ final class ModuleRegistry
          * the theme engine answer to names of their own, and the check below compares a module
          * against other modules only.
          *
-         * @var array<string, string>
+         * @var array<string, string|ModuleMessage>
          */
         private readonly array $reserved = [],
     ) {
@@ -59,7 +59,7 @@ final class ModuleRegistry
      * Asked by the install service, so that the refusal to install says the same thing the listing
      * says about a module already on disk.
      */
-    public function reservedHolderOf(string $alias): ?string
+    public function reservedHolderOf(string $alias): string|ModuleMessage|null
     {
         return $this->reserved[$alias] ?? null;
     }
@@ -162,7 +162,7 @@ final class ModuleRegistry
                 name: basename($key),
                 status: ModuleStatus::Broken,
                 version: $record->version,
-                problem: 'Recorded as installed, but there is no such module in the modules directory.',
+                problem: ModuleMessage::translatable('Recorded as installed, but there is no such module in the modules directory.'),
             );
         }
 
@@ -229,7 +229,7 @@ final class ModuleRegistry
                 version: $state->version,
                 system: $state->system,
                 manifest: $state->manifest,
-                problem: sprintf('Switched off in the configuration, but kept loaded: "%s" needs it.', $holder),
+                problem: ModuleMessage::translatable('Switched off in the configuration, but kept loaded: "%s" needs it.', $holder),
             );
         }
 
@@ -326,7 +326,7 @@ final class ModuleRegistry
                 version: $version,
                 system: $manifest->system,
                 manifest: $manifest,
-                problem: sprintf('The alias "%s" is reserved: it names %s.', $alias, $holder),
+                problem: ModuleMessage::translatable('The alias "%s" is reserved: it names %s.', $alias, $holder),
             );
         }
 
@@ -339,7 +339,7 @@ final class ModuleRegistry
                 version: $version,
                 system: $manifest->system,
                 manifest: $manifest,
-                problem: sprintf('The alias "%s" is already held by the module "%s".', $alias, $claimed[$alias]),
+                problem: ModuleMessage::translatable('The alias "%s" is already held by the module "%s".', $alias, $claimed[$alias]),
             );
         }
 
@@ -359,7 +359,7 @@ final class ModuleRegistry
                 version: $version,
                 system: true,
                 manifest: $manifest,
-                problem: 'Switched off in the configuration, but a system module cannot be switched off.',
+                problem: ModuleMessage::translatable('Switched off in the configuration, but a system module cannot be switched off.'),
             );
         }
 

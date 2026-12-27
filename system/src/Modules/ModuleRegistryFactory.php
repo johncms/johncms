@@ -118,7 +118,7 @@ final class ModuleRegistryFactory
      * module, and the check between modules covers it. The day the admin panel becomes a module a
      * site can remove, this is the comment to come back to.
      *
-     * @return array<string, string> Name to what holds it, in a sentence a person can act on.
+     * @return array<string, ModuleMessage> Name to what holds it, in a sentence a person can act on.
      */
     private static function reserved(): array
     {
@@ -127,9 +127,9 @@ final class ModuleRegistryFactory
             // and the domain its strings are written in.
             array_fill_keys(
                 [SystemMigrationSourceProvider::NAME, Translator::SYSTEM_DOMAIN],
-                'the migrations and the translations of the CMS'
+                ModuleMessage::translatable('the migrations and the translations of the CMS')
             ),
-            [TemplatePathRegistry::THEME_NAMESPACE => 'the templates of the theme'],
+            [TemplatePathRegistry::THEME_NAMESPACE => ModuleMessage::translatable('the templates of the theme')],
         );
     }
 

@@ -85,6 +85,7 @@ final class I18nScanCommand extends Command
                 '__'  => 'gettext',
                 'd__' => 'dgettext',
                 'translatableLabel' => 'dgettext',
+                'translatable' => 'gettext',
                 'n__' => 'ngettext',
                 'dn__' => 'dngettext',
                 'p__' => 'pgettext',

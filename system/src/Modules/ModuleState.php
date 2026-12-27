@@ -32,7 +32,7 @@ final readonly class ModuleState
         /** Null when the files are gone: there is nothing to read a manifest from. */
         public ?ModuleManifest $manifest = null,
         /** Why a module is broken, in a sentence a person can act on. */
-        public ?string $problem = null,
+        public ?ModuleMessage $problem = null,
     ) {
     }
 }

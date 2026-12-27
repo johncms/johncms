@@ -157,10 +157,10 @@ final readonly class ModulesController
 
         $this->record($operation, $key, $result);
 
-        $this->session->flash('operation_steps', $result->steps());
+        $this->session->flash('operation_steps', $result->translatedSteps());
         $result->isSuccessful()
             ? $this->session->flash('success_message', __('Done'))
-            : $this->session->flash('error_message', (string) $result->error());
+            : $this->session->flash('error_message', (string) $result->error()?->translated());
 
         redirect(self::URL);
     }

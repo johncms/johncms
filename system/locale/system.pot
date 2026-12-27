@@ -446,9 +446,9 @@ msgstr ""
 
 #: system/src/Auth/External/OAuthStateStorage.php:96
 #: system/src/Auth/External/OAuthStateStorage.php:104
-#: system/src/Http/Controller/ExternalAuthController.php:131
-#: system/src/Http/Controller/ExternalAuthController.php:142
-#: system/src/Http/Controller/ExternalAuthController.php:239
+#: system/src/Http/Controller/ExternalAuthController.php:133
+#: system/src/Http/Controller/ExternalAuthController.php:144
+#: system/src/Http/Controller/ExternalAuthController.php:241
 msgid "The sign-in attempt has expired, please try again"
 msgstr ""
 
@@ -457,7 +457,7 @@ msgid "The sign-in attempt could not be verified, please try again"
 msgstr ""
 
 #: system/src/Auth/External/Providers/VkProvider.php:79
-#: system/src/Http/Controller/ExternalAuthController.php:112
+#: system/src/Http/Controller/ExternalAuthController.php:114
 msgid "The service did not return an account identifier"
 msgstr ""
 
@@ -1003,11 +1003,27 @@ msgstr ""
 msgid "Brings the database up to what the files of the site expect. Safe to run more than once: what has already been applied is skipped."
 msgstr ""
 
-#: system/src/Console/Commands/ModuleInstallCommand.php:33
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#: system/src/Console/Commands/ModuleInstallCommand.php:74
+msgid "unpack the archive"
+msgstr ""
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#, php-format
+msgid "\"%s\" is now in the modules directory"
+msgstr ""
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:83
+#: system/src/Modules/ModuleInstallService.php:114
+#: system/src/Modules/ModuleInstallService.php:164
+msgid "install the module"
+msgstr ""
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:34
 msgid "Install a module"
 msgstr ""
 
-#: system/src/Console/Commands/ModuleInstallCommand.php:33
+#: system/src/Console/Commands/ModuleInstallCommand.php:34
 msgid "Runs the migrations of a module and its installer."
 msgstr ""
 
@@ -1064,52 +1080,52 @@ msgstr ""
 msgid "One of the pictures is no longer available. Upload it again."
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:74
-#: system/src/Http/Controller/ExternalAuthController.php:94
+#: system/src/Http/Controller/ExternalAuthController.php:76
+#: system/src/Http/Controller/ExternalAuthController.php:96
 msgid "This sign-in service is not available"
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:185
-#: system/src/Http/Controller/ExternalAuthController.php:194
+#: system/src/Http/Controller/ExternalAuthController.php:187
+#: system/src/Http/Controller/ExternalAuthController.php:196
 #: themes/default/templates/components/sidebar-user-menu.twig:9
 #: modules/johncms/homepage/templates/public/index.twig:28
 msgid "Registration"
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:186
+#: system/src/Http/Controller/ExternalAuthController.php:188
 msgid "Your account has been created. Follow the link we sent to your e-mail to activate it."
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:194
+#: system/src/Http/Controller/ExternalAuthController.php:196
 msgid "Your account is awaiting approval"
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:212
+#: system/src/Http/Controller/ExternalAuthController.php:214
 msgid "Registration is closed on this site"
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
+#: system/src/Http/Controller/ExternalAuthController.php:217
+#: system/src/Http/Controller/ExternalAuthController.php:222
+#: system/src/Http/Controller/ExternalAuthController.php:342
+#: system/src/Http/Controller/ExternalAuthController.php:355
 #: themes/default/templates/pages/errors/403.twig:12
 msgid "Login"
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:216
+#: system/src/Http/Controller/ExternalAuthController.php:218
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:221
+#: system/src/Http/Controller/ExternalAuthController.php:223
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
 msgstr ""
 
-#: system/src/Http/Controller/ExternalAuthController.php:302
+#: system/src/Http/Controller/ExternalAuthController.php:304
 msgid "Finish signing up"
 msgstr ""
 
 #: system/src/Http/Controller/StyleGuideController.php:18
-#: themes/default/templates/components/site-topbar.twig:59
+#: themes/default/templates/components/site-topbar.twig:68
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
 msgstr ""
@@ -1208,6 +1224,374 @@ msgstr ""
 msgid "You can mention at most %d user in one message."
 msgid_plural "You can mention at most %d users in one message."
 msgstr[0] ""
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:45
+#, php-format
+msgid "Requires PHP %s, and this site runs %s."
+msgstr ""
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:49
+#, php-format
+msgid "Requires JohnCMS %s, and this site is %s."
+msgstr ""
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:54
+#, php-format
+msgid "Requires the module \"%s\", which is not installed or is switched off."
+msgstr ""
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:58
+#, php-format
+msgid "Requires \"%s\" %s, and this site has %s."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:92
+msgid "synchronize declarations and complete the update"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "complete the update"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "the module will be synchronized when enabled"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:98
+msgid "complete the module operation"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:109
+msgid "find the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:109
+#, php-format
+msgid "There is no module \"%s\" in the modules directory."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:114
+#, php-format
+msgid "The module \"%s\" is already installed."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:119
+#: system/src/Modules/ModuleInstallService.php:193
+#: system/src/Modules/ModuleInstallService.php:275
+msgid "check the requirements"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:138
+msgid "record the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:138
+#, php-format
+msgid "alias \"%s\""
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+msgid "run the migrations"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+#, php-format
+msgid "%d applied"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:148
+msgid "run the installer of the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:154
+msgid "finish the installation"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:161
+msgid "install the demo data"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:184
+#: system/src/Modules/ModuleInstallService.php:188
+#: system/src/Modules/ModuleInstallService.php:197
+msgid "switch the module on"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:312
+#, php-format
+msgid "The module \"%s\" is not installed."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:188
+#, php-format
+msgid "The module \"%s\" is already switched on."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:216
+#: system/src/Modules/ModuleInstallService.php:220
+#: system/src/Modules/ModuleInstallService.php:226
+#: system/src/Modules/ModuleInstallService.php:232
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "switch the module off"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:220
+#, php-format
+msgid "\"%s\" is a system module and cannot be switched off."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:227
+#, php-format
+msgid "\"%s\" is needed by: %s. Switch those off first."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:232
+#, php-format
+msgid "The module \"%s\" is already switched off."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "its tables and data are untouched"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:239
+#: system/src/Modules/ModuleInstallService.php:356
+msgid "take its assets out of the document root"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:259
+#: system/src/Modules/ModuleInstallService.php:264
+#: system/src/Modules/ModuleInstallService.php:291
+msgid "update the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:265
+#, php-format
+msgid "The module now calls itself \"%s\" and was installed as \"%s\". The alias names its migrations and its templates and cannot change."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:289
+msgid "record the new version"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:312
+#: system/src/Modules/ModuleInstallService.php:316
+#: system/src/Modules/ModuleInstallService.php:322
+#: system/src/Modules/ModuleInstallService.php:378
+msgid "uninstall the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:316
+#, php-format
+msgid "\"%s\" is a system module and cannot be removed."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:323
+#, php-format
+msgid "\"%s\" is needed by: %s. Remove those first."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:335
+#: system/src/Modules/ModuleInstallService.php:350
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "undo the migrations"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:336
+#, php-format
+msgid "The module does not say how to undo %s. Its data can only be removed by hand."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:346
+msgid "run the uninstaller of the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:350
+#, php-format
+msgid "%d rolled back"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "the tables and the data of the module are kept"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:363
+#: system/src/Modules/ModuleInstallService.php:364
+#: system/src/Modules/ModuleInstallService.php:367
+msgid "take back its permissions"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:363
+msgid "no role held any"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:364
+#, php-format
+msgid "%d grants, backed up first"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:368
+msgid "kept, like the data — they come back with the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:376
+msgid "forget the module"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:399
+#: system/src/Modules/ModuleInstallService.php:400
+msgid "grant the default permissions"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:399
+msgid "run system:update once the module is loaded"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:400
+#, php-format
+msgid "%d roles updated"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:412
+#: system/src/Modules/ModuleInstallService.php:413
+msgid "publish the assets"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:412
+msgid "the module ships none"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:413
+#, php-format
+msgid "%d files"
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:437
+#, php-format
+msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleRegistry.php:329
+#, php-format
+msgid "The alias \"%s\" is reserved: it names %s."
+msgstr ""
+
+#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleRegistry.php:342
+#, php-format
+msgid "The alias \"%s\" is already held by the module \"%s\"."
+msgstr ""
+
+#: system/src/Modules/ModuleRegistry.php:165
+msgid "Recorded as installed, but there is no such module in the modules directory."
+msgstr ""
+
+#: system/src/Modules/ModuleRegistry.php:232
+#, php-format
+msgid "Switched off in the configuration, but kept loaded: \"%s\" needs it."
+msgstr ""
+
+#: system/src/Modules/ModuleRegistry.php:362
+msgid "Switched off in the configuration, but a system module cannot be switched off."
+msgstr ""
+
+#: system/src/Modules/ModuleRegistryFactory.php:130
+msgid "the migrations and the translations of the CMS"
+msgstr ""
+
+#: system/src/Modules/ModuleRegistryFactory.php:132
+msgid "the templates of the theme"
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:94
+#, php-format
+msgid "Cannot put the module into \"%s\"."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:116
+#: system/src/Modules/Package/ModulePackageValidator.php:57
+#, php-format
+msgid "\"%s\" cannot be read as a zip archive."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:121
+#, php-format
+msgid "\"%s\" could not be unpacked."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:135
+#, php-format
+msgid "\"%s\" is a system module and is replaced by updating the CMS, not from an archive."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:150
+#, php-format
+msgid "\"%s\" is not writable, so a module cannot be installed into it."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:155
+#, php-format
+msgid "\"%s\" is not writable."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:204
+#, php-format
+msgid "Cannot create \"%s\"."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:50
+#, php-format
+msgid "There is no file \"%s\"."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:74
+#, php-format
+msgid "\"%s\" holds %d files, which is more than a module has any business holding."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:86
+#, php-format
+msgid "\"%s\" has an entry that cannot be read."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:97
+#, php-format
+msgid "\"%s\" unpacks to more than %d MB."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:111
+#, php-format
+msgid "\"%s\" must hold exactly one directory with the module in it."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:117
+#, php-format
+msgid "\"%s\" has no module.php, so it is not a module package."
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:130
+#, php-format
+msgid "\"%s\" holds an absolute path: %s"
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:136
+#, php-format
+msgid "\"%s\" holds a path leading outside the module: %s"
+msgstr ""
+
+#: system/src/Modules/Package/ModulePackageValidator.php:161
+#, php-format
+msgid "\"%s\" holds a symbolic link: %s"
+msgstr ""
 
 #: system/src/NavChain.php:76
 #: themes/default/templates/admin/pages/errors/403.twig:18
@@ -1469,34 +1853,34 @@ msgstr ""
 msgid "'%hostname%' does not appear to have any valid MX or A records for the email address"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:9
-#: themes/default/templates/admin/components/topbar.twig:54
+#: themes/default/templates/admin/components/topbar.twig:10
+#: themes/default/templates/admin/components/topbar.twig:55
 msgid "Set Light Theme"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:9
-#: themes/default/templates/admin/components/topbar.twig:53
+#: themes/default/templates/admin/components/topbar.twig:10
+#: themes/default/templates/admin/components/topbar.twig:54
 msgid "Set Dark Theme"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:24
+#: themes/default/templates/admin/components/topbar.twig:25
 #: themes/default/templates/components/site-preferences.twig:5
 msgid "Select language"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:62
-#: themes/default/templates/admin/components/topbar.twig:63
-#: themes/default/templates/admin/components/topbar.twig:78
+#: themes/default/templates/admin/components/topbar.twig:64
+#: themes/default/templates/admin/components/topbar.twig:65
+#: themes/default/templates/admin/components/topbar.twig:82
 #: themes/default/templates/admin/components/ui/toasts.twig:7
-#: themes/default/templates/components/site-topbar.twig:15
-#: themes/default/templates/components/site-topbar.twig:45
+#: themes/default/templates/components/site-topbar.twig:19
+#: themes/default/templates/components/site-topbar.twig:53
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
 #: themes/default/templates/components/toasts.twig:6
 msgid "Notifications"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:98
-#: themes/default/templates/components/site-topbar.twig:67
+#: themes/default/templates/admin/components/topbar.twig:106
+#: themes/default/templates/components/site-topbar.twig:78
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:28
 #: modules/johncms/admin/src/Application/Controllers/LogoutController.php:22
 #: modules/johncms/admin/templates/logout-dialog.twig:3
@@ -1593,7 +1977,7 @@ msgstr ""
 
 #: themes/default/templates/components/comments/comment.twig:15
 #: themes/default/templates/components/user-row.twig:16
-#: themes/default/templates/layouts/default.twig:37
+#: themes/default/templates/layouts/default.twig:39
 #: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/forum/templates/public/components/message.twig:16
 msgid "Online"
@@ -1832,13 +2216,13 @@ msgid "Share"
 msgstr ""
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
-#: themes/default/templates/components/site-topbar.twig:4
+#: themes/default/templates/components/site-topbar.twig:7
 #: themes/default/templates/layouts/default.twig:19
 msgid "Menu"
 msgstr ""
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
-#: themes/default/templates/components/site-topbar.twig:73
+#: themes/default/templates/components/site-topbar.twig:84
 #: modules/johncms/forum/templates/public/topic.twig:329
 #: modules/johncms/homepage/templates/public/index.twig:31
 msgid "Log In"
@@ -2276,15 +2660,15 @@ msgid "Skip to content"
 msgstr ""
 
 #: themes/default/templates/layouts/default.twig:22
-#: themes/default/templates/layouts/default.twig:45
+#: themes/default/templates/layouts/default.twig:48
 msgid "Close menu"
 msgstr ""
 
-#: themes/default/templates/layouts/default.twig:80
+#: themes/default/templates/layouts/default.twig:83
 msgid "Scroll page"
 msgstr ""
 
-#: themes/default/templates/layouts/default.twig:98
+#: themes/default/templates/layouts/default.twig:101
 #: modules/johncms/online/templates/public/layout.twig:41
 msgid "Loading"
 msgstr ""

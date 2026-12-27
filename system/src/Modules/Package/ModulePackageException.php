@@ -12,6 +12,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Package;
 
+use Johncms\Modules\ModuleMessage;
 use RuntimeException;
 
 /**
@@ -22,4 +23,8 @@ use RuntimeException;
  */
 final class ModulePackageException extends RuntimeException
 {
+    public function __construct(public readonly ModuleMessage $reason)
+    {
+        parent::__construct((string) $reason);
+    }
 }

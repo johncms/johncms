@@ -285,6 +285,8 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Modules/ChainModuleRepository.php',
                 ROOT_PATH . 'system/src/Modules/ModuleAutoloader.php',
                 ROOT_PATH . 'system/src/Modules/ModuleDependencyGraph.php',
+                ROOT_PATH . 'system/src/Modules/ModuleMessage.php',
+                ROOT_PATH . 'system/src/Modules/Package/ModulePackageException.php',
                 ROOT_PATH . 'system/src/Modules/ModuleOperationResult.php',
                 // A menu item is a value object describing one line of a menu; the enum of the two
                 // menus goes with it.

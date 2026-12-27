@@ -89,13 +89,13 @@ final readonly class ModuleInstallService
                     // The child obtains the same lock and boots with the changed module set.
                     // Until it succeeds the durable marker keeps the module pending.
                     $this->finisher->finish($key);
-                    $result->done('synchronize declarations and complete the update');
+                    $result->done(ModuleMessage::translatable('synchronize declarations and complete the update'));
                 } else {
-                    $result->skipped('complete the update', 'the module will be synchronized when enabled');
+                    $result->skipped(ModuleMessage::translatable('complete the update'), ModuleMessage::translatable('the module will be synchronized when enabled'));
                 }
             }
         } catch (Throwable $exception) {
-            return $result->failed('complete the module operation', $exception->getMessage());
+            return $result->failed(ModuleMessage::translatable('complete the module operation'), ModuleMessage::verbatim($exception->getMessage()));
         }
         return $result;
     }
@@ -106,17 +106,17 @@ final readonly class ModuleInstallService
 
         $manifest = $this->modules->find($key);
         if ($manifest === null) {
-            return $result->failed('find the module', sprintf('There is no module "%s" in the modules directory.', $key));
+            return $result->failed(ModuleMessage::translatable('find the module'), ModuleMessage::translatable('There is no module "%s" in the modules directory.', $key));
         }
 
         $record = $this->state->find($key);
         if ($record?->installed === true && ! $record->installing) {
-            return $result->failed('install', sprintf('The module "%s" is already installed.', $key));
+            return $result->failed(ModuleMessage::translatable('install the module'), ModuleMessage::translatable('The module "%s" is already installed.', $key));
         }
 
         $problem = $this->refusalToLoad($manifest);
         if ($problem !== null) {
-            return $result->failed('check the requirements', $problem);
+            return $result->failed(ModuleMessage::translatable('check the requirements'), $problem);
         }
 
         // Recorded before the migrations, because a module's migrations are found through a record
@@ -135,33 +135,33 @@ final readonly class ModuleInstallService
         try {
             $this->state->save($records);
             $this->registry->forget();
-            $result->done('record the module', sprintf('alias "%s"', $manifest->alias));
+            $result->done(ModuleMessage::translatable('record the module'), ModuleMessage::translatable('alias "%s"', $manifest->alias));
 
             // The classes of the module have to be reachable before its migrations and its
             // installer run: the autoloader of the boot knew nothing about this module.
             ModuleAutoloader::instance()?->registerModule($manifest);
 
             $applied = $this->migrator->run($manifest->alias);
-            $result->done('run the migrations', sprintf('%d applied', count($applied)));
+            $result->done(ModuleMessage::translatable('run the migrations'), ModuleMessage::translatable('%d applied', count($applied)));
 
             $this->installer($manifest)?->install();
-            $result->done('run the installer of the module');
+            $result->done(ModuleMessage::translatable('run the installer of the module'));
 
             // The module works from here on: its tables are there and it has been asked to set
             // itself up. What follows can fail without making it unusable, so the mark comes off
             // now rather than at the end.
             $this->write($key, $records[$key]->with(installing: false));
-            $result->done('finish the installation');
+            $result->done(ModuleMessage::translatable('finish the installation'));
 
             $this->publishAssets($manifest, $result);
             $this->grantDefaultPermissions($result);
 
             if ($withDemoData) {
                 $this->installer($manifest)?->installDemoData();
-                $result->done('install the demo data');
+                $result->done(ModuleMessage::translatable('install the demo data'));
             }
         } catch (Throwable $exception) {
-            return $result->failed('install', $exception->getMessage());
+            return $result->failed(ModuleMessage::translatable('install the module'), ModuleMessage::verbatim($exception->getMessage()));
         } finally {
             $this->cache->invalidate();
         }
@@ -177,24 +177,24 @@ final readonly class ModuleInstallService
         $manifest = $this->modules->find($key);
 
         if ($manifest === null || $record?->installed !== true) {
-            return $result->failed('enable', sprintf('The module "%s" is not installed.', $key));
+            return $result->failed(ModuleMessage::translatable('switch the module on'), ModuleMessage::translatable('The module "%s" is not installed.', $key));
         }
 
         if ($record->installing) {
-            return $result->failed('enable', $this->unfinished($key));
+            return $result->failed(ModuleMessage::translatable('switch the module on'), $this->unfinished($key));
         }
 
         if ($record->enabled) {
-            return $result->skipped('enable', sprintf('The module "%s" is already switched on.', $key));
+            return $result->skipped(ModuleMessage::translatable('switch the module on'), ModuleMessage::translatable('The module "%s" is already switched on.', $key));
         }
 
         $problem = $this->refusalToLoad($manifest);
         if ($problem !== null) {
-            return $result->failed('check the requirements', $problem);
+            return $result->failed(ModuleMessage::translatable('check the requirements'), $problem);
         }
 
         $this->write($key, $record->with(enabled: true));
-        $result->done('switch the module on');
+        $result->done(ModuleMessage::translatable('switch the module on'));
 
         $this->publishAssets($manifest, $result);
 
@@ -209,34 +209,34 @@ final readonly class ModuleInstallService
         $manifest = $this->modules->find($key);
 
         if ($manifest === null || $record?->installed !== true) {
-            return $result->failed('disable', sprintf('The module "%s" is not installed.', $key));
+            return $result->failed(ModuleMessage::translatable('switch the module off'), ModuleMessage::translatable('The module "%s" is not installed.', $key));
         }
 
         if ($record->installing) {
-            return $result->failed('disable', $this->unfinished($key));
+            return $result->failed(ModuleMessage::translatable('switch the module off'), $this->unfinished($key));
         }
 
         if ($manifest->system) {
-            return $result->failed('disable', sprintf('"%s" is a system module and cannot be switched off.', $key));
+            return $result->failed(ModuleMessage::translatable('switch the module off'), ModuleMessage::translatable('"%s" is a system module and cannot be switched off.', $key));
         }
 
         $dependents = $this->dependentsOf($key);
         if ($dependents !== []) {
             return $result->failed(
-                'disable',
-                sprintf('"%s" is needed by: %s. Switch those off first.', $key, implode(', ', $dependents))
+                ModuleMessage::translatable('switch the module off'),
+                ModuleMessage::translatable('"%s" is needed by: %s. Switch those off first.', $key, implode(', ', $dependents))
             );
         }
 
         if (! $record->enabled) {
-            return $result->skipped('disable', sprintf('The module "%s" is already switched off.', $key));
+            return $result->skipped(ModuleMessage::translatable('switch the module off'), ModuleMessage::translatable('The module "%s" is already switched off.', $key));
         }
 
         $this->write($key, $record->with(enabled: false));
-        $result->done('switch the module off', 'its tables and data are untouched');
+        $result->done(ModuleMessage::translatable('switch the module off'), ModuleMessage::translatable('its tables and data are untouched'));
 
         $this->assets->unpublish($record->alias);
-        $result->done('take its assets out of the document root');
+        $result->done(ModuleMessage::translatable('take its assets out of the document root'));
 
         return $result;
     }
@@ -252,19 +252,18 @@ final readonly class ModuleInstallService
         $record = $this->state->find($key);
 
         if ($manifest === null || $record?->installed !== true) {
-            return $result->failed('update', sprintf('The module "%s" is not installed.', $key));
+            return $result->failed(ModuleMessage::translatable('update the module'), ModuleMessage::translatable('The module "%s" is not installed.', $key));
         }
 
         if ($record->installing) {
-            return $result->failed('update', $this->unfinished($key));
+            return $result->failed(ModuleMessage::translatable('update the module'), $this->unfinished($key));
         }
 
         if ($manifest->alias !== $record->alias) {
             return $result->failed(
-                'update',
-                sprintf(
-                    'The module now calls itself "%s" and was installed as "%s". The alias names its'
-                    . ' migrations and its templates and cannot change.',
+                ModuleMessage::translatable('update the module'),
+                ModuleMessage::translatable(
+                    'The module now calls itself "%s" and was installed as "%s". The alias names its migrations and its templates and cannot change.',
                     $manifest->alias,
                     $record->alias
                 )
@@ -273,23 +272,23 @@ final readonly class ModuleInstallService
 
         $problem = $this->refusalToLoad($manifest);
         if ($problem !== null) {
-            return $result->failed('check the requirements', $problem);
+            return $result->failed(ModuleMessage::translatable('check the requirements'), $problem);
         }
 
         $to = $manifest->version ?? CMS_VERSION;
 
         try {
             $applied = $this->migrator->run($record->alias);
-            $result->done('run the migrations', sprintf('%d applied', count($applied)));
+            $result->done(ModuleMessage::translatable('run the migrations'), ModuleMessage::translatable('%d applied', count($applied)));
 
 
             $this->publishAssets($manifest, $result);
             $this->grantDefaultPermissions($result);
 
             $this->write($key, $record->with(version: $manifest->version));
-            $result->done('record the new version', $to);
+            $result->done(ModuleMessage::translatable('record the new version'), ModuleMessage::verbatim($to));
         } catch (Throwable $exception) {
-            return $result->failed('update', $exception->getMessage());
+            return $result->failed(ModuleMessage::translatable('update the module'), ModuleMessage::verbatim($exception->getMessage()));
         } finally {
             $this->cache->invalidate();
         }
@@ -310,18 +309,18 @@ final readonly class ModuleInstallService
         $record = $this->state->find($key);
 
         if ($record?->installed !== true) {
-            return $result->failed('uninstall', sprintf('The module "%s" is not installed.', $key));
+            return $result->failed(ModuleMessage::translatable('uninstall the module'), ModuleMessage::translatable('The module "%s" is not installed.', $key));
         }
 
         if ($manifest?->system === true) {
-            return $result->failed('uninstall', sprintf('"%s" is a system module and cannot be removed.', $key));
+            return $result->failed(ModuleMessage::translatable('uninstall the module'), ModuleMessage::translatable('"%s" is a system module and cannot be removed.', $key));
         }
 
         $dependents = $this->dependentsOf($key);
         if ($dependents !== []) {
             return $result->failed(
-                'uninstall',
-                sprintf('"%s" is needed by: %s. Remove those first.', $key, implode(', ', $dependents))
+                ModuleMessage::translatable('uninstall the module'),
+                ModuleMessage::translatable('"%s" is needed by: %s. Remove those first.', $key, implode(', ', $dependents))
             );
         }
 
@@ -333,8 +332,8 @@ final readonly class ModuleInstallService
                 $names = array_map(static fn ($file): string => $file->name, $irreversible);
 
                 return $result->failed(
-                    'undo the migrations',
-                    sprintf(
+                    ModuleMessage::translatable('undo the migrations'),
+                    ModuleMessage::translatable(
                         'The module does not say how to undo %s. Its data can only be removed by hand.',
                         implode(', ', $names)
                     )
@@ -344,29 +343,29 @@ final readonly class ModuleInstallService
 
         try {
             $this->installer($manifest)?->uninstall();
-            $result->done('run the uninstaller of the module');
+            $result->done(ModuleMessage::translatable('run the uninstaller of the module'));
 
             if ($purge) {
                 $rolledBack = $this->migrator->rollback($record->alias, all: true);
-                $result->done('undo the migrations', sprintf('%d rolled back', count($rolledBack)));
+                $result->done(ModuleMessage::translatable('undo the migrations'), ModuleMessage::translatable('%d rolled back', count($rolledBack)));
             } else {
-                $result->skipped('undo the migrations', 'the tables and the data of the module are kept');
+                $result->skipped(ModuleMessage::translatable('undo the migrations'), ModuleMessage::translatable('the tables and the data of the module are kept'));
             }
 
             $this->assets->unpublish($record->alias);
-            $result->done('take its assets out of the document root');
+            $result->done(ModuleMessage::translatable('take its assets out of the document root'));
 
             // While the module is still loaded: its permission providers are what says which
             // permissions are its own, and in a moment there will be nobody left to ask.
             if ($purge && $manifest !== null) {
                 $revoked = $this->permissions->purge($manifest);
                 $revoked === 0
-                    ? $result->skipped('take back its permissions', 'no role held any')
-                    : $result->done('take back its permissions', sprintf('%d grants, backed up first', $revoked));
+                    ? $result->skipped(ModuleMessage::translatable('take back its permissions'), ModuleMessage::translatable('no role held any'))
+                    : $result->done(ModuleMessage::translatable('take back its permissions'), ModuleMessage::translatable('%d grants, backed up first', $revoked));
             } else {
                 $result->skipped(
-                    'take back its permissions',
-                    'kept, like the data — they come back with the module'
+                    ModuleMessage::translatable('take back its permissions'),
+                    ModuleMessage::translatable('kept, like the data — they come back with the module')
                 );
             }
 
@@ -374,9 +373,9 @@ final readonly class ModuleInstallService
             unset($records[$key]);
             $this->state->save($records);
             $this->registry->forget();
-            $result->done('forget the module');
+            $result->done(ModuleMessage::translatable('forget the module'));
         } catch (Throwable $exception) {
-            return $result->failed('uninstall', $exception->getMessage());
+            return $result->failed(ModuleMessage::translatable('uninstall the module'), ModuleMessage::verbatim($exception->getMessage()));
         } finally {
             $this->cache->invalidate();
         }
@@ -397,8 +396,8 @@ final readonly class ModuleInstallService
         $granted = $this->defaultPermissions->apply();
 
         $granted === []
-            ? $result->skipped('grant the default permissions', 'run system:update once the module is loaded')
-            : $result->done('grant the default permissions', sprintf('%d roles updated', count($granted)));
+            ? $result->skipped(ModuleMessage::translatable('grant the default permissions'), ModuleMessage::translatable('run system:update once the module is loaded'))
+            : $result->done(ModuleMessage::translatable('grant the default permissions'), ModuleMessage::translatable('%d roles updated', count($granted)));
     }
 
     /**
@@ -410,8 +409,8 @@ final readonly class ModuleInstallService
         $published = $this->assets->publish($manifest);
 
         $published === 0
-            ? $result->skipped('publish the assets', 'the module ships none')
-            : $result->done('publish the assets', sprintf('%d files', $published));
+            ? $result->skipped(ModuleMessage::translatable('publish the assets'), ModuleMessage::translatable('the module ships none'))
+            : $result->done(ModuleMessage::translatable('publish the assets'), ModuleMessage::translatable('%d files', $published));
     }
 
     /**
@@ -433,9 +432,9 @@ final readonly class ModuleInstallService
      * Uninstalling is deliberately not refused: it is the way out when installing again cannot
      * fix whatever stopped it.
      */
-    private function unfinished(string $key): string
+    private function unfinished(string $key): ModuleMessage
     {
-        return sprintf(
+        return ModuleMessage::translatable(
             'The installation of "%s" did not finish. Install it again, or uninstall it.',
             $key
         );
@@ -444,16 +443,16 @@ final readonly class ModuleInstallService
     /**
      * Why this module may not be loaded here, if it may not.
      */
-    private function refusalToLoad(ModuleManifest $manifest): ?string
+    private function refusalToLoad(ModuleManifest $manifest): ?ModuleMessage
     {
         $holder = $this->registry->reservedHolderOf($manifest->alias);
         if ($holder !== null) {
-            return sprintf('The alias "%s" is reserved: it names %s.', $manifest->alias, $holder);
+            return ModuleMessage::translatable('The alias "%s" is reserved: it names %s.', $manifest->alias, $holder);
         }
 
         foreach ($this->registry->states() as $state) {
             if ($state->key !== $manifest->key && $state->alias === $manifest->alias && $state->manifest !== null) {
-                return sprintf('The alias "%s" is already held by the module "%s".', $manifest->alias, $state->key);
+                return ModuleMessage::translatable('The alias "%s" is already held by the module "%s".', $manifest->alias, $state->key);
             }
         }
 

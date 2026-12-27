@@ -35,27 +35,27 @@ final readonly class ModuleCompatibilityChecker
 
     /**
      * @param array<string, string> $loadedModules Key to version, of the modules already loaded.
-     * @return string|null The reason it may not be loaded, or null when it may.
+     * @return ModuleMessage|null The reason it may not be loaded, or null when it may.
      */
-    public function check(ModuleManifest $manifest, array $loadedModules = []): ?string
+    public function check(ModuleManifest $manifest, array $loadedModules = []): ?ModuleMessage
     {
         $requires = $manifest->requires;
 
         if ($requires->php !== null && ! $this->satisfies($this->phpVersion, $requires->php)) {
-            return sprintf('Requires PHP %s, and this site runs %s.', $requires->php, $this->phpVersion);
+            return ModuleMessage::translatable('Requires PHP %s, and this site runs %s.', $requires->php, $this->phpVersion);
         }
 
         if ($requires->johncms !== null && ! $this->satisfies($this->cmsVersion, $requires->johncms)) {
-            return sprintf('Requires JohnCMS %s, and this site is %s.', $requires->johncms, $this->cmsVersion);
+            return ModuleMessage::translatable('Requires JohnCMS %s, and this site is %s.', $requires->johncms, $this->cmsVersion);
         }
 
         foreach ($requires->modules as $key => $constraint) {
             if (! array_key_exists($key, $loadedModules)) {
-                return sprintf('Requires the module "%s", which is not installed or is switched off.', $key);
+                return ModuleMessage::translatable('Requires the module "%s", which is not installed or is switched off.', $key);
             }
 
             if (! $this->satisfies($loadedModules[$key], $constraint)) {
-                return sprintf(
+                return ModuleMessage::translatable(
                     'Requires "%s" %s, and this site has %s.',
                     $key,
                     $constraint,

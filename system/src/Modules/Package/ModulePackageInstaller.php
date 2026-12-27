@@ -13,6 +13,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Package;
 
 use Johncms\Modules\Manifest\ModuleManifestLoader;
+use Johncms\Modules\ModuleMessage;
 use Johncms\Modules\ModuleRepositoryInterface;
 use Throwable;
 use ZipArchive;
@@ -90,7 +91,7 @@ final readonly class ModulePackageInstaller
 
             try {
                 if (! rename($unpacked, $target)) {
-                    throw new ModulePackageException(sprintf('Cannot put the module into "%s".', $target));
+                    throw new ModulePackageException(ModuleMessage::translatable('Cannot put the module into "%s".', $target));
                 }
             } catch (Throwable $exception) {
                 $this->restore($backup, $target);
@@ -112,12 +113,12 @@ final readonly class ModulePackageInstaller
         $zip = new ZipArchive();
 
         if ($zip->open($archive, ZipArchive::RDONLY) !== true) {
-            throw new ModulePackageException(sprintf('"%s" cannot be read as a zip archive.', basename($archive)));
+            throw new ModulePackageException(ModuleMessage::translatable('"%s" cannot be read as a zip archive.', basename($archive)));
         }
 
         try {
             if (! $zip->extractTo($staging)) {
-                throw new ModulePackageException(sprintf('"%s" could not be unpacked.', basename($archive)));
+                throw new ModulePackageException(ModuleMessage::translatable('"%s" could not be unpacked.', basename($archive)));
             }
         } finally {
             $zip->close();
@@ -131,7 +132,7 @@ final readonly class ModulePackageInstaller
     {
         if ($this->modules->find($key)?->system === true) {
             throw new ModulePackageException(
-                sprintf('"%s" is a system module and is replaced by updating the CMS, not from an archive.', $key)
+                ModuleMessage::translatable('"%s" is a system module and is replaced by updating the CMS, not from an archive.', $key)
             );
         }
     }
@@ -146,12 +147,12 @@ final readonly class ModulePackageInstaller
 
         if (! is_writable($existing)) {
             throw new ModulePackageException(
-                sprintf('"%s" is not writable, so a module cannot be installed into it.', $existing)
+                ModuleMessage::translatable('"%s" is not writable, so a module cannot be installed into it.', $existing)
             );
         }
 
         if (is_dir($target) && ! is_writable($target)) {
-            throw new ModulePackageException(sprintf('"%s" is not writable.', $target));
+            throw new ModulePackageException(ModuleMessage::translatable('"%s" is not writable.', $target));
         }
     }
 
@@ -200,7 +201,7 @@ final readonly class ModulePackageInstaller
     private function makeDirectory(string $directory): void
     {
         if (! is_dir($directory) && ! mkdir($directory, 0o755, true) && ! is_dir($directory)) {
-            throw new ModulePackageException(sprintf('Cannot create "%s".', $directory));
+            throw new ModulePackageException(ModuleMessage::translatable('Cannot create "%s".', $directory));
         }
     }
 

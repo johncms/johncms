@@ -12,6 +12,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Package;
 
+use Johncms\Modules\ModuleMessage;
 use ZipArchive;
 
 /**
@@ -46,14 +47,14 @@ final readonly class ModulePackageValidator
     public function validate(string $file): string
     {
         if (! is_file($file)) {
-            throw new ModulePackageException(sprintf('There is no file "%s".', $file));
+            throw new ModulePackageException(ModuleMessage::translatable('There is no file "%s".', $file));
         }
 
         $zip = new ZipArchive();
         $opened = $zip->open($file, ZipArchive::RDONLY);
 
         if ($opened !== true) {
-            throw new ModulePackageException(sprintf('"%s" cannot be read as a zip archive.', basename($file)));
+            throw new ModulePackageException(ModuleMessage::translatable('"%s" cannot be read as a zip archive.', basename($file)));
         }
 
         try {
@@ -70,7 +71,7 @@ final readonly class ModulePackageValidator
     {
         if ($zip->numFiles > $this->maxEntries) {
             throw new ModulePackageException(
-                sprintf('"%s" holds %d files, which is more than a module has any business holding.', $name, $zip->numFiles)
+                ModuleMessage::translatable('"%s" holds %d files, which is more than a module has any business holding.', $name, $zip->numFiles)
             );
         }
 
@@ -82,7 +83,7 @@ final readonly class ModulePackageValidator
             $stat = $zip->statIndex($index);
 
             if ($stat === false) {
-                throw new ModulePackageException(sprintf('"%s" has an entry that cannot be read.', $name));
+                throw new ModulePackageException(ModuleMessage::translatable('"%s" has an entry that cannot be read.', $name));
             }
 
             $path = (string) $stat['name'];
@@ -93,7 +94,7 @@ final readonly class ModulePackageValidator
             $unpacked += (int) $stat['size'];
             if ($unpacked > $this->maxUnpackedBytes) {
                 throw new ModulePackageException(
-                    sprintf('"%s" unpacks to more than %d MB.', $name, intdiv($this->maxUnpackedBytes, 1024 * 1024))
+                    ModuleMessage::translatable('"%s" unpacks to more than %d MB.', $name, intdiv($this->maxUnpackedBytes, 1024 * 1024))
                 );
             }
 
@@ -107,13 +108,13 @@ final readonly class ModulePackageValidator
 
         if (count($roots) !== 1) {
             throw new ModulePackageException(
-                sprintf('"%s" must hold exactly one directory with the module in it.', $name)
+                ModuleMessage::translatable('"%s" must hold exactly one directory with the module in it.', $name)
             );
         }
 
         if ($manifests === []) {
             throw new ModulePackageException(
-                sprintf('"%s" has no module.php, so it is not a module package.', $name)
+                ModuleMessage::translatable('"%s" has no module.php, so it is not a module package.', $name)
             );
         }
 
@@ -126,13 +127,13 @@ final readonly class ModulePackageValidator
     private function refuseUnsafePath(string $path, string $name): void
     {
         if (str_starts_with($path, '/') || preg_match('#^[a-zA-Z]:#', $path) === 1) {
-            throw new ModulePackageException(sprintf('"%s" holds an absolute path: %s', $name, $path));
+            throw new ModulePackageException(ModuleMessage::translatable('"%s" holds an absolute path: %s', $name, $path));
         }
 
         foreach (explode('/', $path) as $segment) {
             if ($segment === '..') {
                 throw new ModulePackageException(
-                    sprintf('"%s" holds a path leading outside the module: %s', $name, $path)
+                    ModuleMessage::translatable('"%s" holds a path leading outside the module: %s', $name, $path)
                 );
             }
         }
@@ -157,7 +158,7 @@ final readonly class ModulePackageValidator
         $mode = $external >> 16;
 
         if (($mode & 0xA000) === 0xA000) {
-            throw new ModulePackageException(sprintf('"%s" holds a symbolic link: %s', $name, $path));
+            throw new ModulePackageException(ModuleMessage::translatable('"%s" holds a symbolic link: %s', $name, $path));
         }
     }
 }

@@ -1408,7 +1408,7 @@ msgstr ""
 msgid "Users / guests"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/footer.twig:22
+#: modules/johncms/forum/templates/public/components/footer.twig:23
 msgid "Forum rules"
 msgstr ""
 

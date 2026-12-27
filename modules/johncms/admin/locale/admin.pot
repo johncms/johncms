@@ -6,7 +6,7 @@ msgstr ""
 #: themes/default/templates/admin/layouts/default.twig:30
 #: themes/default/templates/admin/layouts/default.twig:34
 #: themes/default/templates/admin/layouts/guest.twig:21
-#: themes/default/templates/components/site-topbar.twig:53
+#: themes/default/templates/components/site-topbar.twig:62
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:22
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:23
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
@@ -274,17 +274,17 @@ msgstr ""
 msgid "Style guide"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:12
+#: themes/default/templates/admin/components/topbar.twig:13
 msgid "Menu"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:85
+#: themes/default/templates/admin/components/topbar.twig:92
 msgid "My profile"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:91
-#: themes/default/templates/admin/layouts/default.twig:49
+#: themes/default/templates/admin/components/topbar.twig:99
 #: themes/default/templates/admin/layouts/default.twig:51
+#: themes/default/templates/admin/layouts/default.twig:53
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
 msgstr ""
@@ -419,8 +419,8 @@ msgid "Meta description"
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
-#: themes/default/templates/admin/layouts/default.twig:45
-#: themes/default/templates/admin/layouts/default.twig:47
+#: themes/default/templates/admin/layouts/default.twig:46
+#: themes/default/templates/admin/layouts/default.twig:48
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:11
 #: modules/johncms/admin/templates/style-guide/examples/pills.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:21
@@ -429,16 +429,16 @@ msgstr ""
 msgid "Online"
 msgstr ""
 
-#: themes/default/templates/admin/layouts/default.twig:54
+#: themes/default/templates/admin/layouts/default.twig:56
 msgid "Expand the menu"
 msgstr ""
 
-#: themes/default/templates/admin/layouts/default.twig:57
+#: themes/default/templates/admin/layouts/default.twig:59
 msgid "Collapse the menu"
 msgstr ""
 
-#: themes/default/templates/admin/layouts/default.twig:101
-#: themes/default/templates/admin/layouts/default.twig:115
+#: themes/default/templates/admin/layouts/default.twig:103
+#: themes/default/templates/admin/layouts/default.twig:119
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
 msgstr ""
@@ -3468,56 +3468,56 @@ msgstr ""
 msgid "The server accepts files up to %s: a larger limit here does not help."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:17
+#: modules/johncms/admin/templates/smilies.twig:18
 msgid "Catalogue on the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:21
+#: modules/johncms/admin/templates/smilies.twig:23
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:23
+#: modules/johncms/admin/templates/smilies.twig:25
 msgid "Build the list again"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:62
+#: modules/johncms/admin/templates/smilies.twig:64
 msgid "How to add a smiley"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:65
+#: modules/johncms/admin/templates/smilies.twig:67
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:67
+#: modules/johncms/admin/templates/smilies.twig:69
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:68
+#: modules/johncms/admin/templates/smilies.twig:70
 msgid "only the staff may use them."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:69
+#: modules/johncms/admin/templates/smilies.twig:71
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:77
+#: modules/johncms/admin/templates/smilies.twig:79
 #: modules/johncms/admin/templates/user/edit.twig:85
 msgid "For the staff"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:77
+#: modules/johncms/admin/templates/smilies.twig:79
 msgid "Simple"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:83
+#: modules/johncms/admin/templates/smilies.twig:85
 msgid "Categories of the catalogue"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:38
+#: modules/johncms/admin/templates/smilies.twig:40
 msgid "The folder is empty."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:48
+#: modules/johncms/admin/templates/smilies.twig:50
 msgid "Written as"
 msgstr ""
 

@@ -49,7 +49,7 @@ final readonly class ModuleRowMapper
             'status'       => $status->value,
             'status_label' => self::statusLabel($status),
             'status_tone'  => self::statusTone($status),
-            'problem'      => $state->problem,
+            'problem'      => $state->problem?->translated(),
             'install_url'  => $canInstall ? $confirm('install') : '',
             'actions'      => $actions,
         ];

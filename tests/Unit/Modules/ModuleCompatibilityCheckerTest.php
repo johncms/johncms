@@ -24,14 +24,14 @@ final class ModuleCompatibilityCheckerTest extends TestCase
     {
         $problem = $this->checker()->check($this->manifest(new ModuleRequirements(johncms: '^11.0')));
 
-        self::assertSame('Requires JohnCMS ^11.0, and this site is 10.0.', $problem);
+        self::assertSame('Requires JohnCMS ^11.0, and this site is 10.0.', (string) $problem);
     }
 
     public function testAModuleAskingForANewerPhpIsRefused(): void
     {
         $problem = $this->checker()->check($this->manifest(new ModuleRequirements(php: '^9.0')));
 
-        self::assertSame('Requires PHP ^9.0, and this site runs 8.4.1.', $problem);
+        self::assertSame('Requires PHP ^9.0, and this site runs 8.4.1.', (string) $problem);
     }
 
     public function testAModuleIsCompatibleWithTheVersionsItAsksFor(): void
@@ -47,7 +47,7 @@ final class ModuleCompatibilityCheckerTest extends TestCase
 
         $problem = $this->checker()->check($this->manifest($requires), []);
 
-        self::assertSame('Requires the module "johncms/forum", which is not installed or is switched off.', $problem);
+        self::assertSame('Requires the module "johncms/forum", which is not installed or is switched off.', (string) $problem);
     }
 
     public function testADependencyOfTheWrongVersionIsRefused(): void
@@ -56,7 +56,7 @@ final class ModuleCompatibilityCheckerTest extends TestCase
 
         $problem = $this->checker()->check($this->manifest($requires), ['vasya/blog' => '1.4.0']);
 
-        self::assertSame('Requires "vasya/blog" ^2.0, and this site has 1.4.0.', $problem);
+        self::assertSame('Requires "vasya/blog" ^2.0, and this site has 1.4.0.', (string) $problem);
     }
 
     public function testADependencyThatIsThereSatisfiesTheModule(): void
