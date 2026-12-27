@@ -6,7 +6,6 @@ namespace Johncms\Modules\Collections\Install;
 
 use Gettext\TranslatorFunctions;
 use Illuminate\Database\Capsule\Manager as Capsule;
-use Illuminate\Support\Str;
 use Johncms\Modules\Collections\Application\Services\CollectionSearchIndexer;
 use Johncms\Modules\Installer as ModuleInstaller;
 use Johncms\System\i18n\Translator;
@@ -83,12 +82,14 @@ class Installer extends ModuleInstaller
             'updated_at'    => $nowDt,
         ]);
 
+        // The addresses are in English whatever the language of the site: a name in Chinese leaves
+        // nothing for a latin address, and two such names in one place would get the same one.
         $sectionName = d__('collections', 'Technology');
         $sectionId = Capsule::table('collection_sections')->insertGetId([
             'collection_id' => $collectionId,
             'parent'        => null,
             'name'          => $sectionName,
-            'code'          => Str::slug($sectionName),
+            'code'          => 'technology',
             'description'   => null,
             'active'        => 1,
             'sort'          => 100,
@@ -101,7 +102,7 @@ class Installer extends ModuleInstaller
             'collection_id' => $collectionId,
             'section_id'    => $sectionId,
             'name'          => $itemName,
-            'code'          => Str::slug($itemName),
+            'code'          => 'hello-world',
             'active'        => 1,
             'active_from'   => null,
             'active_to'     => null,

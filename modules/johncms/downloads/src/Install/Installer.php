@@ -12,7 +12,6 @@ namespace Johncms\Modules\Downloads\Install;
 
 use Gettext\TranslatorFunctions;
 use Illuminate\Database\Capsule\Manager as Capsule;
-use Illuminate\Support\Str;
 use Johncms\System\i18n\Translator;
 
 class Installer extends \Johncms\Modules\Installer
@@ -51,10 +50,13 @@ class Installer extends \Johncms\Modules\Installer
 
         // Top-level categories. `name` must be alphanumeric because it is used as the on-disk directory name;
         // `rus_name` holds the human-readable, localizable title.
+        // The addresses are in English whatever the language of the site: a name in Chinese leaves
+        // nothing for a latin address, and two such names in one place would get the same one.
         $categories = [
             [
                 'id'       => 1,
                 'name'     => 'Music',
+                'slug'     => 'music',
                 'rus_name' => d__('downloads', 'Music'),
                 'desc'     => d__('downloads', 'Demo royalty-free audio tracks'),
                 'source'   => 'music',
@@ -62,6 +64,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'grand_project-wonders-of-the-earth-550792.mp3',
                         'rus_name' => 'Grand Project — Wonders of the Earth',
+                        'slug'     => 'grand-project-wonders-of-the-earth',
                         'about'    => d__('downloads', 'Atmospheric instrumental track for videos and podcasts.'),
                         'user'     => null,
                         'rate'     => '7|1',
@@ -70,6 +73,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'puriosity_studio-button_mash_velocity-559021.mp3',
                         'rus_name' => 'Puriosity Studio — Button Mash Velocity',
+                        'slug'     => 'puriosity-studio-button-mash-velocity',
                         'about'    => d__('downloads', 'Energetic chiptune track, a great fit for game projects.'),
                         'user'     => $uploaderA,
                         'rate'     => '4|0',
@@ -78,6 +82,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'sigmamusicart-no-copyright-music-537751.mp3',
                         'rus_name' => 'Sigma Music Art — No Copyright Music',
+                        'slug'     => 'sigma-music-art-no-copyright-music',
                         'about'    => d__('downloads', 'Calm background music for streams and videos.'),
                         'user'     => $uploaderB,
                         'rate'     => '3|1',
@@ -88,6 +93,7 @@ class Installer extends \Johncms\Modules\Installer
             [
                 'id'       => 2,
                 'name'     => 'Video',
+                'slug'     => 'video',
                 'rus_name' => d__('downloads', 'Video'),
                 'desc'     => d__('downloads', 'Demo video clips'),
                 'source'   => 'videos',
@@ -95,6 +101,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => '214669_tiny.mp4',
                         'rus_name' => d__('downloads', 'Hornbill in the jungle'),
+                        'slug'     => 'hornbill-in-the-jungle',
                         'about'    => d__('downloads', 'A short clip of a great hornbill against a tropical forest.'),
                         'user'     => null,
                         'rate'     => '9|0',
@@ -103,6 +110,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => '278750_tiny.mp4',
                         'rus_name' => d__('downloads', 'Mountain under storm clouds'),
+                        'slug'     => 'mountain-under-storm-clouds',
                         'about'    => d__('downloads', 'A lone mountain on a green plain under heavy storm clouds.'),
                         'user'     => $uploaderA,
                         'rate'     => '5|1',
@@ -111,6 +119,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => '345020_tiny.mp4',
                         'rus_name' => d__('downloads', 'Snowstorm in the mountains'),
+                        'slug'     => 'snowstorm-in-the-mountains',
                         'about'    => d__('downloads', 'Snow-covered mountain slopes swept by a strong wind.'),
                         'user'     => null,
                         'rate'     => '6|2',
@@ -121,6 +130,7 @@ class Installer extends \Johncms\Modules\Installer
             [
                 'id'       => 3,
                 'name'     => 'Images',
+                'slug'     => 'images',
                 'rus_name' => d__('downloads', 'Images'),
                 'desc'     => d__('downloads', 'Demo photos'),
                 'source'   => 'images',
@@ -128,6 +138,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'ahmetyuksek-lake-10359152_640.jpg',
                         'rus_name' => d__('downloads', 'Mountain lake'),
+                        'slug'     => 'mountain-lake',
                         'about'    => d__('downloads', 'A calm lake surrounded by mountains.'),
                         'user'     => null,
                         'rate'     => '4|0',
@@ -136,6 +147,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'christels-grasshopper-10358078_640.jpg',
                         'rus_name' => d__('downloads', 'Grasshopper'),
+                        'slug'     => 'grasshopper',
                         'about'    => d__('downloads', 'A macro photo of a grasshopper on a plant.'),
                         'user'     => $uploaderA,
                         'rate'     => '3|0',
@@ -144,6 +156,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'erwinbosman-rooster-10359415_640.jpg',
                         'rus_name' => d__('downloads', 'Rooster'),
+                        'slug'     => 'rooster',
                         'about'    => d__('downloads', 'A bright rooster in close-up.'),
                         'user'     => null,
                         'rate'     => '2|1',
@@ -152,6 +165,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'neelam279-green-veined-white-10360180_640.jpg',
                         'rus_name' => d__('downloads', 'Green-veined white butterfly'),
+                        'slug'     => 'green-veined-white-butterfly',
                         'about'    => d__('downloads', 'A green-veined white butterfly on a flower.'),
                         'user'     => $uploaderB,
                         'rate'     => '5|0',
@@ -160,6 +174,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'terbe_rezso-bird-chick-10357944_640.jpg',
                         'rus_name' => d__('downloads', 'Bird chick'),
+                        'slug'     => 'bird-chick',
                         'about'    => d__('downloads', 'A tiny bird chick in the grass.'),
                         'user'     => null,
                         'rate'     => '6|1',
@@ -168,6 +183,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'terbe_rezso-squirrel-10357949_640.jpg',
                         'rus_name' => d__('downloads', 'Squirrel'),
+                        'slug'     => 'squirrel',
                         'about'    => d__('downloads', 'A red squirrel on a tree branch.'),
                         'user'     => $uploaderA,
                         'rate'     => '8|0',
@@ -178,6 +194,7 @@ class Installer extends \Johncms\Modules\Installer
             [
                 'id'       => 4,
                 'name'     => 'Documents',
+                'slug'     => 'documents',
                 'rus_name' => d__('downloads', 'Documents'),
                 'desc'     => d__('downloads', 'Demo documents and archives'),
                 'source'   => '',
@@ -185,6 +202,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'text-file.txt',
                         'rus_name' => d__('downloads', 'Text document'),
+                        'slug'     => 'text-document',
                         'about'    => d__('downloads', 'An example of a plain text file.'),
                         'user'     => null,
                         'rate'     => '1|0',
@@ -193,6 +211,7 @@ class Installer extends \Johncms\Modules\Installer
                     [
                         'file'     => 'text-file.zip',
                         'rus_name' => d__('downloads', 'File archive'),
+                        'slug'     => 'file-archive',
                         'about'    => d__('downloads', 'An example ZIP archive with nested files.'),
                         'user'     => null,
                         'rate'     => '2|0',
@@ -216,7 +235,7 @@ class Installer extends \Johncms\Modules\Installer
                 'dir'      => $categoryDirRelative,
                 'sort'     => $sort--,
                 'name'     => $category['name'],
-                'slug'     => Str::slug($category['rus_name']),
+                'slug'     => $category['slug'],
                 'total'    => count($category['files']),
                 'rus_name' => $category['rus_name'],
                 'text'     => '',
@@ -240,7 +259,7 @@ class Installer extends \Johncms\Modules\Installer
                     'type'       => 2,
                     'user_id'    => $fileData['user']->id ?? 1,
                     'rus_name'   => $fileData['rus_name'],
-                    'slug'       => Str::slug($fileData['rus_name']),
+                    'slug'       => $fileData['slug'],
                     'text'       => $fileData['rus_name'],
                     'field'      => $fileData['field'],
                     'rate'       => $fileData['rate'],

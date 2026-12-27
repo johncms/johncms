@@ -157,6 +157,9 @@ final class InstallerTest extends TestCase
         );
         self::assertFileDoesNotExist(CONFIG_PATH . 'autoload/system.local.php', 'An empty form installed the site.');
 
+        // The demo data goes in under its Chinese names: such a name leaves nothing for a latin
+        // address, and the addresses of the sections have to be unique all the same.
+        $this->assertRedirectsTo('/install/', $this->get('/install/?set_locale=zh-Hans'));
         $this->assertRedirectsTo('/install/?step=5', $this->post('/install/?step=4', [
             'homeurl'        => 'http://' . self::$address,
             'email'          => 'admin@example.com',
@@ -165,6 +168,10 @@ final class InstallerTest extends TestCase
             'install_demo'   => 1,
         ]));
         self::assertFileExists(CONFIG_PATH . 'autoload/system.local.php');
+        self::assertSame(
+            [['视频', 'video']],
+            $connection->query('SELECT rus_name, slug FROM download__category WHERE id = 2')->fetchAll(PDO::FETCH_NUM)
+        );
         self::assertFileExists(DATA_PATH . 'system-update.json');
         $completion = json_decode(json: (string) file_get_contents(DATA_PATH . 'system-update.json'), associative: true, flags: JSON_THROW_ON_ERROR);
         self::assertSame(CMS_VERSION, $completion['cms']);

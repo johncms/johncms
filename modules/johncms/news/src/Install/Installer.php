@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Johncms\Modules\News\Install;
 
 use Gettext\TranslatorFunctions;
-use Illuminate\Support\Str;
 use Johncms\Comments\Domain\CommentRepositoryInterface;
 use Johncms\Modules\Collections\Application\Api\CollectionSchemaApiInterface;
 use Johncms\Modules\Collections\Application\Api\CollectionSectionsApiInterface;
@@ -49,14 +48,17 @@ class Installer extends ModuleInstaller
             $comments = di(CommentRepositoryInterface::class);
             $authorName = di(UserRepositoryInterface::class)->findMany([1])[1]->name ?? '';
             $sections = [];
-            foreach ([1 => d__('news', 'Site news'), 2 => d__('news', 'Announcements')] as $key => $name) {
-                $sections[$key] = $apiSections->addSection(new CollectionSectionFormDTO($collection->id, null, Str::slug($name), $name, null, true, 100));
+            // The addresses are in English whatever the language of the site: a name in Chinese leaves
+            // nothing for a latin address, and two such names in one place would get the same one.
+            foreach ([1 => ['site-news', d__('news', 'Site news')], 2 => ['announcements', d__('news', 'Announcements')]] as $key => [$code, $name]) {
+                $sections[$key] = $apiSections->addSection(new CollectionSectionFormDTO($collection->id, null, $code, $name, null, true, 100));
             }
             $articles = [
             [
                 'id'           => 1,
                 'section_id'   => 1,
                 'name'         => d__('news', 'Welcome to the site!'),
+                'code'         => 'welcome-to-the-site',
                 'preview_text' => d__('news', '<p>We are glad to welcome you to our site.</p>'),
                 'text'         => d__('news', '<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>'),
             ],
@@ -64,6 +66,7 @@ class Installer extends ModuleInstaller
                 'id'           => 2,
                 'section_id'   => 1,
                 'name'         => d__('news', 'The site is launched'),
+                'code'         => 'the-site-is-launched',
                 'preview_text' => d__('news', '<p>Our site is officially open to visitors.</p>'),
                 'text'         => d__('news', '<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>'),
             ],
@@ -71,6 +74,7 @@ class Installer extends ModuleInstaller
                 'id'           => 3,
                 'section_id'   => 2,
                 'name'         => d__('news', 'Site rules'),
+                'code'         => 'site-rules',
                 'preview_text' => d__('news', '<p>We ask all members to read the rules.</p>'),
                 'text'         => d__('news', '<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>'),
             ],
@@ -78,6 +82,7 @@ class Installer extends ModuleInstaller
                 'id'           => 4,
                 'section_id'   => 2,
                 'name'         => d__('news', 'Maintenance'),
+                'code'         => 'maintenance',
                 'preview_text' => d__('news', '<p>The scheduled maintenance is complete.</p>'),
                 'text'         => d__('news', '<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>'),
             ],
@@ -86,7 +91,7 @@ class Installer extends ModuleInstaller
                 $id = $api->addItem(item: new CollectionItemFormDTO(
                     $collection->id,
                     $sections[$article['section_id']],
-                    Str::slug($article['name']),
+                    $article['code'],
                     $article['name'],
                     true,
                     null,

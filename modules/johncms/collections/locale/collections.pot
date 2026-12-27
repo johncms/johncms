@@ -1123,39 +1123,39 @@ msgstr ""
 msgid "Choose valid permissions for known content actions."
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:50
+#: modules/johncms/collections/src/Install/Installer.php:49
 msgid "Blog"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:51
+#: modules/johncms/collections/src/Install/Installer.php:50
 msgid "Demo blog collection."
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:63
+#: modules/johncms/collections/src/Install/Installer.php:62
 msgid "Author"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:76
+#: modules/johncms/collections/src/Install/Installer.php:75
 msgid "Rating"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:86
+#: modules/johncms/collections/src/Install/Installer.php:87
 msgid "Technology"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:99
+#: modules/johncms/collections/src/Install/Installer.php:100
 msgid "Hello, world!"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:109
+#: modules/johncms/collections/src/Install/Installer.php:110
 msgid "<p>The first item of the demo collection.</p>"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:110
+#: modules/johncms/collections/src/Install/Installer.php:111
 msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
 msgstr ""
 
-#: modules/johncms/collections/src/Install/Installer.php:122
+#: modules/johncms/collections/src/Install/Installer.php:123
 msgid "John"
 msgstr ""
 

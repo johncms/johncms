@@ -168,63 +168,63 @@ msgstr ""
 msgid "You are not allowed to delete this comment."
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:52
+#: modules/johncms/news/src/Install/Installer.php:53
 msgid "Site news"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:52
+#: modules/johncms/news/src/Install/Installer.php:53
 msgid "Announcements"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:59
+#: modules/johncms/news/src/Install/Installer.php:60
 msgid "Welcome to the site!"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:60
+#: modules/johncms/news/src/Install/Installer.php:62
 msgid "<p>We are glad to welcome you to our site.</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:61
+#: modules/johncms/news/src/Install/Installer.php:63
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:66
+#: modules/johncms/news/src/Install/Installer.php:68
 msgid "The site is launched"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:67
+#: modules/johncms/news/src/Install/Installer.php:70
 msgid "<p>Our site is officially open to visitors.</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:68
+#: modules/johncms/news/src/Install/Installer.php:71
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:73
+#: modules/johncms/news/src/Install/Installer.php:76
 msgid "Site rules"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:74
+#: modules/johncms/news/src/Install/Installer.php:78
 msgid "<p>We ask all members to read the rules.</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:75
+#: modules/johncms/news/src/Install/Installer.php:79
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:80
+#: modules/johncms/news/src/Install/Installer.php:84
 msgid "Maintenance"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:81
+#: modules/johncms/news/src/Install/Installer.php:86
 msgid "<p>The scheduled maintenance is complete.</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:82
+#: modules/johncms/news/src/Install/Installer.php:87
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
 msgstr ""
 
-#: modules/johncms/news/src/Install/Installer.php:103
+#: modules/johncms/news/src/Install/Installer.php:108
 msgid "<p>Great news! Glad to see the site up and running.</p>"
 msgstr ""
 

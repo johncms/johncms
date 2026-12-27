@@ -12,7 +12,6 @@ namespace Johncms\Modules\Forum\Install;
 
 use Gettext\TranslatorFunctions;
 use Illuminate\Database\Capsule\Manager as Capsule;
-use Illuminate\Support\Str;
 use Johncms\System\i18n\Translator;
 
 class Installer extends \Johncms\Modules\Installer
@@ -32,15 +31,17 @@ class Installer extends \Johncms\Modules\Installer
             . ' Chrome/77.0.3865.121 Safari/537.36 Vivaldi/2.8.1664.44';
 
         // Sections. The first row is a top-level directory (section_type = 0); the rest are its
-        // child sections (section_type = 1). Slugs are derived from the localized name.
+        // child sections (section_type = 1).
+        // The addresses are in English whatever the language of the site: a name in Chinese leaves
+        // nothing for a latin address, and two such names in one place would get the same one.
         $sections = [
-            ['id' => 1, 'parent' => 0, 'name' => d__('forum', 'Communication'), 'description' => d__('forum', 'Free discussion on any topic'), 'sort' => 1, 'section_type' => 0],
-            ['id' => 2, 'parent' => 1, 'name' => d__('forum', 'Off-topic'), 'description' => '', 'sort' => 1, 'section_type' => 1],
-            ['id' => 3, 'parent' => 1, 'name' => d__('forum', 'Dating'), 'description' => '', 'sort' => 2, 'section_type' => 1],
-            ['id' => 4, 'parent' => 1, 'name' => d__('forum', 'Site life'), 'description' => '', 'sort' => 3, 'section_type' => 1],
-            ['id' => 5, 'parent' => 1, 'name' => d__('forum', 'News'), 'description' => '', 'sort' => 4, 'section_type' => 1],
-            ['id' => 6, 'parent' => 1, 'name' => d__('forum', 'Suggestions and wishes'), 'description' => '', 'sort' => 5, 'section_type' => 1],
-            ['id' => 7, 'parent' => 1, 'name' => d__('forum', 'Miscellaneous'), 'description' => '', 'sort' => 6, 'section_type' => 1],
+            ['id' => 1, 'parent' => 0, 'name' => d__('forum', 'Communication'), 'slug' => 'communication', 'description' => d__('forum', 'Free discussion on any topic'), 'sort' => 1, 'section_type' => 0],
+            ['id' => 2, 'parent' => 1, 'name' => d__('forum', 'Off-topic'), 'slug' => 'off-topic', 'description' => '', 'sort' => 1, 'section_type' => 1],
+            ['id' => 3, 'parent' => 1, 'name' => d__('forum', 'Dating'), 'slug' => 'dating', 'description' => '', 'sort' => 2, 'section_type' => 1],
+            ['id' => 4, 'parent' => 1, 'name' => d__('forum', 'Site life'), 'slug' => 'site-life', 'description' => '', 'sort' => 3, 'section_type' => 1],
+            ['id' => 5, 'parent' => 1, 'name' => d__('forum', 'News'), 'slug' => 'news', 'description' => '', 'sort' => 4, 'section_type' => 1],
+            ['id' => 6, 'parent' => 1, 'name' => d__('forum', 'Suggestions and wishes'), 'slug' => 'suggestions-and-wishes', 'description' => '', 'sort' => 5, 'section_type' => 1],
+            ['id' => 7, 'parent' => 1, 'name' => d__('forum', 'Miscellaneous'), 'slug' => 'miscellaneous', 'description' => '', 'sort' => 6, 'section_type' => 1],
         ];
 
         $sectionRows = [];
@@ -49,7 +50,7 @@ class Installer extends \Johncms\Modules\Installer
                 'id'               => $section['id'],
                 'parent'           => $section['parent'],
                 'name'             => $section['name'],
-                'slug'             => Str::slug($section['name']),
+                'slug'             => $section['slug'],
                 'description'      => $section['description'],
                 'meta_description' => '',
                 'meta_keywords'    => null,
@@ -66,7 +67,7 @@ class Installer extends \Johncms\Modules\Installer
             'id'                        => 1,
             'section_id'                => 3,
             'name'                      => $topicName,
-            'slug'                      => Str::slug($topicName),
+            'slug'                      => 'hello-everyone',
             'description'               => '',
             'meta_description'          => '',
             'meta_keywords'             => null,

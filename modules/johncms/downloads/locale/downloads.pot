@@ -746,135 +746,135 @@ msgstr ""
 msgid "List the extensions the members may upload"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:58
+#: modules/johncms/downloads/src/Install/Installer.php:60
 msgid "Music"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:59
+#: modules/johncms/downloads/src/Install/Installer.php:61
 msgid "Demo royalty-free audio tracks"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:65
+#: modules/johncms/downloads/src/Install/Installer.php:68
 msgid "Atmospheric instrumental track for videos and podcasts."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:73
+#: modules/johncms/downloads/src/Install/Installer.php:77
 msgid "Energetic chiptune track, a great fit for game projects."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:81
+#: modules/johncms/downloads/src/Install/Installer.php:86
 msgid "Calm background music for streams and videos."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:91
+#: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Video"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:92
+#: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "Demo video clips"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:97
+#: modules/johncms/downloads/src/Install/Installer.php:103
 msgid "Hornbill in the jungle"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:98
+#: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "A short clip of a great hornbill against a tropical forest."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:105
+#: modules/johncms/downloads/src/Install/Installer.php:112
 msgid "Mountain under storm clouds"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:106
+#: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "A lone mountain on a green plain under heavy storm clouds."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:113
+#: modules/johncms/downloads/src/Install/Installer.php:121
 msgid "Snowstorm in the mountains"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:114
+#: modules/johncms/downloads/src/Install/Installer.php:123
 msgid "Snow-covered mountain slopes swept by a strong wind."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:124
+#: modules/johncms/downloads/src/Install/Installer.php:134
 msgid "Images"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:125
+#: modules/johncms/downloads/src/Install/Installer.php:135
 msgid "Demo photos"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:130
+#: modules/johncms/downloads/src/Install/Installer.php:140
 msgid "Mountain lake"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:131
+#: modules/johncms/downloads/src/Install/Installer.php:142
 msgid "A calm lake surrounded by mountains."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:138
+#: modules/johncms/downloads/src/Install/Installer.php:149
 msgid "Grasshopper"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:139
+#: modules/johncms/downloads/src/Install/Installer.php:151
 msgid "A macro photo of a grasshopper on a plant."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:146
+#: modules/johncms/downloads/src/Install/Installer.php:158
 msgid "Rooster"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:147
+#: modules/johncms/downloads/src/Install/Installer.php:160
 msgid "A bright rooster in close-up."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:154
+#: modules/johncms/downloads/src/Install/Installer.php:167
 msgid "Green-veined white butterfly"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:155
+#: modules/johncms/downloads/src/Install/Installer.php:169
 msgid "A green-veined white butterfly on a flower."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:162
+#: modules/johncms/downloads/src/Install/Installer.php:176
 msgid "Bird chick"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:163
+#: modules/johncms/downloads/src/Install/Installer.php:178
 msgid "A tiny bird chick in the grass."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:170
+#: modules/johncms/downloads/src/Install/Installer.php:185
 msgid "Squirrel"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:171
+#: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "A red squirrel on a tree branch."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:181
+#: modules/johncms/downloads/src/Install/Installer.php:198
 msgid "Documents"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:182
+#: modules/johncms/downloads/src/Install/Installer.php:199
 msgid "Demo documents and archives"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:187
+#: modules/johncms/downloads/src/Install/Installer.php:204
 msgid "Text document"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:188
+#: modules/johncms/downloads/src/Install/Installer.php:206
 msgid "An example of a plain text file."
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:195
+#: modules/johncms/downloads/src/Install/Installer.php:213
 msgid "File archive"
 msgstr ""
 
-#: modules/johncms/downloads/src/Install/Installer.php:196
+#: modules/johncms/downloads/src/Install/Installer.php:215
 msgid "An example ZIP archive with nested files."
 msgstr ""
 

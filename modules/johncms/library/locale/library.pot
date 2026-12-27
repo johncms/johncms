@@ -531,107 +531,107 @@ msgstr ""
 msgid "Articles"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:35
+#: modules/johncms/library/src/Install/Installer.php:36
 msgid "Programming"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:36
+#: modules/johncms/library/src/Install/Installer.php:37
 msgid "Articles and guides on development"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:38
+#: modules/johncms/library/src/Install/Installer.php:39
 msgid "Materials on the PHP language"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:40
+#: modules/johncms/library/src/Install/Installer.php:41
 msgid "Materials on JavaScript"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:41
+#: modules/johncms/library/src/Install/Installer.php:42
 msgid "Prose"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:42
+#: modules/johncms/library/src/Install/Installer.php:43
 msgid "Short stories and essays"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:43
+#: modules/johncms/library/src/Install/Installer.php:44
 msgid "User articles"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:44
+#: modules/johncms/library/src/Install/Installer.php:45
 msgid "A section where visitors can publish their own articles"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:72
+#: modules/johncms/library/src/Install/Installer.php:73
 msgid "Getting started with PHP"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:73
+#: modules/johncms/library/src/Install/Installer.php:75
 msgid "Installing PHP and your first script"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:74
+#: modules/johncms/library/src/Install/Installer.php:76
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:76
+#: modules/johncms/library/src/Install/Installer.php:78
 msgid "Arrays in PHP"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:77
+#: modules/johncms/library/src/Install/Installer.php:80
 msgid "Indexed and associative arrays"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:78
+#: modules/johncms/library/src/Install/Installer.php:81
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:80
+#: modules/johncms/library/src/Install/Installer.php:83
 msgid "JavaScript basics"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:81
+#: modules/johncms/library/src/Install/Installer.php:85
 msgid "Variables and functions"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:82
+#: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:84
+#: modules/johncms/library/src/Install/Installer.php:88
 msgid "An autumn evening"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:85
+#: modules/johncms/library/src/Install/Installer.php:90
 msgid "A short story"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:86
+#: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:89
+#: modules/johncms/library/src/Install/Installer.php:94
 msgid "My first article"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:90
+#: modules/johncms/library/src/Install/Installer.php:96
 msgid "An example of a user publication"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:91
+#: modules/johncms/library/src/Install/Installer.php:97
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:116
+#: modules/johncms/library/src/Install/Installer.php:122
 msgid "<p>Great introduction, straight to the point!</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:117
+#: modules/johncms/library/src/Install/Installer.php:123
 msgid "<p>Thanks, I bookmarked the article.</p>"
 msgstr ""
 
-#: modules/johncms/library/src/Install/Installer.php:118
+#: modules/johncms/library/src/Install/Installer.php:124
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr ""
 

@@ -974,43 +974,43 @@ msgstr ""
 msgid "Other"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:37
+#: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Communication"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:37
+#: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Free discussion on any topic"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:38
+#: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Off-topic"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:39
+#: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Dating"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:40
+#: modules/johncms/forum/src/Install/Installer.php:41
 msgid "Site life"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:41
+#: modules/johncms/forum/src/Install/Installer.php:42
 msgid "News"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:42
+#: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Suggestions and wishes"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:43
+#: modules/johncms/forum/src/Install/Installer.php:44
 msgid "Miscellaneous"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:64
+#: modules/johncms/forum/src/Install/Installer.php:65
 msgid "Hello everyone!"
 msgstr ""
 
-#: modules/johncms/forum/src/Install/Installer.php:100
+#: modules/johncms/forum/src/Install/Installer.php:101
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
 msgstr ""
 
