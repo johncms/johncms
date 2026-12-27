@@ -2353,3 +2353,387 @@ msgstr "分頁"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "下拉式選單"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#: system/src/Console/Commands/ModuleInstallCommand.php:74
+msgid "unpack the archive"
+msgstr "解壓縮封存檔"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#, php-format
+msgid "\"%s\" is now in the modules directory"
+msgstr "「%s」已放入模組目錄"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:83
+#: system/src/Modules/ModuleInstallService.php:114
+#: system/src/Modules/ModuleInstallService.php:164
+msgid "install the module"
+msgstr "安裝模組"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:45
+#, php-format
+msgid "Requires PHP %s, and this site runs %s."
+msgstr "需要 PHP %s，而本網站執行的是 %s。"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:49
+#, php-format
+msgid "Requires JohnCMS %s, and this site is %s."
+msgstr "需要 JohnCMS %s，而本網站的版本是 %s。"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:54
+#, php-format
+msgid "Requires the module \"%s\", which is not installed or is switched off."
+msgstr "需要模組「%s」，但該模組未安裝或已停用。"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:58
+#, php-format
+msgid "Requires \"%s\" %s, and this site has %s."
+msgstr "需要「%s」%s，而本網站的版本是 %s。"
+
+#: system/src/Modules/ModuleInstallService.php:92
+msgid "synchronize declarations and complete the update"
+msgstr "同步模組資料並完成更新"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "complete the update"
+msgstr "完成更新"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "the module will be synchronized when enabled"
+msgstr "模組將在啟用時同步"
+
+#: system/src/Modules/ModuleInstallService.php:98
+msgid "complete the module operation"
+msgstr "完成模組操作"
+
+#: system/src/Modules/ModuleInstallService.php:109
+msgid "find the module"
+msgstr "尋找模組"
+
+#: system/src/Modules/ModuleInstallService.php:109
+#, php-format
+msgid "There is no module \"%s\" in the modules directory."
+msgstr "模組目錄中沒有模組「%s」。"
+
+#: system/src/Modules/ModuleInstallService.php:114
+#, php-format
+msgid "The module \"%s\" is already installed."
+msgstr "模組「%s」已安裝。"
+
+#: system/src/Modules/ModuleInstallService.php:119
+#: system/src/Modules/ModuleInstallService.php:193
+#: system/src/Modules/ModuleInstallService.php:275
+msgid "check the requirements"
+msgstr "檢查需求"
+
+#: system/src/Modules/ModuleInstallService.php:138
+msgid "record the module"
+msgstr "登錄模組"
+
+#: system/src/Modules/ModuleInstallService.php:138
+#, php-format
+msgid "alias \"%s\""
+msgstr "別名「%s」"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+msgid "run the migrations"
+msgstr "執行遷移"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+#, php-format
+msgid "%d applied"
+msgstr "已執行：%d"
+
+#: system/src/Modules/ModuleInstallService.php:148
+msgid "run the installer of the module"
+msgstr "執行模組的安裝程式"
+
+#: system/src/Modules/ModuleInstallService.php:154
+msgid "finish the installation"
+msgstr "完成安裝"
+
+#: system/src/Modules/ModuleInstallService.php:161
+msgid "install the demo data"
+msgstr "安裝示範資料"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:184
+#: system/src/Modules/ModuleInstallService.php:188
+#: system/src/Modules/ModuleInstallService.php:197
+msgid "switch the module on"
+msgstr "啟用模組"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:312
+#, php-format
+msgid "The module \"%s\" is not installed."
+msgstr "模組「%s」未安裝。"
+
+#: system/src/Modules/ModuleInstallService.php:188
+#, php-format
+msgid "The module \"%s\" is already switched on."
+msgstr "模組「%s」已啟用。"
+
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:216
+#: system/src/Modules/ModuleInstallService.php:220
+#: system/src/Modules/ModuleInstallService.php:226
+#: system/src/Modules/ModuleInstallService.php:232
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "switch the module off"
+msgstr "停用模組"
+
+#: system/src/Modules/ModuleInstallService.php:220
+#, php-format
+msgid "\"%s\" is a system module and cannot be switched off."
+msgstr "「%s」是系統模組，無法停用。"
+
+#: system/src/Modules/ModuleInstallService.php:227
+#, php-format
+msgid "\"%s\" is needed by: %s. Switch those off first."
+msgstr "以下模組需要「%s」：%s。請先停用它們。"
+
+#: system/src/Modules/ModuleInstallService.php:232
+#, php-format
+msgid "The module \"%s\" is already switched off."
+msgstr "模組「%s」已停用。"
+
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "its tables and data are untouched"
+msgstr "其資料表和資料維持不變"
+
+#: system/src/Modules/ModuleInstallService.php:239
+#: system/src/Modules/ModuleInstallService.php:356
+msgid "take its assets out of the document root"
+msgstr "從公開目錄移除模組檔案"
+
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:259
+#: system/src/Modules/ModuleInstallService.php:264
+#: system/src/Modules/ModuleInstallService.php:291
+msgid "update the module"
+msgstr "更新模組"
+
+#: system/src/Modules/ModuleInstallService.php:265
+#, php-format
+msgid "The module now calls itself \"%s\" and was installed as \"%s\". The alias names its migrations and its templates and cannot change."
+msgstr "模組現在的名稱是「%s」，但安裝時的名稱是「%s」。別名用於識別模組的遷移和範本，無法變更。"
+
+#: system/src/Modules/ModuleInstallService.php:289
+msgid "record the new version"
+msgstr "登錄新版本"
+
+#: system/src/Modules/ModuleInstallService.php:312
+#: system/src/Modules/ModuleInstallService.php:316
+#: system/src/Modules/ModuleInstallService.php:322
+#: system/src/Modules/ModuleInstallService.php:378
+msgid "uninstall the module"
+msgstr "移除模組"
+
+#: system/src/Modules/ModuleInstallService.php:316
+#, php-format
+msgid "\"%s\" is a system module and cannot be removed."
+msgstr "「%s」是系統模組，無法移除。"
+
+#: system/src/Modules/ModuleInstallService.php:323
+#, php-format
+msgid "\"%s\" is needed by: %s. Remove those first."
+msgstr "以下模組需要「%s」：%s。請先移除它們。"
+
+#: system/src/Modules/ModuleInstallService.php:335
+#: system/src/Modules/ModuleInstallService.php:350
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "undo the migrations"
+msgstr "復原遷移"
+
+#: system/src/Modules/ModuleInstallService.php:336
+#, php-format
+msgid "The module does not say how to undo %s. Its data can only be removed by hand."
+msgstr "模組沒有說明如何復原 %s。其資料只能手動刪除。"
+
+#: system/src/Modules/ModuleInstallService.php:346
+msgid "run the uninstaller of the module"
+msgstr "執行模組的解除安裝程式"
+
+#: system/src/Modules/ModuleInstallService.php:350
+#, php-format
+msgid "%d rolled back"
+msgstr "已復原：%d"
+
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "the tables and the data of the module are kept"
+msgstr "模組的資料表和資料已保留"
+
+#: system/src/Modules/ModuleInstallService.php:363
+#: system/src/Modules/ModuleInstallService.php:364
+#: system/src/Modules/ModuleInstallService.php:367
+msgid "take back its permissions"
+msgstr "收回模組的權限"
+
+#: system/src/Modules/ModuleInstallService.php:363
+msgid "no role held any"
+msgstr "沒有角色擁有這些權限"
+
+#: system/src/Modules/ModuleInstallService.php:364
+#, php-format
+msgid "%d grants, backed up first"
+msgstr "已收回：%d，並已事先備份"
+
+#: system/src/Modules/ModuleInstallService.php:368
+msgid "kept, like the data — they come back with the module"
+msgstr "與資料一樣已保留，將隨模組一起恢復"
+
+#: system/src/Modules/ModuleInstallService.php:376
+msgid "forget the module"
+msgstr "刪除模組記錄"
+
+#: system/src/Modules/ModuleInstallService.php:399
+#: system/src/Modules/ModuleInstallService.php:400
+msgid "grant the default permissions"
+msgstr "授予預設權限"
+
+#: system/src/Modules/ModuleInstallService.php:399
+msgid "run system:update once the module is loaded"
+msgstr "模組載入後請執行 system:update"
+
+#: system/src/Modules/ModuleInstallService.php:400
+#, php-format
+msgid "%d roles updated"
+msgstr "已更新的角色：%d"
+
+#: system/src/Modules/ModuleInstallService.php:412
+#: system/src/Modules/ModuleInstallService.php:413
+msgid "publish the assets"
+msgstr "發布模組檔案"
+
+#: system/src/Modules/ModuleInstallService.php:412
+msgid "the module ships none"
+msgstr "模組不包含這類檔案"
+
+#: system/src/Modules/ModuleInstallService.php:413
+#, php-format
+msgid "%d files"
+msgstr "檔案：%d"
+
+#: system/src/Modules/ModuleInstallService.php:437
+#, php-format
+msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
+msgstr "「%s」的安裝未完成。請重新安裝或移除該模組。"
+
+#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleRegistry.php:329
+#, php-format
+msgid "The alias \"%s\" is reserved: it names %s."
+msgstr "別名「%s」為保留名稱，用於%s。"
+
+#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleRegistry.php:342
+#, php-format
+msgid "The alias \"%s\" is already held by the module \"%s\"."
+msgstr "別名「%s」已被模組「%s」使用。"
+
+#: system/src/Modules/ModuleRegistry.php:165
+msgid "Recorded as installed, but there is no such module in the modules directory."
+msgstr "已登錄為安裝，但模組目錄中沒有該模組。"
+
+#: system/src/Modules/ModuleRegistry.php:232
+#, php-format
+msgid "Switched off in the configuration, but kept loaded: \"%s\" needs it."
+msgstr "已在設定中停用，但仍在執行：「%s」需要它。"
+
+#: system/src/Modules/ModuleRegistry.php:362
+msgid "Switched off in the configuration, but a system module cannot be switched off."
+msgstr "已在設定中停用，但系統模組無法停用。"
+
+#: system/src/Modules/ModuleRegistryFactory.php:130
+msgid "the migrations and the translations of the CMS"
+msgstr "CMS 的遷移和翻譯"
+
+#: system/src/Modules/ModuleRegistryFactory.php:132
+msgid "the templates of the theme"
+msgstr "佈景主題的範本"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:94
+#, php-format
+msgid "Cannot put the module into \"%s\"."
+msgstr "無法將模組放入「%s」。"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:116
+#: system/src/Modules/Package/ModulePackageValidator.php:57
+#, php-format
+msgid "\"%s\" cannot be read as a zip archive."
+msgstr "無法將「%s」作為 zip 封存檔讀取。"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:121
+#, php-format
+msgid "\"%s\" could not be unpacked."
+msgstr "無法解壓縮「%s」。"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:135
+#, php-format
+msgid "\"%s\" is a system module and is replaced by updating the CMS, not from an archive."
+msgstr "「%s」是系統模組，只能透過更新 CMS 取代，不能從封存檔取代。"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:150
+#, php-format
+msgid "\"%s\" is not writable, so a module cannot be installed into it."
+msgstr "「%s」無法寫入，因此無法在其中安裝模組。"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:155
+#, php-format
+msgid "\"%s\" is not writable."
+msgstr "「%s」無法寫入。"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:204
+#, php-format
+msgid "Cannot create \"%s\"."
+msgstr "無法建立「%s」。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:50
+#, php-format
+msgid "There is no file \"%s\"."
+msgstr "檔案「%s」不存在。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:74
+#, php-format
+msgid "\"%s\" holds %d files, which is more than a module has any business holding."
+msgstr "「%s」包含的檔案對一個模組來說過多：%d。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:86
+#, php-format
+msgid "\"%s\" has an entry that cannot be read."
+msgstr "「%s」中有無法讀取的項目。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:97
+#, php-format
+msgid "\"%s\" unpacks to more than %d MB."
+msgstr "「%s」解壓縮後超過 %d MB。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:111
+#, php-format
+msgid "\"%s\" must hold exactly one directory with the module in it."
+msgstr "「%s」必須只包含一個模組目錄。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:117
+#, php-format
+msgid "\"%s\" has no module.php, so it is not a module package."
+msgstr "「%s」中沒有 module.php，因此不是模組套件。"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:130
+#, php-format
+msgid "\"%s\" holds an absolute path: %s"
+msgstr "「%s」包含絕對路徑：%s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:136
+#, php-format
+msgid "\"%s\" holds a path leading outside the module: %s"
+msgstr "「%s」包含指向模組外部的路徑：%s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:161
+#, php-format
+msgid "\"%s\" holds a symbolic link: %s"
+msgstr "「%s」包含符號連結：%s"

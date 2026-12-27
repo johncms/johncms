@@ -2371,3 +2371,387 @@ msgstr "Paginare"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Meniuri derulante"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#: system/src/Console/Commands/ModuleInstallCommand.php:74
+msgid "unpack the archive"
+msgstr "Dezarhivarea"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#, php-format
+msgid "\"%s\" is now in the modules directory"
+msgstr "„%s” se află acum în dosarul de module"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:83
+#: system/src/Modules/ModuleInstallService.php:114
+#: system/src/Modules/ModuleInstallService.php:164
+msgid "install the module"
+msgstr "Instalarea modulului"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:45
+#, php-format
+msgid "Requires PHP %s, and this site runs %s."
+msgstr "Necesită PHP %s, iar acest site folosește %s."
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:49
+#, php-format
+msgid "Requires JohnCMS %s, and this site is %s."
+msgstr "Necesită JohnCMS %s, iar acest site are %s."
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:54
+#, php-format
+msgid "Requires the module \"%s\", which is not installed or is switched off."
+msgstr "Necesită modulul „%s”, care nu este instalat sau este dezactivat."
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:58
+#, php-format
+msgid "Requires \"%s\" %s, and this site has %s."
+msgstr "Necesită „%s” %s, iar acest site are %s."
+
+#: system/src/Modules/ModuleInstallService.php:92
+msgid "synchronize declarations and complete the update"
+msgstr "Sincronizarea datelor modulului și finalizarea actualizării"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "complete the update"
+msgstr "Finalizarea actualizării"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "the module will be synchronized when enabled"
+msgstr "modulul va fi sincronizat la activare"
+
+#: system/src/Modules/ModuleInstallService.php:98
+msgid "complete the module operation"
+msgstr "Finalizarea operațiunii cu modulul"
+
+#: system/src/Modules/ModuleInstallService.php:109
+msgid "find the module"
+msgstr "Căutarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:109
+#, php-format
+msgid "There is no module \"%s\" in the modules directory."
+msgstr "În dosarul de module nu există modulul „%s”."
+
+#: system/src/Modules/ModuleInstallService.php:114
+#, php-format
+msgid "The module \"%s\" is already installed."
+msgstr "Modulul „%s” este deja instalat."
+
+#: system/src/Modules/ModuleInstallService.php:119
+#: system/src/Modules/ModuleInstallService.php:193
+#: system/src/Modules/ModuleInstallService.php:275
+msgid "check the requirements"
+msgstr "Verificarea cerințelor"
+
+#: system/src/Modules/ModuleInstallService.php:138
+msgid "record the module"
+msgstr "Înregistrarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:138
+#, php-format
+msgid "alias \"%s\""
+msgstr "alias „%s”"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+msgid "run the migrations"
+msgstr "Rularea migrărilor"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+#, php-format
+msgid "%d applied"
+msgstr "rulate: %d"
+
+#: system/src/Modules/ModuleInstallService.php:148
+msgid "run the installer of the module"
+msgstr "Rularea programului de instalare al modulului"
+
+#: system/src/Modules/ModuleInstallService.php:154
+msgid "finish the installation"
+msgstr "Încheierea instalării"
+
+#: system/src/Modules/ModuleInstallService.php:161
+msgid "install the demo data"
+msgstr "Instalarea datelor demonstrative"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:184
+#: system/src/Modules/ModuleInstallService.php:188
+#: system/src/Modules/ModuleInstallService.php:197
+msgid "switch the module on"
+msgstr "Activarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:312
+#, php-format
+msgid "The module \"%s\" is not installed."
+msgstr "Modulul „%s” nu este instalat."
+
+#: system/src/Modules/ModuleInstallService.php:188
+#, php-format
+msgid "The module \"%s\" is already switched on."
+msgstr "Modulul „%s” este deja activat."
+
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:216
+#: system/src/Modules/ModuleInstallService.php:220
+#: system/src/Modules/ModuleInstallService.php:226
+#: system/src/Modules/ModuleInstallService.php:232
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "switch the module off"
+msgstr "Dezactivarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:220
+#, php-format
+msgid "\"%s\" is a system module and cannot be switched off."
+msgstr "„%s” este un modul de sistem și nu poate fi dezactivat."
+
+#: system/src/Modules/ModuleInstallService.php:227
+#, php-format
+msgid "\"%s\" is needed by: %s. Switch those off first."
+msgstr "De „%s” au nevoie: %s. Dezactivați-le mai întâi."
+
+#: system/src/Modules/ModuleInstallService.php:232
+#, php-format
+msgid "The module \"%s\" is already switched off."
+msgstr "Modulul „%s” este deja dezactivat."
+
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "its tables and data are untouched"
+msgstr "tabelele și datele sale au rămas neatinse"
+
+#: system/src/Modules/ModuleInstallService.php:239
+#: system/src/Modules/ModuleInstallService.php:356
+msgid "take its assets out of the document root"
+msgstr "Eliminarea fișierelor modulului din dosarul public"
+
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:259
+#: system/src/Modules/ModuleInstallService.php:264
+#: system/src/Modules/ModuleInstallService.php:291
+msgid "update the module"
+msgstr "Actualizarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:265
+#, php-format
+msgid "The module now calls itself \"%s\" and was installed as \"%s\". The alias names its migrations and its templates and cannot change."
+msgstr "Modulul se numește acum „%s”, dar a fost instalat ca „%s”. Aliasul îi identifică migrările și șabloanele și nu poate fi schimbat."
+
+#: system/src/Modules/ModuleInstallService.php:289
+msgid "record the new version"
+msgstr "Înregistrarea noii versiuni"
+
+#: system/src/Modules/ModuleInstallService.php:312
+#: system/src/Modules/ModuleInstallService.php:316
+#: system/src/Modules/ModuleInstallService.php:322
+#: system/src/Modules/ModuleInstallService.php:378
+msgid "uninstall the module"
+msgstr "Eliminarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:316
+#, php-format
+msgid "\"%s\" is a system module and cannot be removed."
+msgstr "„%s” este un modul de sistem și nu poate fi eliminat."
+
+#: system/src/Modules/ModuleInstallService.php:323
+#, php-format
+msgid "\"%s\" is needed by: %s. Remove those first."
+msgstr "De „%s” au nevoie: %s. Eliminați-le mai întâi."
+
+#: system/src/Modules/ModuleInstallService.php:335
+#: system/src/Modules/ModuleInstallService.php:350
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "undo the migrations"
+msgstr "Anularea migrărilor"
+
+#: system/src/Modules/ModuleInstallService.php:336
+#, php-format
+msgid "The module does not say how to undo %s. Its data can only be removed by hand."
+msgstr "Modulul nu precizează cum se anulează %s. Datele sale pot fi șterse doar manual."
+
+#: system/src/Modules/ModuleInstallService.php:346
+msgid "run the uninstaller of the module"
+msgstr "Rularea programului de dezinstalare al modulului"
+
+#: system/src/Modules/ModuleInstallService.php:350
+#, php-format
+msgid "%d rolled back"
+msgstr "anulate: %d"
+
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "the tables and the data of the module are kept"
+msgstr "tabelele și datele modulului au fost păstrate"
+
+#: system/src/Modules/ModuleInstallService.php:363
+#: system/src/Modules/ModuleInstallService.php:364
+#: system/src/Modules/ModuleInstallService.php:367
+msgid "take back its permissions"
+msgstr "Retragerea permisiunilor modulului"
+
+#: system/src/Modules/ModuleInstallService.php:363
+msgid "no role held any"
+msgstr "niciun rol nu le avea"
+
+#: system/src/Modules/ModuleInstallService.php:364
+#, php-format
+msgid "%d grants, backed up first"
+msgstr "retrase: %d, după o copie de rezervă"
+
+#: system/src/Modules/ModuleInstallService.php:368
+msgid "kept, like the data — they come back with the module"
+msgstr "păstrate, ca și datele: vor reveni odată cu modulul"
+
+#: system/src/Modules/ModuleInstallService.php:376
+msgid "forget the module"
+msgstr "Ștergerea înregistrării modulului"
+
+#: system/src/Modules/ModuleInstallService.php:399
+#: system/src/Modules/ModuleInstallService.php:400
+msgid "grant the default permissions"
+msgstr "Acordarea permisiunilor implicite"
+
+#: system/src/Modules/ModuleInstallService.php:399
+msgid "run system:update once the module is loaded"
+msgstr "rulați system:update după încărcarea modulului"
+
+#: system/src/Modules/ModuleInstallService.php:400
+#, php-format
+msgid "%d roles updated"
+msgstr "roluri actualizate: %d"
+
+#: system/src/Modules/ModuleInstallService.php:412
+#: system/src/Modules/ModuleInstallService.php:413
+msgid "publish the assets"
+msgstr "Publicarea fișierelor modulului"
+
+#: system/src/Modules/ModuleInstallService.php:412
+msgid "the module ships none"
+msgstr "modulul nu conține niciunul"
+
+#: system/src/Modules/ModuleInstallService.php:413
+#, php-format
+msgid "%d files"
+msgstr "fișiere: %d"
+
+#: system/src/Modules/ModuleInstallService.php:437
+#, php-format
+msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
+msgstr "Instalarea „%s” nu s-a încheiat. Instalați din nou modulul sau eliminați-l."
+
+#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleRegistry.php:329
+#, php-format
+msgid "The alias \"%s\" is reserved: it names %s."
+msgstr "Aliasul „%s” este rezervat: desemnează %s."
+
+#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleRegistry.php:342
+#, php-format
+msgid "The alias \"%s\" is already held by the module \"%s\"."
+msgstr "Aliasul „%s” este deja folosit de modulul „%s”."
+
+#: system/src/Modules/ModuleRegistry.php:165
+msgid "Recorded as installed, but there is no such module in the modules directory."
+msgstr "Înregistrat ca instalat, dar lipsește din dosarul de module."
+
+#: system/src/Modules/ModuleRegistry.php:232
+#, php-format
+msgid "Switched off in the configuration, but kept loaded: \"%s\" needs it."
+msgstr "Dezactivat în configurație, dar încă încărcat: „%s” are nevoie de el."
+
+#: system/src/Modules/ModuleRegistry.php:362
+msgid "Switched off in the configuration, but a system module cannot be switched off."
+msgstr "Dezactivat în configurație, dar un modul de sistem nu poate fi dezactivat."
+
+#: system/src/Modules/ModuleRegistryFactory.php:130
+msgid "the migrations and the translations of the CMS"
+msgstr "migrările și traducerile CMS-ului"
+
+#: system/src/Modules/ModuleRegistryFactory.php:132
+msgid "the templates of the theme"
+msgstr "șabloanele temei"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:94
+#, php-format
+msgid "Cannot put the module into \"%s\"."
+msgstr "Modulul nu a putut fi plasat în „%s”."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:116
+#: system/src/Modules/Package/ModulePackageValidator.php:57
+#, php-format
+msgid "\"%s\" cannot be read as a zip archive."
+msgstr "„%s” nu poate fi citit ca arhivă zip."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:121
+#, php-format
+msgid "\"%s\" could not be unpacked."
+msgstr "„%s” nu a putut fi dezarhivat."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:135
+#, php-format
+msgid "\"%s\" is a system module and is replaced by updating the CMS, not from an archive."
+msgstr "„%s” este un modul de sistem și se înlocuiește prin actualizarea CMS-ului, nu dintr-o arhivă."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:150
+#, php-format
+msgid "\"%s\" is not writable, so a module cannot be installed into it."
+msgstr "Nu se poate scrie în „%s”, deci modulul nu poate fi instalat acolo."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:155
+#, php-format
+msgid "\"%s\" is not writable."
+msgstr "Nu se poate scrie în „%s”."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:204
+#, php-format
+msgid "Cannot create \"%s\"."
+msgstr "Nu se poate crea „%s”."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:50
+#, php-format
+msgid "There is no file \"%s\"."
+msgstr "Fișierul „%s” nu există."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:74
+#, php-format
+msgid "\"%s\" holds %d files, which is more than a module has any business holding."
+msgstr "„%s” conține prea multe fișiere pentru un modul: %d."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:86
+#, php-format
+msgid "\"%s\" has an entry that cannot be read."
+msgstr "„%s” conține o intrare care nu poate fi citită."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:97
+#, php-format
+msgid "\"%s\" unpacks to more than %d MB."
+msgstr "„%s” depășește %d MB după dezarhivare."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:111
+#, php-format
+msgid "\"%s\" must hold exactly one directory with the module in it."
+msgstr "„%s” trebuie să conțină exact un dosar cu modulul."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:117
+#, php-format
+msgid "\"%s\" has no module.php, so it is not a module package."
+msgstr "„%s” nu conține module.php, deci nu este un pachet de modul."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:130
+#, php-format
+msgid "\"%s\" holds an absolute path: %s"
+msgstr "„%s” conține o cale absolută: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:136
+#, php-format
+msgid "\"%s\" holds a path leading outside the module: %s"
+msgstr "„%s” conține o cale care duce în afara modulului: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:161
+#, php-format
+msgid "\"%s\" holds a symbolic link: %s"
+msgstr "„%s” conține o legătură simbolică: %s"

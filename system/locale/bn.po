@@ -2362,3 +2362,387 @@ msgstr "পৃষ্ঠা বিভাজন"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "ড্রপডাউন মেনু"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#: system/src/Console/Commands/ModuleInstallCommand.php:74
+msgid "unpack the archive"
+msgstr "আর্কাইভ খোলা"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#, php-format
+msgid "\"%s\" is now in the modules directory"
+msgstr "“%s” এখন মডিউলের ডিরেক্টরিতে আছে"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:83
+#: system/src/Modules/ModuleInstallService.php:114
+#: system/src/Modules/ModuleInstallService.php:164
+msgid "install the module"
+msgstr "মডিউল ইনস্টল করা"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:45
+#, php-format
+msgid "Requires PHP %s, and this site runs %s."
+msgstr "PHP %s প্রয়োজন, কিন্তু সাইটে চলছে %s।"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:49
+#, php-format
+msgid "Requires JohnCMS %s, and this site is %s."
+msgstr "JohnCMS %s প্রয়োজন, কিন্তু সাইটের সংস্করণ %s।"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:54
+#, php-format
+msgid "Requires the module \"%s\", which is not installed or is switched off."
+msgstr "“%s” মডিউলটি প্রয়োজন, কিন্তু সেটি ইনস্টল করা নেই বা বন্ধ আছে।"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:58
+#, php-format
+msgid "Requires \"%s\" %s, and this site has %s."
+msgstr "“%s” %s প্রয়োজন, কিন্তু সাইটে আছে %s।"
+
+#: system/src/Modules/ModuleInstallService.php:92
+msgid "synchronize declarations and complete the update"
+msgstr "মডিউলের তথ্য সিঙ্ক করা ও আপডেট সম্পূর্ণ করা"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "complete the update"
+msgstr "আপডেট সম্পূর্ণ করা"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "the module will be synchronized when enabled"
+msgstr "চালু করা হলে মডিউলটি সিঙ্ক হবে"
+
+#: system/src/Modules/ModuleInstallService.php:98
+msgid "complete the module operation"
+msgstr "মডিউলের কাজটি সম্পূর্ণ করা"
+
+#: system/src/Modules/ModuleInstallService.php:109
+msgid "find the module"
+msgstr "মডিউল খোঁজা"
+
+#: system/src/Modules/ModuleInstallService.php:109
+#, php-format
+msgid "There is no module \"%s\" in the modules directory."
+msgstr "মডিউলের ডিরেক্টরিতে “%s” মডিউল নেই।"
+
+#: system/src/Modules/ModuleInstallService.php:114
+#, php-format
+msgid "The module \"%s\" is already installed."
+msgstr "“%s” মডিউল আগে থেকেই ইনস্টল করা আছে।"
+
+#: system/src/Modules/ModuleInstallService.php:119
+#: system/src/Modules/ModuleInstallService.php:193
+#: system/src/Modules/ModuleInstallService.php:275
+msgid "check the requirements"
+msgstr "প্রয়োজনীয়তা যাচাই"
+
+#: system/src/Modules/ModuleInstallService.php:138
+msgid "record the module"
+msgstr "মডিউলের তথ্য নথিভুক্ত করা"
+
+#: system/src/Modules/ModuleInstallService.php:138
+#, php-format
+msgid "alias \"%s\""
+msgstr "উপনাম “%s”"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+msgid "run the migrations"
+msgstr "মাইগ্রেশন চালানো"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+#, php-format
+msgid "%d applied"
+msgstr "চালানো হয়েছে: %d"
+
+#: system/src/Modules/ModuleInstallService.php:148
+msgid "run the installer of the module"
+msgstr "মডিউলের ইনস্টলার চালানো"
+
+#: system/src/Modules/ModuleInstallService.php:154
+msgid "finish the installation"
+msgstr "ইনস্টলেশন শেষ করা"
+
+#: system/src/Modules/ModuleInstallService.php:161
+msgid "install the demo data"
+msgstr "নমুনা ডেটা ইনস্টল করা"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:184
+#: system/src/Modules/ModuleInstallService.php:188
+#: system/src/Modules/ModuleInstallService.php:197
+msgid "switch the module on"
+msgstr "মডিউল চালু করা"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:312
+#, php-format
+msgid "The module \"%s\" is not installed."
+msgstr "“%s” মডিউল ইনস্টল করা নেই।"
+
+#: system/src/Modules/ModuleInstallService.php:188
+#, php-format
+msgid "The module \"%s\" is already switched on."
+msgstr "“%s” মডিউল আগে থেকেই চালু আছে।"
+
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:216
+#: system/src/Modules/ModuleInstallService.php:220
+#: system/src/Modules/ModuleInstallService.php:226
+#: system/src/Modules/ModuleInstallService.php:232
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "switch the module off"
+msgstr "মডিউল বন্ধ করা"
+
+#: system/src/Modules/ModuleInstallService.php:220
+#, php-format
+msgid "\"%s\" is a system module and cannot be switched off."
+msgstr "“%s” একটি সিস্টেম মডিউল, এটি বন্ধ করা যায় না।"
+
+#: system/src/Modules/ModuleInstallService.php:227
+#, php-format
+msgid "\"%s\" is needed by: %s. Switch those off first."
+msgstr "“%s” মডিউলটি এগুলোর প্রয়োজন: %s। আগে সেগুলো বন্ধ করুন।"
+
+#: system/src/Modules/ModuleInstallService.php:232
+#, php-format
+msgid "The module \"%s\" is already switched off."
+msgstr "“%s” মডিউল আগে থেকেই বন্ধ আছে।"
+
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "its tables and data are untouched"
+msgstr "এর টেবিল ও ডেটা অপরিবর্তিত আছে"
+
+#: system/src/Modules/ModuleInstallService.php:239
+#: system/src/Modules/ModuleInstallService.php:356
+msgid "take its assets out of the document root"
+msgstr "পাবলিক ডিরেক্টরি থেকে মডিউলের ফাইল সরানো"
+
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:259
+#: system/src/Modules/ModuleInstallService.php:264
+#: system/src/Modules/ModuleInstallService.php:291
+msgid "update the module"
+msgstr "মডিউল আপডেট করা"
+
+#: system/src/Modules/ModuleInstallService.php:265
+#, php-format
+msgid "The module now calls itself \"%s\" and was installed as \"%s\". The alias names its migrations and its templates and cannot change."
+msgstr "মডিউলটির নাম এখন “%s”, কিন্তু এটি “%s” নামে ইনস্টল করা হয়েছিল। উপনাম দিয়েই এর মাইগ্রেশন ও টেমপ্লেট চেনা যায়, তাই তা বদলানো যায় না।"
+
+#: system/src/Modules/ModuleInstallService.php:289
+msgid "record the new version"
+msgstr "নতুন সংস্করণ নথিভুক্ত করা"
+
+#: system/src/Modules/ModuleInstallService.php:312
+#: system/src/Modules/ModuleInstallService.php:316
+#: system/src/Modules/ModuleInstallService.php:322
+#: system/src/Modules/ModuleInstallService.php:378
+msgid "uninstall the module"
+msgstr "মডিউল সরানো"
+
+#: system/src/Modules/ModuleInstallService.php:316
+#, php-format
+msgid "\"%s\" is a system module and cannot be removed."
+msgstr "“%s” একটি সিস্টেম মডিউল, এটি সরানো যায় না।"
+
+#: system/src/Modules/ModuleInstallService.php:323
+#, php-format
+msgid "\"%s\" is needed by: %s. Remove those first."
+msgstr "“%s” মডিউলটি এগুলোর প্রয়োজন: %s। আগে সেগুলো সরান।"
+
+#: system/src/Modules/ModuleInstallService.php:335
+#: system/src/Modules/ModuleInstallService.php:350
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "undo the migrations"
+msgstr "মাইগ্রেশন ফিরিয়ে নেওয়া"
+
+#: system/src/Modules/ModuleInstallService.php:336
+#, php-format
+msgid "The module does not say how to undo %s. Its data can only be removed by hand."
+msgstr "%s কীভাবে ফিরিয়ে নিতে হয়, মডিউলে তা বলা নেই। এর ডেটা কেবল হাতে মুছতে হবে।"
+
+#: system/src/Modules/ModuleInstallService.php:346
+msgid "run the uninstaller of the module"
+msgstr "মডিউলের আনইনস্টলার চালানো"
+
+#: system/src/Modules/ModuleInstallService.php:350
+#, php-format
+msgid "%d rolled back"
+msgstr "ফিরিয়ে নেওয়া হয়েছে: %d"
+
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "the tables and the data of the module are kept"
+msgstr "মডিউলের টেবিল ও ডেটা রাখা হয়েছে"
+
+#: system/src/Modules/ModuleInstallService.php:363
+#: system/src/Modules/ModuleInstallService.php:364
+#: system/src/Modules/ModuleInstallService.php:367
+msgid "take back its permissions"
+msgstr "মডিউলের অনুমতি ফিরিয়ে নেওয়া"
+
+#: system/src/Modules/ModuleInstallService.php:363
+msgid "no role held any"
+msgstr "কোনো ভূমিকারই এসব অনুমতি ছিল না"
+
+#: system/src/Modules/ModuleInstallService.php:364
+#, php-format
+msgid "%d grants, backed up first"
+msgstr "ফিরিয়ে নেওয়া হয়েছে: %d, আগে ব্যাকআপ রাখা হয়েছে"
+
+#: system/src/Modules/ModuleInstallService.php:368
+msgid "kept, like the data — they come back with the module"
+msgstr "ডেটার মতোই রাখা হয়েছে, মডিউলের সঙ্গে ফিরে আসবে"
+
+#: system/src/Modules/ModuleInstallService.php:376
+msgid "forget the module"
+msgstr "মডিউলের রেকর্ড মুছে ফেলা"
+
+#: system/src/Modules/ModuleInstallService.php:399
+#: system/src/Modules/ModuleInstallService.php:400
+msgid "grant the default permissions"
+msgstr "ডিফল্ট অনুমতি দেওয়া"
+
+#: system/src/Modules/ModuleInstallService.php:399
+msgid "run system:update once the module is loaded"
+msgstr "মডিউল লোড হলে system:update চালান"
+
+#: system/src/Modules/ModuleInstallService.php:400
+#, php-format
+msgid "%d roles updated"
+msgstr "আপডেট হওয়া ভূমিকা: %d"
+
+#: system/src/Modules/ModuleInstallService.php:412
+#: system/src/Modules/ModuleInstallService.php:413
+msgid "publish the assets"
+msgstr "মডিউলের ফাইল প্রকাশ করা"
+
+#: system/src/Modules/ModuleInstallService.php:412
+msgid "the module ships none"
+msgstr "মডিউলে এমন ফাইল নেই"
+
+#: system/src/Modules/ModuleInstallService.php:413
+#, php-format
+msgid "%d files"
+msgstr "ফাইল: %d"
+
+#: system/src/Modules/ModuleInstallService.php:437
+#, php-format
+msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
+msgstr "“%s” ইনস্টল করা শেষ হয়নি। আবার ইনস্টল করুন অথবা সরিয়ে দিন।"
+
+#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleRegistry.php:329
+#, php-format
+msgid "The alias \"%s\" is reserved: it names %s."
+msgstr "“%s” উপনামটি সংরক্ষিত: এটি বোঝায় %s।"
+
+#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleRegistry.php:342
+#, php-format
+msgid "The alias \"%s\" is already held by the module \"%s\"."
+msgstr "“%s” উপনামটি ইতিমধ্যে “%s” মডিউল ব্যবহার করছে।"
+
+#: system/src/Modules/ModuleRegistry.php:165
+msgid "Recorded as installed, but there is no such module in the modules directory."
+msgstr "ইনস্টল করা হিসেবে নথিভুক্ত, কিন্তু মডিউলের ডিরেক্টরিতে এমন মডিউল নেই।"
+
+#: system/src/Modules/ModuleRegistry.php:232
+#, php-format
+msgid "Switched off in the configuration, but kept loaded: \"%s\" needs it."
+msgstr "কনফিগারেশনে বন্ধ, তবু চলছে: “%s” মডিউলের এটি প্রয়োজন।"
+
+#: system/src/Modules/ModuleRegistry.php:362
+msgid "Switched off in the configuration, but a system module cannot be switched off."
+msgstr "কনফিগারেশনে বন্ধ, কিন্তু সিস্টেম মডিউল বন্ধ করা যায় না।"
+
+#: system/src/Modules/ModuleRegistryFactory.php:130
+msgid "the migrations and the translations of the CMS"
+msgstr "CMS-এর মাইগ্রেশন ও অনুবাদ"
+
+#: system/src/Modules/ModuleRegistryFactory.php:132
+msgid "the templates of the theme"
+msgstr "থিমের টেমপ্লেট"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:94
+#, php-format
+msgid "Cannot put the module into \"%s\"."
+msgstr "মডিউলটি “%s”-এ রাখা যায়নি।"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:116
+#: system/src/Modules/Package/ModulePackageValidator.php:57
+#, php-format
+msgid "\"%s\" cannot be read as a zip archive."
+msgstr "“%s” zip আর্কাইভ হিসেবে পড়া যায়নি।"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:121
+#, php-format
+msgid "\"%s\" could not be unpacked."
+msgstr "“%s” খোলা যায়নি।"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:135
+#, php-format
+msgid "\"%s\" is a system module and is replaced by updating the CMS, not from an archive."
+msgstr "“%s” একটি সিস্টেম মডিউল, এটি আর্কাইভ থেকে নয়, CMS আপডেটের সঙ্গে বদলায়।"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:150
+#, php-format
+msgid "\"%s\" is not writable, so a module cannot be installed into it."
+msgstr "“%s”-এ লেখা যায় না, তাই সেখানে মডিউল ইনস্টল করা যাবে না।"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:155
+#, php-format
+msgid "\"%s\" is not writable."
+msgstr "“%s”-এ লেখা যায় না।"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:204
+#, php-format
+msgid "Cannot create \"%s\"."
+msgstr "“%s” তৈরি করা যায়নি।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:50
+#, php-format
+msgid "There is no file \"%s\"."
+msgstr "“%s” ফাইলটি নেই।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:74
+#, php-format
+msgid "\"%s\" holds %d files, which is more than a module has any business holding."
+msgstr "“%s”-এ একটি মডিউলের তুলনায় অনেক বেশি ফাইল আছে: %d।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:86
+#, php-format
+msgid "\"%s\" has an entry that cannot be read."
+msgstr "“%s”-এ এমন একটি এন্ট্রি আছে যা পড়া যায় না।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:97
+#, php-format
+msgid "\"%s\" unpacks to more than %d MB."
+msgstr "“%s” খুললে %d MB-এর বেশি জায়গা নেয়।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:111
+#, php-format
+msgid "\"%s\" must hold exactly one directory with the module in it."
+msgstr "“%s”-এ মডিউলসহ ঠিক একটি ডিরেক্টরি থাকতে হবে।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:117
+#, php-format
+msgid "\"%s\" has no module.php, so it is not a module package."
+msgstr "“%s”-এ module.php নেই, তাই এটি মডিউলের প্যাকেজ নয়।"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:130
+#, php-format
+msgid "\"%s\" holds an absolute path: %s"
+msgstr "“%s”-এ একটি পরম পাথ আছে: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:136
+#, php-format
+msgid "\"%s\" holds a path leading outside the module: %s"
+msgstr "“%s”-এ মডিউলের বাইরে যাওয়া একটি পাথ আছে: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:161
+#, php-format
+msgid "\"%s\" holds a symbolic link: %s"
+msgstr "“%s”-এ একটি সিম্বলিক লিঙ্ক আছে: %s"

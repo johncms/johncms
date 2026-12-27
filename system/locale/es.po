@@ -2362,3 +2362,387 @@ msgstr "Paginación"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Menús desplegables"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#: system/src/Console/Commands/ModuleInstallCommand.php:74
+msgid "unpack the archive"
+msgstr "Descomprimir el archivo"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#, php-format
+msgid "\"%s\" is now in the modules directory"
+msgstr "«%s» ya está en el directorio de módulos"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:83
+#: system/src/Modules/ModuleInstallService.php:114
+#: system/src/Modules/ModuleInstallService.php:164
+msgid "install the module"
+msgstr "Instalar el módulo"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:45
+#, php-format
+msgid "Requires PHP %s, and this site runs %s."
+msgstr "Requiere PHP %s y este sitio usa %s."
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:49
+#, php-format
+msgid "Requires JohnCMS %s, and this site is %s."
+msgstr "Requiere JohnCMS %s y este sitio tiene %s."
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:54
+#, php-format
+msgid "Requires the module \"%s\", which is not installed or is switched off."
+msgstr "Requiere el módulo «%s», que no está instalado o está desactivado."
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:58
+#, php-format
+msgid "Requires \"%s\" %s, and this site has %s."
+msgstr "Requiere «%s» %s y este sitio tiene %s."
+
+#: system/src/Modules/ModuleInstallService.php:92
+msgid "synchronize declarations and complete the update"
+msgstr "Sincronizar los datos del módulo y completar la actualización"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "complete the update"
+msgstr "Completar la actualización"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "the module will be synchronized when enabled"
+msgstr "el módulo se sincronizará cuando se active"
+
+#: system/src/Modules/ModuleInstallService.php:98
+msgid "complete the module operation"
+msgstr "Completar la operación con el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:109
+msgid "find the module"
+msgstr "Buscar el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:109
+#, php-format
+msgid "There is no module \"%s\" in the modules directory."
+msgstr "No hay ningún módulo «%s» en el directorio de módulos."
+
+#: system/src/Modules/ModuleInstallService.php:114
+#, php-format
+msgid "The module \"%s\" is already installed."
+msgstr "El módulo «%s» ya está instalado."
+
+#: system/src/Modules/ModuleInstallService.php:119
+#: system/src/Modules/ModuleInstallService.php:193
+#: system/src/Modules/ModuleInstallService.php:275
+msgid "check the requirements"
+msgstr "Comprobar los requisitos"
+
+#: system/src/Modules/ModuleInstallService.php:138
+msgid "record the module"
+msgstr "Registrar el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:138
+#, php-format
+msgid "alias \"%s\""
+msgstr "alias «%s»"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+msgid "run the migrations"
+msgstr "Ejecutar las migraciones"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+#, php-format
+msgid "%d applied"
+msgstr "ejecutadas: %d"
+
+#: system/src/Modules/ModuleInstallService.php:148
+msgid "run the installer of the module"
+msgstr "Ejecutar el instalador del módulo"
+
+#: system/src/Modules/ModuleInstallService.php:154
+msgid "finish the installation"
+msgstr "Finalizar la instalación"
+
+#: system/src/Modules/ModuleInstallService.php:161
+msgid "install the demo data"
+msgstr "Instalar los datos de demostración"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:184
+#: system/src/Modules/ModuleInstallService.php:188
+#: system/src/Modules/ModuleInstallService.php:197
+msgid "switch the module on"
+msgstr "Activar el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:312
+#, php-format
+msgid "The module \"%s\" is not installed."
+msgstr "El módulo «%s» no está instalado."
+
+#: system/src/Modules/ModuleInstallService.php:188
+#, php-format
+msgid "The module \"%s\" is already switched on."
+msgstr "El módulo «%s» ya está activado."
+
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:216
+#: system/src/Modules/ModuleInstallService.php:220
+#: system/src/Modules/ModuleInstallService.php:226
+#: system/src/Modules/ModuleInstallService.php:232
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "switch the module off"
+msgstr "Desactivar el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:220
+#, php-format
+msgid "\"%s\" is a system module and cannot be switched off."
+msgstr "«%s» es un módulo del sistema y no se puede desactivar."
+
+#: system/src/Modules/ModuleInstallService.php:227
+#, php-format
+msgid "\"%s\" is needed by: %s. Switch those off first."
+msgstr "«%s» es necesario para: %s. Desactiva esos módulos primero."
+
+#: system/src/Modules/ModuleInstallService.php:232
+#, php-format
+msgid "The module \"%s\" is already switched off."
+msgstr "El módulo «%s» ya está desactivado."
+
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "its tables and data are untouched"
+msgstr "sus tablas y datos no se han modificado"
+
+#: system/src/Modules/ModuleInstallService.php:239
+#: system/src/Modules/ModuleInstallService.php:356
+msgid "take its assets out of the document root"
+msgstr "Quitar los archivos del módulo del directorio público"
+
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:259
+#: system/src/Modules/ModuleInstallService.php:264
+#: system/src/Modules/ModuleInstallService.php:291
+msgid "update the module"
+msgstr "Actualizar el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:265
+#, php-format
+msgid "The module now calls itself \"%s\" and was installed as \"%s\". The alias names its migrations and its templates and cannot change."
+msgstr "El módulo ahora se llama «%s», pero se instaló como «%s». El alias identifica sus migraciones y plantillas y no puede cambiar."
+
+#: system/src/Modules/ModuleInstallService.php:289
+msgid "record the new version"
+msgstr "Registrar la nueva versión"
+
+#: system/src/Modules/ModuleInstallService.php:312
+#: system/src/Modules/ModuleInstallService.php:316
+#: system/src/Modules/ModuleInstallService.php:322
+#: system/src/Modules/ModuleInstallService.php:378
+msgid "uninstall the module"
+msgstr "Eliminar el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:316
+#, php-format
+msgid "\"%s\" is a system module and cannot be removed."
+msgstr "«%s» es un módulo del sistema y no se puede eliminar."
+
+#: system/src/Modules/ModuleInstallService.php:323
+#, php-format
+msgid "\"%s\" is needed by: %s. Remove those first."
+msgstr "«%s» es necesario para: %s. Elimina esos módulos primero."
+
+#: system/src/Modules/ModuleInstallService.php:335
+#: system/src/Modules/ModuleInstallService.php:350
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "undo the migrations"
+msgstr "Revertir las migraciones"
+
+#: system/src/Modules/ModuleInstallService.php:336
+#, php-format
+msgid "The module does not say how to undo %s. Its data can only be removed by hand."
+msgstr "El módulo no indica cómo revertir %s. Sus datos solo se pueden eliminar a mano."
+
+#: system/src/Modules/ModuleInstallService.php:346
+msgid "run the uninstaller of the module"
+msgstr "Ejecutar el desinstalador del módulo"
+
+#: system/src/Modules/ModuleInstallService.php:350
+#, php-format
+msgid "%d rolled back"
+msgstr "revertidas: %d"
+
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "the tables and the data of the module are kept"
+msgstr "se conservan las tablas y los datos del módulo"
+
+#: system/src/Modules/ModuleInstallService.php:363
+#: system/src/Modules/ModuleInstallService.php:364
+#: system/src/Modules/ModuleInstallService.php:367
+msgid "take back its permissions"
+msgstr "Retirar los permisos del módulo"
+
+#: system/src/Modules/ModuleInstallService.php:363
+msgid "no role held any"
+msgstr "ningún rol los tenía"
+
+#: system/src/Modules/ModuleInstallService.php:364
+#, php-format
+msgid "%d grants, backed up first"
+msgstr "retirados: %d, con copia de seguridad previa"
+
+#: system/src/Modules/ModuleInstallService.php:368
+msgid "kept, like the data — they come back with the module"
+msgstr "se conservan, como los datos: volverán con el módulo"
+
+#: system/src/Modules/ModuleInstallService.php:376
+msgid "forget the module"
+msgstr "Borrar el registro del módulo"
+
+#: system/src/Modules/ModuleInstallService.php:399
+#: system/src/Modules/ModuleInstallService.php:400
+msgid "grant the default permissions"
+msgstr "Conceder los permisos predeterminados"
+
+#: system/src/Modules/ModuleInstallService.php:399
+msgid "run system:update once the module is loaded"
+msgstr "ejecuta system:update cuando el módulo esté cargado"
+
+#: system/src/Modules/ModuleInstallService.php:400
+#, php-format
+msgid "%d roles updated"
+msgstr "roles actualizados: %d"
+
+#: system/src/Modules/ModuleInstallService.php:412
+#: system/src/Modules/ModuleInstallService.php:413
+msgid "publish the assets"
+msgstr "Publicar los archivos del módulo"
+
+#: system/src/Modules/ModuleInstallService.php:412
+msgid "the module ships none"
+msgstr "el módulo no incluye ninguno"
+
+#: system/src/Modules/ModuleInstallService.php:413
+#, php-format
+msgid "%d files"
+msgstr "archivos: %d"
+
+#: system/src/Modules/ModuleInstallService.php:437
+#, php-format
+msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
+msgstr "La instalación de «%s» no terminó. Vuelve a instalar el módulo o elimínalo."
+
+#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleRegistry.php:329
+#, php-format
+msgid "The alias \"%s\" is reserved: it names %s."
+msgstr "El alias «%s» está reservado: designa %s."
+
+#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleRegistry.php:342
+#, php-format
+msgid "The alias \"%s\" is already held by the module \"%s\"."
+msgstr "El alias «%s» ya lo usa el módulo «%s»."
+
+#: system/src/Modules/ModuleRegistry.php:165
+msgid "Recorded as installed, but there is no such module in the modules directory."
+msgstr "Consta como instalado, pero no está en el directorio de módulos."
+
+#: system/src/Modules/ModuleRegistry.php:232
+#, php-format
+msgid "Switched off in the configuration, but kept loaded: \"%s\" needs it."
+msgstr "Desactivado en la configuración, pero sigue cargado: «%s» lo necesita."
+
+#: system/src/Modules/ModuleRegistry.php:362
+msgid "Switched off in the configuration, but a system module cannot be switched off."
+msgstr "Desactivado en la configuración, pero un módulo del sistema no se puede desactivar."
+
+#: system/src/Modules/ModuleRegistryFactory.php:130
+msgid "the migrations and the translations of the CMS"
+msgstr "las migraciones y las traducciones del CMS"
+
+#: system/src/Modules/ModuleRegistryFactory.php:132
+msgid "the templates of the theme"
+msgstr "las plantillas del tema"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:94
+#, php-format
+msgid "Cannot put the module into \"%s\"."
+msgstr "No se pudo colocar el módulo en «%s»."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:116
+#: system/src/Modules/Package/ModulePackageValidator.php:57
+#, php-format
+msgid "\"%s\" cannot be read as a zip archive."
+msgstr "No se puede leer «%s» como archivo zip."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:121
+#, php-format
+msgid "\"%s\" could not be unpacked."
+msgstr "No se pudo descomprimir «%s»."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:135
+#, php-format
+msgid "\"%s\" is a system module and is replaced by updating the CMS, not from an archive."
+msgstr "«%s» es un módulo del sistema y se actualiza con el CMS, no desde un archivo."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:150
+#, php-format
+msgid "\"%s\" is not writable, so a module cannot be installed into it."
+msgstr "No se puede escribir en «%s», por lo que no es posible instalar ahí un módulo."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:155
+#, php-format
+msgid "\"%s\" is not writable."
+msgstr "No se puede escribir en «%s»."
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:204
+#, php-format
+msgid "Cannot create \"%s\"."
+msgstr "No se puede crear «%s»."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:50
+#, php-format
+msgid "There is no file \"%s\"."
+msgstr "No existe el archivo «%s»."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:74
+#, php-format
+msgid "\"%s\" holds %d files, which is more than a module has any business holding."
+msgstr "«%s» contiene demasiados archivos para un módulo: %d."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:86
+#, php-format
+msgid "\"%s\" has an entry that cannot be read."
+msgstr "«%s» tiene una entrada que no se puede leer."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:97
+#, php-format
+msgid "\"%s\" unpacks to more than %d MB."
+msgstr "«%s» ocupa más de %d MB al descomprimirse."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:111
+#, php-format
+msgid "\"%s\" must hold exactly one directory with the module in it."
+msgstr "«%s» debe contener exactamente un directorio con el módulo."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:117
+#, php-format
+msgid "\"%s\" has no module.php, so it is not a module package."
+msgstr "«%s» no tiene module.php, así que no es un paquete de módulo."
+
+#: system/src/Modules/Package/ModulePackageValidator.php:130
+#, php-format
+msgid "\"%s\" holds an absolute path: %s"
+msgstr "«%s» contiene una ruta absoluta: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:136
+#, php-format
+msgid "\"%s\" holds a path leading outside the module: %s"
+msgstr "«%s» contiene una ruta que sale del módulo: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:161
+#, php-format
+msgid "\"%s\" holds a symbolic link: %s"
+msgstr "«%s» contiene un enlace simbólico: %s"

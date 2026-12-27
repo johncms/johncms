@@ -2362,3 +2362,387 @@ msgstr "صفحہ بندی"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "ڈراپ ڈاؤن مینو"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#: system/src/Console/Commands/ModuleInstallCommand.php:74
+msgid "unpack the archive"
+msgstr "آرکائیو کھولنا"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:69
+#, php-format
+msgid "\"%s\" is now in the modules directory"
+msgstr "”%s“ اب ماڈیولز کی ڈائریکٹری میں ہے"
+
+#: system/src/Console/Commands/ModuleInstallCommand.php:83
+#: system/src/Modules/ModuleInstallService.php:114
+#: system/src/Modules/ModuleInstallService.php:164
+msgid "install the module"
+msgstr "ماڈیول انسٹال کرنا"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:45
+#, php-format
+msgid "Requires PHP %s, and this site runs %s."
+msgstr "PHP %s درکار ہے، جبکہ سائٹ پر %s چل رہا ہے۔"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:49
+#, php-format
+msgid "Requires JohnCMS %s, and this site is %s."
+msgstr "JohnCMS %s درکار ہے، جبکہ سائٹ کا ورژن %s ہے۔"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:54
+#, php-format
+msgid "Requires the module \"%s\", which is not installed or is switched off."
+msgstr "ماڈیول ”%s“ درکار ہے، جو انسٹال نہیں ہے یا بند ہے۔"
+
+#: system/src/Modules/ModuleCompatibilityChecker.php:58
+#, php-format
+msgid "Requires \"%s\" %s, and this site has %s."
+msgstr "”%s“ %s درکار ہے، جبکہ سائٹ پر %s ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:92
+msgid "synchronize declarations and complete the update"
+msgstr "ماڈیول کا ڈیٹا ہم آہنگ کرنا اور اپ ڈیٹ مکمل کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "complete the update"
+msgstr "اپ ڈیٹ مکمل کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:94
+msgid "the module will be synchronized when enabled"
+msgstr "چالو کرنے پر ماڈیول ہم آہنگ ہو جائے گا"
+
+#: system/src/Modules/ModuleInstallService.php:98
+msgid "complete the module operation"
+msgstr "ماڈیول کی کارروائی مکمل کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:109
+msgid "find the module"
+msgstr "ماڈیول تلاش کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:109
+#, php-format
+msgid "There is no module \"%s\" in the modules directory."
+msgstr "ماڈیولز کی ڈائریکٹری میں ”%s“ ماڈیول نہیں ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:114
+#, php-format
+msgid "The module \"%s\" is already installed."
+msgstr "ماڈیول ”%s“ پہلے سے انسٹال ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:119
+#: system/src/Modules/ModuleInstallService.php:193
+#: system/src/Modules/ModuleInstallService.php:275
+msgid "check the requirements"
+msgstr "ضروریات کی جانچ"
+
+#: system/src/Modules/ModuleInstallService.php:138
+msgid "record the module"
+msgstr "ماڈیول کا اندراج"
+
+#: system/src/Modules/ModuleInstallService.php:138
+#, php-format
+msgid "alias \"%s\""
+msgstr "عرف ”%s“"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+msgid "run the migrations"
+msgstr "مائیگریشنز چلانا"
+
+#: system/src/Modules/ModuleInstallService.php:145
+#: system/src/Modules/ModuleInstallService.php:282
+#, php-format
+msgid "%d applied"
+msgstr "چلائی گئیں: %d"
+
+#: system/src/Modules/ModuleInstallService.php:148
+msgid "run the installer of the module"
+msgstr "ماڈیول کا انسٹالر چلانا"
+
+#: system/src/Modules/ModuleInstallService.php:154
+msgid "finish the installation"
+msgstr "انسٹالیشن مکمل کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:161
+msgid "install the demo data"
+msgstr "نمونے کا ڈیٹا انسٹال کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:184
+#: system/src/Modules/ModuleInstallService.php:188
+#: system/src/Modules/ModuleInstallService.php:197
+msgid "switch the module on"
+msgstr "ماڈیول چالو کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:180
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:312
+#, php-format
+msgid "The module \"%s\" is not installed."
+msgstr "ماڈیول ”%s“ انسٹال نہیں ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:188
+#, php-format
+msgid "The module \"%s\" is already switched on."
+msgstr "ماڈیول ”%s“ پہلے سے چالو ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:212
+#: system/src/Modules/ModuleInstallService.php:216
+#: system/src/Modules/ModuleInstallService.php:220
+#: system/src/Modules/ModuleInstallService.php:226
+#: system/src/Modules/ModuleInstallService.php:232
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "switch the module off"
+msgstr "ماڈیول بند کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:220
+#, php-format
+msgid "\"%s\" is a system module and cannot be switched off."
+msgstr "”%s“ سسٹم ماڈیول ہے، اسے بند نہیں کیا جا سکتا۔"
+
+#: system/src/Modules/ModuleInstallService.php:227
+#, php-format
+msgid "\"%s\" is needed by: %s. Switch those off first."
+msgstr "”%s“ ان ماڈیولز کو درکار ہے: %s۔ پہلے انہیں بند کریں۔"
+
+#: system/src/Modules/ModuleInstallService.php:232
+#, php-format
+msgid "The module \"%s\" is already switched off."
+msgstr "ماڈیول ”%s“ پہلے سے بند ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:236
+msgid "its tables and data are untouched"
+msgstr "اس کے ٹیبل اور ڈیٹا جوں کے توں ہیں"
+
+#: system/src/Modules/ModuleInstallService.php:239
+#: system/src/Modules/ModuleInstallService.php:356
+msgid "take its assets out of the document root"
+msgstr "عوامی ڈائریکٹری سے ماڈیول کی فائلیں ہٹانا"
+
+#: system/src/Modules/ModuleInstallService.php:255
+#: system/src/Modules/ModuleInstallService.php:259
+#: system/src/Modules/ModuleInstallService.php:264
+#: system/src/Modules/ModuleInstallService.php:291
+msgid "update the module"
+msgstr "ماڈیول اپ ڈیٹ کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:265
+#, php-format
+msgid "The module now calls itself \"%s\" and was installed as \"%s\". The alias names its migrations and its templates and cannot change."
+msgstr "ماڈیول کا نام اب ”%s“ ہے، جبکہ اسے ”%s“ کے نام سے انسٹال کیا گیا تھا۔ عرف سے اس کی مائیگریشنز اور ٹیمپلیٹس پہچانے جاتے ہیں، اس لیے اسے بدلا نہیں جا سکتا۔"
+
+#: system/src/Modules/ModuleInstallService.php:289
+msgid "record the new version"
+msgstr "نئے ورژن کا اندراج"
+
+#: system/src/Modules/ModuleInstallService.php:312
+#: system/src/Modules/ModuleInstallService.php:316
+#: system/src/Modules/ModuleInstallService.php:322
+#: system/src/Modules/ModuleInstallService.php:378
+msgid "uninstall the module"
+msgstr "ماڈیول ہٹانا"
+
+#: system/src/Modules/ModuleInstallService.php:316
+#, php-format
+msgid "\"%s\" is a system module and cannot be removed."
+msgstr "”%s“ سسٹم ماڈیول ہے، اسے ہٹایا نہیں جا سکتا۔"
+
+#: system/src/Modules/ModuleInstallService.php:323
+#, php-format
+msgid "\"%s\" is needed by: %s. Remove those first."
+msgstr "”%s“ ان ماڈیولز کو درکار ہے: %s۔ پہلے انہیں ہٹائیں۔"
+
+#: system/src/Modules/ModuleInstallService.php:335
+#: system/src/Modules/ModuleInstallService.php:350
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "undo the migrations"
+msgstr "مائیگریشنز واپس لینا"
+
+#: system/src/Modules/ModuleInstallService.php:336
+#, php-format
+msgid "The module does not say how to undo %s. Its data can only be removed by hand."
+msgstr "ماڈیول میں نہیں بتایا گیا کہ %s کو کیسے واپس لیا جائے۔ اس کا ڈیٹا صرف ہاتھ سے حذف کیا جا سکتا ہے۔"
+
+#: system/src/Modules/ModuleInstallService.php:346
+msgid "run the uninstaller of the module"
+msgstr "ماڈیول کا ان انسٹالر چلانا"
+
+#: system/src/Modules/ModuleInstallService.php:350
+#, php-format
+msgid "%d rolled back"
+msgstr "واپس لی گئیں: %d"
+
+#: system/src/Modules/ModuleInstallService.php:352
+msgid "the tables and the data of the module are kept"
+msgstr "ماڈیول کے ٹیبل اور ڈیٹا محفوظ رکھے گئے"
+
+#: system/src/Modules/ModuleInstallService.php:363
+#: system/src/Modules/ModuleInstallService.php:364
+#: system/src/Modules/ModuleInstallService.php:367
+msgid "take back its permissions"
+msgstr "ماڈیول کی اجازتیں واپس لینا"
+
+#: system/src/Modules/ModuleInstallService.php:363
+msgid "no role held any"
+msgstr "کسی کردار کے پاس یہ نہیں تھیں"
+
+#: system/src/Modules/ModuleInstallService.php:364
+#, php-format
+msgid "%d grants, backed up first"
+msgstr "واپس لی گئیں: %d، پہلے بیک اپ بنایا گیا"
+
+#: system/src/Modules/ModuleInstallService.php:368
+msgid "kept, like the data — they come back with the module"
+msgstr "ڈیٹا کی طرح محفوظ ہیں، ماڈیول کے ساتھ واپس آ جائیں گی"
+
+#: system/src/Modules/ModuleInstallService.php:376
+msgid "forget the module"
+msgstr "ماڈیول کا اندراج حذف کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:399
+#: system/src/Modules/ModuleInstallService.php:400
+msgid "grant the default permissions"
+msgstr "ڈیفالٹ اجازتیں دینا"
+
+#: system/src/Modules/ModuleInstallService.php:399
+msgid "run system:update once the module is loaded"
+msgstr "ماڈیول لوڈ ہونے کے بعد system:update چلائیں"
+
+#: system/src/Modules/ModuleInstallService.php:400
+#, php-format
+msgid "%d roles updated"
+msgstr "اپ ڈیٹ کیے گئے کردار: %d"
+
+#: system/src/Modules/ModuleInstallService.php:412
+#: system/src/Modules/ModuleInstallService.php:413
+msgid "publish the assets"
+msgstr "ماڈیول کی فائلیں شائع کرنا"
+
+#: system/src/Modules/ModuleInstallService.php:412
+msgid "the module ships none"
+msgstr "ماڈیول میں ایسی فائلیں نہیں ہیں"
+
+#: system/src/Modules/ModuleInstallService.php:413
+#, php-format
+msgid "%d files"
+msgstr "فائلیں: %d"
+
+#: system/src/Modules/ModuleInstallService.php:437
+#, php-format
+msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
+msgstr "”%s“ کی انسٹالیشن مکمل نہیں ہوئی۔ اسے دوبارہ انسٹال کریں یا ہٹا دیں۔"
+
+#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleRegistry.php:329
+#, php-format
+msgid "The alias \"%s\" is reserved: it names %s."
+msgstr "عرف ”%s“ مخصوص ہے، اس سے مراد: %s۔"
+
+#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleRegistry.php:342
+#, php-format
+msgid "The alias \"%s\" is already held by the module \"%s\"."
+msgstr "عرف ”%s“ پہلے سے ماڈیول ”%s“ کے پاس ہے۔"
+
+#: system/src/Modules/ModuleRegistry.php:165
+msgid "Recorded as installed, but there is no such module in the modules directory."
+msgstr "انسٹال شدہ درج ہے، لیکن ماڈیولز کی ڈائریکٹری میں موجود نہیں۔"
+
+#: system/src/Modules/ModuleRegistry.php:232
+#, php-format
+msgid "Switched off in the configuration, but kept loaded: \"%s\" needs it."
+msgstr "کنفیگریشن میں بند ہے، لیکن پھر بھی چل رہا ہے: ”%s“ کو اس کی ضرورت ہے۔"
+
+#: system/src/Modules/ModuleRegistry.php:362
+msgid "Switched off in the configuration, but a system module cannot be switched off."
+msgstr "کنفیگریشن میں بند ہے، لیکن سسٹم ماڈیول بند نہیں کیا جا سکتا۔"
+
+#: system/src/Modules/ModuleRegistryFactory.php:130
+msgid "the migrations and the translations of the CMS"
+msgstr "CMS کی مائیگریشنز اور ترجمے"
+
+#: system/src/Modules/ModuleRegistryFactory.php:132
+msgid "the templates of the theme"
+msgstr "تھیم کے ٹیمپلیٹس"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:94
+#, php-format
+msgid "Cannot put the module into \"%s\"."
+msgstr "ماڈیول کو ”%s“ میں نہیں رکھا جا سکا۔"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:116
+#: system/src/Modules/Package/ModulePackageValidator.php:57
+#, php-format
+msgid "\"%s\" cannot be read as a zip archive."
+msgstr "”%s“ کو zip آرکائیو کے طور پر پڑھا نہیں جا سکا۔"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:121
+#, php-format
+msgid "\"%s\" could not be unpacked."
+msgstr "”%s“ کو کھولا نہیں جا سکا۔"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:135
+#, php-format
+msgid "\"%s\" is a system module and is replaced by updating the CMS, not from an archive."
+msgstr "”%s“ سسٹم ماڈیول ہے، یہ آرکائیو سے نہیں بلکہ CMS کی اپ ڈیٹ سے بدلتا ہے۔"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:150
+#, php-format
+msgid "\"%s\" is not writable, so a module cannot be installed into it."
+msgstr "”%s“ میں لکھا نہیں جا سکتا، اس لیے وہاں ماڈیول انسٹال نہیں ہو سکتا۔"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:155
+#, php-format
+msgid "\"%s\" is not writable."
+msgstr "”%s“ میں لکھا نہیں جا سکتا۔"
+
+#: system/src/Modules/Package/ModulePackageInstaller.php:204
+#, php-format
+msgid "Cannot create \"%s\"."
+msgstr "”%s“ بنایا نہیں جا سکا۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:50
+#, php-format
+msgid "There is no file \"%s\"."
+msgstr "فائل ”%s“ موجود نہیں ہے۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:74
+#, php-format
+msgid "\"%s\" holds %d files, which is more than a module has any business holding."
+msgstr "”%s“ میں ایک ماڈیول کے لحاظ سے بہت زیادہ فائلیں ہیں: %d۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:86
+#, php-format
+msgid "\"%s\" has an entry that cannot be read."
+msgstr "”%s“ میں ایک اندراج ہے جسے پڑھا نہیں جا سکتا۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:97
+#, php-format
+msgid "\"%s\" unpacks to more than %d MB."
+msgstr "”%s“ کھولنے پر %d MB سے زیادہ جگہ لیتا ہے۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:111
+#, php-format
+msgid "\"%s\" must hold exactly one directory with the module in it."
+msgstr "”%s“ میں ماڈیول والی ٹھیک ایک ڈائریکٹری ہونی چاہیے۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:117
+#, php-format
+msgid "\"%s\" has no module.php, so it is not a module package."
+msgstr "”%s“ میں module.php نہیں ہے، اس لیے یہ ماڈیول پیکیج نہیں ہے۔"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:130
+#, php-format
+msgid "\"%s\" holds an absolute path: %s"
+msgstr "”%s“ میں ایک مطلق پاتھ ہے: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:136
+#, php-format
+msgid "\"%s\" holds a path leading outside the module: %s"
+msgstr "”%s“ میں ماڈیول سے باہر جانے والا پاتھ ہے: %s"
+
+#: system/src/Modules/Package/ModulePackageValidator.php:161
+#, php-format
+msgid "\"%s\" holds a symbolic link: %s"
+msgstr "”%s“ میں ایک علامتی لنک ہے: %s"
