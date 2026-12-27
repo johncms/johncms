@@ -970,6 +970,17 @@
         1 => '%d билдирүү',
       ),
       'Confirm all' => 'Баарын тастыктоо',
+      'Sitemap' => 'Сайттын картасы',
+      'The address must start with "/", "http://" or "https://": %s' => 'Дарек «/», «http://» же «https://» менен башталышы керек: %s',
+      'An address to add cannot contain "*": %s' => 'Кошулуучу даректе «*» белгиси болбошу керек: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Сайттын картасы издөө системаларына сайтта кайсы барактар бар экенин билдирет. CMS жана модулдар аны өздөрү толтурат, ал эми бул жерде жыйынтыгын оңдоого болот.',
+      'Exclude addresses' => 'Даректерди алып салуу',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Ар бир сапта бирден дарек: жол же толук URL. * белгиси каалаган символдорду алмаштырат: /forum/ бир баракты, /forum/* бүт бөлүмдү алып салат.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Сайттын картасынан алынган барак шилтемелер аркылуу баары бир издөө жыйынтыктарына түшүшү мүмкүн.',
+      'Add addresses' => 'Даректерди кошуу',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'CMS билбеген барактар, ар бир сапта бирден дарек. Бул тизмедеги дарек жогоруда алынып салынса да, сайттын картасында калат.',
+      'The changes take effect the next time the sitemap is generated.' => 'Өзгөртүүлөр сайттын картасы кийинки жолу түзүлгөндө күчүнө кирет.',
+      'Generate it now' => 'Азыр түзүү',
     ),
     'birthday' => 
     array (

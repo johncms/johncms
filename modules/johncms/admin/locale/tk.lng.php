@@ -970,6 +970,17 @@
         1 => '%d habar',
       ),
       'Confirm all' => 'Ählisini tassykla',
+      'Sitemap' => 'Saýtyň kartasy',
+      'The address must start with "/", "http://" or "https://": %s' => 'Salgy “/”, “http://” ýa-da “https://” bilen başlamaly: %s',
+      'An address to add cannot contain "*": %s' => 'Goşulýan salgyda “*” bolup bilmez: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Saýtyň kartasy gözleg ulgamlaryna saýtda haýsy sahypalaryň bardygyny habar berýär. CMS we modullar ony özleri doldurýar, bu ýerde bolsa netijäni düzedip bolýar.',
+      'Exclude addresses' => 'Salgylary aýyrmak',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Her setirde bir salgy: ýol ýa-da doly URL. * belgisi islendik nyşanlaryň ornuny tutýar: /forum/ bir sahypany, /forum/* tutuş bölümi aýyrýar.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Saýtyň kartasyndan aýrylan sahypa baglanyşyklar arkaly şonda-da gözleg netijelerine düşüp biler.',
+      'Add addresses' => 'Salgylary goşmak',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'CMS-iň bilmeýän sahypalary, her setirde bir salgy. Bu sanawdaky salgy ýokarda aýrylan hem bolsa, saýtyň kartasynda galýar.',
+      'The changes take effect the next time the sitemap is generated.' => 'Üýtgeşmeler saýtyň kartasy indiki gezek döredilende güýje girer.',
+      'Generate it now' => 'Häzir döretmek',
     ),
     'birthday' => 
     array (

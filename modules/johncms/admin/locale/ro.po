@@ -4288,3 +4288,50 @@ msgstr[2] "%d de mesaje"
 msgid "Confirm all"
 msgstr "Confirmă toate înregistrările"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Harta site-ului"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "Adresa trebuie să înceapă cu „/”, „http://” sau „https://”: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "O adresă adăugată nu poate conține „*”: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Harta site-ului le spune motoarelor de căutare ce pagini are site-ul. CMS-ul și modulele o completează singure; aici puteți corecta rezultatul."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Excludeți adrese"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "Câte o adresă pe rând: o cale sau un URL complet. Semnul * înlocuiește orice caractere: /forum/ elimină o pagină, /forum/* elimină întreaga secțiune."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "O pagină exclusă din harta site-ului poate ajunge totuși în rezultatele căutării prin linkurile către ea."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Adăugați adrese"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "Pagini despre care CMS-ul nu știe, câte o adresă pe rând. O adresă din această listă rămâne în harta site-ului chiar dacă este exclusă mai sus."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Modificările intră în vigoare la următoarea generare a hărții site-ului."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Generați acum"
+

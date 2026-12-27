@@ -4300,3 +4300,50 @@ msgstr[3] "%d повідомлення"
 msgid "Confirm all"
 msgstr "Підтвердити всі"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Мапа сайту"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "Адреса має починатися з «/», «http://» або «https://»: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "Адреса, яку додають, не може містити «*»: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Мапа сайту повідомляє пошуковим системам, які сторінки є на сайті. CMS і модулі заповнюють її самі, а тут можна виправити результат."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Виключити адреси"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "По одній адресі в рядку: шлях або повний URL. Знак * замінює будь-які символи: /forum/ прибере одну сторінку, /forum/* — увесь розділ."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "Сторінка, виключена з мапи сайту, все одно може потрапити в пошук за посиланнями на неї."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Додати адреси"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "Сторінки, про які CMS не знає, по одній адресі в рядку. Адреса з цього списку залишиться в мапі сайту, навіть якщо її виключено вище."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Зміни наберуть чинності під час наступного створення мапи сайту."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Створити зараз"
+

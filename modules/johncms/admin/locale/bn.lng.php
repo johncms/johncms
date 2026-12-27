@@ -970,6 +970,17 @@
         1 => '%dটি পোস্ট',
       ),
       'Confirm all' => 'সব নিবন্ধন অনুমোদন করুন',
+      'Sitemap' => 'সাইটম্যাপ',
+      'The address must start with "/", "http://" or "https://": %s' => 'ঠিকানাটি “/”, “http://” অথবা “https://” দিয়ে শুরু হতে হবে: %s',
+      'An address to add cannot contain "*": %s' => 'যোগ করার ঠিকানায় “*” থাকতে পারবে না: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'সাইটম্যাপ সার্চ ইঞ্জিনকে জানায় সাইটে কোন কোন পৃষ্ঠা আছে। CMS ও মডিউলগুলো নিজেরাই এটি পূরণ করে; এখানে আপনি ফলাফল সংশোধন করতে পারেন।',
+      'Exclude addresses' => 'ঠিকানা বাদ দিন',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'প্রতি লাইনে একটি ঠিকানা: পাথ অথবা সম্পূর্ণ URL। * চিহ্নটি যেকোনো অক্ষর বোঝায়: /forum/ একটি পৃষ্ঠা বাদ দেয়, /forum/* পুরো বিভাগ বাদ দেয়।',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'সাইটম্যাপ থেকে বাদ দেওয়া পৃষ্ঠাও লিংকের মাধ্যমে সার্চের ফলাফলে আসতে পারে।',
+      'Add addresses' => 'ঠিকানা যোগ করুন',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'যেসব পৃষ্ঠার কথা CMS জানে না, প্রতি লাইনে একটি ঠিকানা। এই তালিকার ঠিকানা উপরে বাদ দেওয়া হলেও সাইটম্যাপে থাকে।',
+      'The changes take effect the next time the sitemap is generated.' => 'পরেরবার সাইটম্যাপ তৈরি হলে পরিবর্তনগুলো কার্যকর হবে।',
+      'Generate it now' => 'এখনই তৈরি করুন',
     ),
     'birthday' => 
     array (

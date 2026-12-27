@@ -970,6 +970,17 @@
         1 => '%d پیغامات',
       ),
       'Confirm all' => 'سب کی تصدیق کریں',
+      'Sitemap' => 'سائٹ کا نقشہ',
+      'The address must start with "/", "http://" or "https://": %s' => 'پتہ ”/“، ”http://“ یا ”https://“ سے شروع ہونا چاہیے: %s',
+      'An address to add cannot contain "*": %s' => 'شامل کیے جانے والے پتے میں ”*“ نہیں ہو سکتا: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'سائٹ کا نقشہ سرچ انجنوں کو بتاتا ہے کہ سائٹ پر کون سے صفحات ہیں۔ CMS اور ماڈیولز اسے خود بھرتے ہیں؛ یہاں آپ نتیجہ درست کر سکتے ہیں۔',
+      'Exclude addresses' => 'پتے خارج کریں',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'ہر سطر میں ایک پتہ: پاتھ یا مکمل URL۔ علامت * کسی بھی حروف کی جگہ لیتی ہے: ‎/forum/‎ ایک صفحہ ہٹاتا ہے، ‎/forum/*‎ پورا سیکشن ہٹاتا ہے۔',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'سائٹ کے نقشے سے خارج کیا گیا صفحہ لنکس کے ذریعے پھر بھی تلاش کے نتائج میں آ سکتا ہے۔',
+      'Add addresses' => 'پتے شامل کریں',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'وہ صفحات جن کا CMS کو علم نہیں، ہر سطر میں ایک پتہ۔ اس فہرست کا پتہ سائٹ کے نقشے میں رہتا ہے، چاہے اسے اوپر خارج کیا گیا ہو۔',
+      'The changes take effect the next time the sitemap is generated.' => 'تبدیلیاں سائٹ کا نقشہ اگلی بار بننے پر لاگو ہوں گی۔',
+      'Generate it now' => 'ابھی بنائیں',
     ),
     'birthday' => 
     array (

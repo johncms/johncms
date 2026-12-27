@@ -4276,3 +4276,50 @@ msgstr[1] "%d messages"
 msgid "Confirm all"
 msgstr "Tout confirmer"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Plan du site"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "L’adresse doit commencer par « / », « http:// » ou « https:// » : %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "Une adresse à ajouter ne peut pas contenir « * » : %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Le plan du site indique aux moteurs de recherche quelles pages existent sur le site. Le CMS et ses modules le remplissent eux-mêmes ; vous pouvez ici corriger le résultat."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Exclure des adresses"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "Une adresse par ligne : un chemin ou une URL complète. Le signe * remplace n’importe quels caractères : /forum/ retire une page, /forum/* retire toute la section."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "Une page exclue du plan du site peut tout de même apparaître dans les résultats de recherche grâce aux liens qui y mènent."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Ajouter des adresses"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "Les pages que le CMS ne connaît pas, une adresse par ligne. Une adresse de cette liste reste dans le plan du site même si elle est exclue ci-dessus."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Les modifications prendront effet à la prochaine génération du plan du site."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Le générer maintenant"
+

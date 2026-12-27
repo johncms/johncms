@@ -1018,6 +1018,17 @@
         5 => '%d رسالة',
       ),
       'Confirm all' => 'تأكيد الجميع',
+      'Sitemap' => 'خريطة الموقع',
+      'The address must start with "/", "http://" or "https://": %s' => 'يجب أن يبدأ العنوان بـ «/» أو «http://» أو «https://»: %s',
+      'An address to add cannot contain "*": %s' => 'لا يمكن أن يحتوي العنوان المضاف على «*»: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'تُخبر خريطة الموقع محركات البحث بالصفحات الموجودة في الموقع. يملؤها النظام ووحداته تلقائيًا، ويمكنك هنا تعديل النتيجة.',
+      'Exclude addresses' => 'استبعاد عناوين',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'عنوان واحد في كل سطر: مسار أو عنوان URL كامل. العلامة * تعني أي أحرف: ‎/forum/‎ يزيل صفحة واحدة، و‎/forum/*‎ يزيل القسم بأكمله.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'قد تظهر الصفحة المستبعدة من خريطة الموقع في نتائج البحث رغم ذلك عبر الروابط المؤدية إليها.',
+      'Add addresses' => 'إضافة عناوين',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'الصفحات التي لا يعرفها النظام، عنوان واحد في كل سطر. يبقى العنوان الموجود في هذه القائمة في خريطة الموقع حتى لو استُبعد أعلاه.',
+      'The changes take effect the next time the sitemap is generated.' => 'تسري التغييرات عند إنشاء خريطة الموقع في المرة القادمة.',
+      'Generate it now' => 'إنشاؤها الآن',
     ),
     'birthday' => 
     array (

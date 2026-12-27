@@ -970,6 +970,17 @@
         1 => '%d შეტყობინება',
       ),
       'Confirm all' => 'ყველას დადასტურება',
+      'Sitemap' => 'საიტის რუკა',
+      'The address must start with "/", "http://" or "https://": %s' => 'მისამართი უნდა იწყებოდეს „/“, „http://“ ან „https://“ სიმბოლოებით: %s',
+      'An address to add cannot contain "*": %s' => 'დასამატებელი მისამართი არ უნდა შეიცავდეს „*“ ნიშანს: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'საიტის რუკა საძიებო სისტემებს ატყობინებს, რომელი გვერდებია საიტზე. CMS და მოდულები მას თავად ავსებენ, აქ კი შედეგის შესწორება შეგიძლიათ.',
+      'Exclude addresses' => 'მისამართების გამორიცხვა',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'თითო მისამართი თითო სტრიქონში: გზა ან სრული URL. ნიშანი * ნებისმიერ სიმბოლოებს ცვლის: /forum/ ერთ გვერდს ამოიღებს, /forum/* კი მთელ განყოფილებას.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'საიტის რუკიდან ამოღებული გვერდი ბმულების მეშვეობით მაინც შეიძლება მოხვდეს ძიების შედეგებში.',
+      'Add addresses' => 'მისამართების დამატება',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'გვერდები, რომელთა შესახებაც CMS-მა არ იცის, თითო მისამართი თითო სტრიქონში. ამ სიის მისამართი საიტის რუკაში რჩება, თუნდაც ზემოთ იყოს გამორიცხული.',
+      'The changes take effect the next time the sitemap is generated.' => 'ცვლილებები ძალაში შევა საიტის რუკის შემდეგი შექმნისას.',
+      'Generate it now' => 'ახლავე შექმნა',
     ),
     'birthday' => 
     array (

@@ -4264,3 +4264,50 @@ msgstr[0] "%d tin nhắn"
 msgid "Confirm all"
 msgstr "Xác nhận tất cả"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Sơ đồ trang web"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "Địa chỉ phải bắt đầu bằng “/”, “http://” hoặc “https://”: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "Địa chỉ cần thêm không được chứa “*”: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Sơ đồ trang web cho công cụ tìm kiếm biết trang web có những trang nào. CMS và các mô-đun tự điền sơ đồ này; tại đây bạn có thể chỉnh lại kết quả."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Loại trừ địa chỉ"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "Mỗi dòng một địa chỉ: đường dẫn hoặc URL đầy đủ. Dấu * thay cho ký tự bất kỳ: /forum/ bỏ một trang, /forum/* bỏ toàn bộ mục."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "Trang bị loại khỏi sơ đồ vẫn có thể xuất hiện trong kết quả tìm kiếm qua các liên kết dẫn đến nó."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Thêm địa chỉ"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "Những trang mà CMS không biết, mỗi dòng một địa chỉ. Địa chỉ trong danh sách này vẫn được giữ trong sơ đồ trang web dù đã bị loại trừ ở trên."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Thay đổi có hiệu lực vào lần tạo sơ đồ trang web tiếp theo."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Tạo ngay"
+

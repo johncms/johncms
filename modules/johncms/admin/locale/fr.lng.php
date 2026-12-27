@@ -970,6 +970,17 @@
         1 => '%d messages',
       ),
       'Confirm all' => 'Tout confirmer',
+      'Sitemap' => 'Plan du site',
+      'The address must start with "/", "http://" or "https://": %s' => 'L’adresse doit commencer par « / », « http:// » ou « https:// » : %s',
+      'An address to add cannot contain "*": %s' => 'Une adresse à ajouter ne peut pas contenir « * » : %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Le plan du site indique aux moteurs de recherche quelles pages existent sur le site. Le CMS et ses modules le remplissent eux-mêmes ; vous pouvez ici corriger le résultat.',
+      'Exclude addresses' => 'Exclure des adresses',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Une adresse par ligne : un chemin ou une URL complète. Le signe * remplace n’importe quels caractères : /forum/ retire une page, /forum/* retire toute la section.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Une page exclue du plan du site peut tout de même apparaître dans les résultats de recherche grâce aux liens qui y mènent.',
+      'Add addresses' => 'Ajouter des adresses',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Les pages que le CMS ne connaît pas, une adresse par ligne. Une adresse de cette liste reste dans le plan du site même si elle est exclue ci-dessus.',
+      'The changes take effect the next time the sitemap is generated.' => 'Les modifications prendront effet à la prochaine génération du plan du site.',
+      'Generate it now' => 'Le générer maintenant',
     ),
     'birthday' => 
     array (

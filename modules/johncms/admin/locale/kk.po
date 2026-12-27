@@ -4276,3 +4276,50 @@ msgstr[1] "%d хабарлама"
 msgid "Confirm all"
 msgstr "Барлығын растау"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Сайт картасы"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "Мекенжай «/», «http://» немесе «https://» белгілерінен басталуы керек: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "Қосылатын мекенжайда «*» белгісі болмауы керек: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Сайт картасы іздеу жүйелеріне сайтта қандай беттер бар екенін хабарлайды. CMS пен модульдер оны өздері толтырады, ал мұнда нәтижені түзетуге болады."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Мекенжайларды алып тастау"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "Әр жолда бір мекенжай: жол немесе толық URL. * белгісі кез келген таңбаларды алмастырады: /forum/ бір бетті, /forum/* бүкіл бөлімді алып тастайды."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "Сайт картасынан алынған бет сілтемелер арқылы бәрібір іздеу нәтижелеріне түсуі мүмкін."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Мекенжайлар қосу"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "CMS білмейтін беттер, әр жолда бір мекенжай. Бұл тізімдегі мекенжай жоғарыда алып тасталса да, сайт картасында қалады."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Өзгерістер сайт картасы келесі рет жасалғанда күшіне енеді."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Қазір жасау"
+

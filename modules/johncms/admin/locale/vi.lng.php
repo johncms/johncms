@@ -922,6 +922,17 @@
       'All threads and posts created by the user go in the hidden state' => 'Mọi chủ đề và bài đăng do thành viên tạo sẽ bị ẩn',
       '%d message' => '%d tin nhắn',
       'Confirm all' => 'Xác nhận tất cả',
+      'Sitemap' => 'Sơ đồ trang web',
+      'The address must start with "/", "http://" or "https://": %s' => 'Địa chỉ phải bắt đầu bằng “/”, “http://” hoặc “https://”: %s',
+      'An address to add cannot contain "*": %s' => 'Địa chỉ cần thêm không được chứa “*”: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Sơ đồ trang web cho công cụ tìm kiếm biết trang web có những trang nào. CMS và các mô-đun tự điền sơ đồ này; tại đây bạn có thể chỉnh lại kết quả.',
+      'Exclude addresses' => 'Loại trừ địa chỉ',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Mỗi dòng một địa chỉ: đường dẫn hoặc URL đầy đủ. Dấu * thay cho ký tự bất kỳ: /forum/ bỏ một trang, /forum/* bỏ toàn bộ mục.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Trang bị loại khỏi sơ đồ vẫn có thể xuất hiện trong kết quả tìm kiếm qua các liên kết dẫn đến nó.',
+      'Add addresses' => 'Thêm địa chỉ',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Những trang mà CMS không biết, mỗi dòng một địa chỉ. Địa chỉ trong danh sách này vẫn được giữ trong sơ đồ trang web dù đã bị loại trừ ở trên.',
+      'The changes take effect the next time the sitemap is generated.' => 'Thay đổi có hiệu lực vào lần tạo sơ đồ trang web tiếp theo.',
+      'Generate it now' => 'Tạo ngay',
     ),
     'birthday' => 
     array (

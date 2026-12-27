@@ -922,6 +922,17 @@
       'All threads and posts created by the user go in the hidden state' => '隐藏该用户创建的所有主题和帖子',
       '%d message' => '%d 条消息',
       'Confirm all' => '全部确认',
+      'Sitemap' => '网站地图',
+      'The address must start with "/", "http://" or "https://": %s' => '地址必须以“/”、“http://”或“https://”开头：%s',
+      'An address to add cannot contain "*": %s' => '要添加的地址不能包含“*”：%s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => '网站地图告诉搜索引擎网站上有哪些页面。CMS 及其模块会自动填写，您可以在此修正结果。',
+      'Exclude addresses' => '排除地址',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => '每行一个地址：路径或完整 URL。* 号代表任意字符：/forum/ 移除一个页面，/forum/* 移除整个版块。',
+      'A page left out of the sitemap can still get into search results through links to it.' => '从网站地图中排除的页面仍可能通过指向它的链接出现在搜索结果中。',
+      'Add addresses' => '添加地址',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'CMS 不知道的页面，每行一个地址。此列表中的地址即使在上方被排除，也会保留在网站地图中。',
+      'The changes take effect the next time the sitemap is generated.' => '更改将在下次生成网站地图时生效。',
+      'Generate it now' => '立即生成',
     ),
     'birthday' => 
     array (

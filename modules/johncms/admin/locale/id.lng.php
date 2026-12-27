@@ -922,6 +922,17 @@
       'All threads and posts created by the user go in the hidden state' => 'Semua thread dan posting yang dibuat oleh pengguna pergi dalam keadaan tersembunyi',
       '%d message' => '%d pesan',
       'Confirm all' => 'Konfirmasi semua',
+      'Sitemap' => 'Peta situs',
+      'The address must start with "/", "http://" or "https://": %s' => 'Alamat harus diawali dengan “/”, “http://”, atau “https://”: %s',
+      'An address to add cannot contain "*": %s' => 'Alamat yang ditambahkan tidak boleh berisi “*”: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Peta situs memberi tahu mesin pencari halaman apa saja yang ada di situs. CMS dan modulnya mengisinya sendiri; di sini Anda dapat memperbaiki hasilnya.',
+      'Exclude addresses' => 'Kecualikan alamat',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Satu alamat per baris: jalur atau URL lengkap. Tanda * mewakili karakter apa pun: /forum/ menghapus satu halaman, /forum/* menghapus seluruh bagian.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Halaman yang dikecualikan dari peta situs tetap dapat muncul di hasil pencarian melalui tautan yang mengarah ke sana.',
+      'Add addresses' => 'Tambahkan alamat',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Halaman yang tidak diketahui CMS, satu alamat per baris. Alamat dari daftar ini tetap ada di peta situs meskipun dikecualikan di atas.',
+      'The changes take effect the next time the sitemap is generated.' => 'Perubahan berlaku saat peta situs dibuat berikutnya.',
+      'Generate it now' => 'Buat sekarang',
     ),
     'birthday' => 
     array (

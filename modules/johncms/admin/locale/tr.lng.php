@@ -970,6 +970,17 @@
         1 => '%d mesaj',
       ),
       'Confirm all' => 'Tümünü onayla',
+      'Sitemap' => 'Site haritası',
+      'The address must start with "/", "http://" or "https://": %s' => 'Adres “/”, “http://” veya “https://” ile başlamalıdır: %s',
+      'An address to add cannot contain "*": %s' => 'Eklenecek adres “*” içeremez: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Site haritası, arama motorlarına sitede hangi sayfaların olduğunu bildirir. CMS ve modüller onu kendileri doldurur; burada sonucu düzeltebilirsiniz.',
+      'Exclude addresses' => 'Adresleri hariç tut',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Her satıra bir adres: yol veya tam URL. * işareti her türlü karakterin yerine geçer: /forum/ tek bir sayfayı, /forum/* tüm bölümü çıkarır.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Site haritasından çıkarılan bir sayfa, ona verilen bağlantılar yoluyla yine de arama sonuçlarına girebilir.',
+      'Add addresses' => 'Adres ekle',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'CMS’nin bilmediği sayfalar, her satıra bir adres. Bu listedeki bir adres, yukarıda hariç tutulsa bile site haritasında kalır.',
+      'The changes take effect the next time the sitemap is generated.' => 'Değişiklikler, site haritası bir sonraki oluşturulduğunda geçerli olur.',
+      'Generate it now' => 'Şimdi oluştur',
     ),
     'birthday' => 
     array (

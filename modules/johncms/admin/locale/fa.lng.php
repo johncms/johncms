@@ -970,6 +970,17 @@
         1 => '%d پیام',
       ),
       'Confirm all' => 'تأیید همه',
+      'Sitemap' => 'نقشهٔ سایت',
+      'The address must start with "/", "http://" or "https://": %s' => 'نشانی باید با «/»، «http://» یا «https://» شروع شود: %s',
+      'An address to add cannot contain "*": %s' => 'نشانی افزوده‌شده نمی‌تواند «*» داشته باشد: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'نقشهٔ سایت به موتورهای جستجو می‌گوید سایت چه صفحه‌هایی دارد. CMS و ماژول‌ها خودشان آن را پر می‌کنند و اینجا می‌توانید نتیجه را اصلاح کنید.',
+      'Exclude addresses' => 'حذف نشانی‌ها',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'در هر خط یک نشانی: مسیر یا URL کامل. علامت * جای هر نویسه‌ای می‌نشیند: ‎/forum/‎ یک صفحه و ‎/forum/*‎ کل بخش را حذف می‌کند.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'صفحه‌ای که از نقشهٔ سایت حذف شده باز هم ممکن است از راه پیوندها به نتایج جستجو راه یابد.',
+      'Add addresses' => 'افزودن نشانی‌ها',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'صفحه‌هایی که CMS از آن‌ها خبر ندارد، در هر خط یک نشانی. نشانی این فهرست در نقشهٔ سایت می‌ماند، حتی اگر در بالا حذف شده باشد.',
+      'The changes take effect the next time the sitemap is generated.' => 'تغییرات در ساخت بعدی نقشهٔ سایت اعمال می‌شوند.',
+      'Generate it now' => 'همین حالا ساخته شود',
     ),
     'birthday' => 
     array (

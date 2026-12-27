@@ -970,6 +970,17 @@
         1 => '%d संदेश',
       ),
       'Confirm all' => 'सभी की पुष्टि करें',
+      'Sitemap' => 'साइटमैप',
+      'The address must start with "/", "http://" or "https://": %s' => 'पता “/”, “http://” या “https://” से शुरू होना चाहिए: %s',
+      'An address to add cannot contain "*": %s' => 'जोड़े जाने वाले पते में “*” नहीं हो सकता: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'साइटमैप सर्च इंजनों को बताता है कि साइट पर कौन-से पेज हैं। CMS और मॉड्यूल इसे खुद भरते हैं; यहाँ आप परिणाम को सुधार सकते हैं।',
+      'Exclude addresses' => 'पते हटाएँ',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'हर पंक्ति में एक पता: पाथ या पूरा URL। * चिह्न किसी भी वर्ण की जगह लेता है: /forum/ एक पेज हटाता है, /forum/* पूरा अनुभाग हटाता है।',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'साइटमैप से हटाया गया पेज लिंक के ज़रिए फिर भी खोज परिणामों में आ सकता है।',
+      'Add addresses' => 'पते जोड़ें',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'वे पेज जिनके बारे में CMS नहीं जानता, हर पंक्ति में एक पता। इस सूची का पता साइटमैप में बना रहता है, भले ही उसे ऊपर हटाया गया हो।',
+      'The changes take effect the next time the sitemap is generated.' => 'बदलाव अगली बार साइटमैप बनने पर लागू होंगे।',
+      'Generate it now' => 'अभी बनाएँ',
     ),
     'birthday' => 
     array (

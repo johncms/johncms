@@ -982,6 +982,17 @@
         2 => '%d de mesaje',
       ),
       'Confirm all' => 'Confirmă toate înregistrările',
+      'Sitemap' => 'Harta site-ului',
+      'The address must start with "/", "http://" or "https://": %s' => 'Adresa trebuie să înceapă cu „/”, „http://” sau „https://”: %s',
+      'An address to add cannot contain "*": %s' => 'O adresă adăugată nu poate conține „*”: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Harta site-ului le spune motoarelor de căutare ce pagini are site-ul. CMS-ul și modulele o completează singure; aici puteți corecta rezultatul.',
+      'Exclude addresses' => 'Excludeți adrese',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Câte o adresă pe rând: o cale sau un URL complet. Semnul * înlocuiește orice caractere: /forum/ elimină o pagină, /forum/* elimină întreaga secțiune.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'O pagină exclusă din harta site-ului poate ajunge totuși în rezultatele căutării prin linkurile către ea.',
+      'Add addresses' => 'Adăugați adrese',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Pagini despre care CMS-ul nu știe, câte o adresă pe rând. O adresă din această listă rămâne în harta site-ului chiar dacă este exclusă mai sus.',
+      'The changes take effect the next time the sitemap is generated.' => 'Modificările intră în vigoare la următoarea generare a hărții site-ului.',
+      'Generate it now' => 'Generați acum',
     ),
     'birthday' => 
     array (

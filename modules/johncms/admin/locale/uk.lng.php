@@ -994,6 +994,17 @@
         3 => '%d повідомлення',
       ),
       'Confirm all' => 'Підтвердити всі',
+      'Sitemap' => 'Мапа сайту',
+      'The address must start with "/", "http://" or "https://": %s' => 'Адреса має починатися з «/», «http://» або «https://»: %s',
+      'An address to add cannot contain "*": %s' => 'Адреса, яку додають, не може містити «*»: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Мапа сайту повідомляє пошуковим системам, які сторінки є на сайті. CMS і модулі заповнюють її самі, а тут можна виправити результат.',
+      'Exclude addresses' => 'Виключити адреси',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'По одній адресі в рядку: шлях або повний URL. Знак * замінює будь-які символи: /forum/ прибере одну сторінку, /forum/* — увесь розділ.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Сторінка, виключена з мапи сайту, все одно може потрапити в пошук за посиланнями на неї.',
+      'Add addresses' => 'Додати адреси',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Сторінки, про які CMS не знає, по одній адресі в рядку. Адреса з цього списку залишиться в мапі сайту, навіть якщо її виключено вище.',
+      'The changes take effect the next time the sitemap is generated.' => 'Зміни наберуть чинності під час наступного створення мапи сайту.',
+      'Generate it now' => 'Створити зараз',
     ),
     'birthday' => 
     array (

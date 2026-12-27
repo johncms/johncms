@@ -970,6 +970,17 @@
         1 => '%d xabar',
       ),
       'Confirm all' => 'Barchasini tasdiqlash',
+      'Sitemap' => 'Sayt xaritasi',
+      'The address must start with "/", "http://" or "https://": %s' => 'Manzil “/”, “http://” yoki “https://” bilan boshlanishi kerak: %s',
+      'An address to add cannot contain "*": %s' => 'Qoʻshiladigan manzilda “*” boʻlishi mumkin emas: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Sayt xaritasi qidiruv tizimlariga saytda qaysi sahifalar borligini bildiradi. CMS va modullar uni oʻzlari toʻldiradi, bu yerda esa natijani tuzatish mumkin.',
+      'Exclude addresses' => 'Manzillarni chiqarib tashlash',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Har qatorda bitta manzil: yoʻl yoki toʻliq URL. * belgisi istalgan belgilar oʻrnini bosadi: /forum/ bitta sahifani, /forum/* butun boʻlimni olib tashlaydi.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Sayt xaritasidan chiqarilgan sahifa havolalar orqali baribir qidiruv natijalariga tushishi mumkin.',
+      'Add addresses' => 'Manzillar qoʻshish',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'CMS bilmaydigan sahifalar, har qatorda bitta manzil. Bu roʻyxatdagi manzil yuqorida chiqarib tashlangan boʻlsa ham sayt xaritasida qoladi.',
+      'The changes take effect the next time the sitemap is generated.' => 'Oʻzgarishlar sayt xaritasi keyingi safar yaratilganda kuchga kiradi.',
+      'Generate it now' => 'Hozir yaratish',
     ),
     'birthday' => 
     array (

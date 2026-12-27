@@ -970,6 +970,17 @@
         1 => '%d Nachrichten',
       ),
       'Confirm all' => 'Alle bestätigen',
+      'Sitemap' => 'Sitemap',
+      'The address must start with "/", "http://" or "https://": %s' => 'Die Adresse muss mit „/“, „http://“ oder „https://“ beginnen: %s',
+      'An address to add cannot contain "*": %s' => 'Eine hinzuzufügende Adresse darf kein „*“ enthalten: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Die Sitemap teilt Suchmaschinen mit, welche Seiten es auf der Website gibt. Das CMS und seine Module füllen sie selbst; hier lässt sich das Ergebnis korrigieren.',
+      'Exclude addresses' => 'Adressen ausschließen',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Eine Adresse pro Zeile: ein Pfad oder eine vollständige URL. Das Zeichen * steht für beliebige Zeichen: /forum/ entfernt eine Seite, /forum/* den ganzen Bereich.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Eine aus der Sitemap ausgeschlossene Seite kann über Links trotzdem in die Suchergebnisse gelangen.',
+      'Add addresses' => 'Adressen hinzufügen',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Seiten, die das CMS nicht kennt, eine Adresse pro Zeile. Eine Adresse aus dieser Liste bleibt in der Sitemap, auch wenn sie oben ausgeschlossen ist.',
+      'The changes take effect the next time the sitemap is generated.' => 'Die Änderungen werden wirksam, wenn die Sitemap das nächste Mal erstellt wird.',
+      'Generate it now' => 'Jetzt erstellen',
     ),
     'birthday' => 
     array (

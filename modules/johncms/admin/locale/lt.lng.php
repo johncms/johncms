@@ -994,6 +994,17 @@
         3 => '%d žinučių',
       ),
       'Confirm all' => 'Patvirtinti visus',
+      'Sitemap' => 'Svetainės struktūra',
+      'The address must start with "/", "http://" or "https://": %s' => 'Adresas turi prasidėti „/“, „http://“ arba „https://“: %s',
+      'An address to add cannot contain "*": %s' => 'Pridedamame adrese negali būti „*“: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Svetainės struktūros failas (sitemap) praneša paieškos sistemoms, kokie puslapiai yra svetainėje. TVS ir moduliai jį užpildo patys, o čia galima pataisyti rezultatą.',
+      'Exclude addresses' => 'Neįtraukti adresų',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Po vieną adresą eilutėje: kelias arba visas URL. Ženklas * atstoja bet kokius simbolius: /forum/ pašalina vieną puslapį, /forum/* – visą skyrių.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Į svetainės struktūrą neįtrauktas puslapis vis tiek gali patekti į paieškos rezultatus per nuorodas į jį.',
+      'Add addresses' => 'Pridėti adresų',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Puslapiai, apie kuriuos TVS nežino, po vieną adresą eilutėje. Šio sąrašo adresas lieka svetainės struktūroje, net jei aukščiau yra neįtrauktas.',
+      'The changes take effect the next time the sitemap is generated.' => 'Pakeitimai įsigalios kitą kartą generuojant svetainės struktūrą.',
+      'Generate it now' => 'Generuoti dabar',
     ),
     'birthday' => 
     array (

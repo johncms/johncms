@@ -4276,3 +4276,50 @@ msgstr[1] "%d संदेश"
 msgid "Confirm all"
 msgstr "सभी की पुष्टि करें"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "साइटमैप"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "पता “/”, “http://” या “https://” से शुरू होना चाहिए: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "जोड़े जाने वाले पते में “*” नहीं हो सकता: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "साइटमैप सर्च इंजनों को बताता है कि साइट पर कौन-से पेज हैं। CMS और मॉड्यूल इसे खुद भरते हैं; यहाँ आप परिणाम को सुधार सकते हैं।"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "पते हटाएँ"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "हर पंक्ति में एक पता: पाथ या पूरा URL। * चिह्न किसी भी वर्ण की जगह लेता है: /forum/ एक पेज हटाता है, /forum/* पूरा अनुभाग हटाता है।"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "साइटमैप से हटाया गया पेज लिंक के ज़रिए फिर भी खोज परिणामों में आ सकता है।"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "पते जोड़ें"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "वे पेज जिनके बारे में CMS नहीं जानता, हर पंक्ति में एक पता। इस सूची का पता साइटमैप में बना रहता है, भले ही उसे ऊपर हटाया गया हो।"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "बदलाव अगली बार साइटमैप बनने पर लागू होंगे।"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "अभी बनाएँ"
+

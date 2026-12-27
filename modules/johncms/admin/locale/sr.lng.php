@@ -982,6 +982,17 @@
         2 => '%d poruka',
       ),
       'Confirm all' => 'Potvrdi sve',
+      'Sitemap' => 'Mapa sajta',
+      'The address must start with "/", "http://" or "https://": %s' => 'Adresa mora da počinje sa „/“, „http://“ ili „https://“: %s',
+      'An address to add cannot contain "*": %s' => 'Adresa koja se dodaje ne može da sadrži „*“: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Mapa sajta govori pretraživačima koje stranice postoje na sajtu. CMS i moduli je sami popunjavaju, a ovde možete da ispravite rezultat.',
+      'Exclude addresses' => 'Izuzmi adrese',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Po jedna adresa u redu: putanja ili pun URL. Znak * zamenjuje bilo koje znakove: /forum/ uklanja jednu stranicu, /forum/* ceo odeljak.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Stranica izuzeta iz mape sajta ipak može da dospe u rezultate pretrage preko linkova ka njoj.',
+      'Add addresses' => 'Dodaj adrese',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Stranice za koje CMS ne zna, po jedna adresa u redu. Adresa sa ovog spiska ostaje u mapi sajta čak i ako je iznad izuzeta.',
+      'The changes take effect the next time the sitemap is generated.' => 'Izmene stupaju na snagu pri sledećem generisanju mape sajta.',
+      'Generate it now' => 'Generiši sada',
     ),
     'birthday' => 
     array (

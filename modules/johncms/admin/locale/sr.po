@@ -4288,3 +4288,50 @@ msgstr[2] "%d poruka"
 msgid "Confirm all"
 msgstr "Potvrdi sve"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Mapa sajta"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "Adresa mora da počinje sa „/“, „http://“ ili „https://“: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "Adresa koja se dodaje ne može da sadrži „*“: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Mapa sajta govori pretraživačima koje stranice postoje na sajtu. CMS i moduli je sami popunjavaju, a ovde možete da ispravite rezultat."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Izuzmi adrese"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "Po jedna adresa u redu: putanja ili pun URL. Znak * zamenjuje bilo koje znakove: /forum/ uklanja jednu stranicu, /forum/* ceo odeljak."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "Stranica izuzeta iz mape sajta ipak može da dospe u rezultate pretrage preko linkova ka njoj."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Dodaj adrese"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "Stranice za koje CMS ne zna, po jedna adresa u redu. Adresa sa ovog spiska ostaje u mapi sajta čak i ako je iznad izuzeta."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Izmene stupaju na snagu pri sledećem generisanju mape sajta."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Generiši sada"
+

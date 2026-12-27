@@ -970,6 +970,17 @@
         1 => '%d sõnumit',
       ),
       'Confirm all' => 'Kinnita kõik',
+      'Sitemap' => 'Saidikaart',
+      'The address must start with "/", "http://" or "https://": %s' => 'Aadress peab algama märkidega „/“, „http://“ või „https://“: %s',
+      'An address to add cannot contain "*": %s' => 'Lisatav aadress ei tohi sisaldada märki „*“: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Saidikaart annab otsingumootoritele teada, millised lehed saidil on. CMS ja moodulid täidavad selle ise, siin saab tulemust parandada.',
+      'Exclude addresses' => 'Välista aadressid',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Üks aadress rea kohta: tee või täielik URL. Märk * asendab mis tahes märke: /forum/ eemaldab ühe lehe, /forum/* kogu jaotise.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Saidikaardilt välja jäetud leht võib linkide kaudu siiski otsingutulemustesse jõuda.',
+      'Add addresses' => 'Lisa aadressid',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Lehed, millest CMS ei tea, üks aadress rea kohta. Selle loendi aadress jääb saidikaardile ka siis, kui see on ülal välistatud.',
+      'The changes take effect the next time the sitemap is generated.' => 'Muudatused jõustuvad saidikaardi järgmisel loomisel.',
+      'Generate it now' => 'Loo kohe',
     ),
     'birthday' => 
     array (

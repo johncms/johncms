@@ -922,6 +922,17 @@
       'All threads and posts created by the user go in the hidden state' => 'ระบบจะซ่อนกระทู้และโพสต์ทั้งหมดที่ผู้ใช้สร้าง',
       '%d message' => '%d ข้อความ',
       'Confirm all' => 'ยืนยันทั้งหมด',
+      'Sitemap' => 'แผนผังเว็บไซต์',
+      'The address must start with "/", "http://" or "https://": %s' => 'ที่อยู่ต้องขึ้นต้นด้วย “/”, “http://” หรือ “https://”: %s',
+      'An address to add cannot contain "*": %s' => 'ที่อยู่ที่จะเพิ่มต้องไม่มี “*”: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'แผนผังเว็บไซต์บอกเครื่องมือค้นหาว่าเว็บไซต์มีหน้าใดบ้าง CMS และโมดูลจะเติมข้อมูลให้เอง ส่วนที่นี่คุณแก้ไขผลลัพธ์ได้',
+      'Exclude addresses' => 'ยกเว้นที่อยู่',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'บรรทัดละหนึ่งที่อยู่ เป็นเส้นทางหรือ URL แบบเต็ม เครื่องหมาย * ใช้แทนอักขระใดก็ได้: /forum/ นำออกหนึ่งหน้า /forum/* นำออกทั้งส่วน',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'หน้าที่ยกเว้นจากแผนผังเว็บไซต์ยังอาจปรากฏในผลการค้นหาผ่านลิงก์ที่ชี้ไปยังหน้านั้น',
+      'Add addresses' => 'เพิ่มที่อยู่',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'หน้าที่ CMS ไม่รู้จัก บรรทัดละหนึ่งที่อยู่ ที่อยู่ในรายการนี้จะยังอยู่ในแผนผังเว็บไซต์แม้จะถูกยกเว้นไว้ด้านบน',
+      'The changes take effect the next time the sitemap is generated.' => 'การเปลี่ยนแปลงจะมีผลเมื่อสร้างแผนผังเว็บไซต์ครั้งถัดไป',
+      'Generate it now' => 'สร้างตอนนี้',
     ),
     'birthday' => 
     array (

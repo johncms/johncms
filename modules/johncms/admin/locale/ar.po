@@ -4324,3 +4324,50 @@ msgstr[5] "%d رسالة"
 msgid "Confirm all"
 msgstr "تأكيد الجميع"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "خريطة الموقع"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "يجب أن يبدأ العنوان بـ «/» أو «http://» أو «https://»: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "لا يمكن أن يحتوي العنوان المضاف على «*»: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "تُخبر خريطة الموقع محركات البحث بالصفحات الموجودة في الموقع. يملؤها النظام ووحداته تلقائيًا، ويمكنك هنا تعديل النتيجة."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "استبعاد عناوين"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "عنوان واحد في كل سطر: مسار أو عنوان URL كامل. العلامة * تعني أي أحرف: ‎/forum/‎ يزيل صفحة واحدة، و‎/forum/*‎ يزيل القسم بأكمله."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "قد تظهر الصفحة المستبعدة من خريطة الموقع في نتائج البحث رغم ذلك عبر الروابط المؤدية إليها."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "إضافة عناوين"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "الصفحات التي لا يعرفها النظام، عنوان واحد في كل سطر. يبقى العنوان الموجود في هذه القائمة في خريطة الموقع حتى لو استُبعد أعلاه."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "تسري التغييرات عند إنشاء خريطة الموقع في المرة القادمة."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "إنشاؤها الآن"
+

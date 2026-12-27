@@ -4276,3 +4276,50 @@ msgstr[1] "%d mesaj"
 msgid "Confirm all"
 msgstr "Tümünü onayla"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "Site haritası"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "Adres “/”, “http://” veya “https://” ile başlamalıdır: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "Eklenecek adres “*” içeremez: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "Site haritası, arama motorlarına sitede hangi sayfaların olduğunu bildirir. CMS ve modüller onu kendileri doldurur; burada sonucu düzeltebilirsiniz."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "Adresleri hariç tut"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "Her satıra bir adres: yol veya tam URL. * işareti her türlü karakterin yerine geçer: /forum/ tek bir sayfayı, /forum/* tüm bölümü çıkarır."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "Site haritasından çıkarılan bir sayfa, ona verilen bağlantılar yoluyla yine de arama sonuçlarına girebilir."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "Adres ekle"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "CMS’nin bilmediği sayfalar, her satıra bir adres. Bu listedeki bir adres, yukarıda hariç tutulsa bile site haritasında kalır."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "Değişiklikler, site haritası bir sonraki oluşturulduğunda geçerli olur."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "Şimdi oluştur"
+

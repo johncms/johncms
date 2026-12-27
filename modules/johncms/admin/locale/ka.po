@@ -4276,3 +4276,50 @@ msgstr[1] "%d შეტყობინება"
 msgid "Confirm all"
 msgstr "ყველას დადასტურება"
 
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:79
+msgid "Sitemap"
+msgstr "საიტის რუკა"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:64
+#, php-format
+msgid "The address must start with \"/\", \"http://\" or \"https://\": %s"
+msgstr "მისამართი უნდა იწყებოდეს „/“, „http://“ ან „https://“ სიმბოლოებით: %s"
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SitemapSettingsController.php:66
+#, php-format
+msgid "An address to add cannot contain \"*\": %s"
+msgstr "დასამატებელი მისამართი არ უნდა შეიცავდეს „*“ ნიშანს: %s"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:24
+msgid "The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result."
+msgstr "საიტის რუკა საძიებო სისტემებს ატყობინებს, რომელი გვერდებია საიტზე. CMS და მოდულები მას თავად ავსებენ, აქ კი შედეგის შესწორება შეგიძლიათ."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:33
+msgid "Exclude addresses"
+msgstr "მისამართების გამორიცხვა"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:37
+msgid "One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section."
+msgstr "თითო მისამართი თითო სტრიქონში: გზა ან სრული URL. ნიშანი * ნებისმიერ სიმბოლოებს ცვლის: /forum/ ერთ გვერდს ამოიღებს, /forum/* კი მთელ განყოფილებას."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:38
+msgid "A page left out of the sitemap can still get into search results through links to it."
+msgstr "საიტის რუკიდან ამოღებული გვერდი ბმულების მეშვეობით მაინც შეიძლება მოხვდეს ძიების შედეგებში."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:42
+msgid "Add addresses"
+msgstr "მისამართების დამატება"
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:46
+msgid "Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above."
+msgstr "გვერდები, რომელთა შესახებაც CMS-მა არ იცის, თითო მისამართი თითო სტრიქონში. ამ სიის მისამართი საიტის რუკაში რჩება, თუნდაც ზემოთ იყოს გამორიცხული."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:53
+msgid "The changes take effect the next time the sitemap is generated."
+msgstr "ცვლილებები ძალაში შევა საიტის რუკის შემდეგი შექმნისას."
+
+#: modules/johncms/admin/templates/sitemap-settings.twig:54
+msgid "Generate it now"
+msgstr "ახლავე შექმნა"
+

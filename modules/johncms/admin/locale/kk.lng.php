@@ -970,6 +970,17 @@
         1 => '%d хабарлама',
       ),
       'Confirm all' => 'Барлығын растау',
+      'Sitemap' => 'Сайт картасы',
+      'The address must start with "/", "http://" or "https://": %s' => 'Мекенжай «/», «http://» немесе «https://» белгілерінен басталуы керек: %s',
+      'An address to add cannot contain "*": %s' => 'Қосылатын мекенжайда «*» белгісі болмауы керек: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Сайт картасы іздеу жүйелеріне сайтта қандай беттер бар екенін хабарлайды. CMS пен модульдер оны өздері толтырады, ал мұнда нәтижені түзетуге болады.',
+      'Exclude addresses' => 'Мекенжайларды алып тастау',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'Әр жолда бір мекенжай: жол немесе толық URL. * белгісі кез келген таңбаларды алмастырады: /forum/ бір бетті, /forum/* бүкіл бөлімді алып тастайды.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Сайт картасынан алынған бет сілтемелер арқылы бәрібір іздеу нәтижелеріне түсуі мүмкін.',
+      'Add addresses' => 'Мекенжайлар қосу',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'CMS білмейтін беттер, әр жолда бір мекенжай. Бұл тізімдегі мекенжай жоғарыда алып тасталса да, сайт картасында қалады.',
+      'The changes take effect the next time the sitemap is generated.' => 'Өзгерістер сайт картасы келесі рет жасалғанда күшіне енеді.',
+      'Generate it now' => 'Қазір жасау',
     ),
     'birthday' => 
     array (
