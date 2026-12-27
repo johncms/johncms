@@ -22,6 +22,12 @@ return [
             'per_hour'              => 30,
             'min_account_age_hours' => 24,
         ],
+        // Corrections to the sitemap, set in /admin/settings/sitemap. Addresses are paths of the
+        // site or full URLs; `*` in an excluded one stands for any characters.
+        'sitemap'                 => [
+            'excluded'   => [],
+            'additional' => [],
+        ],
         // What happens to a picture uploaded into the text editor. `max_width` / `max_height`
         // are the bounds it is scaled down to fit in, zero leaving a side unconstrained;
         // `convert` is 'original', 'jpeg' or 'webp'.

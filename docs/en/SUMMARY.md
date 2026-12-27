@@ -24,6 +24,7 @@
 * [Validation](basics/validation/index.md)
   * [Validation rules](basics/validation/rules.md)
   * [Custom validation rules](basics/validation/custom-rules.md)
+* [Sitemap](basics/sitemap.md)
 * [CAPTCHA](basics/captcha.md)
 * [CSRF protection](basics/csrf.md)
 * [HTML sanitization (sanitizer)](basics/html-sanitizer.md)

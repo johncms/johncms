@@ -989,6 +989,17 @@
       'Page title' => 'Заголовок страницы',
       'The heading on the page itself does not change.' => 'Заголовок на самой странице не меняется.',
       'Meta description' => 'Описание страницы',
+      'Sitemap' => 'Карта сайта',
+      'The address must start with "/", "http://" or "https://": %s' => 'Адрес должен начинаться с «/», «http://» или «https://»: %s',
+      'An address to add cannot contain "*": %s' => 'В добавляемом адресе не может быть знака «*»: %s',
+      'The sitemap tells search engines which pages the site has. The CMS and its modules fill it in by themselves; here you can correct the result.' => 'Карта сайта сообщает поисковым системам, какие страницы есть на сайте. CMS и модули заполняют её сами, а здесь можно поправить результат.',
+      'Exclude addresses' => 'Исключить адреса',
+      'One address per line: a path or a full URL. The * sign stands for any characters: /forum/ removes one page, /forum/* removes the whole section.' => 'По одному адресу в строке: путь или полный URL. Знак * заменяет любые символы: /forum/ уберёт одну страницу, /forum/* — весь раздел.',
+      'A page left out of the sitemap can still get into search results through links to it.' => 'Страница, исключённая из карты сайта, всё равно может попасть в поиск по ссылкам на неё.',
+      'Add addresses' => 'Добавить адреса',
+      'Pages the CMS does not know about, one address per line. An address from this list stays in the sitemap even if it is excluded above.' => 'Страницы, о которых CMS не знает, по одному адресу в строке. Адрес из этого списка останется в карте сайта, даже если он исключён выше.',
+      'The changes take effect the next time the sitemap is generated.' => 'Изменения вступят в силу при следующей генерации карты сайта.',
+      'Generate it now' => 'Сгенерировать сейчас',
     ),
     'birthday' => 
     array (

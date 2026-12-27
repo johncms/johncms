@@ -13,6 +13,7 @@ use Johncms\Modules\ModuleStateStore;
 use Johncms\Sitemap\CoreUrlsProvider;
 use Johncms\Sitemap\RobotsTxtUpdater;
 use Johncms\Sitemap\SitemapGenerator;
+use Johncms\Sitemap\SitemapSettings;
 use Johncms\Sitemap\SitemapUrlEntry;
 use Johncms\Sitemap\SitemapUrlProviderInterface;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -62,7 +63,6 @@ final class SitemapGeneratorTest extends TestCase
                 'https://example.com/downloads/',
                 'https://example.com/library/',
                 'https://example.com/help/',
-                'https://example.com/online/',
             ],
             $this->locations('sitemap-core-1.xml')
         );
@@ -205,6 +205,74 @@ final class SitemapGeneratorTest extends TestCase
         self::assertSame([$address], $this->locations('sitemap-blog-1.xml'));
     }
 
+    public function testAnExcludedAddressIsLeftOutWhicheverGroupListsIt(): void
+    {
+        $this->configure(excluded: ['/help', '/blog/drafts/*', 'https://example.com/blog/old/', '/blog/заметка/']);
+
+        $this->generator(
+            $this->provider('blog', static fn (string $homeUrl): array => [
+                new SitemapUrlEntry($homeUrl . '/blog/'),
+                new SitemapUrlEntry($homeUrl . '/blog/drafts/'),
+                new SitemapUrlEntry($homeUrl . '/blog/drafts/one/'),
+                new SitemapUrlEntry($homeUrl . '/blog/drafts-of-others/'),
+                new SitemapUrlEntry($homeUrl . '/blog/old/'),
+                new SitemapUrlEntry($homeUrl . '/blog/%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0/'),
+            ]),
+        )->generate();
+
+        self::assertNotContains('https://example.com/help/', $this->locations('sitemap-core-1.xml'));
+        self::assertContains('https://example.com/forum/', $this->locations('sitemap-core-1.xml'));
+        self::assertSame(
+            ['https://example.com/blog/', 'https://example.com/blog/drafts-of-others/'],
+            $this->locations('sitemap-blog-1.xml')
+        );
+    }
+
+    /** The front page alone, and not everything under it. */
+    public function testTheFrontPageCanBeExcludedOnItsOwn(): void
+    {
+        $this->configure(excluded: ['/']);
+
+        $this->generator()->generate();
+
+        self::assertSame('https://example.com/news/', $this->locations('sitemap-core-1.xml')[0]);
+    }
+
+    public function testTheAddedAddressesGoToAFileOfTheirOwn(): void
+    {
+        $this->configure(additional: ['/about.html', '/о нас.html', 'https://second.example/page', '/forum']);
+
+        $this->generator()->generate();
+
+        self::assertSame(
+            [
+                'https://example.com/about.html',
+                'https://example.com/%D0%BE%20%D0%BD%D0%B0%D1%81.html',
+                'https://second.example/page',
+            ],
+            $this->locations('sitemap-custom-1.xml')
+        );
+        self::assertSame(
+            ['https://example.com/sitemap-core-1.xml', 'https://example.com/sitemap-custom-1.xml'],
+            $this->locations('sitemap.xml')
+        );
+    }
+
+    public function testAnAddedAddressSurvivesTheExclusionOfItsSection(): void
+    {
+        $this->configure(excluded: ['/blog/*'], additional: ['/blog/best/']);
+
+        $this->generator(
+            $this->provider('blog', static fn (string $homeUrl): array => [
+                new SitemapUrlEntry($homeUrl . '/blog/'),
+                new SitemapUrlEntry($homeUrl . '/blog/best/', '2026-10-24T03:00:00+00:00'),
+            ]),
+        )->generate();
+
+        self::assertSame(['https://example.com/blog/best/'], $this->locations('sitemap-blog-1.xml'));
+        self::assertFileDoesNotExist($this->publicPath . 'sitemap-custom-1.xml');
+    }
+
     public function testAGroupOverTheLimitIsCutIntoChunks(): void
     {
         $this->generator(
@@ -302,6 +370,7 @@ final class SitemapGeneratorTest extends TestCase
     {
         yield 'two modules' => [['blog', 'blog'], 'Duplicate sitemap group name: blog'];
         yield 'a module and the core' => [['core'], 'Duplicate sitemap group name: core'];
+        yield 'a module and the addresses of the administrator' => [['custom'], 'Duplicate sitemap group name: custom'];
     }
 
     /**
@@ -347,12 +416,27 @@ final class SitemapGeneratorTest extends TestCase
         self::assertSame([], glob($this->publicPath . '*'));
     }
 
+    /**
+     * @param list<string> $excluded
+     * @param list<string> $additional
+     */
+    private function configure(array $excluded = [], array $additional = []): void
+    {
+        ConfigRepository::init([
+            'johncms' => [
+                'homeurl' => 'https://example.com',
+                'sitemap' => ['excluded' => $excluded, 'additional' => $additional],
+            ],
+        ]);
+    }
+
     private function generator(SitemapUrlProviderInterface ...$providers): SitemapGenerator
     {
         return new SitemapGenerator(
             new CoreUrlsProvider($this->modules()),
             $providers,
             new RobotsTxtUpdater($this->publicPath, $this->publicPath . 'robots.txt.dist'),
+            new SitemapSettings(),
             $this->publicPath,
             $this->cachePath,
         );

@@ -2118,7 +2118,7 @@ msgstr ""
 #: themes/default/templates/components/lightbox.twig:26
 #: themes/default/templates/components/toasts.twig:7
 #: modules/johncms/notifications/templates/public/panel.twig:17
-#: modules/johncms/online/templates/public/layout.twig:32
+#: modules/johncms/online/templates/public/layout.twig:35
 msgid "Close"
 msgstr ""
 
@@ -2669,7 +2669,7 @@ msgid "Scroll page"
 msgstr ""
 
 #: themes/default/templates/layouts/default.twig:101
-#: modules/johncms/online/templates/public/layout.twig:41
+#: modules/johncms/online/templates/public/layout.twig:44
 msgid "Loading"
 msgstr ""
 

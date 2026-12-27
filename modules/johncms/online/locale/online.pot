@@ -39,7 +39,7 @@ msgstr ""
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
-#: modules/johncms/online/templates/public/layout.twig:31
+#: modules/johncms/online/templates/public/layout.twig:34
 msgid "IP details"
 msgstr ""
 
@@ -118,15 +118,15 @@ msgstr ""
 msgid "List is empty"
 msgstr ""
 
-#: modules/johncms/online/templates/public/layout.twig:15
+#: modules/johncms/online/templates/public/layout.twig:18
 msgid "Total"
 msgstr ""
 
-#: modules/johncms/online/templates/public/layout.twig:46
+#: modules/johncms/online/templates/public/layout.twig:49
 msgid "Could not load IP details."
 msgstr ""
 
-#: modules/johncms/online/templates/public/layout.twig:47
+#: modules/johncms/online/templates/public/layout.twig:50
 msgid "Open IP details page"
 msgstr ""
 

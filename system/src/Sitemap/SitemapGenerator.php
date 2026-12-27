@@ -8,6 +8,9 @@ final readonly class SitemapGenerator
 {
     private const MAX_URLS_PER_FILE = 45000;
 
+    /** The addresses the administrator added. */
+    private const string CUSTOM_GROUP = 'custom';
+
     /**
      * @param iterable<SitemapUrlProviderInterface> $moduleProviders
      */
@@ -15,6 +18,7 @@ final readonly class SitemapGenerator
         private CoreUrlsProvider $coreUrlsProvider,
         private iterable $moduleProviders,
         private RobotsTxtUpdater $robotsTxtUpdater,
+        private SitemapSettings $settings,
         private string $publicPath = PUBLIC_PATH,
         private string $cachePath = CACHE_PATH,
     ) {
@@ -53,12 +57,24 @@ final readonly class SitemapGenerator
                 $groups[$groupName] = $provider->getEntries($homeUrl);
             }
 
+            if (isset($groups[self::CUSTOM_GROUP])) {
+                throw new \RuntimeException('Duplicate sitemap group name: ' . self::CUSTOM_GROUP);
+            }
+
+            $filter = new SitemapAddressFilter($homeUrl, $this->settings->excluded(), $this->settings->additional());
+
             foreach ($groups as $groupName => $entries) {
                 $generatedChunkFiles = array_merge(
                     $generatedChunkFiles,
-                    $this->writeGroupChunks($groupName, $entries)
+                    $this->writeGroupChunks($groupName, $filter->filter($entries))
                 );
             }
+
+            // Last: only now it is known which of these the groups have not listed themselves.
+            $generatedChunkFiles = array_merge(
+                $generatedChunkFiles,
+                $this->writeGroupChunks(self::CUSTOM_GROUP, $filter->remaining())
+            );
 
             $this->cleanupStaleChunks($generatedChunkFiles);
 

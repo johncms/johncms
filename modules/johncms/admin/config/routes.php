@@ -21,6 +21,7 @@ use Johncms\Modules\Admin\Application\Controllers\Settings\MentionSettingsContro
 use Johncms\Modules\Admin\Application\Controllers\Settings\ReactionSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\EditorImageSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\MailSettingsController;
+use Johncms\Modules\Admin\Application\Controllers\Settings\SitemapSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\SystemSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\System\EmoticonsController;
 use Johncms\Modules\Admin\Application\Controllers\System\MaintenanceTasksController;
@@ -205,6 +206,9 @@ return static function (RouteCollection $router): void {
             $sr->get('/admin/settings/mentions', [MentionSettingsController::class, 'form'])->name('admin.settings.mentions');
             $sr->post('/admin/settings/mentions', [MentionSettingsController::class, 'save'])
                 ->name('admin.settings.mentions.save');
+            $sr->get('/admin/settings/sitemap', [SitemapSettingsController::class, 'form'])->name('admin.settings.sitemap');
+            $sr->post('/admin/settings/sitemap', [SitemapSettingsController::class, 'save'])
+                ->name('admin.settings.sitemap.save');
             $sr->get('/admin/settings/reactions', [ReactionSettingsController::class, 'form'])->name('admin.settings.reactions');
             $sr->post('/admin/settings/reactions', [ReactionSettingsController::class, 'save'])
                 ->name('admin.settings.reactions.save');

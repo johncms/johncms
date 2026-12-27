@@ -1,7 +1,7 @@
 {#
     The pages of the settings of the site, one tab each: they were separate items of the menu.
 
-    @param string active general | mail | images | captcha | mentions | reactions | sign_in
+    @param string active general | mail | images | captcha | mentions | reactions | sitemap | sign_in
 #}
 <ul class="nav nav-tabs">
     {% for tab in [
@@ -11,6 +11,7 @@
         {key: 'captcha', url: '/admin/settings/captcha', title: d__('admin', 'Captcha')},
         {key: 'mentions', url: '/admin/settings/mentions', title: d__('admin', 'Mentions')},
         {key: 'reactions', url: '/admin/settings/reactions', title: d__('admin', 'Reactions')},
+        {key: 'sitemap', url: '/admin/settings/sitemap', title: d__('admin', 'Sitemap')},
         {key: 'sign_in', url: '/admin/settings/sign-in', title: d__('admin', 'Registration and sign-in')},
     ] %}
         <li class="nav-item">

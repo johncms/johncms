@@ -327,6 +327,7 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Validator/ValidationResult.php',
                 ROOT_PATH . 'system/src/Ads.php',
                 ROOT_PATH . 'system/src/Sitemap/SitemapUrlEntry.php',
+                ROOT_PATH . 'system/src/Sitemap/SitemapAddressFilter.php',
                 ROOT_PATH . 'system/src/Seo/MetaTags.php',
                 ROOT_PATH . 'system/src/AdminTasks/AsAdminTask.php',
                 ROOT_PATH . 'system/src/AdminTasks/AdminTaskDefinition.php',

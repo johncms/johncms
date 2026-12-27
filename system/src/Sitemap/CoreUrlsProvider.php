@@ -18,7 +18,6 @@ final readonly class CoreUrlsProvider
         '/downloads/' => 'johncms/downloads',
         '/library/'   => 'johncms/library',
         '/help/'      => 'johncms/help',
-        '/online/'    => 'johncms/online',
     ];
 
     public function __construct(private ModuleRegistry $modules)

@@ -24,6 +24,7 @@
 * [Валидация](basics/validation/index.md)
   * [Правила валидации](basics/validation/rules.md)
   * [Свои правила валидации](basics/validation/custom-rules.md)
+* [Карта сайта (sitemap)](basics/sitemap.md)
 * [Капча](basics/captcha.md)
 * [Защита от CSRF](basics/csrf.md)
 * [Очистка HTML (санитайзер)](basics/html-sanitizer.md)

@@ -1,5 +1,5 @@
 ---
-source: e6331803d3
+source: 2cb2d797e9
 description: How to add a module's URLs to the automatically generated sitemap
 ---
 
@@ -110,6 +110,7 @@ The provider is picked up automatically the next time the scheduler runs, and it
 
 ## Important points
 
-* `groupName()` must be unique across all providers. The system throws an exception if it is duplicated.
+* `groupName()` must be unique across all providers. The system throws an exception if it is duplicated. The names `core` and `custom` are taken by the system.
+* The administrator can exclude any of the provider's addresses [in the sitemap settings](../basics/sitemap.md), so the module does not need a setting of its own for that.
 * Use `cursor()` instead of `get()` to select a large number of records; this does not load all records into memory at once.
 * The URL limit for one file is 45,000. If the limit is exceeded, the system automatically creates additional chunks (`sitemap-my-module-2.xml`, etc.).
