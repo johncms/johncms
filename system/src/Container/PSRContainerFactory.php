@@ -133,6 +133,7 @@ class PSRContainerFactory
             // The tag of Symfony itself: AddConsoleCommandPass below reads it.
             Command::class                          => 'console.command',
             \Johncms\Updates\DeclarationSynchronizerInterface::class => 'johncms.declaration_synchronizer',
+            \Johncms\Updates\UpdateFollowUpInterface::class => 'johncms.update_follow_up',
             SitemapUrlProviderInterface::class      => 'johncms.sitemap_provider',
             VisitorPlaceProviderInterface::class    => 'johncms.visitor_place_provider',
             SystemNotificationProviderInterface::class => 'johncms.system_notification_provider',

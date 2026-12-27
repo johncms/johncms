@@ -15,7 +15,9 @@ use Johncms\Modules\Admin\Application\UseCases\GetMaintenanceTasksUseCase;
 use Johncms\Modules\Admin\Application\UseCases\QueueMaintenanceTaskUseCase;
 use Johncms\Modules\Admin\Application\UseCases\RunMaintenanceTaskUseCase;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Admin\Domain\Services\ServerHealth;
 use Johncms\NavChain;
+use Johncms\Scheduler\ScheduleHeartbeatInterface;
 use Johncms\Http\Request;
 
 final readonly class MaintenanceTasksController
@@ -29,6 +31,8 @@ final readonly class MaintenanceTasksController
         private RunMaintenanceTaskUseCase $runTask,
         private QueueMaintenanceTaskUseCase $queueTask,
         private Session $session,
+        private ScheduleHeartbeatInterface $heartbeat,
+        private ServerHealth $health,
     ) {
     }
 
@@ -48,7 +52,9 @@ final readonly class MaintenanceTasksController
         try {
             if ($task->background) {
                 $this->queueTask->execute($commandName);
-                $this->session->flash('success_message', __('The task has been queued and will start within a minute'));
+                $this->session->flash('success_message', $this->schedulerRuns()
+                    ? __('The task has been queued and will start within a minute')
+                    : __('The task has been queued'));
             } else {
                 $state = $this->runTask->execute($commandName);
                 $this->session->flash('success_message', $state?->status === AdminTaskStatus::Done
@@ -77,10 +83,16 @@ final readonly class MaintenanceTasksController
                 'sys_menu'        => ['maintenance' => true],
                 'groups'          => $this->groups($this->rows($this->getTasks->execute())),
                 'form_action'     => self::URL . '/run',
+                'scheduler_runs'  => $this->schedulerRuns(),
                 'error_message'   => $errorMessage,
                 'success_message' => (string) $this->session->getFlash('success_message'),
             ]
         );
+    }
+
+    private function schedulerRuns(): bool
+    {
+        return $this->health->schedulerRuns($this->heartbeat->lastBeat(), time());
     }
 
     /**
@@ -94,7 +106,7 @@ final readonly class MaintenanceTasksController
     {
         $groups = [
             AdminTaskGroup::Routine->value   => [__('Routine'), __('Cleaning up and the caches. Safe to run at any time.')],
-            AdminTaskGroup::Update->value    => [__('After an update'), __('Run them in this order once the files of the site have been updated.')],
+            AdminTaskGroup::Update->value    => [__('In special cases'), __('An ordinary update of the site does not need them. Run one if its description fits your case.')],
         ];
 
         $result = [];

@@ -1,5 +1,5 @@
 ---
-source: df254e678f
+source: b9d8d9074c
 ---
 
 # Maintenance tasks in the admin panel
@@ -64,6 +64,38 @@ You can also process the queue manually:
 ```bash
 php system/bin/console admin-tasks:run-queued
 ```
+
+If the scheduler has not run for more than ten minutes, the page warns about it: without the scheduler, background tasks stay in the queue.
+
+## A step after the system update
+
+The **System update** page (`/admin/update`) runs `system:update` right away, without the queue and cron. If your module has something long to do after that, such as moving files, implement `Johncms\Updates\UpdateFollowUpInterface`. The page offers this work once the system itself is up to date:
+
+```php
+use Johncms\Updates\UpdateFollowUpInterface;
+
+final readonly class MoveFilesFollowUp implements UpdateFollowUpInterface
+{
+    public function __construct(private FileMigration $migration)
+    {
+    }
+
+    public function commandName(): string
+    {
+        return 'my-module:move-files';
+    }
+
+    public function isNeeded(): bool
+    {
+        return $this->migration->hasFilesToMove();
+    }
+}
+```
+
+* The command must have the `#[AsAdminTask]` attribute: the page shows its title and description.
+* `isNeeded()` must return `false` once the work is done; otherwise, the page keeps offering it.
+* The command must be safe to run again: a hosting may cut it off halfway.
+* You do not need to register the class: it is found by its interface if it is declared with `autoconfigure()`.
 
 ## Data storage
 

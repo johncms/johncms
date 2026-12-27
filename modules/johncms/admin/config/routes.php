@@ -27,6 +27,7 @@ use Johncms\Modules\Admin\Application\Controllers\System\EmoticonsController;
 use Johncms\Modules\Admin\Application\Controllers\System\MaintenanceTasksController;
 use Johncms\Modules\Admin\Application\Controllers\System\StyleGuideController;
 use Johncms\Modules\Admin\Application\Controllers\System\SystemCheckController;
+use Johncms\Modules\Admin\Application\Controllers\System\SystemUpdateController;
 use Johncms\Modules\Admin\Application\Controllers\Content\CommentFeedController;
 use Johncms\Modules\Admin\Application\Controllers\Users\AmnestyController;
 use Johncms\Modules\Admin\Application\Controllers\Users\BanListController;
@@ -226,6 +227,9 @@ return static function (RouteCollection $router): void {
             $sr->post('/admin/counters/{id:number}/delete', [CountersController::class, 'delete'])->name('admin.counters.delete');
 
             $sr->get('/admin/maintenance', [MaintenanceTasksController::class, 'index'])->name('admin.maintenance');
+            $sr->get('/admin/update', [SystemUpdateController::class, 'index'])->name('admin.update');
+            $sr->post('/admin/update/run', [SystemUpdateController::class, 'run'])->name('admin.update.run');
+            $sr->get('/admin/update/status', [SystemUpdateController::class, 'status'])->name('admin.update.status');
             $sr->post('/admin/maintenance/run', [MaintenanceTasksController::class, 'run'])->name('admin.maintenance.run');
 
             $sr->get('/admin/karma', [KarmaController::class, 'index'])->name('admin.karma');

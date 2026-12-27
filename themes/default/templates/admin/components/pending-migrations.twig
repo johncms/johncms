@@ -1,24 +1,16 @@
 {#
-    Says that the code on disk expects a database it has not been given yet.
+    Says that the files of the site are newer than its database, and leads to the page that
+    finishes the update.
 
-    Shown only to whoever may open the maintenance page: to anyone else it would be a notice
-    about something they cannot act on.
+    Shown only to whoever may open that page: to anyone else it would be a notice about something
+    they cannot act on.
 #}
-{% if can('admin.settings.manage') %}
-    {% set pending_migrations_count = pending_migrations() %}
-    {% if pending_migrations_count or system_update_required() %}
-        <div class="alert alert-warning shadow border-0 d-flex flex-wrap align-items-center gap-3">
-            <div class="me-auto">
-                <strong>{{ d__('admin', 'The system update is not complete') }}</strong>
-                <div class="small">
-                    {% if pending_migrations_count %}
-                    {{ dn__('admin', 'The files of the site expect one change the database has not been through yet.', 'The files of the site expect %d changes the database has not been through yet.', pending_migrations_count)|format(pending_migrations_count) }}
-                    {% else %}
-                        {{ d__('admin', 'Run the system update to synchronize declarations and complete module updates.') }}
-                    {% endif %}
-                </div>
-            </div>
-            <a href="/admin/maintenance" class="btn btn-warning text-nowrap">{{ d__('admin', 'Update the system') }}</a>
+{% if can('admin.settings.manage') and system_update_required() %}
+    <div class="alert alert-warning shadow border-0 d-flex flex-wrap align-items-center gap-3">
+        <div class="me-auto">
+            <strong>{{ d__('admin', 'The system update is not complete') }}</strong>
+            <div class="small">{{ d__('admin', 'The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work.') }}</div>
         </div>
-    {% endif %}
+        <a href="/admin/update" class="btn btn-warning text-nowrap">{{ d__('admin', 'Finish the update') }}</a>
+    </div>
 {% endif %}

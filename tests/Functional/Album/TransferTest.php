@@ -72,6 +72,7 @@ final class TransferTest extends FunctionalTestCase
 
         $migration = new AlbumFileMigration($repository, $storage, new NullLogger(), $this->container()->get(FilePathLockInterface::class));
         self::assertSame(['legacy' => 5, 'cleanup' => 1, 'hasFiles' => true], $migration->status());
+        self::assertTrue($migration->isNeeded());
         $report = $migration->run();
         self::assertSame(4, $report['moved']);
         self::assertSame(1, $report['previews']);
@@ -90,6 +91,7 @@ final class TransferTest extends FunctionalTestCase
         self::assertSame(427, AlbumPhoto::query()->findOrFail($previewOnly)->width);
         self::assertNull(AlbumPhoto::query()->findOrFail($missing)->disk);
         self::assertSame(['legacy' => 1, 'cleanup' => 0, 'hasFiles' => false], $migration->status());
+        self::assertFalse($migration->isNeeded(), 'A photo whose file is lost keeps nobody busy.');
 
         // A request that had loaded the old row before the switch can still read the image.
         $size = $storage->withPhotoSource(

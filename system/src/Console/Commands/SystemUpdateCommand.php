@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Johncms\Console\Commands;
 
-use Johncms\AdminTasks\AdminTaskGroup;
 use Johncms\AdminTasks\AsAdminTask;
 use Johncms\Updates\SystemUpdater;
 use Symfony\Component\Console\Attribute\AsCommand;
@@ -16,7 +15,7 @@ use Symfony\Component\Console\Style\SymfonyStyle;
 use Throwable;
 
 #[AsCommand(name: 'system:update', description: 'Apply migrations, synchronize declarations and update loaded modules')]
-#[AsAdminTask(title: 'Update the system', description: 'Applies migrations, synchronizes declarations and completes module updates.', background: true, group: AdminTaskGroup::Update)]
+#[AsAdminTask(title: 'Update the system', description: 'Applies migrations, synchronizes declarations and completes module updates.', background: true, listed: false)]
 final class SystemUpdateCommand extends Command
 {
     public function __construct(private readonly SystemUpdater $updater)

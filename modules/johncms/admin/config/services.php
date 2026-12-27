@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Admin\Application\Services\SystemUpdateSteps;
 use Johncms\Modules\Admin\Domain\Repository\CounterRepositoryInterface;
 use Johncms\Modules\Admin\Domain\Repository\DashboardRepositoryInterface;
 use Johncms\Modules\Admin\Domain\Repository\AdRepositoryInterface;
@@ -72,6 +73,10 @@ return static function (ContainerConfigurator $container): void {
         ->autowire()
         ->autoconfigure()
         ->public();
+
+    $services->set(SystemUpdateSteps::class)
+        ->autowire()
+        ->arg('$followUps', tagged_iterator('johncms.update_follow_up'));
 
     $services->load(
         'Johncms\\Modules\\Admin\\Infrastructure\\',

@@ -1,5 +1,5 @@
 ---
-source: fe851ebaee
+source: 317ca8cded
 ---
 
 # Database migrations
@@ -20,13 +20,19 @@ It is safe to run `migrate` more than once: already-applied migrations are skipp
 
 ### Updating without the console
 
-If you do not have console access, open **Maintenance** (`/admin/maintenance`) in the admin panel and run the “Update the database” task. The scheduler runs it in the background, so it is not limited by the web server timeout. The scheduler's cron task must be configured:
+If you do not have console access, open the **System update** page (`/admin/update`) in the admin panel and click “Update the system”. It applies the migrations and does everything else that is needed after the files have been replaced. It does not need the scheduler: the update starts right away.
+
+::: warning Large database
+A hosting may limit how long a page can work, and a long update will be cut off halfway. For a large database the console is safer, because it has no such limit:
 
 ```bash
-php /path/to/site/system/bin/console schedule:run --no-interaction
+php /path/to/site/system/bin/console system:update
 ```
 
-While at least one database change remains unapplied, the admin panel displays a notice on every page and offers a button.
+If there is no console, create a cron job with this command in the control panel of the hosting, let it run once and delete it. An interrupted update can be run again: what has already been done is skipped.
+:::
+
+Until the update is complete, the admin panel displays a notice on every page and offers a button.
 
 ### Rollback
 

@@ -99,6 +99,14 @@ final readonly class AlbumFileMigration
         return ['legacy' => $pending, 'cleanup' => $cleanup, 'hasFiles' => $hasFiles];
     }
 
+    /** Photos whose files are lost are not counted: no run can move them. */
+    public function isNeeded(): bool
+    {
+        $state = $this->status();
+
+        return $state['hasFiles'] || $state['cleanup'] > 0;
+    }
+
     private function move(AlbumPhoto $photo): string
     {
         $source = $this->findSource($photo);

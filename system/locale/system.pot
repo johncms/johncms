@@ -1059,11 +1059,11 @@ msgstr ""
 msgid "Runs the migrations of a module and its update hook."
 msgstr ""
 
-#: system/src/Console/Commands/SystemUpdateCommand.php:20
+#: system/src/Console/Commands/SystemUpdateCommand.php:19
 msgid "Update the system"
 msgstr ""
 
-#: system/src/Console/Commands/SystemUpdateCommand.php:20
+#: system/src/Console/Commands/SystemUpdateCommand.php:19
 msgid "Applies migrations, synchronizes declarations and completes module updates."
 msgstr ""
 

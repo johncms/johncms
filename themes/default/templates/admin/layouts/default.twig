@@ -65,7 +65,7 @@
             {% include '@admin/components/topbar.twig' with {notifications: layout_notifications} only %}
 
             <main class="admin-page">
-                {% include '@admin/components/pending-migrations.twig' only %}
+                {% block pending_update %}{% include '@admin/components/pending-migrations.twig' only %}{% endblock %}
                 <div class="admin-page__head">
                     {% block breadcrumbs %}
                         {% include '@theme/components/breadcrumbs.twig' only %}

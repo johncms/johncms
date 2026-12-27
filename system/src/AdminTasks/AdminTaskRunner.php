@@ -20,6 +20,19 @@ final readonly class AdminTaskRunner
     ) {
     }
 
+    /** Asked of the lock and not of the stored state: a process that was killed leaves the state behind. */
+    public function isRunning(AdminTaskDefinition $task): bool
+    {
+        $lock = $this->mutex->acquire($task->lockKey());
+        if ($lock === null) {
+            return true;
+        }
+
+        $this->mutex->release($lock);
+
+        return false;
+    }
+
     /**
      * The console application is passed as an argument (not injected) to avoid
      * a circular dependency: the application is built from all commands, and

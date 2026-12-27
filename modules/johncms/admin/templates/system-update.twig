@@ -1,0 +1,102 @@
+{#
+    Finishing the update of the site: what is left to do, one button for it and the same command
+    for the console. src/admin/js/system-update.ts shows the progress and reloads the page when
+    the work is over; without it the form works as a plain one.
+
+    @var update      \Johncms\Modules\Admin\Application\DTO\SystemUpdateDTO
+    @var form_action string
+    @var status_url  string
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{# The page is what the notice leads to. #}
+{% block pending_update %}{% endblock %}
+
+{% block content %}
+    <div class="row" data-system-update data-status-url="{{ status_url }}"{% if update.status == 'running' %} data-running{% endif %}>
+        <div class="col-xxl-9 d-flex flex-column gap-3">
+            <div class="card" data-system-update-progress role="status"{% if update.status != 'running' %} hidden{% endif %}>
+                <div class="card-body d-flex align-items-center gap-3 py-4">
+                    <div class="spinner-border text-primary flex-shrink-0" aria-hidden="true"></div>
+                    <div>
+                        <h2 class="h6 mb-1">{{ __('The update is running') }}</h2>
+                        <p class="mb-0 text-body-secondary">{{ __('On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on.') }}</p>
+                    </div>
+                </div>
+            </div>
+
+            {% if update.status == 'done' %}
+                <div class="card">
+                    <div class="card-body d-flex align-items-center gap-3 py-4">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'circle-check', size: 32, class: 'text-success flex-shrink-0'} only %}
+                        <div>
+                            <h2 class="h6 mb-1">{{ __('The site is up to date') }}</h2>
+                            <p class="mb-0 text-body-secondary">{{ __('Nothing else has to be run.') }}</p>
+                        </div>
+                    </div>
+                </div>
+            {% elseif update.status != 'running' %}
+                <div class="d-flex flex-column gap-3" data-system-update-idle>
+                    {% if update.status == 'failed' %}
+                        <div class="alert alert-danger mb-0">
+                            <strong>{{ __('The last run stopped with an error') }}</strong>
+                            <div>{{ __('Fix the cause given in the report below and run it again: what has already been done is skipped.') }}</div>
+                        </div>
+                    {% elseif update.status == 'interrupted' %}
+                        <div class="alert alert-warning mb-0">
+                            <strong>{{ __('The last run was cut off') }}</strong>
+                            <div>{{ __('Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console.') }}</div>
+                        </div>
+                    {% endif %}
+
+                    <div class="card">
+                        <div class="card-body d-flex flex-column align-items-start gap-3">
+                            {% if update.followUp %}
+                                <p class="mb-0">{{ __('The system is updated. One more step is left:') }}</p>
+                                <div>
+                                    <h2 class="h6 mb-1">{{ update.title }}</h2>
+                                    <p class="mb-0 text-body-secondary">{{ update.description }}</p>
+                                </div>
+                            {% else %}
+                                <p class="mb-0">{{ __('The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run.') }}</p>
+                                <p class="mb-0"><strong>{{ __('Make a backup of the database first.') }}</strong> {{ __('The update cannot be undone without it.') }}</p>
+                            {% endif %}
+                            <form action="{{ form_action }}" method="post" data-system-update-form>
+                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                <input type="hidden" name="command" value="{{ update.command }}">
+                                <button type="submit" class="btn btn-primary">
+                                    {% include '@admin/components/ui/icon.twig' with {name: 'play', size: 14} only %}
+                                    {{ update.followUp ? __('Run') : __('Update the system') }}
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'database', size: 15, class: 'text-body-tertiary'} only %}
+                            {{ __('A large site? Use the console') }}
+                        </div>
+                        <div class="card-body d-flex flex-column gap-2">
+                            <p class="mb-0">{{ __('With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:') }}</p>
+                            <div class="input-group">
+                                <input type="text" class="form-control font-monospace" id="system-update-command" value="{{ update.consoleCommand }}" dir="ltr" readonly aria-label="{{ __('Command for the console') }}">
+                                <button type="button" class="btn btn-outline-secondary" data-copy="#system-update-command" title="{{ __('Copy') }}" aria-label="{{ __('Copy') }}">
+                                    {% include '@admin/components/ui/icon.twig' with {name: 'copy', size: 14} only %}
+                                </button>
+                            </div>
+                            <p class="form-text mt-0 mb-0">{{ __('No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it.') }}</p>
+                        </div>
+                    </div>
+                </div>
+            {% endif %}
+
+            {% if update.output %}
+                <details class="card card-body"{% if update.status == 'failed' %} open{% endif %}>
+                    <summary>{{ __('Report of the last run') }}</summary>
+                    <pre class="admin-task-output small mt-2 mb-0" dir="ltr">{{ update.output }}</pre>
+                </details>
+            {% endif %}
+        </div>
+    </div>
+{% endblock %}

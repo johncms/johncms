@@ -1,6 +1,6 @@
 ---
 description: Upgrade JohnCMS from 9.9 to 10.0 step by step — backup, PHP 8.4, moving files to public, updating the database and moving access rights.
-source: 13817c2d1a
+source: 33f2e06fea
 ---
 
 # How to upgrade JohnCMS from 9.9 to 10.0
@@ -79,7 +79,7 @@ The first command updates the database, turns positions into roles, and moves ne
 1. Open **your.site/install/update.php**.
 2. The page shows a file name. Create an empty file with this name in the `data` directory: this confirms that the site is yours. Click “I have created the file”.
 3. Click “Update the site” and wait for the report. If the page stops responding, wait a few minutes and open it again: the update continues.
-4. Log in to the admin panel and run the task that moves album photos to private storage under **Maintenance** (`/admin/maintenance`). The [scheduler](../console/scheduler.md) runs it, so cron has to be set up.
+4. Log in to the admin panel and open the **System update** page (`/admin/update`). If the albums have old photos, it offers to move them to private storage: click “Run”.
 
 ::: tip
 If the site is large and the hosting cuts long requests short, create a one-off cron job in the hosting panel with the command `php /path/to/site/system/bin/console system:update`. Delete it once it has run. The job needs PHP 8.4.1 or later.
@@ -253,7 +253,7 @@ php system/bin/console system:update
 
 The command applies pending migrations, synchronizes roles and other declarations, runs module update hooks and clears the cache. It is safe to run again. The old `auth:upgrade-schema` and `mail:upgrade-schema` commands have been removed; `migrate` now does their work.
 
-When upgrading from 9.9 without the console, open [the update page](#without-the-console): nobody can open the admin panel before the update. You can start later updates from the panel: run the “Update system” task in the admin panel under **Maintenance** (`/admin/maintenance`). Until the update is complete, the admin panel reminds you on every page.
+When upgrading from 9.9 without the console, open [the update page](#without-the-console): nobody can open the admin panel before the update. You can finish later updates from the panel: the **System update** page (`/admin/update`) runs the same command with one button and does not need cron. Until the update is complete, the admin panel reminds you on every page.
 
 ::: warning
 Back up the database before upgrading. MySQL does not roll back schema changes, so an interrupted upgrade cannot be reverted automatically.
@@ -278,7 +278,7 @@ This command permanently deletes data and refuses to run while any user still ha
 ::: info
 After upgrading the CMS, run `system:update`: it applies migrations, synchronizes declarations (including roles and permissions), runs update hooks for loaded modules, checks declarations and clears the cache. It replaces `auth:sync-roles`. It is safe to run again; concurrent runs are rejected. If an error occurs, the output identifies the stage and module.
 
-The command is available in the console and as a background task under “Maintenance”. Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:drop-legacy-columns` command is run separately.
+The command is available in the console and on the “System update” page (`/admin/update`). Until the update is complete, the admin panel shows a warning, even if no migrations are pending. The `auth:drop-legacy-columns` command is run separately.
 :::
 
 The “Access” screen (`/admin/modules-access`) has been removed. Configure who can open and write in a module in `/admin/roles`. Registration moderation has moved to the settings, the “Registration and sign-in” tab (`/admin/settings/sign-in`), and the comment switches of the library, the downloads and the albums to the settings of these modules in the admin panel: `/admin/library/settings`, `/admin/downloads/settings` and `/admin/album/settings`.
@@ -343,7 +343,7 @@ See [File storage](../basics/storage.md) and [Uploaded files](../basics/files.md
 
 ### Move album photos to a private disk
 
-After updating the database, run the “Move album photos to private storage” task in the admin panel's updates section, or run this command:
+After updating the database, open the “System update” page (`/admin/update`), which offers to move the photos, or run this command:
 
 ```bash
 php system/bin/console album:migrate-files

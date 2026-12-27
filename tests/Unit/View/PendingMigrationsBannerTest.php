@@ -26,44 +26,29 @@ final class PendingMigrationsBannerTest extends TestCase
         TranslatorFunctions::register(new Translator());
     }
 
-    public function testItSaysHowManyChangesAreWaitingAndWhereToApplyThem(): void
+    public function testItSaysThatTheUpdateIsUnfinishedAndWhereToFinishIt(): void
     {
-        $html = $this->render(canManageSite: true, pending: 3);
+        $html = $this->render(canManageSite: true, incomplete: true);
 
         self::assertStringContainsString('The system update is not complete', $html);
-        self::assertStringContainsString('3 changes', $html);
-        self::assertStringContainsString('/admin/maintenance', $html);
+        self::assertStringContainsString('href="/admin/update"', $html);
     }
 
-    public function testOneWaitingChangeIsSaidInTheSingular(): void
+    public function testNothingIsPrintedWhenTheSiteIsUpToDate(): void
     {
-        $html = $this->render(canManageSite: true, pending: 1);
-
-        self::assertStringContainsString('one change', $html);
-    }
-
-    public function testNothingIsPrintedWhenTheDatabaseIsUpToDate(): void
-    {
-        self::assertSame('', trim($this->render(canManageSite: true, pending: 0)));
+        self::assertSame('', trim($this->render(canManageSite: true, incomplete: false)));
     }
 
     /**
-     * To somebody who cannot open the maintenance page it would be a notice about something they
-     * are unable to act on.
+     * To somebody who cannot open the update page it would be a notice about something they are
+     * unable to act on.
      */
-    public function testNothingIsPrintedToSomebodyWhoCouldNotApplyThem(): void
+    public function testNothingIsPrintedToSomebodyWhoCouldNotFinishIt(): void
     {
-        self::assertSame('', trim($this->render(canManageSite: false, pending: 3)));
+        self::assertSame('', trim($this->render(canManageSite: false, incomplete: true)));
     }
 
-    public function testIncompleteUpdateIsShownWithoutPendingMigrations(): void
-    {
-        $html = $this->render(canManageSite: true, pending: 0, incomplete: true);
-        self::assertStringContainsString('The system update is not complete', $html);
-        self::assertStringContainsString('synchronize declarations', $html);
-    }
-
-    private function render(bool $canManageSite, int $pending, bool $incomplete = false): string
+    private function render(bool $canManageSite, bool $incomplete): string
     {
         $twig = new Environment(new FilesystemLoader([THEMES_PATH . 'default/templates/admin'], THEMES_PATH), [
             'strict_variables' => true,
@@ -72,7 +57,6 @@ final class PendingMigrationsBannerTest extends TestCase
         $twig->addExtension(new I18nExtension());
         $twig->addFunction(new TwigFunction('can', static fn (string $permission): bool => $canManageSite));
         $twig->addFunction(new TwigFunction('system_update_required', static fn (): bool => $incomplete));
-        $twig->addFunction(new TwigFunction('pending_migrations', static fn (): int => $pending));
 
         return $twig->render('components/pending-migrations.twig');
     }

@@ -14,21 +14,16 @@ msgstr ""
 msgid "Admin Panel"
 msgstr ""
 
-#: themes/default/templates/admin/components/pending-migrations.twig:12
+#: themes/default/templates/admin/components/pending-migrations.twig:11
 msgid "The system update is not complete"
 msgstr ""
 
-#: themes/default/templates/admin/components/pending-migrations.twig:15
-msgid "The files of the site expect one change the database has not been through yet."
-msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
-
-#: themes/default/templates/admin/components/pending-migrations.twig:17
-msgid "Run the system update to synchronize declarations and complete module updates."
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
 msgstr ""
 
-#: themes/default/templates/admin/components/pending-migrations.twig:21
-msgid "Update the system"
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
 msgstr ""
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
@@ -272,7 +267,8 @@ msgid "System check"
 msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:75
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:31
 msgid "Maintenance"
 msgstr ""
 
@@ -622,8 +618,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:60
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:71
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:128
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:45
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:59
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:49
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:65
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:104
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
@@ -631,7 +627,7 @@ msgid "Wrong data"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
 msgid "The task has been queued and will start within a minute"
 msgstr ""
 
@@ -1072,48 +1068,57 @@ msgstr ""
 msgid "The list of the smilies is built again. Pictures: %d."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
-msgid "The task has been completed"
-msgstr ""
-
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
-msgid "The task has failed"
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
+msgid "The task has been completed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:62
+msgid "The task has failed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:67
 msgid "The task is already running"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:108
 msgid "Routine"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:108
 msgid "Cleaning up and the caches. Safe to run at any time."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
-msgid "After an update"
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
-msgid "Run them in this order once the files of the site have been updated."
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:130
 msgid "Queued"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:131
 msgid "Running"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:132
 msgid "Completed"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:133
 msgid "Failed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
@@ -2460,7 +2465,7 @@ msgid "Stopped"
 msgstr ""
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
-#: modules/johncms/admin/templates/maintenance.twig:50
+#: modules/johncms/admin/templates/maintenance.twig:71
 msgid "Last run"
 msgstr ""
 
@@ -2473,6 +2478,7 @@ msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to t
 msgstr ""
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
+#: modules/johncms/admin/templates/maintenance.twig:24
 msgid "How to set up the scheduler"
 msgstr ""
 
@@ -2629,6 +2635,7 @@ msgid "Callback URL"
 msgstr ""
 
 #: modules/johncms/admin/templates/external-providers.twig:105
+#: modules/johncms/admin/templates/system-update.twig:84
 msgid "Copy"
 msgstr ""
 
@@ -3057,28 +3064,45 @@ msgstr ""
 msgid "Send"
 msgstr ""
 
-#: modules/johncms/admin/templates/maintenance.twig:19
-msgid "There are no available tasks"
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
 msgstr ""
 
 #: modules/johncms/admin/templates/maintenance.twig:35
-#: modules/johncms/admin/templates/maintenance.twig:77
+msgid "Open"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:40
+msgid "There are no available tasks"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:56
+#: modules/johncms/admin/templates/maintenance.twig:98
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
 msgstr ""
 
-#: modules/johncms/admin/templates/maintenance.twig:37
+#: modules/johncms/admin/templates/maintenance.twig:58
 msgid "Background"
 msgstr ""
 
-#: modules/johncms/admin/templates/maintenance.twig:59
+#: modules/johncms/admin/templates/maintenance.twig:80
 msgid "Queue the task"
 msgstr ""
 
-#: modules/johncms/admin/templates/maintenance.twig:59
+#: modules/johncms/admin/templates/maintenance.twig:80
+#: modules/johncms/admin/templates/system-update.twig:69
 msgid "Run"
 msgstr ""
 
-#: modules/johncms/admin/templates/maintenance.twig:65
+#: modules/johncms/admin/templates/maintenance.twig:86
 msgid "Last output"
 msgstr ""
 
@@ -3909,6 +3933,78 @@ msgstr ""
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:69
+msgid "Update the system"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
 msgstr ""
 
 #: modules/johncms/admin/templates/user-roles.twig:24

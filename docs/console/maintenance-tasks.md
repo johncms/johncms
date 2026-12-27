@@ -61,6 +61,38 @@ final class CronGenerateSitemapCommand extends Command
 php system/bin/console admin-tasks:run-queued
 ```
 
+Если планировщик не запускался больше десяти минут, страница предупреждает об этом: без него фоновые задачи остаются в очереди.
+
+## Шаг после обновления системы
+
+Страница **Обновление системы** (`/admin/update`) выполняет `system:update` сразу, без очереди и cron. Если вашему модулю нужно после этого сделать что-то долгое, например перенести файлы, реализуйте `Johncms\Updates\UpdateFollowUpInterface`. Страница предложит эту работу, когда сама система уже обновлена:
+
+```php
+use Johncms\Updates\UpdateFollowUpInterface;
+
+final readonly class MoveFilesFollowUp implements UpdateFollowUpInterface
+{
+    public function __construct(private FileMigration $migration)
+    {
+    }
+
+    public function commandName(): string
+    {
+        return 'my-module:move-files';
+    }
+
+    public function isNeeded(): bool
+    {
+        return $this->migration->hasFilesToMove();
+    }
+}
+```
+
+* У команды должен быть атрибут `#[AsAdminTask]`: его заголовок и описание показываются на странице.
+* `isNeeded()` должен вернуть `false`, когда работа сделана, иначе страница будет предлагать её снова.
+* Команда должна спокойно переносить повторный запуск: хостинг может оборвать её на середине.
+* Регистрировать класс отдельно не нужно, он подхватывается по интерфейсу, если объявлен с `autoconfigure()`.
+
 ## Хранение данных
 
 Состояние задач (статус, код выхода, вывод, метки времени) и файлы блокировок хранятся в:
