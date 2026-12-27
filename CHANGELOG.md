@@ -5,7 +5,7 @@ Detailed change can see in the [repository log](https://github.com/johncms/johnc
 
 История версий 9.x и ранее — в [changelog ветки 9.x](https://github.com/johncms/johncms/blob/9.x/CHANGELOG.md).
 
-## 10.0 - Unreleased
+## 10.0 - 2026-12-27
 
 #### Breaking changes
 
