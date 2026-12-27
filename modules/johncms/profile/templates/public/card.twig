@@ -101,7 +101,9 @@
             </section>
         {% endif %}
 
-        <p class="form-text m-0"><a href="/login/">{{ __('Sign in to see the whole profile') }}</a></p>
+        {% if module_enabled('johncms/auth') %}
+            <p class="form-text m-0"><a href="/login/">{{ __('Sign in to see the whole profile') }}</a></p>
+        {% endif %}
 
         {% set lists = profile.blocks|reduce((all, block) => all|merge(block.lists), []) %}
         {% if lists %}

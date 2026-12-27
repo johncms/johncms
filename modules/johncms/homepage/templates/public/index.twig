@@ -20,7 +20,7 @@
             <section class="site-home__welcome" aria-labelledby="site-home-title">
                 <h1 id="site-home-title">{{ site_name }}</h1>
                 {% if welcome_text %}<p class="site-home__intro">{{ welcome_text }}</p>{% endif %}
-                {% if not app.user.isValid %}
+                {% if not app.user.isValid and module_enabled('johncms/auth') %}
                     <div class="site-home__actions">
                         {% if can('registration.register') %}
                             <a class="btn btn-primary" href="/registration">

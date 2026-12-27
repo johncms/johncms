@@ -8,6 +8,7 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\ExceptionResponseFactory;
 use Johncms\Http\Request;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\Router\MiddlewareInterface;
 use Johncms\Router\Route;
 use Symfony\Component\HttpFoundation\Response;
@@ -21,7 +22,7 @@ use Symfony\Component\HttpFoundation\Response;
  * permission would be a hundred classes saying the same thing.
  *
  * A guest is sent to sign in, because for them the refusal is usually a missing session rather
- * than a missing right. Anybody else gets 403 — where the very existence of the route is the
+ * than a missing right — unless the module with the sign-in page is off. Anybody else gets 403 — where the very existence of the route is the
  * secret, the route asks for 404 instead.
  */
 final readonly class RequirePermissionMiddleware implements MiddlewareInterface
@@ -30,6 +31,7 @@ final readonly class RequirePermissionMiddleware implements MiddlewareInterface
         private CurrentUser $currentUser,
         private AccessCheckerInterface $accessChecker,
         private ExceptionResponseFactory $exceptionResponses,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -45,7 +47,7 @@ final readonly class RequirePermissionMiddleware implements MiddlewareInterface
             pageNotFound();
         }
 
-        if ($this->currentUser->isGuest()) {
+        if ($this->currentUser->isGuest() && $this->modules->isEnabled('johncms/auth')) {
             redirect('/login');
         }
 

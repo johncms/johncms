@@ -323,7 +323,7 @@
         <div class="site-discussion__notice site-forum-reply" id="topic-reply">
             {% include '@theme/components/icon.twig' with {name: 'lock-keyhole', size: 14} only %} {{ __('The topic is closed: no new posts.') }}
         </div>
-    {% elseif not app.user.isValid %}
+    {% elseif not app.user.isValid and module_enabled('johncms/auth') %}
         <div class="site-discussion__notice site-forum-reply" id="topic-reply">
             {{ __('Sign in to answer in the topic.') }}
             <a href="/login/">{{ d__('system', 'Log In') }}</a>

@@ -15,6 +15,10 @@ use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\ExceptionResponseFactory;
 use Johncms\Http\Middleware\RequirePermissionMiddleware;
 use Johncms\Http\Request;
+use Johncms\Modules\Manifest\ModuleManifest;
+use Johncms\Modules\ModuleRegistry;
+use Johncms\Modules\ModuleRepositoryInterface;
+use Johncms\Modules\ModuleStateStore;
 use Johncms\Router\Route;
 use Johncms\View\RendererInterface;
 use PHPUnit\Framework\TestCase;
@@ -85,6 +89,14 @@ final class RequirePermissionMiddlewareTest extends TestCase
         $this->handle($this->request('news.manage'), granted: [], identity: Identity::guest());
     }
 
+    /** The module with the sign-in page is off, so the redirect would end on a missing page. */
+    public function testAGuestIsRefusedWhenThereIsNowhereToSignIn(): void
+    {
+        $response = $this->handle($this->request('news.manage'), granted: [], identity: Identity::guest(), signIn: false);
+
+        self::assertSame(Response::HTTP_FORBIDDEN, $response->getStatusCode());
+    }
+
     /**
      * The rare route whose very existence is the secret answers as if it were not there.
      */
@@ -110,7 +122,7 @@ final class RequirePermissionMiddlewareTest extends TestCase
     /**
      * @param list<string> $granted
      */
-    private function handle(Request $request, array $granted, ?Identity $identity = null): Response
+    private function handle(Request $request, array $granted, ?Identity $identity = null, bool $signIn = true): Response
     {
         $renderer = $this->createStub(RendererInterface::class);
         $renderer->method('render')->willReturn('refused');
@@ -129,8 +141,19 @@ final class RequirePermissionMiddlewareTest extends TestCase
             $currentUser,
             new FakeAccessChecker($granted),
             new ExceptionResponseFactory($renderer, new NullLogger()),
+            $this->modules($signIn),
         );
 
         return $middleware->handle($request, static fn (): Response => new Response(self::PASSED));
+    }
+
+    private function modules(bool $signIn): ModuleRegistry
+    {
+        $manifests = $signIn ? ['johncms/auth' => new ModuleManifest(key: 'johncms/auth', alias: 'auth', path: '', name: 'Auth')] : [];
+        $repository = $this->createStub(ModuleRepositoryInterface::class);
+        $repository->method('all')->willReturn($manifests);
+        $repository->method('find')->willReturnCallback(static fn (string $key): ?ModuleManifest => $manifests[$key] ?? null);
+
+        return new ModuleRegistry($repository, new ModuleStateStore('/no-such-file.php'), bundled: array_keys($manifests));
     }
 }

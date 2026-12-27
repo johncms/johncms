@@ -133,6 +133,62 @@ final class DisabledModuleLinksTest extends FunctionalTestCase
         }
     }
 
+    public function testNobodyIsSentToSignInWhileTheSignInIsOff(): void
+    {
+        $links = 'a[href^="/login"], a[href^="/registration"], a[href="/logout"]';
+        $member = FunctionalUserFactory::create();
+        $pages = [['/', null], ['/forum/', null], ['/forum/', $member], ['/profile/account', $member]];
+        foreach ($pages as [$uri, $user]) {
+            self::assertNotNull($this->page($uri, $user)->querySelector($links), $uri);
+        }
+
+        $this->disable('johncms/auth');
+
+        foreach ($pages as [$uri, $user]) {
+            self::assertNull($this->page($uri, $user)->querySelector($links), $uri);
+        }
+        $refusal = $this->handleRequest('/profile/account');
+        self::assertSame(403, $refusal->getStatusCode());
+        self::assertStringNotContainsString('href="/login', (string) $refusal->getContent());
+    }
+
+    /** The banner is described by a function of the module: a layout that calls it fails without the module. */
+    public function testTheCookieBannerLeavesWithItsModule(): void
+    {
+        $this->withConfig(['johncms' => ['cookie_banner_enabled' => 1, 'cookie_banner_necessary' => 1]], function (): void {
+            $banner = '#cookie-consent-banner, [data-cookie-settings]';
+            self::assertCount(2, $this->page('/forum/')->querySelectorAll($banner));
+
+            $this->disable('johncms/consent');
+
+            self::assertCount(0, $this->page('/forum/')->querySelectorAll($banner));
+        });
+    }
+
+    public function testTheAdminMenuListsOnlyEnabledModules(): void
+    {
+        $admin = FunctionalUserFactory::createSupervisor();
+        $modules = [
+            'johncms/forum'       => ['/admin/forum'],
+            'johncms/collections' => ['/admin/collections'],
+            'johncms/contacts'    => ['/admin/contacts'],
+            'johncms/consent'     => ['/admin/consents', '/admin/cookie-banner'],
+        ];
+        $menu = $this->page('/admin/', $admin);
+        foreach (array_merge(...array_values($modules)) as $url) {
+            self::assertNotNull($menu->querySelector('.admin-nav__item[href="' . $url . '"]'), $url);
+        }
+
+        foreach ($modules as $module => $urls) {
+            $this->disable($module);
+            $menu = $this->page('/admin/', $admin);
+            foreach ($urls as $url) {
+                self::assertNull($menu->querySelector('.admin-nav__item[href="' . $url . '"]'), $url);
+            }
+        }
+        self::assertNotNull($menu->querySelector('.admin-nav__item[href="/admin/counters"]'));
+    }
+
     private function mention(): string
     {
         $fragment = new HtmlFragment();
@@ -162,9 +218,9 @@ final class DisabledModuleLinksTest extends FunctionalTestCase
         self::assertArrayNotHasKey($key, $registry->enabled());
     }
 
-    private function page(string $uri, User $user): HTMLDocument
+    private function page(string $uri, ?User $user = null): HTMLDocument
     {
-        $response = $this->handleRequest($uri, cookies: $this->actingAs($user));
+        $response = $this->handleRequest($uri, cookies: $user === null ? [] : $this->actingAs($user));
         self::assertSame(200, $response->getStatusCode(), $uri);
 
         return HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);

@@ -3,6 +3,7 @@
 {# Null while the module of the profiles is switched off: its pages and its translations are gone. #}
 {% set own_profile_url = app.user.isValid ? profile_url(app.user.id) : null %}
 {% set show_notifications = module_enabled('johncms/notifications') %}
+{% set show_sign_in = module_enabled('johncms/auth') %}
 <header class="site-topbar">
     <a class="site-control site-control--icon site-topbar__menu" href="#site-sidebar" data-site-nav-open aria-controls="site-sidebar" aria-expanded="false" aria-label="{{ d__('system', 'Menu') }}">
         {% include '@theme/components/icon.twig' with {name: 'menu'} only %}
@@ -69,18 +70,20 @@
                             </a>
                         </li>
                     {% endif %}
-                    {% if own_profile_url or show_notifications or can('admin.access') %}
+                    {% if show_sign_in and (own_profile_url or show_notifications or can('admin.access')) %}
                         <li><hr class="site-popover__divider"></li>
                     {% endif %}
-                    <li>
-                        <a class="site-popover__item site-popover__item--danger" href="/logout">
-                            {% include '@theme/components/icon.twig' with {name: 'log-out', size: 14} only %}
-                            <span>{{ d__('system', 'Exit') }}</span>
-                        </a>
-                    </li>
+                    {% if show_sign_in %}
+                        <li>
+                            <a class="site-popover__item site-popover__item--danger" href="/logout">
+                                {% include '@theme/components/icon.twig' with {name: 'log-out', size: 14} only %}
+                                <span>{{ d__('system', 'Exit') }}</span>
+                            </a>
+                        </li>
+                    {% endif %}
                 </ul>
             </details>
-        {% else %}
+        {% elseif show_sign_in %}
             <a class="site-control site-control--icon" href="/login/" aria-label="{{ d__('system', 'Log In') }}" title="{{ d__('system', 'Log In') }}">
                 {% include '@theme/components/icon.twig' with {name: 'log-in'} only %}
             </a>

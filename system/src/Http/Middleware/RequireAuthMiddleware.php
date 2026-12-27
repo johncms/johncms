@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace Johncms\Http\Middleware;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Http\ExceptionResponseFactory;
 use Johncms\Http\Request;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\Router\MiddlewareInterface;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -18,14 +20,23 @@ use Symfony\Component\HttpFoundation\Response;
  */
 final readonly class RequireAuthMiddleware implements MiddlewareInterface
 {
-    public function __construct(private CurrentUser $currentUser)
-    {
+    public function __construct(
+        private CurrentUser $currentUser,
+        private ExceptionResponseFactory $exceptionResponses,
+        private ModuleRegistry $modules,
+    ) {
     }
 
     public function handle(Request $request, callable $next): Response
     {
         if ($this->currentUser->isGuest()) {
-            redirect('/login');
+            if ($this->modules->isEnabled('johncms/auth')) {
+                redirect('/login');
+            }
+
+            return $this->exceptionResponses->forbidden(
+                $request->isXmlHttpRequest() || str_contains($request->headers->get('Accept', ''), 'application/json')
+            );
         }
 
         return $next($request);

@@ -8,7 +8,7 @@
 
 {% block content %}
     {% set actions = [{url: '/', label: d__('system', 'Home'), icon: 'house'}] %}
-    {% if not app.user.isValid %}
+    {% if not app.user.isValid and module_enabled('johncms/auth') %}
         {% set actions = [{url: '/login/', label: d__('system', 'Login'), icon: 'log-in'}]|merge(actions) %}
     {% endif %}
     {% include '@theme/components/error-page.twig' with {

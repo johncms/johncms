@@ -72,7 +72,7 @@
         </section>
     {% elseif refusal %}
         <div class="site-discussion__notice">{{ refusal }}</div>
-    {% elseif not app.user.isValid %}
+    {% elseif not app.user.isValid and module_enabled('johncms/auth') %}
         <div class="site-discussion__notice">
             {# The link to the login page is part of the translated string. #}
             {{ subject.wording.loginNotice|raw }}

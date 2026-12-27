@@ -6,7 +6,7 @@ msgstr ""
 #: themes/default/templates/admin/layouts/default.twig:30
 #: themes/default/templates/admin/layouts/default.twig:34
 #: themes/default/templates/admin/layouts/guest.twig:21
-#: themes/default/templates/components/site-topbar.twig:62
+#: themes/default/templates/components/site-topbar.twig:63
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:22
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:23
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
@@ -65,8 +65,8 @@ msgstr ""
 msgid "Registration and sign-in"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:38
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:134
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:64
@@ -90,7 +90,7 @@ msgstr ""
 msgid "Users"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:40
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:41
 #: themes/default/templates/admin/components/ui/filter-dropdown.twig:22
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:42
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:39
@@ -102,14 +102,14 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:41
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpWhoisController.php:26
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:168
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:276
@@ -129,20 +129,20 @@ msgstr ""
 msgid "Roles"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/BanListController.php:66
 msgid "Ban Panel"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:47
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
 #: modules/johncms/admin/templates/user/view.twig:55
 #: modules/johncms/admin/templates/users-cleanup.twig:31
@@ -150,17 +150,17 @@ msgstr ""
 msgid "Comments"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:47
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:34
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:60
 msgid "Database cleanup"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 msgid "Antiflood"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:50
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:93
 #: modules/johncms/admin/templates/user/view.twig:61
@@ -168,7 +168,7 @@ msgstr ""
 msgid "Karma"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:54
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:47
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:120
@@ -176,18 +176,18 @@ msgstr ""
 msgid "Modules"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:56
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 #: modules/johncms/admin/templates/user/view.twig:53
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 #: modules/johncms/admin/templates/users/delete-dialog.twig:47
 msgid "Forum"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 msgid "Collections"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:169
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:203
@@ -196,41 +196,41 @@ msgstr ""
 msgid "Advertisement"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 msgid "Consents"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/user/edit.twig:74
 msgid "Contacts"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
-#: modules/johncms/admin/templates/counter-form.twig:94
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
+#: modules/johncms/admin/templates/counter-form.twig:95
 msgid "Cookie banner"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:142
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:166
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:208
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:144
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:168
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:210
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:92
 msgid "Counters"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:64
 msgid "Manage modules"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:68
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:105
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:70
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:63
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:72
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:62
@@ -251,28 +251,28 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
 msgid "Smilies"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
 msgid "Language Settings"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:75
 #: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:31
 msgid "Maintenance"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:76
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
 msgstr ""
@@ -615,9 +615,9 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:198
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:86
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:152
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:60
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:71
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:128
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:62
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:73
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:130
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:49
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:65
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:104
@@ -840,44 +840,44 @@ msgstr ""
 msgid "ERROR: Can not write file `captcha.local.php`"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:87
 msgid "Enter the name of the counter"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:90
 msgid "Paste the code of the counter"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:98
 msgid "The counter is saved"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:98
 msgid "The counter is added"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:107
 msgid "The counter is turned on"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:107
 msgid "The counter is turned off"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:143
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:156
 msgid "The counter is deleted"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:167
 msgid "Edit counter"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:167
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
@@ -2354,28 +2354,28 @@ msgstr ""
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
 msgstr ""
 
-#: modules/johncms/admin/templates/counter-form.twig:101
+#: modules/johncms/admin/templates/counter-form.twig:103
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
 msgstr ""
 
-#: modules/johncms/admin/templates/counter-form.twig:104
+#: modules/johncms/admin/templates/counter-form.twig:106
 msgid "The code on every page"
 msgstr ""
 
-#: modules/johncms/admin/templates/counter-form.twig:104
+#: modules/johncms/admin/templates/counter-form.twig:106
 msgid "The usual choice for an analytics service."
 msgstr ""
 
-#: modules/johncms/admin/templates/counter-form.twig:105
+#: modules/johncms/admin/templates/counter-form.twig:107
 msgid "Its own code on the homepage"
 msgstr ""
 
-#: modules/johncms/admin/templates/counter-form.twig:105
+#: modules/johncms/admin/templates/counter-form.twig:107
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
 msgstr ""
 
-#: modules/johncms/admin/templates/counter-form.twig:108
+#: modules/johncms/admin/templates/counter-form.twig:110
 msgid "The second code on every page"
 msgstr ""
 

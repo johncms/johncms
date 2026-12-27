@@ -91,7 +91,9 @@
                     {% if not banner_enabled %}
                         <div class="alert alert-warning mb-0 small">
                             {{ __('The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads.') }}
-                            <a href="/admin/cookie-banner" class="alert-link">{{ __('Cookie banner') }}</a>
+                            {% if module_enabled('johncms/consent') %}
+                                <a href="/admin/cookie-banner" class="alert-link">{{ __('Cookie banner') }}</a>
+                            {% endif %}
                         </div>
                     {% endif %}
                 </div>

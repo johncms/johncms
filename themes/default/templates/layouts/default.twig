@@ -103,5 +103,8 @@
             </div>
         </template>
     {% endif %}
-    {% include '@theme/components/site-cookie-consent.twig' only %}
+    {# The template calls a function of the module, so without the module it cannot even be compiled. #}
+    {% if module_enabled('johncms/consent') %}
+        {% include '@theme/components/site-cookie-consent.twig' only %}
+    {% endif %}
 {% endblock %}

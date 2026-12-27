@@ -9,6 +9,7 @@ use Johncms\Modules\Admin\Application\UseCases\GetCounterListUseCase;
 use Johncms\Modules\Admin\Application\UseCases\ManageCounterUseCase;
 use Johncms\Modules\Admin\Application\UseCases\SaveCounterUseCase;
 use Johncms\Modules\Admin\Domain\Models\Counter;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
@@ -33,6 +34,7 @@ final readonly class CountersController
         private ManageCounterUseCase $manageCounter,
         private CounterRowMapper $rowMapper,
         private Session $session,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -174,7 +176,7 @@ final readonly class CountersController
             'name_length'    => self::NAME_LENGTH,
             // The legacy mode, the second code everywhere, is offered only to a counter that has it.
             'legacy_mode'    => $counter?->mode === self::MODE_SECOND_EVERYWHERE,
-            'banner_enabled' => ! empty(config('johncms')['cookie_banner_enabled']),
+            'banner_enabled' => $this->modules->isEnabled('johncms/consent') && ! empty(config('johncms')['cookie_banner_enabled']),
             // What is saved, previewed in an isolated frame on the edit page.
             'saved'          => $counter === null ? null : ['link1' => $counter->link1, 'link2' => $counter->link2],
         ]);

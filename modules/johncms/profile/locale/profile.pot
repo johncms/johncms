@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "X-Domain: profile\n"
 
-#: themes/default/templates/components/site-topbar.twig:25
-#: themes/default/templates/components/site-topbar.twig:45
+#: themes/default/templates/components/site-topbar.twig:26
+#: themes/default/templates/components/site-topbar.twig:46
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:42
 #: modules/johncms/profile/src/Application/Controllers/AccountController.php:28
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:67
@@ -13,7 +13,7 @@ msgstr ""
 msgid "My Account"
 msgstr ""
 
-#: themes/default/templates/components/site-topbar.twig:37
+#: themes/default/templates/components/site-topbar.twig:38
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
 msgstr ""
@@ -680,11 +680,11 @@ msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/card.twig:104
+#: modules/johncms/profile/templates/public/card.twig:105
 msgid "Sign in to see the whole profile"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/card.twig:116
+#: modules/johncms/profile/templates/public/card.twig:118
 #: modules/johncms/profile/templates/public/view.twig:269
 msgid "all %s"
 msgstr ""

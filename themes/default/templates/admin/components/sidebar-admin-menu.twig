@@ -10,7 +10,8 @@
     @var array sys_menu    The same for the "System" section.
 
     Entering the panel opens no screen of it by itself: each line is shown by the permission its
-    screen asks, so the moderator of one module sees only what they may open.
+    screen asks, so the moderator of one module sees only what they may open. A line that names a
+    module is there only while that module is switched on.
 #}
 {% set counters = admin_counters() %}
 {% set can_manage_site = can('admin.settings.manage') %}
@@ -53,12 +54,12 @@
         title: d__('admin', 'Modules'),
         active: module_menu,
         items: [
-            {key: 'forum', url: '/admin/forum', icon: 'messages-square', title: d__('admin', 'Forum'), shown: can('forum.sections.manage')},
-            {key: 'collections', url: '/admin/collections', icon: 'layout-grid', title: d__('admin', 'Collections'), shown: can('collections.manage')},
+            {key: 'forum', module: 'johncms/forum', url: '/admin/forum', icon: 'messages-square', title: d__('admin', 'Forum'), shown: can('forum.sections.manage')},
+            {key: 'collections', module: 'johncms/collections', url: '/admin/collections', icon: 'layout-grid', title: d__('admin', 'Collections'), shown: can('collections.manage')},
             {key: 'ads', url: '/admin/ads', icon: 'megaphone', title: d__('admin', 'Advertisement'), shown: can('admin.ads.manage')},
-            {key: 'consents', url: '/admin/consents', icon: 'clipboard-check', title: d__('admin', 'Consents'), shown: can('consent.manage')},
-            {key: 'contacts', url: '/admin/contacts', icon: 'inbox', title: d__('admin', 'Contacts'), shown: can('contacts.manage')},
-            {key: 'cookie_banner', url: '/admin/cookie-banner', icon: 'cookie', title: d__('admin', 'Cookie banner'), shown: can('consent.manage')},
+            {key: 'consents', module: 'johncms/consent', url: '/admin/consents', icon: 'clipboard-check', title: d__('admin', 'Consents'), shown: can('consent.manage')},
+            {key: 'contacts', module: 'johncms/contacts', url: '/admin/contacts', icon: 'inbox', title: d__('admin', 'Contacts'), shown: can('contacts.manage')},
+            {key: 'cookie_banner', module: 'johncms/consent', url: '/admin/cookie-banner', icon: 'cookie', title: d__('admin', 'Cookie banner'), shown: can('consent.manage')},
             {key: 'counters', url: '/admin/counters', icon: 'chart-column', title: d__('admin', 'Counters'), shown: can_manage_site},
             {key: 'modules', url: '/admin/modules', icon: 'puzzle', title: d__('admin', 'Manage modules'), shown: can('system.modules.manage')},
         ]|merge(module_items),
@@ -78,7 +79,7 @@
 ] %}
 
 {% for section in sections %}
-    {% set items = section.items|filter(item => item.shown ?? true) %}
+    {% set items = section.items|filter(item => (item.shown ?? true) and (item.module is not defined or module_enabled(item.module))) %}
     {% if items is not empty %}
         <div class="admin-nav__section">{{ section.title }}</div>
         {% for item in items %}

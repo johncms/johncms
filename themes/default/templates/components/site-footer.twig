@@ -6,7 +6,7 @@
     (d__('system', 'Cookie Policy')): config('johncms.cookie_policy_url')|default('')
 }|filter(url => url is not empty) %}
 {# Opens the cookie banner again (site-cookie-consent.twig), to change the choice made in it. #}
-{% set cookie_settings = config('johncms.cookie_banner_enabled') and config('johncms.cookie_banner_necessary') %}
+{% set cookie_settings = module_enabled('johncms/consent') and config('johncms.cookie_banner_enabled') and config('johncms.cookie_banner_necessary') %}
 {% set counters = analytics() %}
 {#
     Counters come first and alone: their height is unknown and many of them draw nothing, so no

@@ -1,5 +1,5 @@
 {# The account of a signed-in user lives in the topbar; the sidebar invites a guest to sign in. #}
-{% if not app.user.isValid %}
+{% if not app.user.isValid and module_enabled('johncms/auth') %}
     <div class="site-user site-user--guest">
         <a class="site-user__summary" href="/login/">
             {% include '@theme/components/icon.twig' with {name: 'log-in', size: 14} only %}

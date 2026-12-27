@@ -1125,7 +1125,7 @@ msgid "Finish signing up"
 msgstr ""
 
 #: system/src/Http/Controller/StyleGuideController.php:18
-#: themes/default/templates/components/site-topbar.twig:68
+#: themes/default/templates/components/site-topbar.twig:69
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
 msgstr ""
@@ -1474,18 +1474,18 @@ msgstr ""
 msgid "%d files"
 msgstr ""
 
-#: system/src/Modules/ModuleInstallService.php:437
+#: system/src/Modules/ModuleInstallService.php:440
 #, php-format
 msgid "The installation of \"%s\" did not finish. Install it again, or uninstall it."
 msgstr ""
 
-#: system/src/Modules/ModuleInstallService.php:450
+#: system/src/Modules/ModuleInstallService.php:453
 #: system/src/Modules/ModuleRegistry.php:329
 #, php-format
 msgid "The alias \"%s\" is reserved: it names %s."
 msgstr ""
 
-#: system/src/Modules/ModuleInstallService.php:455
+#: system/src/Modules/ModuleInstallService.php:458
 #: system/src/Modules/ModuleRegistry.php:342
 #, php-format
 msgid "The alias \"%s\" is already held by the module \"%s\"."
@@ -1872,20 +1872,20 @@ msgstr ""
 #: themes/default/templates/admin/components/topbar.twig:65
 #: themes/default/templates/admin/components/topbar.twig:82
 #: themes/default/templates/admin/components/ui/toasts.twig:7
-#: themes/default/templates/components/site-topbar.twig:19
-#: themes/default/templates/components/site-topbar.twig:53
+#: themes/default/templates/components/site-topbar.twig:20
+#: themes/default/templates/components/site-topbar.twig:54
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
 #: themes/default/templates/components/toasts.twig:6
 msgid "Notifications"
 msgstr ""
 
 #: themes/default/templates/admin/components/topbar.twig:106
-#: themes/default/templates/components/site-topbar.twig:78
+#: themes/default/templates/components/site-topbar.twig:80
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:28
 #: modules/johncms/admin/src/Application/Controllers/LogoutController.php:22
 #: modules/johncms/admin/templates/logout-dialog.twig:3
 #: modules/johncms/admin/templates/logout-dialog.twig:12
-#: modules/johncms/profile/templates/public/account.twig:93
+#: modules/johncms/profile/templates/public/account.twig:94
 msgid "Exit"
 msgstr ""
 
@@ -2216,13 +2216,13 @@ msgid "Share"
 msgstr ""
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
-#: themes/default/templates/components/site-topbar.twig:7
+#: themes/default/templates/components/site-topbar.twig:8
 #: themes/default/templates/layouts/default.twig:19
 msgid "Menu"
 msgstr ""
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
-#: themes/default/templates/components/site-topbar.twig:84
+#: themes/default/templates/components/site-topbar.twig:87
 #: modules/johncms/forum/templates/public/topic.twig:329
 #: modules/johncms/homepage/templates/public/index.twig:31
 msgid "Log In"
