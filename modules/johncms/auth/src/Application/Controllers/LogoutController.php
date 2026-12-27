@@ -6,6 +6,7 @@ namespace Johncms\Modules\Auth\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Auth\Session\SignInManager;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
@@ -17,6 +18,7 @@ final readonly class LogoutController
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private SignInManager $signInManager,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -36,7 +38,9 @@ final readonly class LogoutController
 
         $referer = $request->server->getString('HTTP_REFERER', (string) config('johncms.homeurl'));
 
-        $this->navChain->add(d__('profile', 'My Account'), '/profile/account');
+        if ($this->modules->isEnabled('johncms/profile')) {
+            $this->navChain->add(d__('profile', 'My Account'), '/profile/account');
+        }
         $this->navChain->add(__('Logout'));
 
         return new ViewResponse(

@@ -44,11 +44,17 @@
                         <tr>
                             <td class="text-muted">{{ item.id }}</td>
                             <td>
-                                {% if item.user_name %}
-                                    <a href="/profile/{{ item.user_id }}" class="text-nowrap">
+                                {% set item_url = item.user_name ? profile_url(item.user_id) : null %}
+                                {% if item_url %}
+                                    <a href="{{ item_url }}" class="text-nowrap">
                                         {% include '@admin/components/ui/icon.twig' with {name: 'user', size: 14} only %}
                                         {{ item.user_name }}
                                     </a>
+                                {% elseif item.user_name %}
+                                    <span class="text-nowrap">
+                                        {% include '@admin/components/ui/icon.twig' with {name: 'user', size: 14} only %}
+                                        {{ item.user_name }}
+                                    </span>
                                 {% elseif item.user_id %}
                                     {# The account is deleted: its id is all that is left, and there is no profile to open. #}
                                     <span class="text-nowrap text-body-secondary">

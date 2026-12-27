@@ -12,10 +12,12 @@
 {% extends '@admin/layouts/default.twig' %}
 
 {% block page_actions %}
-    <a href="{{ catalog_url }}" class="btn btn-outline-secondary">
-        {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
-        {{ __('Catalogue on the site') }}
-    </a>
+    {% if module_enabled('johncms/help') %}
+        <a href="{{ catalog_url }}" class="btn btn-outline-secondary">
+            {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+            {{ __('Catalogue on the site') }}
+        </a>
+    {% endif %}
     <form method="post" action="{{ form_action }}" class="d-inline">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
         <button type="submit" class="btn btn-outline-secondary" title="{{ __('The list is built again when this page is opened; build it now if a picture does not show up.') }}">

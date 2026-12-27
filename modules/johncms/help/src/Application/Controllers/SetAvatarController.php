@@ -16,6 +16,7 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Image\ImageProcessingException;
 use Johncms\Image\ImageProcessorInterface;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Storage\StorageException;
@@ -29,6 +30,7 @@ final readonly class SetAvatarController
         private CurrentUser $currentUser,
         private UserImages $userImages,
         private ImageProcessorInterface $imageProcessor,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -95,7 +97,9 @@ final readonly class SetAvatarController
                     'title'         => $pageTitle,
                     'type'          => 'alert-success',
                     'message'       => __('Avatar has been successfully applied'),
-                    'back_url'      => '/profile/' . $this->currentUser->id() . '/edit',
+                    'back_url'      => $this->modules->isEnabled('johncms/profile')
+                        ? '/profile/' . $this->currentUser->id() . '/edit'
+                        : '/help/avatars/',
                     'back_url_name' => __('Continue'),
                 ]
             );

@@ -66,7 +66,7 @@ final class SiteRuntime implements RuntimeExtensionInterface
      */
     public function moduleEnabled(string $key): bool
     {
-        return isset($this->modules->enabled()[$key]);
+        return $this->modules->isEnabled($key);
     }
 
     /**

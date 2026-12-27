@@ -6,6 +6,10 @@ namespace Tests\Unit\Sitemap;
 
 use Closure;
 use Johncms\Config\ConfigRepository;
+use Johncms\Modules\Manifest\ModuleManifest;
+use Johncms\Modules\ModuleRegistry;
+use Johncms\Modules\ModuleRepositoryInterface;
+use Johncms\Modules\ModuleStateStore;
 use Johncms\Sitemap\CoreUrlsProvider;
 use Johncms\Sitemap\RobotsTxtUpdater;
 use Johncms\Sitemap\SitemapGenerator;
@@ -61,6 +65,24 @@ final class SitemapGeneratorTest extends TestCase
                 'https://example.com/online/',
             ],
             $this->locations('sitemap-core-1.xml')
+        );
+    }
+
+    /** The address of a module that is switched off answers 404, and has no place in the sitemap. */
+    public function testTheSectionOfADisabledModuleIsLeftOut(): void
+    {
+        $entries = iterator_to_array(
+            (new CoreUrlsProvider($this->modules(['news', 'forum'])))->getEntries('https://example.com'),
+            false
+        );
+
+        self::assertEquals(
+            [
+                new SitemapUrlEntry('https://example.com/'),
+                new SitemapUrlEntry('https://example.com/news/'),
+                new SitemapUrlEntry('https://example.com/forum/'),
+            ],
+            $entries
         );
     }
 
@@ -328,12 +350,30 @@ final class SitemapGeneratorTest extends TestCase
     private function generator(SitemapUrlProviderInterface ...$providers): SitemapGenerator
     {
         return new SitemapGenerator(
-            new CoreUrlsProvider(),
+            new CoreUrlsProvider($this->modules()),
             $providers,
             new RobotsTxtUpdater($this->publicPath, $this->publicPath . 'robots.txt.dist'),
             $this->publicPath,
             $this->cachePath,
         );
+    }
+
+    /**
+     * @param list<string> $enabled Aliases of the modules switched on.
+     */
+    private function modules(
+        array $enabled = ['news', 'forum', 'community', 'guestbook', 'downloads', 'library', 'help', 'online'],
+    ): ModuleRegistry {
+        $manifests = [];
+        foreach ($enabled as $alias) {
+            $key = 'johncms/' . $alias;
+            $manifests[$key] = new ModuleManifest(key: $key, alias: $alias, path: $this->root, name: $alias);
+        }
+
+        $repository = $this->createStub(ModuleRepositoryInterface::class);
+        $repository->method('all')->willReturn($manifests);
+
+        return new ModuleRegistry($repository, new ModuleStateStore($this->root . 'no-state.php'), array_keys($manifests));
     }
 
     /**

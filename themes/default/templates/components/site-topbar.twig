@@ -2,6 +2,7 @@
 {% set unread = notifications.all|default(0) %}
 {# Null while the module of the profiles is switched off: its pages and its translations are gone. #}
 {% set own_profile_url = app.user.isValid ? profile_url(app.user.id) : null %}
+{% set show_notifications = module_enabled('johncms/notifications') %}
 <header class="site-topbar">
     <a class="site-control site-control--icon site-topbar__menu" href="#site-sidebar" data-site-nav-open aria-controls="site-sidebar" aria-expanded="false" aria-label="{{ d__('system', 'Menu') }}">
         {% include '@theme/components/icon.twig' with {name: 'menu'} only %}
@@ -14,10 +15,12 @@
             {% include '@theme/components/site-preferences.twig' only %}
         </div>
         {% if app.user.isValid %}
-            <a class="site-control site-control--icon site-topbar__bell{{ unread ? ' site-topbar__bell--unread' }}" href="/notifications/" data-site-notifications data-site-notifications-count="{{ unread }}" data-site-notifications-open aria-controls="site-notifications" data-notifications-label="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread|format_number }}" title="{{ d__('system', 'Notifications') }}">
-                {% include '@theme/components/icon.twig' with {name: 'bell', class: 'site-topbar__bell-icon'} only %}
-                <span class="site-topbar__bell-count" dir="ltr" aria-hidden="true" data-site-notifications-count-label{% if not unread %} hidden{% endif %}>{{ unread > 9 ? 9|format_number ~ '+' : unread|format_number }}</span>
-            </a>
+            {% if show_notifications %}
+                <a class="site-control site-control--icon site-topbar__bell{{ unread ? ' site-topbar__bell--unread' }}" href="/notifications/" data-site-notifications data-site-notifications-count="{{ unread }}" data-site-notifications-open aria-controls="site-notifications" data-notifications-label="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread|format_number }}" title="{{ d__('system', 'Notifications') }}">
+                    {% include '@theme/components/icon.twig' with {name: 'bell', class: 'site-topbar__bell-icon'} only %}
+                    <span class="site-topbar__bell-count" dir="ltr" aria-hidden="true" data-site-notifications-count-label{% if not unread %} hidden{% endif %}>{{ unread > 9 ? 9|format_number ~ '+' : unread|format_number }}</span>
+                </a>
+            {% endif %}
             <details class="site-popover site-popover--account" data-site-popover data-site-account>
                 <summary class="site-topbar__account" aria-label="{{ own_profile_url ? d__('profile', 'My Account') ~ ': ' }}{{ app.user.name }}">
                     <img class="site-avatar site-topbar__avatar" src="{{ avatar(app.user.id) }}" alt="" width="24" height="24">
@@ -43,13 +46,15 @@
                             </a>
                         </li>
                     {% endif %}
-                    <li>
-                        <a class="site-popover__item" href="/notifications/" data-site-notifications-open aria-controls="site-notifications">
-                            {% include '@theme/components/icon.twig' with {name: 'bell', size: 14} only %}
-                            <span>{{ d__('system', 'Notifications') }}</span>
-                            <span class="site-nav__badge" dir="ltr" data-site-notifications-badge{% if not unread %} hidden{% endif %}>{{ unread|format_number }}</span>
-                        </a>
-                    </li>
+                    {% if show_notifications %}
+                        <li>
+                            <a class="site-popover__item" href="/notifications/" data-site-notifications-open aria-controls="site-notifications">
+                                {% include '@theme/components/icon.twig' with {name: 'bell', size: 14} only %}
+                                <span>{{ d__('system', 'Notifications') }}</span>
+                                <span class="site-nav__badge" dir="ltr" data-site-notifications-badge{% if not unread %} hidden{% endif %}>{{ unread|format_number }}</span>
+                            </a>
+                        </li>
+                    {% endif %}
                     {% if can('admin.access') %}
                         <li>
                             <a class="site-popover__item" href="/admin/">
@@ -64,7 +69,9 @@
                             </a>
                         </li>
                     {% endif %}
-                    <li><hr class="site-popover__divider"></li>
+                    {% if own_profile_url or show_notifications or can('admin.access') %}
+                        <li><hr class="site-popover__divider"></li>
+                    {% endif %}
                     <li>
                         <a class="site-popover__item site-popover__item--danger" href="/logout">
                             {% include '@theme/components/icon.twig' with {name: 'log-out', size: 14} only %}

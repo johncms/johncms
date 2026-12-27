@@ -9,6 +9,7 @@ use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Mail\Application\UseCases\GetAttachedFilesUseCase;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 
 final readonly class FilesController
@@ -18,6 +19,7 @@ final readonly class FilesController
         private GetAttachedFilesUseCase $getAttachedFilesUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -29,7 +31,9 @@ final readonly class FilesController
             redirect($pageRedirect->url, $pageRedirect->status);
         }
 
-        $this->navChain->add(__('My Account'), '/profile/account');
+        if ($this->modules->isEnabled('johncms/profile')) {
+            $this->navChain->add(__('My Account'), '/profile/account');
+        }
         $this->navChain->add(__('Messages'), '/mail');
         $this->navChain->add(__('Files'));
         $meta = new PageMeta(__('Files'), $pagination->getCurrentPage());

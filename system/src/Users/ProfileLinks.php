@@ -56,6 +56,6 @@ final readonly class ProfileLinks implements ProfileLinksInterface
 
     private function moduleEnabled(): bool
     {
-        return isset($this->modules->enabled()[self::MODULE]);
+        return $this->modules->isEnabled(self::MODULE);
     }
 }

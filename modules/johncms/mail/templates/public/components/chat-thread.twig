@@ -8,12 +8,13 @@
     @var unread_marker int
 #}
 {% set peer = chat.peer %}
+{% set peer_url = profile_url(peer.id) %}
 <div class="site-mail-thread">
     <header class="site-mail-head">
         <a href="/mail" class="btn btn-sm btn-icon site-mail-head__back" data-mail-back aria-label="{{ __('All conversations') }}">
             {% include '@theme/components/icon.twig' with {name: 'arrow-left', size: 18} only %}
         </a>
-        <a class="site-mail-head__peer" href="/profile/{{ peer.id }}/">
+        <{{ peer_url ? 'a' : 'div' }} class="site-mail-head__peer"{% if peer_url %} href="{{ peer_url }}"{% endif %}>
             <span class="site-mail-avatar{{ peer.online ? ' is-online' : '' }}">
                 <img src="{{ avatar(peer.id) }}" width="40" height="40" alt="">
             </span>
@@ -27,16 +28,18 @@
                     {%- endif -%}
                 </small>
             </span>
-        </a>
+        </{{ peer_url ? 'a' : 'div' }}>
         <details class="site-popover site-mail-head__menu" data-site-popover>
             <summary class="btn btn-sm btn-icon" aria-label="{{ __('Actions') }}">
                 {% include '@theme/components/icon.twig' with {name: 'ellipsis', size: 18} only %}
             </summary>
             <div class="site-popover__panel">
-                <a class="site-popover__item" href="/profile/{{ peer.id }}/">
-                    {% include '@theme/components/icon.twig' with {name: 'user', size: 15} only %}
-                    <span>{{ __('Profile') }}</span>
-                </a>
+                {% if peer_url %}
+                    <a class="site-popover__item" href="{{ peer_url }}">
+                        {% include '@theme/components/icon.twig' with {name: 'user', size: 15} only %}
+                        <span>{{ __('Profile') }}</span>
+                    </a>
+                {% endif %}
                 {% include '@mail/public/components/block-form.twig' with {
                     user_id: peer.id,
                     name: peer.name,

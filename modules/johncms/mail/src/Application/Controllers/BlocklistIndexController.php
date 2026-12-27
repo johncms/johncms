@@ -7,6 +7,7 @@ namespace Johncms\Modules\Mail\Application\Controllers;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Mail\Application\UseCases\GetBlocklistUseCase;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 
 final readonly class BlocklistIndexController
@@ -15,12 +16,15 @@ final readonly class BlocklistIndexController
         private NavChain $navChain,
         private GetBlocklistUseCase $blocklist,
         private Session $session,
+        private ModuleRegistry $modules,
     ) {
     }
 
     public function __invoke(): ViewResponse
     {
-        $this->navChain->add(__('My Account'), '/profile/account');
+        if ($this->modules->isEnabled('johncms/profile')) {
+            $this->navChain->add(__('My Account'), '/profile/account');
+        }
         $this->navChain->add(__('Messages'), '/mail');
         $this->navChain->add(__('Blacklist'));
 

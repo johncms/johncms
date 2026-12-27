@@ -5,6 +5,7 @@
     @param array notifications Unread counters, as the notifications() function returns them.
 #}
 {% set unread = notifications.all|default(0) %}
+{% set show_notifications = module_enabled('johncms/notifications') %}
 {% set languages = config('johncms.lng_list')|default({}) %}
 {% set theme_title = app.dark_scheme ? d__('system', 'Set Light Theme') : d__('system', 'Set Dark Theme') %}
 <header class="admin-topbar">
@@ -58,11 +59,13 @@
         </button>
 
         {% if app.user.isValid %}
-            <a href="/admin/notifications" data-admin-offcanvas data-admin-offcanvas-target="admin-notifications" aria-controls="admin-notifications" class="admin-topbar__btn admin-topbar__btn--icon{{ unread ? ' admin-topbar__btn--dot' }}"
-               data-notifications-bell data-notifications-label="{{ d__('system', 'Notifications') }}"
-               title="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread }}">
-                {% include '@admin/components/ui/icon.twig' with {name: 'bell'} only %}
-            </a>
+            {% if show_notifications %}
+                <a href="/admin/notifications" data-admin-offcanvas data-admin-offcanvas-target="admin-notifications" aria-controls="admin-notifications" class="admin-topbar__btn admin-topbar__btn--icon{{ unread ? ' admin-topbar__btn--dot' }}"
+                   data-notifications-bell data-notifications-label="{{ d__('system', 'Notifications') }}"
+                   title="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'bell'} only %}
+                </a>
+            {% endif %}
 
             <div class="dropdown">
                 <button type="button" class="admin-topbar__account" data-bs-toggle="dropdown" aria-expanded="false">
@@ -72,13 +75,15 @@
                 </button>
                 <ul class="dropdown-menu dropdown-menu-end">
                     <li><h6 class="dropdown-header">{{ app.user.name }}</h6></li>
-                    <li>
-                        <a class="dropdown-item" href="/admin/notifications" data-admin-offcanvas data-admin-offcanvas-target="admin-notifications" aria-controls="admin-notifications">
-                            {% include '@admin/components/ui/icon.twig' with {name: 'bell', size: 14} only %}
-                            <span class="flex-grow-1">{{ d__('system', 'Notifications') }}</span>
-                            <span class="badge text-bg-danger{{ not unread ? ' d-none' }}" data-notifications-badge{% if not unread %} hidden{% endif %}>{{ unread }}</span>
-                        </a>
-                    </li>
+                    {% if show_notifications %}
+                        <li>
+                            <a class="dropdown-item" href="/admin/notifications" data-admin-offcanvas data-admin-offcanvas-target="admin-notifications" aria-controls="admin-notifications">
+                                {% include '@admin/components/ui/icon.twig' with {name: 'bell', size: 14} only %}
+                                <span class="flex-grow-1">{{ d__('system', 'Notifications') }}</span>
+                                <span class="badge text-bg-danger{{ not unread ? ' d-none' }}" data-notifications-badge{% if not unread %} hidden{% endif %}>{{ unread }}</span>
+                            </a>
+                        </li>
+                    {% endif %}
                     {% set own_profile_url = can('users.view') ? '/admin/users/' ~ app.user.id : profile_url(app.user.id) %}
                     {% if own_profile_url %}
                         <li>

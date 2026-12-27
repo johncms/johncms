@@ -14,6 +14,7 @@ use Johncms\Modules\Album\Application\UseCases\GetUserAlbumsUseCase;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Enums\AlbumImageVariant;
 use Johncms\NavChain;
+use Johncms\Users\ProfileLinksInterface;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class UserAlbumsController
@@ -23,6 +24,7 @@ final readonly class UserAlbumsController
         private CurrentUser $currentUser,
         private GetUserAlbumsUseCase $useCase,
         private AlbumMessages $messages,
+        private ProfileLinksInterface $profileLinks,
     ) {
     }
 
@@ -94,7 +96,7 @@ final readonly class UserAlbumsController
                     'id'             => $owner->id,
                     'nick'           => $owner->name,
                     'user_is_online' => $owner->is_online,
-                    'album_url'      => '/profile/' . $owner->id,
+                    'profile_url'    => $this->profileLinks->urlOf($owner->id),
                     'count_albums'   => $result->albums->count(),
                     'count'          => $totalPhotos,
                 ],

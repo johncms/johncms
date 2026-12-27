@@ -19,7 +19,7 @@
      data-language="{{ app.locale }}"
      data-toolbar="{{ toolbar|default('full') }}"
      data-upload-url="{{ allow_upload|default(false) ? upload_url|default('') : '' }}"
-     {% if app.user.isValid %}data-mentions-url="/profile/mentions"{% endif %}
+     {% if app.user.isValid and module_enabled('johncms/profile') %}data-mentions-url="/profile/mentions"{% endif %}
      data-smilies-url="{{ smilies_picker_url() }}"
      data-smilies-label="{{ d__('system', 'Smilies') }}"
      data-smilies-loading-message="{{ d__('system', 'Loading the smilies…') }}"

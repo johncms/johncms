@@ -19,8 +19,10 @@
             <span>{{ tab.name }}</span>
         </a>
     {% endfor %}
-    <a href="/profile/settings/mail" class="nav-link site-mail-nav__settings" title="{{ __('Who can write to me') }}">
-        {% include '@theme/components/icon.twig' with {name: 'settings', size: 15} only %}
-        <span class="site-mail-nav__settings-text">{{ __('Who can write to me') }}</span>
-    </a>
+    {% if module_enabled('johncms/profile') %}
+        <a href="/profile/settings/mail" class="nav-link site-mail-nav__settings" title="{{ __('Who can write to me') }}">
+            {% include '@theme/components/icon.twig' with {name: 'settings', size: 15} only %}
+            <span class="site-mail-nav__settings-text">{{ __('Who can write to me') }}</span>
+        </a>
+    {% endif %}
 </nav>

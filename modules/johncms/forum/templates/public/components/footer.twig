@@ -17,8 +17,10 @@
             <span class="site-forum-foot__count" title="{{ __('Users / guests') }}">{{ online.online_u }}&#160;/&#160;{{ online.online_g }}</span>
         </div>
     {% endif %}
-    <div class="site-forum-foot__item">
-        {% include '@theme/components/icon.twig' with {name: 'book-open', size: 14} only %}
-        <a href="/help/?act=forum">{{ __('Forum rules') }}</a>
-    </div>
+    {% if module_enabled('johncms/help') %}
+        <div class="site-forum-foot__item">
+            {% include '@theme/components/icon.twig' with {name: 'book-open', size: 14} only %}
+            <a href="/help/?act=forum">{{ __('Forum rules') }}</a>
+        </div>
+    {% endif %}
 </div>

@@ -35,7 +35,7 @@ final readonly class CommunityIndexController
                 'title'      => $result->title,
                 'canonical'  => $this->canonicalUrls->build($request, '/community/'),
                 'page_title' => $result->pageTitle,
-                'show_online' => isset($this->modules->enabled()['johncms/online']),
+                'show_online' => $this->modules->isEnabled('johncms/online'),
                 'counters'   => [
                     'usersCount'    => $result->usersCount,
                     'newUsersCount' => $result->newUsersCount,

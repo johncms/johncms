@@ -4,8 +4,9 @@
     @var person \Johncms\Modules\Mail\Application\DTO\BlockedUserDTO
     @var meta   string Line under the name.
 #}
+{% set person_url = profile_url(person.id) %}
 <li class="site-mail-row">
-    <a href="/profile/{{ person.id }}/" class="site-mail-item">
+    <{{ person_url ? 'a' : 'div' }}{% if person_url %} href="{{ person_url }}"{% endif %} class="site-mail-item">
         <span class="site-mail-avatar{{ person.online ? ' is-online' : '' }}">
             <img src="{{ avatar(person.id) }}" width="44" height="44" alt="" loading="lazy">
         </span>
@@ -13,7 +14,7 @@
             <strong class="site-mail-item__name">{{ person.name }}</strong>
             <small class="site-mail-item__preview">{{ meta }}</small>
         </span>
-    </a>
+    </{{ person_url ? 'a' : 'div' }}>
     <div class="site-mail-row__actions">
         {% block actions %}{% endblock %}
     </div>

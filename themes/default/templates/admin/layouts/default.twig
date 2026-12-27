@@ -104,9 +104,11 @@
             </div>
         </div>
     </template>
-    <div class="offcanvas offcanvas-end admin-notifications" tabindex="-1" id="admin-notifications"
-         aria-labelledby="admin-notifications-title" data-admin-offcanvas-panel
-         data-admin-offcanvas-navigation="/admin/notifications"></div>
+    {% if module_enabled('johncms/notifications') %}
+        <div class="offcanvas offcanvas-end admin-notifications" tabindex="-1" id="admin-notifications"
+             aria-labelledby="admin-notifications-title" data-admin-offcanvas-panel
+             data-admin-offcanvas-navigation="/admin/notifications"></div>
+    {% endif %}
     {# The modal the dialogs of the panel open in: see components/ui/dialog.twig. #}
     <div class="modal fade" id="admin-modal" tabindex="-1" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered"></div>

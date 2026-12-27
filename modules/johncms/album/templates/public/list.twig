@@ -15,7 +15,7 @@
 {% block page_subtitle %}
     <div class="site-page-heading__subtitle">
         <img class="site-album-avatar" src="{{ avatar(owner.id) }}" alt="" width="28" height="28">
-        <a class="site-album-owner-link" href="{{ owner.album_url }}">{{ owner.nick }}</a>
+        {% if owner.profile_url %}<a class="site-album-owner-link" href="{{ owner.profile_url }}">{{ owner.nick }}</a>{% else %}<span>{{ owner.nick }}</span>{% endif %}
         <span>
             {{ n__('%d album', '%d albums', owner.count_albums)|format(owner.count_albums) }}
             <span aria-hidden="true">·</span>

@@ -20,6 +20,7 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\Users\LoginName;
 use Johncms\Users\User;
 use Johncms\Validator\Rules\EmailAddress;
@@ -59,6 +60,7 @@ final readonly class ExternalAuthController
         private ValidatorInterface $validator,
         private SiteBaseUrl $siteUrl,
         private RegistrationSettings $registrationSettings,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -241,7 +243,7 @@ final readonly class ExternalAuthController
 
         $this->authenticate->link($userId, $provider, $identity);
 
-        redirect('/profile/accounts');
+        redirect($this->modules->isEnabled('johncms/profile') ? '/profile/accounts' : '/');
     }
 
     private function askForProfile(string $provider, ExternalIdentityDTO $identity): ViewResponse

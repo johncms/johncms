@@ -19,6 +19,7 @@ use Johncms\Modules\Mail\Application\UseCases\GetChatUseCase;
 use Johncms\Modules\Mail\Application\UseCases\SendMessageUseCase;
 use Johncms\Modules\Mail\Domain\MessageAction;
 use Johncms\Http\Session;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 use Johncms\View\RendererInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
@@ -41,6 +42,7 @@ final readonly class ChatController
         private RendererInterface $renderer,
         private NavChain $navChain,
         private Session $session,
+        private ModuleRegistry $modules,
     ) {
     }
 
@@ -197,7 +199,9 @@ final readonly class ChatController
         $chat = $this->load($request, $id, markRead: $error === null);
         $search = mb_substr($request->queryParam('recipient'), 0, self::SEARCH_LENGTH);
         $openedAtStart = $request->queryInt('from') === 0 && $request->queryInt('before') === 0;
-        $this->navChain->add(__('My Account'), '/profile/account');
+        if ($this->modules->isEnabled('johncms/profile')) {
+            $this->navChain->add(__('My Account'), '/profile/account');
+        }
         $this->navChain->add(__('Messages'), '/mail');
         if ($chat->peer !== null) {
             $this->navChain->add($chat->peer->name);

@@ -5,6 +5,9 @@ declare(strict_types=1);
 namespace Tests\Functional\Http;
 
 use Dom\HTMLDocument;
+use Johncms\Content\ContentContext;
+use Johncms\Content\Html\HtmlFragment;
+use Johncms\Mentions\MentionTransformer;
 use Johncms\Modules\Collections\Application\Services\CollectionDeclarationsSynchronizer;
 use Johncms\Modules\ModuleRegistry;
 use Johncms\Modules\ModuleState;
@@ -55,6 +58,88 @@ final class DisabledModuleLinksTest extends FunctionalTestCase
         self::assertNull($page->querySelector('.site-sidebar a[href="/online/"]'));
         self::assertNotNull($page->querySelector('.site-sidebar__foot--preferences .site-sidebar__preferences'));
         self::assertNull($this->page('/admin/', $admin)->querySelector('.admin-sidebar a[href="/online/"]'));
+    }
+
+    public function testMessagesDoNotLeadToTheProfiles(): void
+    {
+        $user = FunctionalUserFactory::create();
+        $peer = FunctionalUserFactory::create(['name' => 'Peer']);
+        self::assertNotNull($this->page('/mail/' . $peer->id, $user)->querySelector('.site-content a[href^="/profile/"]'));
+
+        $this->disable('johncms/profile');
+
+        foreach (['/mail/' . $peer->id, '/mail/files', '/mail/blocklist', '/logout'] as $uri) {
+            $page = $this->page($uri, $user);
+            self::assertNull($page->querySelector('a[href^="/profile"]'), $uri);
+            self::assertNull($page->querySelector('[data-mentions-url]'), $uri);
+        }
+        self::assertStringContainsString(
+            'Peer',
+            (string) $this->page('/mail/' . $peer->id, $user)->querySelector('div.site-mail-head__peer')?->textContent
+        );
+    }
+
+    public function testAlbumOwnerIsNamedWithoutALink(): void
+    {
+        $owner = FunctionalUserFactory::create(['name' => 'Owner']);
+        $uri = '/album/user/' . $owner->id;
+        self::assertNotNull($this->page($uri, $owner)->querySelector('.site-page-heading__subtitle a'));
+
+        $this->disable('johncms/profile');
+        $subtitle = $this->page($uri, $owner)->querySelector('.site-page-heading__subtitle');
+
+        self::assertNull($subtitle?->querySelector('a'));
+        self::assertStringContainsString('Owner', (string) $subtitle?->textContent);
+    }
+
+    public function testMentionsAreMarkedButNotLinked(): void
+    {
+        $this->page('/forum/', FunctionalUserFactory::create());
+        self::assertStringContainsString('href="/profile/@admin"', $this->mention());
+
+        $this->disable('johncms/profile');
+
+        self::assertSame('<p><span class="site-mention">@admin</span></p>', $this->mention());
+    }
+
+    public function testNotificationsLeaveBothHeaders(): void
+    {
+        $admin = FunctionalUserFactory::createSupervisor();
+        self::assertNotNull($this->page('/forum/', $admin)->querySelector('a[href="/notifications/"]'));
+        self::assertNotNull($this->page('/admin/', $admin)->querySelector('a[href="/admin/notifications"]'));
+
+        $this->disable('johncms/notifications');
+
+        $page = $this->page('/forum/', $admin);
+        self::assertNull($page->querySelector('a[href^="/notifications"], [data-site-notifications-panel]'));
+        self::assertNotNull($page->querySelector('[data-site-account] a[href="/logout"]'));
+        self::assertNull($this->page('/admin/', $admin)->querySelector('a[href^="/admin/notifications"], #admin-notifications'));
+    }
+
+    public function testRulesAndCataloguesOfTheHelpAreNotOffered(): void
+    {
+        $admin = FunctionalUserFactory::createSupervisor();
+        $pages = ['/forum/', '/profile/' . $admin->id . '/edit', '/admin/emoticons'];
+        // Without the menu: its items come from the module itself, loaded when the test booted.
+        $links = '.site-main a[href^="/help/"], .admin-main a[href^="/help/"]';
+        foreach ($pages as $uri) {
+            self::assertNotNull($this->page($uri, $admin)->querySelector($links), $uri);
+        }
+
+        $this->disable('johncms/help');
+
+        foreach ($pages as $uri) {
+            self::assertNull($this->page($uri, $admin)->querySelector($links), $uri);
+        }
+    }
+
+    private function mention(): string
+    {
+        $fragment = new HtmlFragment();
+        $document = $fragment->parse('<p>@admin</p>');
+        $this->container()->get(MentionTransformer::class)->transform($document, new ContentContext());
+
+        return $fragment->serialize($document);
     }
 
     /** Switches a module off in the registry of this process only; tearDown() reads the state anew. */

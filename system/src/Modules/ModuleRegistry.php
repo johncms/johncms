@@ -83,6 +83,12 @@ final class ModuleRegistry
         return $enabled;
     }
 
+    /** Whether the module is loaded, so that its pages answer and may be linked to. */
+    public function isEnabled(string $key): bool
+    {
+        return isset($this->enabled()[$key]);
+    }
+
     /**
      * Everything installed here, switched off included, and everything whose installation was
      * begun. Their tables exist — or are about to — so their migrations are part of the schema of
