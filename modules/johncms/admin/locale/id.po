@@ -4311,3 +4311,112 @@ msgstr "Perubahan berlaku saat peta situs dibuat berikutnya."
 msgid "Generate it now"
 msgstr "Buat sekarang"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Berkas situs sudah baru, tetapi basis datanya masih dari versi sebelumnya. Sebelum diperbarui, beberapa bagian mungkin tidak berfungsi."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Selesaikan pembaruan"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Tugas telah dimasukkan ke antrean"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "Untuk kasus khusus"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Pembaruan situs biasa tidak memerlukannya. Jalankan jika deskripsinya sesuai dengan kasus Anda."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Pembaruan sistem"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Penjadwal tugas (cron) tidak berjalan"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Tugas latar belakang tetap berada di antrean sampai penjadwal disiapkan."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Setelah berkas situs diganti dengan versi baru."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Buka"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Pembaruan sedang berjalan"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Pada situs besar, proses ini memakan waktu beberapa menit. Halaman akan menampilkan hasilnya sendiri. Anda dapat menutupnya: pembaruan tetap berjalan."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Situs sudah mutakhir"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Tidak ada lagi yang perlu dijalankan."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Proses terakhir berhenti karena kesalahan"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Perbaiki penyebab yang disebutkan dalam laporan di bawah, lalu jalankan lagi: yang sudah selesai akan dilewati."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Proses terakhir terputus"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Kemungkinan besar hosting membatasi lama kerja halaman. Jalankan lagi: yang sudah selesai akan dilewati. Jika terputus lagi, gunakan konsol."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Sistem sudah diperbarui. Tinggal satu langkah lagi:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Berkas situs sudah baru, tetapi basis datanya masih dari versi sebelumnya. Tekan tombol untuk memperbaruinya: tidak ada lagi yang perlu dijalankan."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Buat cadangan basis data terlebih dahulu."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Tanpa cadangan, pembaruan tidak dapat dibatalkan."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Situs besar? Gunakan konsol"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Jika basis data besar, pembaruan bisa berlangsung lebih lama daripada waktu yang diizinkan hosting untuk halaman dan terputus di tengah jalan. Perintah di konsol tidak memiliki batas itu:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Perintah untuk konsol"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Tidak punya akses ke konsol? Buat tugas cron dengan perintah ini di panel kontrol hosting, biarkan berjalan sekali, lalu hapus."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Laporan proses terakhir"
+

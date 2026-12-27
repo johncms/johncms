@@ -4347,3 +4347,112 @@ msgstr "Pakeitimai įsigalios kitą kartą generuojant svetainės struktūrą."
 msgid "Generate it now"
 msgstr "Generuoti dabar"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Svetainės failai nauji, o duomenų bazė dar likusi iš ankstesnės versijos. Kol ji neatnaujinta, kai kurie skyriai gali neveikti."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Užbaigti atnaujinimą"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Užduotis įtraukta į eilę"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "Ypatingais atvejais"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Įprastam svetainės atnaujinimui jų nereikia. Paleiskite užduotį, jei jos aprašymas atitinka jūsų atvejį."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Sistemos atnaujinimas"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Užduočių planuoklė (cron) neveikia"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Kol ji nesukonfigūruota, foninės užduotys lieka eilėje."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Pakeitus svetainės failus nauja versija."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Atidaryti"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Vyksta atnaujinimas"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Didelėje svetainėje tai trunka kelias minutes. Puslapis pats parodys rezultatą. Galite jį uždaryti: atnaujinimas tęsis."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Svetainė atnaujinta"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Daugiau nieko paleisti nereikia."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Paskutinis paleidimas sustojo dėl klaidos"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Pašalinkite toliau esančioje ataskaitoje nurodytą priežastį ir paleiskite iš naujo: tai, kas jau atlikta, praleidžiama."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Paskutinis paleidimas nutrūko"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Greičiausiai priegloba riboja puslapio veikimo laiką. Paleiskite iš naujo: tai, kas jau atlikta, praleidžiama. Jei vėl nutrūks, naudokite konsolę."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Sistema atnaujinta. Liko dar vienas žingsnis:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Svetainės failai nauji, o duomenų bazė dar likusi iš ankstesnės versijos. Paspauskite mygtuką, kad ją atnaujintumėte: daugiau nieko paleisti nereikia."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Pirmiausia pasidarykite atsarginę duomenų bazės kopiją."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Be jos atnaujinimo atšaukti nepavyks."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Didelė svetainė? Naudokite konsolę"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Jei duomenų bazė didelė, atnaujinimas gali trukti ilgiau, nei priegloba leidžia veikti puslapiui, ir nutrūkti pusiaukelėje. Konsolės komandai toks apribojimas netaikomas:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Komanda konsolei"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Neturite prieigos prie konsolės? Prieglobos valdymo skydelyje sukurkite cron užduotį su šia komanda, leiskite jai įvykti vieną kartą ir ištrinkite."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Paskutinio paleidimo ataskaita"
+

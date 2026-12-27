@@ -4323,3 +4323,112 @@ msgstr "Muudatused jõustuvad saidikaardi järgmisel loomisel."
 msgid "Generate it now"
 msgstr "Loo kohe"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Saidi failid on uued, kuid andmebaas pärineb veel eelmisest versioonist. Kuni seda pole uuendatud, ei pruugi mõned jaotised töötada."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Vii uuendamine lõpule"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Ülesanne lisati järjekorda"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "Erijuhtudel"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Saidi tavaliseks uuendamiseks pole neid vaja. Käivita ülesanne, kui selle kirjeldus sobib sinu olukorraga."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Süsteemi uuendamine"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Ülesannete ajasti (cron) ei tööta"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Taustaülesanded jäävad järjekorda, kuni see on seadistatud."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Pärast saidi failide asendamist uue versiooniga."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Ava"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Uuendamine käib"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Suurel saidil võtab see mitu minutit. Leht näitab tulemust ise. Võid lehe sulgeda: uuendamine jätkub."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Sait on ajakohane"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Rohkem pole vaja midagi käivitada."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Viimane käivitus peatus vea tõttu"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Kõrvalda allolevas aruandes toodud põhjus ja käivita uuesti: juba tehtu jäetakse vahele."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Viimane käivitus katkes"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Tõenäoliselt piirab veebimajutus lehe tööaega. Käivita uuesti: juba tehtu jäetakse vahele. Kui see jälle katkeb, kasuta konsooli."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Süsteem on uuendatud. Jäänud on veel üks samm:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Saidi failid on uued, kuid andmebaas pärineb veel eelmisest versioonist. Vajuta nuppu, et seda uuendada: rohkem pole vaja midagi käivitada."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Tee kõigepealt andmebaasist varukoopia."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Ilma selleta ei saa uuendamist tagasi võtta."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Suur sait? Kasuta konsooli"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Kui andmebaas on suur, võib uuendamine kesta kauem, kui veebimajutus lehel töötada lubab, ja katkeb poole peal. Konsoolikäsul sellist piirangut pole:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Käsk konsooli jaoks"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Konsoolile pole ligipääsu? Loo veebimajutuse juhtpaneelis selle käsuga cron-ülesanne, lase sel üks kord töötada ja kustuta see."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Viimase käivituse aruanne"
+

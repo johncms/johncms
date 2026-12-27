@@ -4311,3 +4311,112 @@ msgstr "變更將在下次產生網站地圖時生效。"
 msgid "Generate it now"
 msgstr "立即產生"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "網站檔案是新版本，但資料庫仍是舊版本。在更新資料庫之前，部分版塊可能無法正常運作。"
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "完成更新"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "工作已加入佇列"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "特殊情況"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "網站的一般更新不需要這些工作。如果說明符合您的情況，再執行相應工作。"
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "系統更新"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "工作排程器 (cron) 未執行"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "在完成設定之前，背景工作會一直留在佇列中。"
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "將網站檔案替換為新版本之後。"
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "開啟"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "正在更新"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "大型網站需要幾分鐘。頁面會自動顯示結果。您可以關閉頁面，更新會繼續進行。"
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "網站已是最新狀態"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "無需再執行其他工作。"
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "上次執行因錯誤而停止"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "請解決下方報告中指出的問題，然後重新執行：已完成的部分會略過。"
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "上次執行中途中斷"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "很可能是主機限制了頁面的執行時間。請重新執行：已完成的部分會略過。如果再次中斷，請使用主控台。"
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "系統已更新。還剩一個步驟："
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "網站檔案是新版本，但資料庫仍是舊版本。按下按鈕即可更新資料庫，無需再執行其他工作。"
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "請先備份資料庫。"
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "沒有備份就無法復原更新。"
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "網站較大？請使用主控台"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "如果資料庫較大，更新所需時間可能超過主機允許頁面執行的時間，導致中途中斷。主控台指令沒有這種限制："
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "主控台指令"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "無法使用主控台？請在主機的控制面板中用此指令建立一個 cron 工作，讓它執行一次後將其刪除。"
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "上次執行的報告"
+

@@ -4335,3 +4335,112 @@ msgstr "Modificările intră în vigoare la următoarea generare a hărții site
 msgid "Generate it now"
 msgstr "Generați acum"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Fișierele site-ului sunt noi, dar baza de date este încă din versiunea anterioară. Până când este actualizată, unele secțiuni ar putea să nu funcționeze."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Finalizați actualizarea"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Sarcina a fost adăugată în coadă"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "În cazuri speciale"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "O actualizare obișnuită a site-ului nu are nevoie de ele. Rulați o sarcină dacă descrierea ei se potrivește cazului dvs."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Actualizarea sistemului"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Planificatorul de sarcini (cron) nu funcționează"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Sarcinile din fundal rămân în coadă până când este configurat."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "După înlocuirea fișierelor site-ului cu o versiune nouă."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Deschideți"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Actualizarea este în curs"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Pe un site mare durează câteva minute. Pagina va afișa singură rezultatul. O puteți închide: actualizarea continuă."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Site-ul este actualizat"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Nu mai trebuie rulat nimic altceva."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Ultima rulare s-a oprit cu o eroare"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Remediați cauza indicată în raportul de mai jos și rulați din nou: ceea ce s-a făcut deja este omis."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Ultima rulare a fost întreruptă"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Cel mai probabil, găzduirea limitează timpul de lucru al unei pagini. Rulați din nou: ceea ce s-a făcut deja este omis. Dacă se întrerupe iar, folosiți consola."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Sistemul este actualizat. A mai rămas un pas:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Fișierele site-ului sunt noi, dar baza de date este încă din versiunea anterioară. Apăsați butonul pentru a o actualiza: nu mai trebuie rulat nimic altceva."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Faceți mai întâi o copie de rezervă a bazei de date."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Fără ea, actualizarea nu poate fi anulată."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Un site mare? Folosiți consola"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Dacă baza de date este mare, actualizarea poate dura mai mult decât îi permite găzduirea unei pagini și se va întrerupe la jumătate. O comandă în consolă nu are această limită:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Comandă pentru consolă"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Nu aveți acces la consolă? Creați în panoul de control al găzduirii o sarcină cron cu această comandă, lăsați-o să ruleze o dată și ștergeți-o."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Raportul ultimei rulări"
+

@@ -4323,3 +4323,112 @@ msgstr "ცვლილებები ძალაში შევა საი
 msgid "Generate it now"
 msgstr "ახლავე შექმნა"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "საიტის ფაილები ახალია, მონაცემთა ბაზა კი ჯერ კიდევ წინა ვერსიისაა. მის განახლებამდე ზოგიერთმა განყოფილებამ შეიძლება არ იმუშაოს."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "განახლების დასრულება"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "ამოცანა რიგში ჩადგა"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "განსაკუთრებულ შემთხვევებში"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "საიტის ჩვეულებრივ განახლებას ისინი არ სჭირდება. გაუშვით, თუ აღწერა თქვენს შემთხვევას შეესაბამება."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "სისტემის განახლება"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "ამოცანების დამგეგმავი (cron) არ მუშაობს"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "მის გამართვამდე ფონური ამოცანები რიგში დარჩება."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "საიტის ფაილების ახალი ვერსიით შეცვლის შემდეგ."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "გახსნა"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "მიმდინარეობს განახლება"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "დიდ საიტზე ამას რამდენიმე წუთი სჭირდება. გვერდი შედეგს თავად აჩვენებს. შეგიძლიათ დახუროთ: განახლება გაგრძელდება."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "საიტი განახლებულია"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "სხვა არაფრის გაშვება აღარ არის საჭირო."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "ბოლო გაშვება შეცდომით შეჩერდა"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "აღმოფხვერით ქვემოთ მოცემულ ანგარიშში მითითებული მიზეზი და ხელახლა გაუშვით: უკვე შესრულებული გამოტოვდება."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "ბოლო გაშვება შეწყდა"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "სავარაუდოდ, ჰოსტინგი გვერდის მუშაობის დროს ზღუდავს. ხელახლა გაუშვით: უკვე შესრულებული გამოტოვდება. თუ კვლავ შეწყდება, გამოიყენეთ კონსოლი."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "სისტემა განახლებულია. დარჩა კიდევ ერთი ნაბიჯი:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "საიტის ფაილები ახალია, მონაცემთა ბაზა კი ჯერ კიდევ წინა ვერსიისაა. მის გასაახლებლად დააჭირეთ ღილაკს: სხვა არაფრის გაშვება არ არის საჭირო."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "ჯერ შექმენით მონაცემთა ბაზის სარეზერვო ასლი."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "მის გარეშე განახლების გაუქმება შეუძლებელია."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "დიდი საიტია? გამოიყენეთ კონსოლი"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "თუ ბაზა დიდია, განახლება შეიძლება იმაზე დიდხანს გაგრძელდეს, ვიდრე ჰოსტინგი გვერდს აძლევს, და შუა გზაზე შეწყდეს. კონსოლის ბრძანებას ასეთი შეზღუდვა არ აქვს:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "ბრძანება კონსოლისთვის"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "კონსოლზე წვდომა არ გაქვთ? ჰოსტინგის მართვის პანელში შექმენით cron ამოცანა ამ ბრძანებით, აცადეთ ერთხელ შესრულება და წაშალეთ."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "ბოლო გაშვების ანგარიში"
+

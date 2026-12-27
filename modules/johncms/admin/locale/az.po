@@ -4323,3 +4323,112 @@ msgstr "Dəyişikliklər sayt xəritəsi növbəti dəfə yaradılanda qüvvəy�
 msgid "Generate it now"
 msgstr "İndi yarat"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Saytın faylları yenidir, verilənlər bazası isə hələ əvvəlki versiyadan qalıb. O yenilənənə qədər bəzi bölmələr işləməyə bilər."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Yeniləməni tamamla"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Tapşırıq növbəyə qoyuldu"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "Xüsusi hallarda"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Saytın adi yenilənməsi üçün bu tapşırıqlar lazım deyil. Təsviri sizin vəziyyətinizə uyğundursa, işə salın."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Sistemin yenilənməsi"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Tapşırıq planlayıcısı (cron) işləmir"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "O qurulana qədər fon tapşırıqları növbədə qalır."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Saytın faylları yeni versiya ilə əvəz edildikdən sonra."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Aç"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Yeniləmə gedir"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Böyük saytda bu, bir neçə dəqiqə çəkir. Səhifə nəticəni özü göstərəcək. Onu bağlaya bilərsiniz: yeniləmə davam edəcək."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Sayt yenilənib"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Başqa heç nə işə salmaq lazım deyil."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Son işə salma xəta ilə dayandı"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Aşağıdakı hesabatda göstərilən səbəbi aradan qaldırın və yenidən işə salın: artıq görülmüş işlər ötürülür."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Son işə salma yarımçıq kəsildi"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Çox güman ki, hostinq səhifənin işləmə müddətini məhdudlaşdırır. Yenidən işə salın: artıq görülmüş işlər ötürülür. Yenə kəsilərsə, konsoldan istifadə edin."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Sistem yeniləndi. Daha bir addım qalıb:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Saytın faylları yenidir, verilənlər bazası isə hələ əvvəlki versiyadan qalıb. Onu yeniləmək üçün düyməni basın: başqa heç nə işə salmaq lazım deyil."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Əvvəlcə verilənlər bazasının ehtiyat nüsxəsini yaradın."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Onsuz yeniləməni geri qaytarmaq mümkün deyil."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Sayt böyükdür? Konsoldan istifadə edin"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Baza böyükdürsə, yeniləmə hostinqin səhifəyə icazə verdiyi vaxtdan uzun çəkə və yarıda kəsilə bilər. Konsoldakı əmrin belə məhdudiyyəti yoxdur:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Konsol üçün əmr"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Konsola girişiniz yoxdur? Hostinqin idarəetmə panelində bu əmrlə cron tapşırığı yaradın, bir dəfə işləməsini gözləyin və onu silin."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Son işə salmanın hesabatı"
+

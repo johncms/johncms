@@ -4323,3 +4323,112 @@ msgstr "Le modifiche avranno effetto alla prossima generazione della mappa del s
 msgid "Generate it now"
 msgstr "Generala ora"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "I file del sito sono nuovi, ma il database è ancora della versione precedente. Finché non viene aggiornato, alcune sezioni potrebbero non funzionare."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Completa l’aggiornamento"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "L’attività è stata messa in coda"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "In casi particolari"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Un normale aggiornamento del sito non ne ha bisogno. Eseguine una se la descrizione corrisponde al tuo caso."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Aggiornamento del sistema"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Il pianificatore delle attività (cron) non è in funzione"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Le attività in background restano in coda finché non viene configurato."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Dopo aver sostituito i file del sito con una nuova versione."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Apri"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "L’aggiornamento è in corso"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Su un sito grande richiede alcuni minuti. La pagina mostrerà il risultato da sola. Puoi chiuderla: l’aggiornamento continua."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Il sito è aggiornato"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Non occorre eseguire altro."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "L’ultima esecuzione si è fermata per un errore"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Elimina la causa indicata nel rapporto qui sotto ed esegui di nuovo: ciò che è già stato fatto viene saltato."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "L’ultima esecuzione è stata interrotta"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Probabilmente l’hosting limita il tempo di esecuzione di una pagina. Esegui di nuovo: ciò che è già stato fatto viene saltato. Se si interrompe ancora, usa la console."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Il sistema è aggiornato. Resta ancora un passaggio:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "I file del sito sono nuovi, ma il database è ancora della versione precedente. Premi il pulsante per aggiornarlo: non occorre eseguire altro."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Fai prima una copia di backup del database."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Senza di essa l’aggiornamento non può essere annullato."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Un sito grande? Usa la console"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Con un database grande l’aggiornamento può durare più di quanto l’hosting conceda a una pagina e interrompersi a metà. Un comando nella console non ha questo limite:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Comando per la console"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Non hai accesso alla console? Crea un’attività cron con questo comando nel pannello di controllo dell’hosting, lasciala eseguire una volta ed eliminala."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Rapporto dell’ultima esecuzione"
+

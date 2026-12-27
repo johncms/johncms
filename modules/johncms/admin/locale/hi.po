@@ -4323,3 +4323,112 @@ msgstr "बदलाव अगली बार साइटमैप बनन�
 msgid "Generate it now"
 msgstr "अभी बनाएँ"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "साइट की फ़ाइलें नई हैं, लेकिन डेटाबेस अभी पिछले संस्करण का है। जब तक वह अपडेट नहीं होता, कुछ अनुभाग शायद काम न करें।"
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "अपडेट पूरा करें"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "कार्य कतार में डाल दिया गया है"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "विशेष स्थितियों में"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "साइट के सामान्य अपडेट के लिए इनकी ज़रूरत नहीं है। अगर विवरण आपकी स्थिति से मेल खाता है, तो कार्य चलाएँ।"
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "सिस्टम अपडेट"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "कार्य शेड्यूलर (cron) नहीं चल रहा है"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "जब तक इसे सेट अप नहीं किया जाता, पृष्ठभूमि कार्य कतार में रहेंगे।"
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "साइट की फ़ाइलें नए संस्करण से बदलने के बाद।"
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "खोलें"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "अपडेट चल रहा है"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "बड़ी साइट पर इसमें कई मिनट लगते हैं। पेज खुद परिणाम दिखाएगा। आप इसे बंद कर सकते हैं: अपडेट चलता रहेगा।"
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "साइट अप टू डेट है"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "और कुछ चलाने की ज़रूरत नहीं है।"
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "पिछली बार चलाना त्रुटि के कारण रुक गया"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "नीचे की रिपोर्ट में दिया गया कारण ठीक करें और फिर से चलाएँ: जो हो चुका है, उसे छोड़ दिया जाएगा।"
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "पिछली बार चलाना बीच में रुक गया"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "संभवतः होस्टिंग पेज के चलने का समय सीमित करती है। फिर से चलाएँ: जो हो चुका है, उसे छोड़ दिया जाएगा। अगर यह फिर रुक जाए, तो कंसोल का उपयोग करें।"
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "सिस्टम अपडेट हो गया है। एक और चरण बाकी है:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "साइट की फ़ाइलें नई हैं, लेकिन डेटाबेस अभी पिछले संस्करण का है। उसे अपडेट करने के लिए बटन दबाएँ: और कुछ चलाने की ज़रूरत नहीं है।"
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "पहले डेटाबेस का बैकअप लें।"
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "इसके बिना अपडेट वापस नहीं लिया जा सकता।"
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "बड़ी साइट? कंसोल का उपयोग करें"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "डेटाबेस बड़ा हो, तो अपडेट में उससे ज़्यादा समय लग सकता है जितना होस्टिंग पेज को देती है, और वह बीच में रुक जाएगा। कंसोल के कमांड पर ऐसी सीमा नहीं है:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "कंसोल के लिए कमांड"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "कंसोल उपलब्ध नहीं है? होस्टिंग के नियंत्रण पैनल में इस कमांड के साथ cron कार्य बनाएँ, उसे एक बार चलने दें और फिर हटा दें।"
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "पिछली बार चलाने की रिपोर्ट"
+

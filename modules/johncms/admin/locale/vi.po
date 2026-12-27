@@ -4311,3 +4311,112 @@ msgstr "Thay đổi có hiệu lực vào lần tạo sơ đồ trang web tiếp
 msgid "Generate it now"
 msgstr "Tạo ngay"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Các tập tin của trang web đã mới, nhưng cơ sở dữ liệu vẫn thuộc phiên bản trước. Một số mục có thể không hoạt động cho đến khi cơ sở dữ liệu được cập nhật."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Hoàn tất cập nhật"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Tác vụ đã được đưa vào hàng đợi"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "Trong trường hợp đặc biệt"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Việc cập nhật trang web thông thường không cần đến các tác vụ này. Hãy chạy nếu mô tả phù hợp với trường hợp của bạn."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Cập nhật hệ thống"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Trình lập lịch tác vụ (cron) không chạy"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Các tác vụ nền sẽ nằm trong hàng đợi cho đến khi trình lập lịch được thiết lập."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Sau khi thay các tập tin của trang web bằng phiên bản mới."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Mở"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Đang cập nhật"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Với trang web lớn, việc này mất vài phút. Trang sẽ tự hiển thị kết quả. Bạn có thể đóng trang: quá trình cập nhật vẫn tiếp tục."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Trang web đã được cập nhật"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Không cần chạy gì thêm."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Lần chạy gần nhất đã dừng do lỗi"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Hãy khắc phục nguyên nhân nêu trong báo cáo bên dưới rồi chạy lại: những gì đã làm xong sẽ được bỏ qua."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Lần chạy gần nhất bị ngắt giữa chừng"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Nhiều khả năng dịch vụ lưu trữ giới hạn thời gian hoạt động của trang. Hãy chạy lại: những gì đã làm xong sẽ được bỏ qua. Nếu lại bị ngắt, hãy dùng bảng điều khiển dòng lệnh."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Hệ thống đã được cập nhật. Còn một bước nữa:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Các tập tin của trang web đã mới, nhưng cơ sở dữ liệu vẫn thuộc phiên bản trước. Hãy nhấn nút để cập nhật: không cần chạy gì thêm."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Trước tiên hãy sao lưu cơ sở dữ liệu."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Không có bản sao lưu thì không thể hoàn tác việc cập nhật."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Trang web lớn? Hãy dùng dòng lệnh"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Nếu cơ sở dữ liệu lớn, việc cập nhật có thể kéo dài hơn thời gian dịch vụ lưu trữ cho phép một trang hoạt động và sẽ bị ngắt giữa chừng. Lệnh chạy trên dòng lệnh không có giới hạn này:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Lệnh để chạy trên dòng lệnh"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Không truy cập được dòng lệnh? Hãy tạo một tác vụ cron với lệnh này trong bảng quản trị của dịch vụ lưu trữ, để nó chạy một lần rồi xóa đi."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Báo cáo của lần chạy gần nhất"
+

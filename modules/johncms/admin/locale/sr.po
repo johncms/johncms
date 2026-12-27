@@ -4335,3 +4335,112 @@ msgstr "Izmene stupaju na snagu pri sledećem generisanju mape sajta."
 msgid "Generate it now"
 msgstr "Generiši sada"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Datoteke sajta su nove, a baza podataka je još iz prethodne verzije. Dok se ne ažurira, neki odeljci možda neće raditi."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Završi ažuriranje"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Zadatak je stavljen u red"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "U posebnim slučajevima"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Uobičajenom ažuriranju sajta ovi zadaci nisu potrebni. Pokrenite neki ako njegov opis odgovara vašem slučaju."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Ažuriranje sistema"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Planer zadataka (cron) ne radi"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Pozadinski zadaci ostaju u redu dok se on ne podesi."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Nakon zamene datoteka sajta novom verzijom."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Otvori"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Ažuriranje je u toku"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Na velikom sajtu to traje nekoliko minuta. Stranica će sama prikazati rezultat. Možete da je zatvorite: ažuriranje se nastavlja."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Sajt je ažuriran"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Ništa drugo ne treba pokretati."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Poslednje pokretanje je zaustavljeno zbog greške"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Otklonite uzrok naveden u izveštaju ispod i pokrenite ponovo: ono što je već urađeno se preskače."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Poslednje pokretanje je prekinuto"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Hosting najverovatnije ograničava vreme rada stranice. Pokrenite ponovo: ono što je već urađeno se preskače. Ako se opet prekine, koristite konzolu."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Sistem je ažuriran. Ostao je još jedan korak:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Datoteke sajta su nove, a baza podataka je još iz prethodne verzije. Pritisnite dugme da biste je ažurirali: ništa drugo ne treba pokretati."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Prvo napravite rezervnu kopiju baze podataka."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Bez nje se ažuriranje ne može poništiti."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Veliki sajt? Koristite konzolu"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Ako je baza velika, ažuriranje može da traje duže nego što hosting dozvoljava stranici i prekinuće se na pola. Komanda u konzoli nema takvo ograničenje:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Komanda za konzolu"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Nemate pristup konzoli? Napravite cron zadatak sa ovom komandom u kontrolnoj tabli hostinga, pustite ga da se izvrši jednom i obrišite ga."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Izveštaj o poslednjem pokretanju"
+

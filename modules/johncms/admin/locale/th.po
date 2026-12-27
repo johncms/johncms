@@ -4311,3 +4311,112 @@ msgstr "การเปลี่ยนแปลงจะมีผลเมื่
 msgid "Generate it now"
 msgstr "สร้างตอนนี้"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "ไฟล์ของเว็บไซต์เป็นเวอร์ชันใหม่แล้ว แต่ฐานข้อมูลยังเป็นของเวอร์ชันก่อนหน้า บางส่วนอาจไม่ทำงานจนกว่าจะอัปเดตฐานข้อมูล"
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "ดำเนินการอัปเดตให้เสร็จ"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "เพิ่มงานลงในคิวแล้ว"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "ในกรณีพิเศษ"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "การอัปเดตเว็บไซต์ตามปกติไม่ต้องใช้งานเหล่านี้ เรียกใช้เมื่อคำอธิบายตรงกับกรณีของคุณ"
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "อัปเดตระบบ"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "ตัวกำหนดเวลางาน (cron) ไม่ทำงาน"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "งานเบื้องหลังจะค้างอยู่ในคิวจนกว่าจะตั้งค่าตัวกำหนดเวลา"
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "หลังจากแทนที่ไฟล์ของเว็บไซต์ด้วยเวอร์ชันใหม่"
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "เปิด"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "กำลังอัปเดต"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "เว็บไซต์ขนาดใหญ่จะใช้เวลาหลายนาที หน้านี้จะแสดงผลลัพธ์เอง คุณปิดหน้านี้ได้ การอัปเดตจะดำเนินต่อไป"
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "เว็บไซต์เป็นเวอร์ชันล่าสุดแล้ว"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "ไม่ต้องเรียกใช้อะไรเพิ่มเติม"
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "การเรียกใช้ครั้งล่าสุดหยุดลงเนื่องจากข้อผิดพลาด"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "แก้ไขสาเหตุที่ระบุในรายงานด้านล่างแล้วเรียกใช้อีกครั้ง ระบบจะข้ามสิ่งที่ทำเสร็จแล้ว"
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "การเรียกใช้ครั้งล่าสุดถูกตัดกลางคัน"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "โฮสติงน่าจะจำกัดเวลาทำงานของหน้าเว็บ ให้เรียกใช้อีกครั้ง ระบบจะข้ามสิ่งที่ทำเสร็จแล้ว หากถูกตัดอีก ให้ใช้คอนโซล"
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "อัปเดตระบบแล้ว เหลืออีกหนึ่งขั้นตอน:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "ไฟล์ของเว็บไซต์เป็นเวอร์ชันใหม่แล้ว แต่ฐานข้อมูลยังเป็นของเวอร์ชันก่อนหน้า กดปุ่มเพื่ออัปเดตฐานข้อมูล ไม่ต้องเรียกใช้อะไรเพิ่มเติม"
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "สำรองฐานข้อมูลก่อน"
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "หากไม่มีข้อมูลสำรองจะย้อนการอัปเดตกลับไม่ได้"
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "เว็บไซต์ขนาดใหญ่ใช่ไหม ใช้คอนโซล"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "หากฐานข้อมูลมีขนาดใหญ่ การอัปเดตอาจใช้เวลานานกว่าที่โฮสติงอนุญาตให้หน้าเว็บทำงานและถูกตัดกลางคัน คำสั่งในคอนโซลไม่มีข้อจำกัดนี้:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "คำสั่งสำหรับคอนโซล"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "เข้าถึงคอนโซลไม่ได้ใช่ไหม สร้างงาน cron ด้วยคำสั่งนี้ในแผงควบคุมของโฮสติง ปล่อยให้ทำงานหนึ่งครั้งแล้วลบออก"
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "รายงานการเรียกใช้ครั้งล่าสุด"
+

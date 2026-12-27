@@ -4323,3 +4323,112 @@ msgstr "Die Änderungen werden wirksam, wenn die Sitemap das nächste Mal erstel
 msgid "Generate it now"
 msgstr "Jetzt erstellen"
 
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."
+msgstr "Die Dateien der Website sind neu, die Datenbank stammt aber noch von der vorherigen Version. Bis sie aktualisiert ist, funktionieren manche Bereiche möglicherweise nicht."
+
+#: themes/default/templates/admin/components/pending-migrations.twig:14
+msgid "Finish the update"
+msgstr "Aktualisierung abschließen"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
+msgid "The task has been queued"
+msgstr "Die Aufgabe wurde in die Warteschlange gestellt"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "In special cases"
+msgstr "In besonderen Fällen"
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:109
+msgid "An ordinary update of the site does not need them. Run one if its description fits your case."
+msgstr "Für eine normale Aktualisierung der Website werden sie nicht gebraucht. Führen Sie eine Aufgabe aus, wenn ihre Beschreibung auf Ihren Fall zutrifft."
+
+#: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:30
+#: modules/johncms/admin/templates/maintenance.twig:32
+msgid "System update"
+msgstr "Systemaktualisierung"
+
+#: modules/johncms/admin/templates/maintenance.twig:21
+msgid "The task scheduler (cron) is not running"
+msgstr "Der Aufgabenplaner (cron) läuft nicht"
+
+#: modules/johncms/admin/templates/maintenance.twig:23
+msgid "Background tasks stay in the queue until it is set up."
+msgstr "Hintergrundaufgaben bleiben in der Warteschlange, bis er eingerichtet ist."
+
+#: modules/johncms/admin/templates/maintenance.twig:33
+msgid "After the files of the site have been replaced with a new version."
+msgstr "Nachdem die Dateien der Website durch eine neue Version ersetzt wurden."
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+msgid "Open"
+msgstr "Öffnen"
+
+#: modules/johncms/admin/templates/system-update.twig:22
+msgid "The update is running"
+msgstr "Die Aktualisierung läuft"
+
+#: modules/johncms/admin/templates/system-update.twig:23
+msgid "On a large site it takes several minutes. The page will show the result by itself. You can close it: the update goes on."
+msgstr "Bei einer großen Website dauert das einige Minuten. Die Seite zeigt das Ergebnis von selbst an. Sie können sie schließen: Die Aktualisierung läuft weiter."
+
+#: modules/johncms/admin/templates/system-update.twig:33
+msgid "The site is up to date"
+msgstr "Die Website ist auf dem neuesten Stand"
+
+#: modules/johncms/admin/templates/system-update.twig:34
+msgid "Nothing else has to be run."
+msgstr "Mehr muss nicht ausgeführt werden."
+
+#: modules/johncms/admin/templates/system-update.twig:42
+msgid "The last run stopped with an error"
+msgstr "Der letzte Durchlauf wurde mit einem Fehler beendet"
+
+#: modules/johncms/admin/templates/system-update.twig:43
+msgid "Fix the cause given in the report below and run it again: what has already been done is skipped."
+msgstr "Beheben Sie die im Bericht unten genannte Ursache und starten Sie erneut: Bereits Erledigtes wird übersprungen."
+
+#: modules/johncms/admin/templates/system-update.twig:47
+msgid "The last run was cut off"
+msgstr "Der letzte Durchlauf wurde abgebrochen"
+
+#: modules/johncms/admin/templates/system-update.twig:48
+msgid "Most likely the hosting limits how long a page may work. Run it again: what has already been done is skipped. If it is cut off again, use the console."
+msgstr "Wahrscheinlich begrenzt das Hosting die Laufzeit einer Seite. Starten Sie erneut: Bereits Erledigtes wird übersprungen. Bricht es wieder ab, verwenden Sie die Konsole."
+
+#: modules/johncms/admin/templates/system-update.twig:55
+msgid "The system is updated. One more step is left:"
+msgstr "Das System ist aktualisiert. Ein Schritt bleibt noch:"
+
+#: modules/johncms/admin/templates/system-update.twig:61
+msgid "The files of the site are new, and the database is still from the previous version. Press the button to bring it up to date: nothing else has to be run."
+msgstr "Die Dateien der Website sind neu, die Datenbank stammt aber noch von der vorherigen Version. Klicken Sie auf die Schaltfläche, um sie zu aktualisieren: Mehr muss nicht ausgeführt werden."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "Make a backup of the database first."
+msgstr "Erstellen Sie zuerst eine Sicherungskopie der Datenbank."
+
+#: modules/johncms/admin/templates/system-update.twig:62
+msgid "The update cannot be undone without it."
+msgstr "Ohne sie lässt sich die Aktualisierung nicht rückgängig machen."
+
+#: modules/johncms/admin/templates/system-update.twig:78
+msgid "A large site? Use the console"
+msgstr "Große Website? Verwenden Sie die Konsole"
+
+#: modules/johncms/admin/templates/system-update.twig:81
+msgid "With a large database the work may take longer than the hosting allows a page, and it will be cut off halfway. A command in the console has no such limit:"
+msgstr "Bei einer großen Datenbank kann die Aktualisierung länger dauern, als das Hosting einer Seite erlaubt, und bricht dann mittendrin ab. Für einen Befehl in der Konsole gilt diese Grenze nicht:"
+
+#: modules/johncms/admin/templates/system-update.twig:83
+msgid "Command for the console"
+msgstr "Befehl für die Konsole"
+
+#: modules/johncms/admin/templates/system-update.twig:88
+msgid "No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it."
+msgstr "Kein Zugriff auf die Konsole? Legen Sie in der Verwaltung des Hostings eine cron-Aufgabe mit diesem Befehl an, lassen Sie sie einmal laufen und löschen Sie sie dann."
+
+#: modules/johncms/admin/templates/system-update.twig:96
+msgid "Report of the last run"
+msgstr "Bericht des letzten Durchlaufs"
+
