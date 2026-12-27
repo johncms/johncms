@@ -1,5 +1,5 @@
 ---
-source: 81ab9ec490
+source: 1e7e3d0fbb
 ---
 
 # Installing and removing modules
@@ -67,7 +67,9 @@ Files are never deleted: composer, an archive or a person brought them in, and t
 ## What cannot be disabled
 
 * **a system module** (the admin panel) — otherwise there would be no way to enable it again;
-* **a module required by another installed module** — the system names the module that depends on it.
+* **a module required by another enabled module** — the system names the module that depends on it. Disable those modules first, then this one. Enable them in the reverse order.
+
+Removing a module is stricter: a disabled dependent module prevents it too, because its tables and data are still on the site.
 
 If such a module is disabled by editing the configuration, the system keeps it loaded and reports this in the module list.
 

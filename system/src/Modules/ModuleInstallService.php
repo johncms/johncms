@@ -220,7 +220,7 @@ final readonly class ModuleInstallService
             return $result->failed(ModuleMessage::translatable('switch the module off'), ModuleMessage::translatable('"%s" is a system module and cannot be switched off.', $key));
         }
 
-        $dependents = $this->dependentsOf($key);
+        $dependents = $this->dependentsOf($key, $this->registry->enabled());
         if ($dependents !== []) {
             return $result->failed(
                 ModuleMessage::translatable('switch the module off'),
@@ -316,7 +316,7 @@ final readonly class ModuleInstallService
             return $result->failed(ModuleMessage::translatable('uninstall the module'), ModuleMessage::translatable('"%s" is a system module and cannot be removed.', $key));
         }
 
-        $dependents = $this->dependentsOf($key);
+        $dependents = $this->dependentsOf($key, $this->registry->installed());
         if ($dependents !== []) {
             return $result->failed(
                 ModuleMessage::translatable('uninstall the module'),
@@ -414,15 +414,18 @@ final readonly class ModuleInstallService
     }
 
     /**
-     * The installed modules that would stop working without this one.
+     * The modules among the given ones that would stop working without this one.
      *
+     * Switching off asks about the enabled ones: a module that is off already has nothing left to
+     * break, and it cannot be switched on again before what it requires. Uninstalling asks about
+     * everything installed, because a module that is off still has tables that may refer to this one.
+     *
+     * @param array<string, ModuleManifest> $modules
      * @return list<string>
      */
-    private function dependentsOf(string $key): array
+    private function dependentsOf(string $key, array $modules): array
     {
-        $installed = $this->registry->installed();
-
-        return (new ModuleDependencyGraph($installed))->dependentsOf($key);
+        return (new ModuleDependencyGraph($modules))->dependentsOf($key);
     }
 
     /**

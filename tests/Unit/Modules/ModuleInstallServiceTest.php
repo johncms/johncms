@@ -148,6 +148,30 @@ final class ModuleInstallServiceTest extends TestCase
         self::assertStringContainsString('is needed by: vasya/blog', (string) $result->error());
     }
 
+    /** A module that is off has nothing left to break, but its tables may refer to the other one. */
+    public function testAModuleIsSwitchedOffAfterTheOneThatNeedsItButNotRemoved(): void
+    {
+        $service = $this->service(
+            [
+                'vasya/core' => [],
+                'vasya/blog' => ['requires' => new ModuleRequirements(modules: ['vasya/core' => '^1.0'])],
+            ],
+            state: [
+                'vasya/core' => new ModuleStateRecord('vasya/core', 'core', version: '1.0.0'),
+                'vasya/blog' => new ModuleStateRecord('vasya/blog', 'blog', version: '1.0.0'),
+            ],
+        );
+
+        self::assertTrue($service->disable('vasya/blog')->isSuccessful());
+        self::assertTrue($service->disable('vasya/core')->isSuccessful());
+
+        self::assertStringContainsString('is needed by: vasya/blog', (string) $service->uninstall('vasya/core')->error());
+        self::assertFalse($service->enable('vasya/blog')->isSuccessful(), 'What it requires is off.');
+
+        self::assertTrue($service->enable('vasya/core')->isSuccessful());
+        self::assertTrue($service->enable('vasya/blog')->isSuccessful());
+    }
+
     public function testASystemModuleCannotBeSwitchedOffOrRemoved(): void
     {
         $service = $this->service(
