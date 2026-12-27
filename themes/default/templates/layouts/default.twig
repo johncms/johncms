@@ -31,11 +31,14 @@
                     {% include '@theme/components/sidebar-main-menu.twig' only %}
                 {% endblock %}
             </div>
-            <div class="site-sidebar__foot">
-                <a href="/online/" class="site-online">
-                    <span class="site-online__dot" aria-hidden="true"></span>
-                    <span>{{ d__('system', 'Online') }} <bdi dir="ltr">{{ online() }}</bdi></span>
-                </a>
+            {% set layout_show_online = module_enabled('johncms/online') %}
+            <div class="site-sidebar__foot{{ not layout_show_online ? ' site-sidebar__foot--preferences' }}">
+                {% if layout_show_online %}
+                    <a href="/online/" class="site-online">
+                        <span class="site-online__dot" aria-hidden="true"></span>
+                        <span>{{ d__('system', 'Online') }} <bdi dir="ltr">{{ online() }}</bdi></span>
+                    </a>
+                {% endif %}
                 {# The topbar is too narrow on a phone, so the language and the theme move here. #}
                 <div class="site-sidebar__preferences">
                     {% include '@theme/components/site-preferences.twig' only %}

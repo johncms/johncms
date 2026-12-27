@@ -42,10 +42,12 @@
             </nav>
 
             <div class="admin-sidebar__foot">
-                <a class="admin-sidebar__foot-btn" href="/online/" data-tip="{{ d__('admin', 'Online') }}">
-                    {% include '@admin/components/ui/icon.twig' with {name: 'users', class: 'admin-sidebar__foot-icon'} only %}
-                    <span class="admin-sidebar__foot-label">{{ d__('admin', 'Online') }}: {{ online() }}</span>
-                </a>
+                {% if module_enabled('johncms/online') %}
+                    <a class="admin-sidebar__foot-btn" href="/online/" data-tip="{{ d__('admin', 'Online') }}">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'users', class: 'admin-sidebar__foot-icon'} only %}
+                        <span class="admin-sidebar__foot-label">{{ d__('admin', 'Online') }}: {{ online() }}</span>
+                    </a>
+                {% endif %}
                 <a class="admin-sidebar__foot-btn" href="/" data-tip="{{ d__('admin', 'Back to the site') }}">
                     {% include '@admin/components/ui/icon.twig' with {name: 'arrow-left', class: 'admin-sidebar__foot-icon'} only %}
                     <span class="admin-sidebar__foot-label">{{ d__('admin', 'Back to the site') }}</span>

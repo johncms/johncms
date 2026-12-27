@@ -6,6 +6,7 @@ namespace Johncms\View\Twig\Runtime;
 
 use Johncms\Ads;
 use Johncms\Counters;
+use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 use Johncms\Notifications\SystemNotifications;
 use Twig\Extension\RuntimeExtensionInterface;
@@ -29,6 +30,7 @@ final class SiteRuntime implements RuntimeExtensionInterface
         private readonly Ads $adsService,
         private readonly NavChain $navChain,
         private readonly SystemNotifications $systemNotifications,
+        private readonly ModuleRegistry $modules,
     ) {
     }
 
@@ -56,6 +58,15 @@ final class SiteRuntime implements RuntimeExtensionInterface
     public function online(): string
     {
         return $this->counters->online();
+    }
+
+    /**
+     * Whether the module is switched on, by its key ("johncms/online"): a layout leads to the
+     * pages of a module only while there is something at the address.
+     */
+    public function moduleEnabled(string $key): bool
+    {
+        return isset($this->modules->enabled()[$key]);
     }
 
     /**

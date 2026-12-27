@@ -1,5 +1,7 @@
 {# @var notifications array Unread counters from notifications(). #}
 {% set unread = notifications.all|default(0) %}
+{# Null while the module of the profiles is switched off: its pages and its translations are gone. #}
+{% set own_profile_url = app.user.isValid ? profile_url(app.user.id) : null %}
 <header class="site-topbar">
     <a class="site-control site-control--icon site-topbar__menu" href="#site-sidebar" data-site-nav-open aria-controls="site-sidebar" aria-expanded="false" aria-label="{{ d__('system', 'Menu') }}">
         {% include '@theme/components/icon.twig' with {name: 'menu'} only %}
@@ -17,28 +19,30 @@
                 <span class="site-topbar__bell-count" dir="ltr" aria-hidden="true" data-site-notifications-count-label{% if not unread %} hidden{% endif %}>{{ unread > 9 ? 9|format_number ~ '+' : unread|format_number }}</span>
             </a>
             <details class="site-popover site-popover--account" data-site-popover data-site-account>
-                <summary class="site-topbar__account" aria-label="{{ d__('profile', 'My Account') }}: {{ app.user.name }}">
+                <summary class="site-topbar__account" aria-label="{{ own_profile_url ? d__('profile', 'My Account') ~ ': ' }}{{ app.user.name }}">
                     <img class="site-avatar site-topbar__avatar" src="{{ avatar(app.user.id) }}" alt="" width="24" height="24">
                     <span class="site-topbar__account-name">{{ app.user.name }}</span>
                     {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 12, class: 'site-topbar__account-chevron'} only %}
                 </summary>
                 <ul class="site-popover__panel">
-                    <li>
-                        <a class="site-popover__identity" href="/profile/{{ app.user.id }}">
-                            <img class="site-avatar" src="{{ avatar(app.user.id) }}" alt="" width="32" height="32">
-                            <span class="site-popover__identity-text">
-                                <span class="site-popover__identity-name">{{ app.user.name }}</span>
-                                <span class="site-popover__identity-hint">{{ d__('profile', 'Public profile') }}</span>
-                            </span>
-                        </a>
-                    </li>
-                    <li><hr class="site-popover__divider"></li>
-                    <li>
-                        <a class="site-popover__item" href="/profile/account">
-                            {% include '@theme/components/icon.twig' with {name: 'user', size: 14} only %}
-                            <span>{{ d__('profile', 'My Account') }}</span>
-                        </a>
-                    </li>
+                    {% if own_profile_url %}
+                        <li>
+                            <a class="site-popover__identity" href="{{ own_profile_url }}">
+                                <img class="site-avatar" src="{{ avatar(app.user.id) }}" alt="" width="32" height="32">
+                                <span class="site-popover__identity-text">
+                                    <span class="site-popover__identity-name">{{ app.user.name }}</span>
+                                    <span class="site-popover__identity-hint">{{ d__('profile', 'Public profile') }}</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li><hr class="site-popover__divider"></li>
+                        <li>
+                            <a class="site-popover__item" href="/profile/account">
+                                {% include '@theme/components/icon.twig' with {name: 'user', size: 14} only %}
+                                <span>{{ d__('profile', 'My Account') }}</span>
+                            </a>
+                        </li>
+                    {% endif %}
                     <li>
                         <a class="site-popover__item" href="/notifications/" data-site-notifications-open aria-controls="site-notifications">
                             {% include '@theme/components/icon.twig' with {name: 'bell', size: 14} only %}

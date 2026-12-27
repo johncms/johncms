@@ -88,6 +88,9 @@
   border-block-start: 1px solid var(--border);
 }
 
+// Nothing but the preferences, which a wide screen keeps in the topbar.
+.site-sidebar__foot--preferences { display: none; }
+
 .site-sidebar__preferences {
   display: none;
   align-items: center;
@@ -698,6 +701,7 @@
   .site-sidebar__brand { min-block-size: 3.75rem; padding-block: .375rem .875rem; }
   .site-sidebar__body { overflow: visible; padding-block: 1.25rem; }
   .site-sidebar__foot { padding-block-end: 0; }
+  .site-sidebar__foot--preferences { display: flex; }
   .site-main { min-block-size: 100dvh; }
   .site-topbar { padding-inline: 1rem; gap: .5rem; }
   .site-control__label,

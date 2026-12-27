@@ -79,12 +79,15 @@
                             <span class="badge text-bg-danger{{ not unread ? ' d-none' }}" data-notifications-badge{% if not unread %} hidden{% endif %}>{{ unread }}</span>
                         </a>
                     </li>
-                    <li>
-                        <a class="dropdown-item" href="{{ can('users.view') ? '/admin/users/' ~ app.user.id : profile_url(app.user.id) }}">
-                            {% include '@admin/components/ui/icon.twig' with {name: 'user', size: 14} only %}
-                            {{ d__('admin', 'My profile') }}
-                        </a>
-                    </li>
+                    {% set own_profile_url = can('users.view') ? '/admin/users/' ~ app.user.id : profile_url(app.user.id) %}
+                    {% if own_profile_url %}
+                        <li>
+                            <a class="dropdown-item" href="{{ own_profile_url }}">
+                                {% include '@admin/components/ui/icon.twig' with {name: 'user', size: 14} only %}
+                                {{ d__('admin', 'My profile') }}
+                            </a>
+                        </li>
+                    {% endif %}
                     <li>
                         <a class="dropdown-item" href="/">
                             {% include '@admin/components/ui/icon.twig' with {name: 'house', size: 14} only %}

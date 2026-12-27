@@ -22,6 +22,7 @@ final class SiteExtension extends AbstractExtension
             new TwigFunction('breadcrumbs', [SiteRuntime::class, 'breadcrumbs']),
             new TwigFunction('notifications', [SiteRuntime::class, 'notifications']),
             new TwigFunction('online', [SiteRuntime::class, 'online']),
+            new TwigFunction('module_enabled', [SiteRuntime::class, 'moduleEnabled']),
             new TwigFunction('ads', [SiteRuntime::class, 'ads']),
             new TwigFunction('analytics', [SiteRuntime::class, 'analytics']),
             new TwigFunction('admin_counters', [AdminRuntime::class, 'counters']),
