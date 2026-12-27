@@ -33,6 +33,7 @@ Read them as much as you need: they show how things are done. Put your code else
 | Comments on your objects, sitemap, notifications | a provider in your module | `docs/en/modules/comment-subject.md`, `docs/en/modules/sitemap-provider.md`, `docs/en/modules/system-notification-provider.md` |
 | A change of the database | a migration of your module; do not alter tables of the core | `docs/en/database/migrations.md` |
 | A scheduled job | a command in your module | `docs/en/console/scheduler.md` |
+| A button on the maintenance page, long work after a system update | a command in your module | `docs/en/console/maintenance-tasks.md` |
 
 The rest of the documentation is listed in `docs/en/SUMMARY.md`. It describes the installed
 version. Trust it and the code over what you remember: earlier versions of JohnCMS worked

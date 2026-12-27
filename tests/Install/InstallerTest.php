@@ -138,7 +138,7 @@ final class InstallerTest extends TestCase
         // An attempt cut short after it created an account: the last form leads back to the
         // database, which is built anew, and nothing of that attempt is left.
         $connection = new PDO(
-            sprintf('mysql:host=%s;port=%d;dbname=%s', $database['db_host'], $database['db_port'], $database['db_name']),
+            sprintf('mysql:host=%s;port=%d;dbname=%s;charset=utf8mb4', $database['db_host'], $database['db_port'], $database['db_name']),
             (string) $database['db_user'],
             (string) $database['db_pass'],
             [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
