@@ -38,6 +38,12 @@ final readonly class ModuleCacheInvalidator
         foreach (self::FILES as $file) {
             $path = $this->cachePath . $file;
 
+            // First, while the path still resolves: with opcache.enable_file_override a deleted file
+            // that is still in opcache goes on existing.
+            if (function_exists('opcache_invalidate')) {
+                opcache_invalidate($path, true);
+            }
+
             if (is_file($path)) {
                 @unlink($path);
             }

@@ -147,6 +147,12 @@ final class ModuleStateStore
             throw new RuntimeException(sprintf('Cannot replace "%s" with the new module state.', $this->file));
         }
 
+        // Otherwise the next requests load the previous state out of opcache: for a couple of seconds
+        // by default, for good where it does not look at the time of the files.
+        if (function_exists('opcache_invalidate')) {
+            opcache_invalidate($this->file, true);
+        }
+
         $this->records = null;
     }
 
