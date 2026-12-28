@@ -176,11 +176,67 @@ body.dark {
     max-width: 100%;
   }
 
+  // On a phone the name of the language needs the room.
+  @include media-breakpoint-down(sm) {
+    .admin-filter__label {
+      @include visually-hidden();
+    }
+  }
+
   // Above the sticky footer of the form, which would cover the end of the list on a low screen.
   .dropdown-menu {
     z-index: $zindex-sticky + 1;
     max-block-size: min(24rem, 60dvh);
     overscroll-behavior: contain;
+  }
+
+  // The language open now, told apart from the mark of a filled one.
+  .dropdown-item.active {
+    font-weight: 600;
+  }
+}
+
+.admin-language-switch__summary {
+  flex: none;
+  color: var(--fg-dim);
+
+  &:not(:empty)::before {
+    content: "·";
+    margin-inline-end: 0.375rem;
+  }
+}
+
+// How much of a language is filled in: a ring, a half and a full disc; red with a mistake inside.
+.admin-language-switch__state {
+  flex: none;
+  width: 0.5625rem;
+  height: 0.5625rem;
+  border: 1.5px solid var(--fg-dim);
+  border-radius: 50%;
+
+  [data-language-state="filled"] > & {
+    border-color: var(--accent);
+    background: var(--accent);
+  }
+
+  [data-language-state="partial"] > & {
+    border-color: var(--accent);
+    background: linear-gradient(90deg, var(--accent) 50%, transparent 50%);
+  }
+
+  [data-language-state="error"] > & {
+    border-color: var(--danger);
+    background: var(--danger);
+  }
+}
+
+.admin-language-switch__note {
+  margin-inline-start: auto;
+  color: var(--fg-dim);
+  font-size: 0.75rem;
+
+  [data-language-state="error"] > & {
+    color: var(--danger);
   }
 }
 

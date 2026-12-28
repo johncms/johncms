@@ -396,14 +396,32 @@ msgstr ""
 msgid "Change the default language"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:71
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:54
-msgid "Languages"
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/language-switch.twig:44
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:28
+#: modules/johncms/admin/templates/languages.twig:30
+msgid "Language"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:52
 msgid "default"
 msgstr ""
 
@@ -544,6 +562,12 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
 msgid "IP history"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:54
+msgid "Languages"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:43
@@ -2919,10 +2943,6 @@ msgstr ""
 
 #: modules/johncms/admin/templates/languages.twig:24
 msgid "Languages of the site"
-msgstr ""
-
-#: modules/johncms/admin/templates/languages.twig:30
-msgid "Language"
 msgstr ""
 
 #: modules/johncms/admin/templates/languages.twig:32

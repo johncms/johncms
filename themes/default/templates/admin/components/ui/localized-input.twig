@@ -24,7 +24,7 @@
     {% set messages = errors[language.code]|default([]) %}
     <div{% if several %} class="pt-3" data-language-panel="{{ language.code }}"{% if active != language.code %} hidden{% endif %}{% endif %}>
         <label class="form-label" for="{{ id }}">{{ label }}</label>
-        <input type="text" class="form-control{{ messages ? ' is-invalid' }}" id="{{ id }}" name="{{ name }}[{{ language.code }}]" value="{{ values[language.code]|default('') }}" maxlength="{{ maxlength }}"{% if not several %} required{% endif %}>
+        <input type="text" class="form-control{{ messages ? ' is-invalid' }}" id="{{ id }}" name="{{ name }}[{{ language.code }}]" value="{{ values[language.code]|default('') }}" maxlength="{{ maxlength }}"{{ several ? ' data-language-fallback' : ' required' }}>
         {% include '@theme/components/field-errors.twig' with {errors: messages} only %}
     </div>
 {% endfor %}

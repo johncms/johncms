@@ -4,28 +4,39 @@
     The default language of the site is marked. Without the script the dropdown cannot switch, so
     the active panel is the one the controller picked.
 
+    The list tells which languages are filled in: the default one first, then those with a text,
+    then those without. The script reads it off the fields of the panels.
+
     A panel is any element inside the same form with data-language-panel="<code>"; it is hidden
-    unless it is the active one.
+    unless it is the active one. A field with data-language-fallback shows, while it is empty, the
+    text the visitors see instead: that of the default language, else the English one.
 
     @param array  languages   code, name, default (AdminLanguageOptions::languages()).
     @param string active      The code of the language opened first.
     @param string input_name  A hidden field that keeps the chosen language through a failed save;
                               empty for none.
 #}
-<div class="dropdown admin-language-switch" data-language-switch>
+<div class="dropdown admin-language-switch"
+     data-language-switch
+     data-language-summary-text="{{ d__('admin', 'filled in: %1$d of %2$d') }}"
+     data-language-partial-text="{{ d__('admin', '%1$d of %2$d') }}"
+     data-language-error-text="{{ d__('admin', 'has an error') }}">
     {% if input_name|default('') %}
         <input type="hidden" name="{{ input_name }}" value="{{ active }}" data-language-value>
     {% endif %}
     <button type="button" class="admin-filter" data-bs-toggle="dropdown" aria-expanded="false">
-        <span class="admin-filter__label">{{ d__('admin', 'Languages') }}:</span>
+        <span class="admin-filter__label">{{ d__('admin', 'Language') }}:</span>
         <span class="admin-filter__value" data-language-label>
             {% for language in languages %}
                 {% if active == language.code %}{{ language.name }} ({{ language.code }}){% endif %}
             {% endfor %}
         </span>
+        <span class="admin-language-switch__summary" data-language-summary></span>
         {% include '@admin/components/ui/icon.twig' with {name: 'chevron-down', size: 12} only %}
     </button>
     <ul class="dropdown-menu admin-filter__menu">
+        <li data-language-group="filled" hidden><h6 class="dropdown-header">{{ d__('admin', 'Filled in') }}</h6></li>
+        <li data-language-group="empty" hidden><h6 class="dropdown-header">{{ d__('admin', 'Not filled in') }}</h6></li>
         {% for language in languages %}
             <li>
                 <button type="button"
@@ -33,21 +44,16 @@
                         data-language-option
                         data-language-code="{{ language.code }}"
                         data-language-label="{{ language.name }} ({{ language.code }})"
+                        {% if language.default %}data-language-default{% endif %}
                         aria-pressed="{{ active == language.code ? 'true' : 'false' }}">
-                    <span class="admin-filter__check">
-                        {% if active == language.code %}
-                            {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 13} only %}
-                        {% endif %}
-                    </span>
+                    <span class="admin-language-switch__state" aria-hidden="true"></span>
                     {{ language.name }} <span class="text-body-tertiary">({{ language.code }})</span>
                     {% if language.default %}
                         <span class="badge rounded-pill text-bg-light border ms-2">{{ d__('admin', 'default') }}</span>
                     {% endif %}
+                    <span class="admin-language-switch__note" data-language-note></span>
                 </button>
             </li>
         {% endfor %}
     </ul>
-    <template data-language-check>
-        {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 13} only %}
-    </template>
 </div>

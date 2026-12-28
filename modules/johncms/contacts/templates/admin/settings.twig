@@ -49,7 +49,8 @@
                                             <textarea class="form-control"
                                                       id="{{ field.name }}_{{ language.code }}"
                                                       name="{{ field.name }}[{{ language.code }}]"
-                                                      rows="{{ field.name == 'contacts_text' ? 4 : 2 }}">{{ field.values[language.code]|default('') }}</textarea>
+                                                      rows="{{ field.name == 'contacts_text' ? 4 : 2 }}"
+                                                      data-language-fallback>{{ field.values[language.code]|default('') }}</textarea>
                                         </div>
                                     {% endfor %}
                                 </div>

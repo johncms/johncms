@@ -1028,6 +1028,11 @@
       'No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it.' => 'Нет доступа к консоли? Создайте в панели хостинга задачу cron с этой командой, дайте ей выполниться один раз и удалите её.',
       'Report of the last run' => 'Отчёт о последнем запуске',
       'Avatars' => 'Аватары',
+      'filled in: %1$d of %2$d' => 'заполнено %1$d из %2$d',
+      '%1$d of %2$d' => '%1$d из %2$d',
+      'has an error' => 'ошибка',
+      'Filled in' => 'Заполнены',
+      'Not filled in' => 'Не заполнены',
     ),
     'birthday' => 
     array (

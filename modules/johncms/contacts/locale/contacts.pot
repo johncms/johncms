@@ -18,7 +18,7 @@ msgstr ""
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:45
 #: modules/johncms/contacts/src/Application/Menu/ContactsMenuItemProvider.php:15
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:29
-#: modules/johncms/contacts/templates/admin/settings.twig:66
+#: modules/johncms/contacts/templates/admin/settings.twig:67
 msgid "Contacts"
 msgstr ""
 
@@ -205,37 +205,37 @@ msgstr ""
 msgid "Page texts"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:70
+#: modules/johncms/contacts/templates/admin/settings.twig:71
 msgid "Public e-mail"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:75
+#: modules/johncms/contacts/templates/admin/settings.twig:76
 #: modules/johncms/contacts/templates/public/index.twig:61
 msgid "Phone"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:85
+#: modules/johncms/contacts/templates/admin/settings.twig:86
 msgid "Feedback form"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:92
+#: modules/johncms/contacts/templates/admin/settings.twig:93
 msgid "Enable feedback form"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:94
+#: modules/johncms/contacts/templates/admin/settings.twig:95
 msgid "E-mail for notifications"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:97
+#: modules/johncms/contacts/templates/admin/settings.twig:98
 msgid "Leave empty to use the site e-mail from the system settings."
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:104
-#: modules/johncms/contacts/templates/admin/settings.twig:107
+#: modules/johncms/contacts/templates/admin/settings.twig:105
+#: modules/johncms/contacts/templates/admin/settings.twig:108
 msgid "Social networks and messengers"
 msgstr ""
 
-#: modules/johncms/contacts/templates/admin/settings.twig:109
+#: modules/johncms/contacts/templates/admin/settings.twig:110
 msgid "One link per line in the format: Title|https://example.com"
 msgstr ""
 
