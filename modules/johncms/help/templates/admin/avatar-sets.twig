@@ -46,7 +46,7 @@
                         {% for row in rows %}
                             <tr>
                                 <td>
-                                    <a class="admin-list-name" href="{{ row.url }}">{{ row.name }}</a>
+                                    <a class="admin-list-name admin-list-name--row" href="{{ row.url }}">{{ row.name }}</a>
                                     {% if not row.active %}
                                         <span class="badge rounded-pill badge-dot bg-secondary-subtle text-secondary-emphasis ms-1">{{ __('Hidden') }}</span>
                                     {% endif %}
