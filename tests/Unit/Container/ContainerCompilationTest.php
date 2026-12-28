@@ -28,6 +28,8 @@ use Johncms\NavChain;
 use Johncms\Security\FileRequestRateLog;
 use Johncms\Seo\AlternateLinks;
 use Johncms\Seo\StructuredData;
+use Johncms\Smilies\SmiliesMap;
+use Johncms\Smilies\SmiliesRenderer;
 use Johncms\Users\PublicProfiles;
 use Johncms\View\Menu\MenuRegistry;
 use PHPUnit\Framework\TestCase;
@@ -113,6 +115,9 @@ final class ContainerCompilationTest extends TestCase
                 AlternateLinks::class,
                 // Holds the JSON-LD nodes the controller added to one page.
                 StructuredData::class,
+                // The map of the smilies and what is drawn of it, changed in the panel.
+                SmiliesMap::class,
+                SmiliesRenderer::class,
                 // Remembers whose profiles are open to guests: a member may close theirs any time.
                 PublicProfiles::class,
                 // Holds the menu items this visitor may open, which is a fact about one request.

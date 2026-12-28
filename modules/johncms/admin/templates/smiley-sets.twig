@@ -1,0 +1,75 @@
+{#
+    The categories of the smilies, in the order the editor shows them.
+
+    @var array[] rows            name, url, active, staff, count, previews (picture URLs), actions.
+    @var string  add_url
+    @var string  catalog_url     The catalogue on the site.
+    @var string  success_message Empty unless an action has just been performed.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    {% if module_enabled('johncms/help') %}
+        <a class="btn btn-secondary" href="{{ catalog_url }}">
+            {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+            {{ __('Open on the site') }}
+        </a>
+    {% endif %}
+    <a class="btn btn-primary" href="{{ add_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
+        {{ __('New category') }}
+    </a>
+{% endblock %}
+
+{% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+
+    <div class="card">
+        {% if rows is empty %}
+            {% include '@admin/components/ui/empty-state.twig' with {
+                icon: 'smile',
+                title: __('There are no smilies yet'),
+                description: __('Create a category and add pictures to it. Until then the editor offers no smilies.'),
+            } only %}
+        {% else %}
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ __('Category') }}</th>
+                            <th scope="col"><span class="visually-hidden">{{ __('Pictures') }}</span></th>
+                            <th scope="col" class="text-end">{{ __('Smilies') }}</th>
+                            <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in rows %}
+                            <tr>
+                                <td>
+                                    <a class="admin-list-name admin-list-name--row" href="{{ row.url }}">{{ row.name }}</a>
+                                    {% if row.staff %}
+                                        <span class="badge rounded-pill badge-dot bg-primary-subtle text-primary-emphasis ms-1">{{ __('For the staff') }}</span>
+                                    {% endif %}
+                                    {% if not row.active %}
+                                        <span class="badge rounded-pill badge-dot bg-secondary-subtle text-secondary-emphasis ms-1">{{ __('Hidden') }}</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <div class="admin-smiley-strip" aria-hidden="true">
+                                        {% for picture in row.previews %}<img src="{{ picture }}" alt="" loading="lazy">{% endfor %}
+                                    </div>
+                                </td>
+                                <td class="text-end">{{ row.count|format_number }}</td>
+                                <td class="text-end">
+                                    {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

@@ -7,9 +7,9 @@ namespace Johncms\Reactions;
 use Johncms\Smilies\SmiliesMap;
 
 /**
- * The reactions that may be put now: the smilies the settings allow whose pictures still exist,
- * in the order of the settings. A code whose picture was taken away drops out of the list, and its
- * votes are neither shown nor counted until it comes back.
+ * The reactions that may be put now: the smilies the settings allow that still exist, in the
+ * order of the settings. A smiley that is hidden stays; the code of a deleted one drops out of the
+ * list, and its votes are neither shown nor counted until it comes back.
  */
 final readonly class ReactionCatalog
 {
@@ -31,7 +31,7 @@ final readonly class ReactionCatalog
         $reactions = [];
         foreach ($this->settings->allowed() as $code) {
             if (isset($pictures[$code])) {
-                $reactions[$code] = new ReactionDTO(code: $code, picture: '/' . $pictures[$code], title: trim($code, ':'));
+                $reactions[$code] = new ReactionDTO(code: $code, picture: $pictures[$code], title: trim($code, ':'));
             }
         }
 
@@ -54,18 +54,23 @@ final readonly class ReactionCatalog
     /**
      * Every smiley a member could be offered, for the panel to choose the reactions from.
      *
-     * @return array<string, string> The address of the picture by the code, the Latin codes only.
+     * A reaction that is allowed already is among them by the code it was allowed with, though the
+     * smiley has been hidden or given another main code since.
+     *
+     * @return array<string, string> The address of the picture by the code.
      */
     public function candidates(): array
     {
-        $candidates = [];
-        foreach ($this->smilies->get()['usr'] as $code => $path) {
-            // The Cyrillic spelling of a code draws the same picture: one entry per picture.
-            if (! isset($candidates[$path]) && preg_match('/^:[a-z0-9_()]+:?$/i', $code) === 1) {
-                $candidates[$path] = $code;
+        $codes = [];
+        foreach ($this->all() as $reaction) {
+            $codes[$reaction->picture] = $reaction->code;
+        }
+        foreach ($this->smilies->sets(withAdminSmilies: false) as $set) {
+            foreach ($set['smilies'] as $smiley) {
+                $codes[$this->smilies->url($smiley['path'])] ??= $smiley['code'];
             }
         }
 
-        return array_combine(array_values($candidates), array_map(static fn (string $path): string => '/' . $path, array_keys($candidates)));
+        return array_flip($codes);
     }
 }

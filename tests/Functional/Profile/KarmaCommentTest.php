@@ -10,9 +10,16 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 
 final class KarmaCommentTest extends FunctionalTestCase
 {
+    protected function setUp(): void
+    {
+        parent::setUp();
+        SmileyFixture::standard($this->container());
+    }
+
     #[DataProvider('lists')]
     public function testSmiliesRenderAsImagesWhileTheCommentRemainsPlainText(string $suffix): void
     {
@@ -39,7 +46,7 @@ final class KarmaCommentTest extends FunctionalTestCase
         $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
         $comment = $page->querySelector('.site-profile-entry__text');
         self::assertNotNull($comment);
-        self::assertCount(1, $comment->querySelectorAll('img[src*="/assets/emoticons/"]'));
+        self::assertCount(1, $comment->querySelectorAll('img[src*="/upload/smilies/"]'));
         self::assertCount(0, $comment->querySelectorAll('b, script'));
         self::assertStringContainsString('<b>plain</b> & "quotes" <script>alert("bad")</script>', $comment->textContent);
         self::assertStringNotContainsString('<img', $comment->textContent);

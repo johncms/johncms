@@ -12,22 +12,18 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Help\Application\Controllers;
 
-use Johncms\Auth\Authorization\AccessCheckerInterface;
-use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Users\User;
+use Johncms\Modules\Help\Application\UseCases\ChangeMySmiliesUseCase;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class SetMySmiliesController
 {
-    private const USER_SMILIES_MAX = 20;
-
     public function __construct(
-        private AccessCheckerInterface $accessChecker,
         private CurrentUser $currentUser,
+        private ChangeMySmiliesUseCase $mySmilies,
     ) {
     }
 
@@ -47,49 +43,24 @@ final readonly class SetMySmiliesController
             );
         }
 
-        $adm = (bool) $request->queryParam('adm');
-        $cat = trim($request->queryParam('cat', ''));
+        $setId = $request->queryInt('set');
         $page = max(1, $request->queryInt('page', 1));
-
-        $post = $request->request->all();
-        $isAdd = isset($post['add']);
-        $isDelete = isset($post['delete']);
-
-        $invalidRequest = ($adm && ! $this->accessChecker->allows(CorePermissions::SMILIES_ADMIN_USE))
-            || ($isAdd && ! $adm && ! $cat)
-            || ($isDelete && empty($post['delete_sm']))
-            || ($isAdd && empty($post['add_sm']));
-
-        if ($invalidRequest) {
-            return new RedirectResponse('/help/smilies/my/');
-        }
-
-        $smilies = is_array($this->currentUser->user()->smileys) ? $this->currentUser->user()->smileys : [];
-
-        if ($isDelete) {
-            $smilies = array_values(array_diff($smilies, (array) $post['delete_sm']));
-        }
-
-        if ($isAdd) {
-            $smilies = array_values(array_unique(array_merge($smilies, (array) $post['add_sm'])));
-        }
-
-        if (count($smilies) > self::USER_SMILIES_MAX) {
-            $smilies = array_slice($smilies, 0, self::USER_SMILIES_MAX);
-        }
-
-        User::query()->where('id', $this->currentUser->id())->update(['smileys' => serialize($smilies)]);
-
         $pageSuffix = $page > 1 ? '?page=' . $page : '';
 
-        if ($isDelete || isset($post['clean'])) {
-            return new RedirectResponse('/help/smilies/my/' . $pageSuffix);
+        if ($request->hasBody('delete')) {
+            $this->mySmilies->remove($this->chosen($request, 'delete_sm'));
+        } elseif ($request->hasBody('add') && $setId > 0) {
+            $this->mySmilies->add($this->chosen($request, 'add_sm'));
+
+            return new RedirectResponse('/help/smilies/' . $setId . '/' . $pageSuffix);
         }
 
-        if ($adm) {
-            return new RedirectResponse('/help/smilies/admin/' . $pageSuffix);
-        }
+        return new RedirectResponse('/help/smilies/my/' . $pageSuffix);
+    }
 
-        return new RedirectResponse('/help/smilies/' . urlencode($cat) . '/' . $pageSuffix);
+    /** @return list<string> */
+    private function chosen(Request $request, string $field): array
+    {
+        return array_values(array_filter($request->bodyList($field), is_string(...)));
     }
 }

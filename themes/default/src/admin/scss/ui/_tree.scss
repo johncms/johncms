@@ -14,16 +14,6 @@
     white-space: normal;
   }
 
-  // The link of the name covers the row, so a click anywhere on it opens the section.
-  tbody tr:has(.admin-list-name--row) {
-    position: relative;
-    cursor: pointer;
-  }
-
-  tbody tr:has(.admin-list-name--row:focus-visible) > td {
-    box-shadow: inset 0 0 0 9999px color-mix(in oklab, var(--accent) 6%, transparent);
-  }
-
   // A number about the section, or a link to what it counts, which stays above the link of the row.
   td.admin-tree__count {
     color: var(--fg-muted);

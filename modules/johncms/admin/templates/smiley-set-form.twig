@@ -1,0 +1,50 @@
+{#
+    A category of the smilies, new or saved: its name, who may use it and whether it is offered.
+
+    @var string form_action
+    @var string cancel_url
+    @var array  names            By the code of the language.
+    @var bool   staff
+    @var bool   active
+    @var int    name_length      The longest name.
+    @var array  languages        code, name, default (AdminLanguageOptions).
+    @var string active_language  The language opened first.
+    @var array  default_language code, name.
+    @var string languages_url
+    @var array  errors           Messages by the code of the language, from the last attempt.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    <form method="post" action="{{ form_action }}">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="card mb-3">
+            <div class="card-body d-flex flex-column gap-3">
+                <div>
+                    {% include '@admin/components/ui/localized-input.twig' with {
+                        label: __('Title'),
+                        name: 'name',
+                        values: names,
+                        languages: languages,
+                        active: active_language,
+                        default_language: default_language,
+                        languages_url: languages_url,
+                        maxlength: name_length,
+                        errors: errors,
+                    } only %}
+                </div>
+                <div class="form-check form-switch">
+                    <input type="checkbox" class="form-check-input" role="switch" name="active" value="1" id="smiley-set-active" aria-describedby="smiley-set-active-hint"{% if active %} checked{% endif %}>
+                    <label class="form-check-label" for="smiley-set-active">{{ __('Show in the list of smilies') }}</label>
+                    <div class="form-text" id="smiley-set-active-hint">{{ __('The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them.') }}</div>
+                </div>
+                <div class="form-check form-switch">
+                    <input type="checkbox" class="form-check-input" role="switch" name="staff" value="1" id="smiley-set-staff" aria-describedby="smiley-set-staff-hint"{% if staff %} checked{% endif %}>
+                    <label class="form-check-label" for="smiley-set-staff">{{ __('For the staff only') }}</label>
+                    <div class="form-text" id="smiley-set-staff-hint">{{ __('The codes of these smilies stay text in the messages of everyone else, those already written included.') }}</div>
+                </div>
+            </div>
+        </div>
+        {% include '@admin/components/ui/form-footer.twig' with {cancel_url: cancel_url} only %}
+    </form>
+{% endblock %}

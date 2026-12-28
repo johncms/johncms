@@ -1,16 +1,14 @@
 ---
-source: d354e40d45
+source: c3da3ce3e8
 ---
 
 # Setup
 
 Once JohnCMS is installed, open the admin panel.
 
-1. **Choose System > Update smilies.**\
-   This refreshes the cache of smilies, and smilies in messages start working
-2. **Choose System > Language settings.**\
+1. **Choose System > Language settings.**\
    Click **Update list**, then pick the default language of your site.
-3. **Set up cron for the task scheduler.**\
+2. **Set up cron for the task scheduler.**\
    Add a cron job that runs once a minute:
 
 ```bash
@@ -22,6 +20,16 @@ The scheduler also works through the queue of e-mails, so without this cron job 
 A minute after setting it up, open the home page of the admin panel: the "System" block should say the scheduler is running. Until cron is set up, the same block shows a ready crontab line with the path of your site.
 
 Step by step: [Task scheduler (schedule)](../console/scheduler.md)
+
+## Smilies
+
+Smilies are managed in **System > Smilies**. They are sorted into categories: a category can be named in every language of the site, hidden, moved up or down, or kept for the staff only.
+
+* **Adding.** Open a category and upload GIF, PNG, JPG or WebP pictures, several at once if you like. A picture can be up to 300×300 pixels and 512 KB; animation is kept. The code is made of the file name: `cat.gif` becomes `:cat:`. If the code is taken, a number is added to it.
+* **Changing a code.** Click the code under the picture. The former code stays as an additional one, so nothing breaks in the messages already written, the reactions and the sets of the members.
+* **Hiding or deleting.** A hidden smiley is not offered in the editor, but the messages already written still show it. After a smiley is deleted they show its code instead of the picture. Neither changes the text of the messages.
+
+The folders of `public/assets/emoticons`, where smilies used to be taken from, are moved to this section by `system:update` once. Pictures added to a moved folder later do not appear on the site: upload them in the admin panel.
 
 ## Site icon
 

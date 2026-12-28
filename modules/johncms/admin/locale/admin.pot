@@ -252,7 +252,12 @@ msgid "Settings"
 msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
-#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:83
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetController.php:47
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:91
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:34
+#: modules/johncms/admin/src/Application/Services/SmileyDialogResponder.php:27
+#: modules/johncms/admin/templates/smiley-sets.twig:43
 msgid "Smilies"
 msgstr ""
 
@@ -350,6 +355,8 @@ msgstr ""
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:20
 #: modules/johncms/admin/templates/logout-dialog.twig:11
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:62
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:25
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:25
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:10
@@ -494,6 +501,7 @@ msgid_plural "It is held by %d accounts, which lose everything the role granted 
 msgstr[0] ""
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:82
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:151
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:142
@@ -505,6 +513,9 @@ msgstr[0] ""
 #: modules/johncms/admin/templates/ads.twig:120
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:23
 #: modules/johncms/admin/templates/roles.twig:85
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:28
+#: modules/johncms/admin/templates/smiley-set.twig:117
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:29
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:14
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:17
@@ -646,6 +657,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:73
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:130
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:49
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:65
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:104
@@ -1081,19 +1093,117 @@ msgstr ""
 msgid "System Settings"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
-#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
-msgid "Error updating cache"
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
-#, php-format
-msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
 #, php-format
-msgid "The list of the smilies is built again. Pictures: %d."
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:75
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:156
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:53
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:105
+#: modules/johncms/admin/templates/ads.twig:102
+#: modules/johncms/admin/templates/roles.twig:75
+#: modules/johncms/admin/templates/smiley-set.twig:25
+#: modules/johncms/admin/templates/smiley-set.twig:77
+#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:20
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:24
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:36
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:47
+msgid "Edit"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
@@ -1385,23 +1495,6 @@ msgstr ""
 msgid "The settings are reset"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:156
-#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
-#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:53
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:105
-#: modules/johncms/admin/templates/ads.twig:102
-#: modules/johncms/admin/templates/roles.twig:75
-#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:14
-#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:20
-#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:3
-#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:10
-#: modules/johncms/admin/templates/style-guide/examples/table.twig:14
-#: modules/johncms/admin/templates/style-guide/examples/table.twig:24
-#: modules/johncms/admin/templates/style-guide/examples/table.twig:36
-#: modules/johncms/admin/templates/style-guide/examples/table.twig:47
-msgid "Edit"
-msgstr ""
-
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:170
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:119
@@ -1541,7 +1634,7 @@ msgid "Manage the advertisement"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
-msgid "Rebuild the catalogue of the smilies"
+msgid "Manage the smilies"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
@@ -1715,6 +1808,7 @@ msgid "Everybody signed in"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
+#: modules/johncms/admin/templates/smiley-sets.twig:15
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:57
 #: modules/johncms/downloads/templates/admin/category-form.twig:26
@@ -1917,6 +2011,7 @@ msgstr ""
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:169
+#: modules/johncms/admin/templates/smiley-set-form.twig:25
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:10
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:20
 msgid "Title"
@@ -2048,6 +2143,8 @@ msgstr ""
 #: modules/johncms/admin/templates/modules.twig:71
 #: modules/johncms/admin/templates/modules.twig:112
 #: modules/johncms/admin/templates/roles.twig:33
+#: modules/johncms/admin/templates/smiley-sets.twig:44
+#: modules/johncms/admin/templates/smiley-sets.twig:66
 #: modules/johncms/admin/templates/style-guide/examples/row-actions.twig:3
 #: modules/johncms/admin/templates/user/bans.twig:45
 #: modules/johncms/admin/templates/user/bans.twig:76
@@ -2089,14 +2186,19 @@ msgid "Limit reached"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:98
+#: modules/johncms/admin/templates/smiley-set.twig:79
+#: modules/johncms/admin/templates/smiley-set.twig:81
+#: modules/johncms/admin/templates/smiley-sets.twig:56
 msgid "Hidden"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:113
+#: modules/johncms/admin/templates/smiley-set.twig:99
 msgid "Hide"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:115
+#: modules/johncms/admin/templates/smiley-set.twig:103
 msgid "Show"
 msgstr ""
 
@@ -2342,6 +2444,7 @@ msgstr ""
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
+#: modules/johncms/admin/templates/smiley-form.twig:26
 msgid "Code"
 msgstr ""
 
@@ -3568,58 +3671,131 @@ msgstr ""
 msgid "Generate it now"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:18
-msgid "Catalogue on the site"
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:23
-msgid "The list is built again when this page is opened; build it now if a picture does not show up."
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:25
-msgid "Build the list again"
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:64
-msgid "How to add a smiley"
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:67
-msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:69
-msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:70
-msgid "only the staff may use them."
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:71
-msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:79
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] ""
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:95
+msgid "With the chosen smilies:"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:107
+msgid "Move to the category"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:120
+msgid "Clear selection"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-sets.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:85
 msgid "For the staff"
 msgstr ""
 
-#: modules/johncms/admin/templates/smilies.twig:79
-msgid "Simple"
-msgstr ""
-
-#: modules/johncms/admin/templates/smilies.twig:85
-msgid "Categories of the catalogue"
-msgstr ""
-
-#: modules/johncms/admin/templates/smilies.twig:40
-msgid "The folder is empty."
-msgstr ""
-
-#: modules/johncms/admin/templates/smilies.twig:50
-msgid "Written as"
-msgstr ""
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] ""
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"

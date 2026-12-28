@@ -15,6 +15,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 
 /**
  * The reactions under the posts of the forum: one per member and post, put, replaced and taken
@@ -23,7 +24,7 @@ use Tests\Support\FunctionalUserFactory;
  */
 final class ForumPostReactionsTest extends FunctionalTestCase
 {
-    /** Smilies the repository ships, so the set does not depend on what a site added. */
+    /** Smilies of SmileyFixture::standard(). */
     private const array SET = [':D', ':P', ':)', ':('];
 
     private int $topic;
@@ -40,6 +41,7 @@ final class ForumPostReactionsTest extends FunctionalTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        SmileyFixture::standard($this->container());
 
         $this->author = FunctionalUserFactory::create(['name' => 'Author'])->id;
         $section = Fixture::insert('forum_sections', ['name' => 'Talk', 'slug' => 'talk', 'parent' => 0, 'description' => '', 'section_type' => 1]);

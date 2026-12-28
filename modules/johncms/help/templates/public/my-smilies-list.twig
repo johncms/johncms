@@ -1,7 +1,7 @@
 {#
     The member's own set of smilies: tick the ones to take out of it.
 
-    @var items       array[]     lat_smile, smile (with the colons), picture (an image tag), can_del.
+    @var items       array[]     key, code, alias, picture (URL).
     @var form_action string
     @var total       int
     @var pagination  \Twig\Markup|null
@@ -43,12 +43,11 @@
                             {% include '@help/public/components/smiley-tile.twig' with {
                                 selectable: true,
                                 name: 'delete_sm[]',
-                                value: item.lat_smile,
-                                disabled: not item.can_del,
-                                src: '',
-                                markup: item.picture,
-                                code: ':' ~ item.lat_smile ~ ':',
-                                alias: item.smile != ':' ~ item.lat_smile ~ ':' ? item.smile : '',
+                                value: item.key,
+                                disabled: false,
+                                src: item.picture,
+                                code: item.code,
+                                alias: item.alias,
                                 state: '',
                             } only %}
                         </li>

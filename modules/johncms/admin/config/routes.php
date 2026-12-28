@@ -23,7 +23,14 @@ use Johncms\Modules\Admin\Application\Controllers\Settings\EditorImageSettingsCo
 use Johncms\Modules\Admin\Application\Controllers\Settings\MailSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\SitemapSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\SystemSettingsController;
-use Johncms\Modules\Admin\Application\Controllers\System\EmoticonsController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileyBulkController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileyFormController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileySetController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileySetDeleteController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileySetFormController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileySetListController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileySetOrderController;
+use Johncms\Modules\Admin\Application\Controllers\Smilies\SmileyUploadController;
 use Johncms\Modules\Admin\Application\Controllers\System\MaintenanceTasksController;
 use Johncms\Modules\Admin\Application\Controllers\System\StyleGuideController;
 use Johncms\Modules\Admin\Application\Controllers\System\SystemCheckController;
@@ -158,8 +165,18 @@ return static function (RouteCollection $router): void {
         })->permission(AdminPermissions::ADS_MANAGE)->adminArea();
 
         $r->group('', function (RouteCollection $g): void {
-            $g->get('/admin/emoticons', [EmoticonsController::class, 'index'])->name('admin.emoticons');
-            $g->post('/admin/emoticons', [EmoticonsController::class, 'rebuild'])->name('admin.emoticons.rebuild');
+            $g->get('/admin/emoticons', SmileySetListController::class)->name('admin.emoticons');
+            $g->get('/admin/emoticons/new', [SmileySetFormController::class, 'create'])->name('admin.emoticons.new');
+            $g->post('/admin/emoticons/new', [SmileySetFormController::class, 'store'])->name('admin.emoticons.store');
+            $g->get('/admin/emoticons/{id:number}', SmileySetController::class)->name('admin.emoticons.set');
+            $g->get('/admin/emoticons/{id:number}/edit', [SmileySetFormController::class, 'edit'])->name('admin.emoticons.edit');
+            $g->post('/admin/emoticons/{id:number}/edit', [SmileySetFormController::class, 'update'])->name('admin.emoticons.update');
+            $g->post('/admin/emoticons/{id:number}/order', SmileySetOrderController::class)->name('admin.emoticons.order');
+            $g->map(['GET', 'POST'], '/admin/emoticons/{id:number}/delete', SmileySetDeleteController::class)->name('admin.emoticons.delete');
+            $g->post('/admin/emoticons/{id:number}/upload', SmileyUploadController::class)->name('admin.emoticons.upload');
+            $g->post('/admin/emoticons/{id:number}/bulk', SmileyBulkController::class)->name('admin.emoticons.bulk');
+            $g->get('/admin/emoticons/{id:number}/{smiley:number}/edit', [SmileyFormController::class, 'edit'])->name('admin.emoticons.smiley');
+            $g->post('/admin/emoticons/{id:number}/{smiley:number}/edit', [SmileyFormController::class, 'update'])->name('admin.emoticons.smiley_update');
         })->permission(AdminPermissions::SMILIES_MANAGE)->adminArea();
 
         // The modules of the site. Deliberately outside the super-admin group: installing a

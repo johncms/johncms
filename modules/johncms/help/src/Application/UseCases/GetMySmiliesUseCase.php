@@ -4,52 +4,33 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Help\Application\UseCases;
 
-use Johncms\Auth\Authorization\AccessCheckerInterface;
-use Johncms\Auth\Authorization\CorePermissions;
-use Johncms\Auth\CurrentUser;
-use Johncms\Smilies\SmiliesRendererInterface;
-use Johncms\Utils\Transliterator;
-use Twig\Markup;
+use Johncms\Smilies\SmileyCodeFormat;
+use Johncms\Smilies\SmileyDTO;
+use Johncms\Smilies\VisitorSmilies;
 
+/** The smilies the member keeps at hand in the editor. */
 final readonly class GetMySmiliesUseCase
 {
-    public function __construct(
-        private AccessCheckerInterface $accessChecker,
-        private CurrentUser $currentUser,
-        private SmiliesRendererInterface $smiliesRenderer,
-    ) {
+    public function __construct(private VisitorSmilies $smilies)
+    {
     }
 
     public function count(): int
     {
-        return count($this->smilies());
+        return count($this->smilies->picked());
     }
 
-    /**
-     * @return list<array{can_del: bool, lat_smile: string, smile: string, picture: Markup}>
-     */
+    /** @return list<array{key: string, code: string, alias: string, picture: string}> */
     public function getPage(int $limit, int $offset): array
     {
-        $items = [];
-        foreach (array_slice($this->smilies(), $offset, $limit) as $value) {
-            $smile = ':' . $value . ':';
-            $items[] = [
-                'can_del'   => true,
-                'lat_smile' => $value,
-                'smile'     => Transliterator::toCyrillic($smile),
-                // The renderer returns the image tag of the smiley, so it is markup by contract.
-                'picture'   => new Markup($this->smiliesRenderer->render($smile, $this->accessChecker->allows(CorePermissions::SMILIES_ADMIN_USE)), 'UTF-8'),
-            ];
-        }
-
-        return $items;
-    }
-
-    /**
-     * @return list<string>
-     */
-    private function smilies(): array
-    {
-        return is_array($this->currentUser->user()->smileys) ? array_values($this->currentUser->user()->smileys) : [];
+        return array_map(
+            static fn (SmileyDTO $smiley): array => [
+                'key'     => SmileyCodeFormat::toKey($smiley->code),
+                'code'    => $smiley->code,
+                'alias'   => $smiley->aliases[0] ?? '',
+                'picture' => $smiley->url,
+            ],
+            array_slice($this->smilies->picked(), $offset, $limit),
+        );
     }
 }

@@ -1,0 +1,31 @@
+{#
+    Asks before a category is deleted with its smilies.
+
+    @var string title
+    @var string name
+    @var int    count     Smilies in the category.
+    @var string action
+    @var string close_url
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name, count: count} only %}
+    {% block body %}
+        <p class="fw-semibold">{{ name }}</p>
+        <div class="alert alert-danger{{ count ? '' : ' mb-0' }}">
+            {% if count %}
+                {{ n__('The category and %d smiley in it will be deleted. This cannot be undone.', 'The category and %d smilies in it will be deleted. This cannot be undone.', count)|format(count) }}
+            {% else %}
+                {{ __('The category is empty. This cannot be undone.') }}
+            {% endif %}
+        </div>
+        {% if count %}
+            <p class="mb-0 text-body-secondary">{{ __('The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead.') }}</p>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger">
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </button>
+    {% endblock %}
+{% endembed %}

@@ -16,6 +16,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 
 /**
  * The reactions under the comments of the core and the entries of the guestbook: shown on the
@@ -25,6 +26,12 @@ use Tests\Support\FunctionalUserFactory;
 final class CommentAndGuestbookReactionsTest extends FunctionalTestCase
 {
     private const array SET = [':D', ':P'];
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        SmileyFixture::standard($this->container());
+    }
 
     public function testAMemberReactsToACommentAndItsAuthorIsTold(): void
     {

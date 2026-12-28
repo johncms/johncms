@@ -116,6 +116,10 @@ use Johncms\Security\HtmlSanitizer;
 use Johncms\Security\HtmlSanitizerInterface;
 use Johncms\Security\SvgSanitizer;
 use Johncms\Security\SvgSanitizerInterface;
+use Johncms\Smilies\Domain\SmileyFilesInterface;
+use Johncms\Smilies\Domain\SmileyRepositoryInterface;
+use Johncms\Smilies\Infrastructure\EloquentSmileyRepository;
+use Johncms\Smilies\Infrastructure\SmileyFiles;
 use Johncms\Smilies\SmiliesRenderer;
 use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\Storage\StorageInterface;
@@ -414,7 +418,11 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Captcha/CaptchaSettingType.php',
                 ROOT_PATH . 'system/src/Captcha/CaptchaProviderOptions.php',
                 ROOT_PATH . 'system/src/Captcha/CaptchaException.php',
-                ROOT_PATH . 'system/src/Smilies/SmiliesCacheWriteException.php',
+                // The smilies: models and their exception, values of the forms and of the import.
+                ROOT_PATH . 'system/src/Smilies/Domain',
+                ROOT_PATH . 'system/src/Smilies/Application/DTO',
+                ROOT_PATH . 'system/src/Smilies/Application/Exceptions',
+                ROOT_PATH . 'system/src/Smilies/SmileyCodeFormat.php',
                 ROOT_PATH . 'system/src/Smilies/SmileyDTO.php',
                 ROOT_PATH . 'system/src/Smilies/SmileySetDTO.php',
                 ROOT_PATH . 'system/src/View/Theme/ThemeDTO.php',
@@ -543,7 +551,9 @@ return static function (ContainerConfigurator $container): void {
 
     $services->set(AntifloodCheckerInterface::class, AntifloodChecker::class)->autowire();
     $services->alias(RequestRateLogInterface::class, FileRequestRateLog::class)->public();
-    $services->set(SmiliesRendererInterface::class, SmiliesRenderer::class);
+    $services->alias(SmiliesRendererInterface::class, SmiliesRenderer::class);
+    $services->alias(SmileyRepositoryInterface::class, EloquentSmileyRepository::class);
+    $services->alias(SmileyFilesInterface::class, SmileyFiles::class);
     $services->set(UserPlaceFormatter::class)
         ->autowire()
         ->arg('$providers', tagged_iterator('johncms.visitor_place_provider'));

@@ -1,0 +1,33 @@
+{#
+    Asks before the chosen smilies are deleted. When none is chosen it only says so.
+
+    @var string  title
+    @var array[] smilies   id, picture (URL), code.
+    @var string  action    Empty when nothing is chosen.
+    @var string  close_url
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, smilies: smilies} only %}
+    {% block body %}
+        {% if smilies is empty %}
+            <div class="alert alert-danger mb-0">{{ __('Choose the smilies first') }}</div>
+        {% else %}
+            <input type="hidden" name="bulk_action" value="delete">
+            <input type="hidden" name="confirmed" value="1">
+            {% for smiley in smilies %}<input type="hidden" name="ids[]" value="{{ smiley.id }}">{% endfor %}
+            <div class="alert alert-danger">{{ n__('%d smiley will be deleted. This cannot be undone.', '%d smilies will be deleted. This cannot be undone.', smilies|length)|format(smilies|length) }}</div>
+            <div class="admin-smiley-strip flex-wrap mb-3">
+                {% for smiley in smilies %}<img src="{{ smiley.picture }}" alt="{{ smiley.code }}" title="{{ smiley.code }}">{% endfor %}
+            </div>
+            <p class="mb-0 text-body-secondary">{{ __('The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead.') }}</p>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        {% if smilies is not empty %}
+            <button type="submit" class="btn btn-danger">
+                {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                {{ __('Delete') }}
+            </button>
+        {% endif %}
+    {% endblock %}
+{% endembed %}

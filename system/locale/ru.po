@@ -2762,3 +2762,24 @@ msgstr "В «%s» есть путь, ведущий за пределы моду
 msgid "\"%s\" holds a symbolic link: %s"
 msgstr "В «%s» есть символическая ссылка: %s"
 
+msgid "The code is needed"
+msgstr "Укажите код"
+
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "У смайла может быть не больше %d дополнительных кодов"
+
+msgid "Choose the category"
+msgstr "Выберите категорию"
+
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s не подходит: напишите имя между двоеточиями, например :cat:, или короткий знак после двоеточия, например :D"
+
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "Код %s уже занят другим смайлом"
+
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "Картинка не принята: нужен файл GIF, PNG, JPG или WebP до %1$d × %1$d пикселей и %2$s"

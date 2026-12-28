@@ -68,6 +68,7 @@ docker-compose.override.yml
 /public/upload/comments/
 /public/upload/site/
 /public/upload/avatars/
+/public/upload/smilies/
 
 # Generated sitemap files
 /public/sitemap.xml

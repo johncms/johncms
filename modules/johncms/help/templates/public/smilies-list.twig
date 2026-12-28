@@ -1,7 +1,7 @@
 {#
     Smilies of one set. A member ticks the ones to add to the personal set; a guest only looks.
 
-    @var items                array[]     lat_smile, smile, picture (URL), can_add.
+    @var items                array[]     key, code, alias, picture (URL), can_add.
     @var form_action          string      Missing when the set is empty.
     @var user_smilies_current int         How many the member already has; missing for a guest.
     @var user_smilies_max     int         Missing for a guest.
@@ -48,12 +48,11 @@
                         {% include '@help/public/components/smiley-tile.twig' with {
                             selectable: member,
                             name: 'add_sm[]',
-                            value: item.lat_smile,
+                            value: item.key,
                             disabled: not item.can_add,
                             src: item.picture,
-                            markup: null,
-                            code: ':' ~ item.lat_smile ~ ':',
-                            alias: item.smile != item.lat_smile ? ':' ~ item.smile ~ ':' : '',
+                            code: item.code,
+                            alias: item.alias,
                             state: member and not item.can_add ? __('In your set') : '',
                         } only %}
                     </li>

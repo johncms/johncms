@@ -1628,64 +1628,92 @@ msgstr ""
 msgid "There are too many different reactions here already: join one of them."
 msgstr ""
 
-#: system/src/Smilies/SmileyCategories.php:16
-msgid "Animals"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:17
-msgid "Brawl, Weapons"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:18
-msgid "Emotions"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:19
-msgid "Flowers"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:20
-msgid "Food, Alcohol"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:21
-msgid "Gestures"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:22
-msgid "Holidays"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:23
-msgid "Love"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:24
-msgid "Miscellaneous"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:25
-msgid "Music, Dancing"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:26
-msgid "Sports"
-msgstr ""
-
-#: system/src/Smilies/SmileyCategories.php:27
-msgid "Technology"
-msgstr ""
-
-#: system/src/Smilies/SmileyPicker.php:52
-msgid "My smilies"
-msgstr ""
-
-#: system/src/Smilies/SmileyPicker.php:55
+#: system/src/Smilies/Application/SmileyImportSources.php:95
 msgid "Simple"
 msgstr ""
 
-#: system/src/Smilies/SmileyPicker.php:72
+#: system/src/Smilies/Application/SmileyImportSources.php:96
+msgid "Animals"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:97
+msgid "Brawl, Weapons"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:98
+msgid "Emotions"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:99
+msgid "Flowers"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:100
+msgid "Food, Alcohol"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:101
+msgid "Gestures"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:102
+msgid "Holidays"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:103
+msgid "Love"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:104
+msgid "Miscellaneous"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:105
+msgid "Music, Dancing"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:106
+msgid "Sports"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:107
+msgid "Technology"
+msgstr ""
+
+#: system/src/Smilies/Application/SmileyImportSources.php:108
 msgid "For administration"
+msgstr ""
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr ""
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr ""
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr ""
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr ""
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr ""
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr ""
+
+#: system/src/Smilies/SmileyPicker.php:50
+msgid "My smilies"
 msgstr ""
 
 #: system/src/System/i18n/LanguageName.php:71

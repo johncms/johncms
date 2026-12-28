@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Smilies;
 
 /**
- * A tab of the picker of the editor: a folder of the smilies, or the set a member picked.
+ * A tab of the picker of the editor: a set of the site, or the one a member picked.
  */
 final readonly class SmileySetDTO
 {

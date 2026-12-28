@@ -27,7 +27,7 @@ final class AdminPermissions implements PermissionProviderInterface
     /** Add, change and remove the advertisement of the site. */
     public const ADS_MANAGE = 'admin.ads.manage';
 
-    /** Rebuild the catalogue of the smilies from the files on disk. */
+    /** Manage the smilies: their categories, pictures and codes. */
     public const SMILIES_MANAGE = 'admin.smilies.manage';
 
     public function permissions(): iterable
@@ -59,7 +59,7 @@ final class AdminPermissions implements PermissionProviderInterface
             new PermissionDefinition(
                 self::SMILIES_MANAGE,
                 self::GROUP,
-                d__('admin', 'Rebuild the catalogue of the smilies'),
+                d__('admin', 'Manage the smilies'),
                 $group,
                 [SystemRole::Admin->value]
             ),

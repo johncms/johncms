@@ -4,90 +4,75 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Smilies;
 
-use Johncms\Smilies\SmileyFolders;
-use Johncms\Smilies\SmiliesMap;
 use Johncms\Smilies\SmiliesRenderer;
-use PHPUnit\Framework\TestCase;
+use Tests\Support\SmileySetFactory;
 
-final class SmiliesMapTest extends TestCase
+final class SmiliesMapTest extends SmiliesTestCase
 {
-    private string $root;
-    private string $cache;
-
-    protected function setUp(): void
-    {
-        $base = sys_get_temp_dir() . '/smilies-' . bin2hex(random_bytes(4));
-        $this->root = $base . '/emoticons';
-        $this->cache = $base . '/cache/';
-        foreach (['simply', 'admin', 'user/animals'] as $folder) {
-            mkdir($this->root . '/' . $folder, 0777, true);
-        }
-        mkdir($this->cache);
-
-        touch($this->root . '/simply/smile.gif');
-        touch($this->root . '/admin/ban.png');
-        touch($this->root . '/user/animals/kot.gif');
-        touch($this->root . '/user/animals/readme.txt');
-    }
-
-    protected function tearDown(): void
-    {
-        exec('rm -rf ' . escapeshellarg(dirname($this->root)));
-    }
-
-    public function testTheMapIsBuiltFromTheFoldersWithoutTheAddressOfTheSite(): void
+    public function testEveryCodeDrawsThePictureTheHiddenOnesIncluded(): void
     {
         $map = $this->map()->get();
 
-        self::assertSame('assets/emoticons/simply/smile.gif', $map['usr'][':smile']);
-        self::assertSame('assets/emoticons/user/animals/kot.gif', $map['usr'][':kot:']);
-        self::assertSame('assets/emoticons/user/animals/kot.gif', $map['usr'][':кот:']);
-        self::assertSame('assets/emoticons/admin/ban.png', $map['adm'][':ban:']);
-        self::assertArrayNotHasKey(':ban:', $map['usr']);
-        self::assertFileExists($this->cache . SmiliesMap::CACHE_FILE);
+        self::assertSame(
+            [
+                ':D'         => '/upload/d.gif',
+                ':kot:'      => '/upload/kot.gif',
+                ':cat:'      => '/upload/kot.gif',
+                ':old:'      => '/upload/old.gif',
+                ':retired:'  => '/upload/retired.gif',
+                ':кот:'      => '/upload/kot.gif',
+                ':цат:'      => '/upload/kot.gif',
+                ':олд:'      => '/upload/old.gif',
+                ':ретиред:'  => '/upload/retired.gif',
+            ],
+            $map['usr'],
+        );
+        self::assertSame([':ban:' => '/upload/ban.png', ':бан:' => '/upload/ban.png'], $map['adm']);
     }
 
-    public function testTheSiteDoesNotLookAtTheFoldersButTheStalenessIsTold(): void
+    public function testACodeThatWasGivenWinsOverTheCyrillicSpellingOfAnother(): void
+    {
+        $map = $this->map([SmileySetFactory::make(1, 'Animals', [['own.gif', [':кот:']], ['kot.gif', [':kot:']]])]);
+
+        self::assertSame('/upload/own.gif', $map->get()['usr'][':кот:']);
+    }
+
+    public function testOnlyWhatIsVisibleIsOffered(): void
+    {
+        $sets = $this->map()->sets(withAdminSmilies: false);
+
+        self::assertSame([1, 2], array_column($sets, 'id'));
+        self::assertSame([['code' => ':kot:', 'path' => 'kot.gif', 'aliases' => [':кот:', ':cat:']]], $sets[1]['smilies']);
+        self::assertSame([1, 2, 5], array_column($this->map()->sets(withAdminSmilies: true), 'id'));
+    }
+
+    public function testATakenCodeIsKnownWhateverTheSpelling(): void
+    {
+        $map = $this->map();
+
+        self::assertTrue($map->isTaken(':кот:'));
+        self::assertTrue($map->isTaken(':ban:'));
+        self::assertFalse($map->isTaken(':cat:', 'kot.gif'));
+        self::assertFalse($map->isTaken(':free:'));
+        self::assertFalse($map->isTaken(':d'), ':D is another code.');
+    }
+
+    public function testTheMapIsKeptUntilItIsRefreshed(): void
     {
         $this->map()->get();
-        self::assertFalse($this->map()->isStale());
+        $changed = $this->map([]);
 
-        touch($this->root . '/user/animals/pes.gif');
-        // The folder is newer than the cache, as it is a moment after the file was written.
-        touch($this->root . '/user/animals', time() + 5);
+        self::assertArrayHasKey(':kot:', $changed->get()['usr']);
 
-        self::assertArrayNotHasKey(':pes:', $this->map()->get()['usr']);
-        self::assertTrue($this->map()->isStale());
-        self::assertArrayHasKey(':pes:', $this->map()->rebuild()['usr']);
-    }
+        $changed->refresh();
 
-    public function testAMissingCacheIsBuilt(): void
-    {
-        self::assertTrue($this->map()->isStale());
-        self::assertArrayHasKey(':smile', $this->map()->get()['usr']);
-        self::assertFalse($this->map()->isStale());
-    }
-
-    public function testACacheOfTheOldFormatIsBuiltAgain(): void
-    {
-        file_put_contents($this->cache . SmiliesMap::CACHE_FILE, serialize([
-            'usr' => [':smile' => '<img src="http://old.example/assets/emoticons/simply/smile.gif" alt="" />'],
-            'adm' => [],
-        ]));
-        touch($this->cache . SmiliesMap::CACHE_FILE, time() + 5);
-
-        self::assertSame('assets/emoticons/simply/smile.gif', $this->map()->get()['usr'][':smile']);
+        self::assertSame(['usr' => [], 'adm' => []], $changed->get());
     }
 
     public function testTheRendererAddsTheAddressOfTheSite(): void
     {
-        $html = (new SmiliesRenderer($this->map()))->render('hi :smile');
+        $html = (new SmiliesRenderer($this->map()))->render('hi :kot: :ban:');
 
-        self::assertSame('hi <img class="smiley" src="' . rtrim((string) (config('johncms')['homeurl'] ?? ''), '/') . '/assets/emoticons/simply/smile.gif" alt="" />', $html);
-    }
-
-    private function map(): SmiliesMap
-    {
-        return new SmiliesMap(new SmileyFolders($this->root), $this->cache);
+        self::assertSame('hi <img class="smiley" src="' . rtrim((string) (config('johncms')['homeurl'] ?? ''), '/') . '/upload/kot.gif" alt="" /> :ban:', $html);
     }
 }

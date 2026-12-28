@@ -1,5 +1,5 @@
 ---
-source: 94324688e1
+source: 05c4f71ebb
 ---
 
 # Directory structure
@@ -21,11 +21,11 @@ The root of the site (document root) is the **public** folder. Everything else l
 
 The only folder a browser can reach. It holds the entry point `index.php`, `favicon.ico`, `robots.txt`, the generated sitemaps `sitemap*.xml`, and:
 
-* **assets** — smilies (**emoticons**);
+* **assets** — the pictures the CMS ships: smilies (**emoticons**), which an update moves to the catalogue of smilies;
 * **install** — the web installer (see below);
 * **modules** — the built styles, scripts and images of the installed modules (`public/modules/<alias>`); the folder appears when a module that brings them is installed and is emptied when the module is switched off;
 * **themes** — the built styles, scripts and images of the themes (`public/themes/<theme>/assets`);
-* **upload** — the files of the modules: downloads, forum attachments, the library, albums, avatars and the files of private messages.
+* **upload** — the files of the modules: downloads, forum attachments, the library, albums, avatars, smilies and the files of private messages.
 
 ### config
 

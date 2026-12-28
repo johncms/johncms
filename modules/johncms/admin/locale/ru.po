@@ -4457,3 +4457,191 @@ msgstr "Заполнены"
 #: themes/default/templates/admin/components/ui/language-switch.twig:39
 msgid "Not filled in"
 msgstr "Не заполнены"
+
+msgid "Choose the smilies first"
+msgstr "Сначала выберите смайлы"
+
+msgid "Choose the category to move the smilies to"
+msgstr "Выберите категорию, в которую перенести смайлы"
+
+msgid "Delete the smilies"
+msgstr "Удалить смайлы"
+
+msgid "The smiley was saved"
+msgstr "Смайл сохранён"
+
+msgid "Edit the smiley"
+msgstr "Изменить смайл"
+
+msgid "The category was deleted"
+msgstr "Категория удалена"
+
+msgid "Delete the category"
+msgstr "Удалить категорию"
+
+msgid "The category was created. Now add the pictures."
+msgstr "Категория создана. Теперь добавьте картинки."
+
+msgid "The category was saved"
+msgstr "Категория сохранена"
+
+msgid "New category"
+msgstr "Новая категория"
+
+msgid "Edit the category"
+msgstr "Изменить категорию"
+
+msgid "Up"
+msgstr "Выше"
+
+msgid "Down"
+msgstr "Ниже"
+
+msgid "Choose the pictures to add"
+msgstr "Выберите картинки, которые нужно добавить"
+
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "Эти файлы не добавлены, нужна картинка GIF, PNG, JPG или WebP до %1$d × %1$d пикселей и %2$s: %3$s"
+
+msgid "Manage the smilies"
+msgstr "Управлять смайлами"
+
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "Его вставляет редактор. Если код изменить, прежний перейдёт в дополнительные, и в написанных сообщениях картинка останется. Код латиницей работает и кириллицей: :kot: — это и :кот:."
+
+msgid "Other codes"
+msgstr "Дополнительные коды"
+
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "Показывают ту же картинку; разделяйте их пробелами. Код, убранный отсюда, останется в сообщениях текстом."
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Replace the picture"
+msgstr "Заменить картинку"
+
+msgid "Drop the picture here"
+msgstr "Перетащите картинку сюда"
+
+#, php-format
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF, PNG, JPG или WebP, до %1$d × %1$d пикселей и %2$s. Новая картинка появится и в уже написанных сообщениях."
+
+msgid "Show in the list of smilies"
+msgstr "Показывать в списке смайлов"
+
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "Скрытого смайла нет в редакторе и каталоге, но в написанных сообщениях он по-прежнему виден."
+
+msgid "The category is empty. This cannot be undone."
+msgstr "Категория пуста. Это действие нельзя отменить."
+
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "В написанных сообщениях вместо картинок будут видны коды, а реакции с этими смайлами пропадут. Чтобы больше не предлагать смайлы, но сохранить всё это, скройте их."
+
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "Смайлов скрытой категории нет в редакторе и каталоге, но в написанных сообщениях они по-прежнему видны."
+
+msgid "For the staff only"
+msgstr "Только для персонала"
+
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "В сообщениях остальных пользователей, в том числе уже написанных, коды этих смайлов останутся текстом."
+
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "Категория скрыта: её смайлов нет в списке, но в написанных сообщениях они по-прежнему видны."
+
+msgid "Only the staff may use the smilies of this category."
+msgstr "Смайлами этой категории может пользоваться только персонал."
+
+msgid "Add pictures"
+msgstr "Добавить картинки"
+
+#, php-format
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF, PNG, JPG или WebP, до %1$d × %1$d пикселей и %2$s каждая, до %3$d файлов за раз. Код берётся из имени файла: cat.gif станет :cat:. Потом его можно изменить."
+
+msgid "Upload"
+msgstr "Загрузить"
+
+msgid "The category is empty"
+msgstr "В категории пусто"
+
+msgid "A category is offered once there are pictures in it."
+msgstr "Категория появится на сайте, когда в ней будут картинки."
+
+msgid "With the chosen smilies:"
+msgstr "С выбранными смайлами:"
+
+msgid "Move to the category"
+msgstr "Перенести в категорию"
+
+msgid "Clear selection"
+msgstr "Снять выделение"
+
+msgid "There are no smilies yet"
+msgstr "Смайлов пока нет"
+
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "Создайте категорию и добавьте в неё картинки. До этого редактор не предлагает смайлы."
+
+msgid "Pictures"
+msgstr "Картинки"
+
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "%d смайл снова показывается."
+msgstr[1] "%d смайла снова показываются."
+msgstr[2] "%d смайлов снова показываются."
+msgstr[3] "%d смайлов снова показываются."
+
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "%d смайл скрыт."
+msgstr[1] "%d смайла скрыты."
+msgstr[2] "%d смайлов скрыто."
+msgstr[3] "%d смайлов скрыто."
+
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "%d смайл перенесён."
+msgstr[1] "%d смайла перенесены."
+msgstr[2] "%d смайлов перенесено."
+msgstr[3] "%d смайлов перенесено."
+
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "%d смайл удалён."
+msgstr[1] "%d смайла удалены."
+msgstr[2] "%d смайлов удалено."
+msgstr[3] "%d смайлов удалено."
+
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "%d смайл добавлен."
+msgstr[1] "%d смайла добавлены."
+msgstr[2] "%d смайлов добавлено."
+msgstr[3] "%d смайлов добавлено."
+
+#, php-format
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "Категория и %d смайл в ней будут удалены. Это действие нельзя отменить."
+msgstr[1] "Категория и %d смайла в ней будут удалены. Это действие нельзя отменить."
+msgstr[2] "Категория и %d смайлов в ней будут удалены. Это действие нельзя отменить."
+msgstr[3] "Категория и %d смайлов в ней будут удалены. Это действие нельзя отменить."
+
+#, php-format
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "Будет удалён %d смайл. Это действие нельзя отменить."
+msgstr[1] "Будут удалены %d смайла. Это действие нельзя отменить."
+msgstr[2] "Будет удалено %d смайлов. Это действие нельзя отменить."
+msgstr[3] "Будет удалено %d смайлов. Это действие нельзя отменить."

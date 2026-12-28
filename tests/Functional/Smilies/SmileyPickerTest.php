@@ -9,6 +9,7 @@ use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 
 /**
  * The smilies the picker of the editor offers: to a guest, to a member with a set of their own,
@@ -16,24 +17,19 @@ use Tests\Support\FunctionalUserFactory;
  */
 final class SmileyPickerTest extends FunctionalTestCase
 {
+    protected function setUp(): void
+    {
+        parent::setUp();
+        SmileyFixture::standard($this->container());
+    }
+
     public function testAGuestGetsTheSetsEveryoneMayUse(): void
     {
         $sets = $this->sets();
-        $ids = array_column($sets, 'id');
 
-        self::assertSame('simply', $ids[0]);
-        self::assertContains('user/emotions', $ids);
-        self::assertNotContains('admin', $ids);
-        self::assertNotContains('my', $ids);
-
-        // Whatever pictures the folder holds: a code of the catalogue in Latin letters, and the
-        // picture of the folder it was taken from.
-        $emotions = $sets[array_search('user/emotions', $ids, true)]['smilies'];
-        self::assertNotEmpty($emotions);
-        foreach ($emotions as $smiley) {
-            self::assertMatchesRegularExpression('#^:[A-Za-z0-9_\-]+:$#', $smiley['code']);
-            self::assertStringStartsWith('/assets/emoticons/user/emotions/', $smiley['url']);
-        }
+        self::assertSame(['Simple', 'Emotions'], array_column($sets, 'title'));
+        self::assertSame([':aaa:', ':ah:', ':lol:'], array_column($sets[1]['smilies'], 'code'));
+        self::assertStringStartsWith('/upload/smilies/', $sets[1]['smilies'][0]['url']);
     }
 
     public function testAMemberGetsTheirOwnSetFirst(): void
@@ -44,7 +40,7 @@ final class SmileyPickerTest extends FunctionalTestCase
 
         self::assertSame('my', $sets[0]['id']);
         self::assertSame([':aaa:'], array_column($sets[0]['smilies'], 'code'));
-        self::assertNotContains('admin', array_column($sets, 'id'));
+        self::assertNotContains('Staff', array_column($sets, 'title'));
     }
 
     public function testTheStaffGetTheirSmilies(): void
@@ -54,7 +50,7 @@ final class SmileyPickerTest extends FunctionalTestCase
         $sets = $this->sets($moderator);
 
         self::assertSame([':ban:'], array_column($sets[0]['smilies'], 'code'));
-        self::assertSame('admin', end($sets)['id']);
+        self::assertSame('Staff', end($sets)['title']);
     }
 
     public function testTheBrowserKeepsTheListOfTheVersionTheEditorAsksFor(): void

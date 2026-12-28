@@ -51,6 +51,7 @@ use RuntimeException;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 use Tests\Support\TestCommentSubject;
 use Tests\Support\VanishingCommentRepository;
 
@@ -78,6 +79,7 @@ final class CommentsServiceTest extends FunctionalTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        SmileyFixture::standard($this->container());
 
         $this->subject = new TestCommentSubject();
         $this->build();

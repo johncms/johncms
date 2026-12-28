@@ -24,15 +24,13 @@ final readonly class HelpLegacyRedirectHandler
             return;
         }
 
-        $cat = trim($request->queryParam('cat', ''));
-
         $url = match ($act) {
             'forum'       => '/help/forum/',
             'tags'        => '/help/',
-            'smilies'     => '/help/smilies/',
             'my_smilies'  => '/help/smilies/my/',
-            'admsmilies'  => '/help/smilies/admin/',
-            'usersmilies' => $cat !== '' ? '/help/smilies/' . urlencode($cat) . '/' : '/help/smilies/',
+            'smilies',
+            'admsmilies',
+            'usersmilies' => '/help/smilies/',
             'avatars'     => '/help/avatars/',
             default       => null,
         };

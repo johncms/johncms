@@ -17,6 +17,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 
 /**
  * An answer keeps the post it answers, whether it is written on the page of the answer or in the
@@ -36,6 +37,7 @@ final class ForumReplyTest extends FunctionalTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        SmileyFixture::standard($this->container());
 
         $this->author = FunctionalUserFactory::create(['name' => 'Author']);
         $this->writer = FunctionalUserFactory::create(['name' => 'Writer']);

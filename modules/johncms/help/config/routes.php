@@ -9,7 +9,6 @@ use Johncms\Modules\Help\Application\Controllers\Admin\AvatarSetFormController;
 use Johncms\Modules\Help\Application\Controllers\Admin\AvatarSetListController;
 use Johncms\Modules\Help\Application\Controllers\Admin\AvatarSetOrderController;
 use Johncms\Modules\Help\Application\Controllers\Admin\AvatarUploadController;
-use Johncms\Modules\Help\Application\Controllers\AdminSmiliesController;
 use Johncms\Modules\Help\Application\Controllers\AvatarCatalogController;
 use Johncms\Modules\Help\Application\Controllers\AvatarListController;
 use Johncms\Modules\Help\Application\Controllers\ForumRulesController;
@@ -28,9 +27,8 @@ return static function (RouteCollection $router): void {
     $router->get('/help/forum', ForumRulesController::class)->name('help.forum');
     $router->get('/help/smilies', SmiliesCatalogController::class)->name('help.smilies');
     $router->get('/help/smilies/my', MySmiliesController::class)->name('help.smilies_my');
-    $router->get('/help/smilies/admin', AdminSmiliesController::class)->name('help.smilies_admin');
     $router->post('/help/smilies/set', SetMySmiliesController::class)->name('help.smilies_set');
-    $router->get('/help/smilies/{cat}', UserSmiliesController::class)->name('help.smilies_cat');
+    $router->get('/help/smilies/{id:number}', UserSmiliesController::class)->name('help.smilies_cat');
     $router->get('/help/avatars', AvatarCatalogController::class)->name('help.avatars');
     $router->get('/help/avatars/{id:number}', AvatarListController::class)->name('help.avatars_list');
     $router->map(['GET', 'POST'], '/help/avatars/{id:number}/set/{avatar:number}', SetAvatarController::class)->name('help.avatars_set');

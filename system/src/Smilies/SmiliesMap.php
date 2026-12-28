@@ -4,146 +4,168 @@ declare(strict_types=1);
 
 namespace Johncms\Smilies;
 
-use Johncms\Utils\Transliterator;
+use Johncms\Cache\CacheInterface;
+use Johncms\Database\TransactionManagerInterface;
+use Johncms\Smilies\Domain\Smiley;
+use Johncms\Smilies\Domain\SmileyFilesInterface;
+use Johncms\Smilies\Domain\SmileyRepositoryInterface;
+use Johncms\Smilies\Domain\SmileySet;
+use Symfony\Contracts\Service\ResetInterface;
 
 /**
- * The codes of the smilies and the pictures they stand for, taken from the folders and kept in a
- * cache file.
+ * The smilies of the site as its pages need them: the picture of every code, and the sets that are
+ * offered. Read from the database once and kept in the cache until a smiley or a set changes.
  *
- * Drawing the smilies reads the file only: it is built when it is missing or of an older format,
- * but the folders are not looked at on every request. Whether a picture was put in since is asked
- * by isStale(), which the admin panel does when its page of the smilies is opened.
+ * The two parts differ on purpose. A hidden smiley, or one of a hidden set, is offered nowhere,
+ * but it is still drawn in the texts that hold its code.
  *
- * The pictures are kept as paths from the root of the site: the address of the site is added when
- * the smilies are drawn, so changing it does not leave the smilies pointing at the old one.
+ * @phpstan-type OfferedSet array{
+ *     id: int,
+ *     names: array<string, string>,
+ *     staff: bool,
+ *     smilies: list<array{code: string, path: string, aliases: list<string>}>,
+ * }
+ * @phpstan-type Pictures array{usr: array<string, string>, adm: array<string, string>}
  */
-final class SmiliesMap
+final class SmiliesMap implements ResetInterface
 {
-    public const string CACHE_FILE = 'smilies-list.cache';
+    private const string CACHE_KEY = 'smilies_map';
+    private const string CACHE_TAG = 'smilies';
 
-    /** The folder of the pictures from the root of the site. */
-    public const string URL = 'assets/emoticons/';
-
-    private const int FORMAT = 2;
-
-    /** @var array{usr: array<string, string>, adm: array<string, string>}|null */
+    /** @var array{pictures: Pictures, sets: list<OfferedSet>}|null */
     private ?array $map = null;
 
+    /** @var Pictures|null */
+    private ?array $urls = null;
+
     public function __construct(
-        private readonly SmileyFolders $folders,
-        private readonly string $cachePath = CACHE_PATH,
+        private readonly SmileyRepositoryInterface $repository,
+        private readonly SmileyFilesInterface $files,
+        private readonly CacheInterface $cache,
+        private readonly TransactionManagerInterface $transactions,
     ) {
     }
 
     /**
-     * The codes everyone may use (`usr`) and those of the staff (`adm`), each to the path of the
-     * picture from the root of the site.
+     * The codes everyone may use (`usr`) and those of the staff (`adm`), each to the address of
+     * the picture.
      *
-     * @return array{usr: array<string, string>, adm: array<string, string>}
+     * @return Pictures
      */
     public function get(): array
     {
-        if ($this->map !== null) {
-            return $this->map;
-        }
-
-        $cached = $this->read();
-        if ($cached !== null) {
-            return $this->map = $cached;
-        }
-
-        $map = $this->build();
-        try {
-            $this->write($map);
-        } catch (SmiliesCacheWriteException) {
-            // The smilies are drawn all the same; the next request tries to keep them again.
-        }
-
-        return $this->map = $map;
+        return $this->urls ??= array_map(
+            fn (array $paths): array => array_map($this->files->url(...), $paths),
+            $this->map()['pictures'],
+        );
     }
 
     /**
-     * Whether a picture was put in, taken out or renamed since the cache was built, or there is no
-     * cache at all. Looks at every folder, so it is not for the requests of the site.
-     */
-    public function isStale(): bool
-    {
-        $modified = @filemtime($this->cachePath . self::CACHE_FILE);
-
-        return $modified === false || $modified < $this->folders->lastModified();
-    }
-
-    /**
-     * Builds the map from the folders and keeps it, whatever the cache holds.
+     * The sets that are offered and hold something, in their order.
      *
-     * @return array{usr: array<string, string>, adm: array<string, string>}
-     * @throws SmiliesCacheWriteException
+     * @return list<OfferedSet>
      */
-    public function rebuild(): array
+    public function sets(bool $withAdminSmilies): array
     {
-        $map = $this->build();
-        $this->write($map);
+        return array_values(array_filter(
+            $this->map()['sets'],
+            static fn (array $set): bool => $withAdminSmilies || ! $set['staff'],
+        ));
+    }
 
-        return $this->map = $map;
+    public function url(string $path): string
+    {
+        return $this->files->url($path);
+    }
+
+    /** Whether the code draws a smiley other than the one with the given picture. */
+    public function isTaken(string $code, string $exceptPath = ''): bool
+    {
+        $pictures = $this->map()['pictures'];
+        $paths = array_filter([$pictures['usr'][$code] ?? null, $pictures['adm'][$code] ?? null]);
+
+        return array_diff($paths, [$exceptPath]) !== [];
     }
 
     /**
-     * @return array{usr: array<string, string>, adm: array<string, string>}|null
+     * To be called after every change of the smilies. Inside a transaction the map is dropped once
+     * more when it commits: another request may have kept the old one in between.
      */
-    private function read(): ?array
+    public function refresh(): void
     {
-        $file = $this->cachePath . self::CACHE_FILE;
-        if (! is_file($file)) {
-            return null;
-        }
-
-        $content = @file_get_contents($file);
-        $cached = $content === false ? false : unserialize($content, ['allowed_classes' => false]);
-        if (! is_array($cached) || ($cached['format'] ?? null) !== self::FORMAT || ! isset($cached['usr'], $cached['adm'])) {
-            return null;
-        }
-
-        return ['usr' => $cached['usr'], 'adm' => $cached['adm']];
+        $this->forget();
+        $this->transactions->afterCommit($this->forget(...));
     }
 
-    /**
-     * @param array{usr: array<string, string>, adm: array<string, string>} $map
-     * @throws SmiliesCacheWriteException
-     */
-    private function write(array $map): void
+    public function reset(): void
     {
-        $file = $this->cachePath . self::CACHE_FILE;
-        // Written aside and moved in, so a request never reads a half written file.
-        $temporary = $file . '.' . bin2hex(random_bytes(4));
-        if (@file_put_contents($temporary, serialize(['format' => self::FORMAT] + $map)) === false || ! @rename($temporary, $file)) {
-            @unlink($temporary);
-            throw new SmiliesCacheWriteException(sprintf('Can not write the smilies cache file %s', $file));
-        }
+        $this->map = null;
+        $this->urls = null;
     }
 
-    /**
-     * @return array{usr: array<string, string>, adm: array<string, string>}
-     */
+    private function forget(): void
+    {
+        $this->reset();
+        $this->cache->invalidateTags(self::CACHE_TAG);
+    }
+
+    /** @return array{pictures: Pictures, sets: list<OfferedSet>} */
+    private function map(): array
+    {
+        return $this->map ??= $this->cache->rememberForever(self::CACHE_KEY, $this->build(...), [self::CACHE_TAG]);
+    }
+
+    /** @return array{pictures: Pictures, sets: list<OfferedSet>} */
     private function build(): array
     {
-        $map = ['usr' => [], 'adm' => []];
-        foreach ($this->folders->pictures() as $folder => $files) {
-            foreach ($files as $file) {
-                $name = pathinfo($file, PATHINFO_FILENAME);
-                $path = self::URL . $folder . '/' . $file;
+        $sets = $this->repository->getSetsWithSmilies();
+        $offered = [];
+        $pictures = ['usr' => [], 'adm' => []];
+        $cyrillic = ['usr' => [], 'adm' => []];
 
-                if ($folder === SmileyFolders::SIMPLY) {
-                    $map['usr'][':' . $name] = $path;
-                    continue;
+        foreach ($sets as $set) {
+            $group = $set->staff ? 'adm' : 'usr';
+            foreach ($set->smilies as $smiley) {
+                foreach ($smiley->codes as $code) {
+                    $pictures[$group][$code->code] = $smiley->path;
+                    $spelling = SmileyCodeFormat::cyrillic($code->code);
+                    if ($spelling !== null) {
+                        $cyrillic[$group][$spelling] = $smiley->path;
+                    }
                 }
-
-                // A code is written in Latin letters or in their Cyrillic spelling.
-                $group = $folder === SmileyFolders::ADMIN ? 'adm' : 'usr';
-                $map[$group][':' . Transliterator::toCyrillic($name) . ':'] = $path;
-                $map[$group][':' . $name . ':'] = $path;
+            }
+            if ($set->active) {
+                $offered[] = $this->offered($set);
             }
         }
 
-        return $map;
+        return [
+            // A code that was given wins over the Cyrillic spelling of another one.
+            'pictures' => ['usr' => $pictures['usr'] + $cyrillic['usr'], 'adm' => $pictures['adm'] + $cyrillic['adm']],
+            'sets'     => array_values(array_filter($offered, static fn (array $set): bool => $set['smilies'] !== [])),
+        ];
+    }
+
+    /** @return OfferedSet */
+    private function offered(SmileySet $set): array
+    {
+        return [
+            'id'      => $set->id,
+            'names'   => $set->names,
+            'staff'   => $set->staff,
+            'smilies' => array_values(
+                $set->smilies
+                    ->filter(static fn (Smiley $smiley): bool => $smiley->active)
+                    ->map(static fn (Smiley $smiley): array => [
+                        'code'    => $smiley->mainCode(),
+                        'path'    => $smiley->path,
+                        'aliases' => array_values(array_unique(array_filter([
+                            SmileyCodeFormat::cyrillic($smiley->mainCode()),
+                            ...$smiley->otherCodes(),
+                        ]))),
+                    ])
+                    ->all()
+            ),
+        ];
     }
 }

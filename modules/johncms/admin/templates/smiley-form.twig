@@ -1,0 +1,66 @@
+{#
+    One smiley: its codes, its category, whether it is offered, and a new picture for it.
+
+    @var string  form_action
+    @var string  cancel_url
+    @var string  picture     URL.
+    @var string  code        The one the editor inserts.
+    @var string  other_codes Separated by spaces.
+    @var bool    active
+    @var int     set_id
+    @var array[] sets        id, name.
+    @var int     max_bytes   The largest picture.
+    @var string  max_label   The same, written for a person.
+    @var int     max_side    The longest side of the picture, in pixels.
+    @var array   errors      Messages by the field: code, other_codes, set, picture.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    <form method="post" action="{{ form_action }}" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="card mb-3">
+            <div class="card-body d-flex flex-column gap-3">
+                <div><img src="{{ picture }}" alt="{{ code }}" class="admin-smiley-picture"></div>
+                <div>
+                    <label class="form-label" for="smiley-code">{{ __('Code') }}</label>
+                    <input type="text" class="form-control{{ errors.code is defined ? ' is-invalid' }}" id="smiley-code" name="code" value="{{ code }}" maxlength="50" required autocomplete="off" spellcheck="false" aria-describedby="smiley-code-hint">
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.code|default([])} only %}
+                    <div class="form-text" id="smiley-code-hint">{{ __('The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:.') }}</div>
+                </div>
+                <div>
+                    <label class="form-label" for="smiley-other-codes">{{ __('Other codes') }}</label>
+                    <input type="text" class="form-control{{ errors.other_codes is defined ? ' is-invalid' }}" id="smiley-other-codes" name="other_codes" value="{{ other_codes }}" autocomplete="off" spellcheck="false" aria-describedby="smiley-other-codes-hint">
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.other_codes|default([])} only %}
+                    <div class="form-text" id="smiley-other-codes-hint">{{ __('They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages.') }}</div>
+                </div>
+                <div>
+                    <label class="form-label" for="smiley-set">{{ __('Category') }}</label>
+                    <select class="form-select{{ errors.set is defined ? ' is-invalid' }}" id="smiley-set" name="set">
+                        {% for set in sets %}<option value="{{ set.id }}"{% if set.id == set_id %} selected{% endif %}>{{ set.name }}</option>{% endfor %}
+                    </select>
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.set|default([])} only %}
+                </div>
+                <div>
+                    {% include '@admin/components/ui/file-drop.twig' with {
+                        id: 'smiley-picture',
+                        name: 'picture',
+                        label: __('Replace the picture'),
+                        accept: 'image/gif,image/png,image/jpeg,image/webp',
+                        drop_title: __('Drop the picture here'),
+                        max_size: max_bytes,
+                        max_label: max_label,
+                        hint: __('GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture.')|format(max_side, max_label),
+                        errors: errors.picture|default([]),
+                    } only %}
+                </div>
+                <div class="form-check form-switch">
+                    <input type="checkbox" class="form-check-input" role="switch" name="active" value="1" id="smiley-active" aria-describedby="smiley-active-hint"{% if active %} checked{% endif %}>
+                    <label class="form-check-label" for="smiley-active">{{ __('Show in the list of smilies') }}</label>
+                    <div class="form-text" id="smiley-active-hint">{{ __('A hidden smiley is not in the editor and the catalogue, but the messages already written still show it.') }}</div>
+                </div>
+            </div>
+        </div>
+        {% include '@admin/components/ui/form-footer.twig' with {cancel_url: cancel_url} only %}
+    </form>
+{% endblock %}

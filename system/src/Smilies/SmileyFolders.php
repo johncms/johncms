@@ -5,15 +5,14 @@ declare(strict_types=1);
 namespace Johncms\Smilies;
 
 /**
- * The folders the smilies are taken from, under public/assets/emoticons:
+ * The folders the smilies are imported from, under public/assets/emoticons:
  *
  * - simply — codes without the closing colon, `:name`;
  * - admin — for the staff only, `:name:`;
  * - user/<category> — the categories of the catalogue, `:name:`.
  *
- * A picture is put in or taken out by hand, so the folders themselves are the list of the smilies.
- * Listing them touches every folder: SmiliesMap keeps the result, and only the admin panel asks
- * whether it is still fresh.
+ * Each folder is read once, by the first update that finds it; from then on its smilies live in the
+ * database and are managed in the admin panel.
  */
 final readonly class SmileyFolders
 {
@@ -43,18 +42,9 @@ final readonly class SmileyFolders
         return $folders;
     }
 
-    /**
-     * The latest time a picture was put in or taken out: adding, removing or renaming a file
-     * touches its folder, so the folders are enough to tell when the list has changed.
-     */
-    public function lastModified(): int
+    public function path(string $folder, string $file): string
     {
-        $times = [(int) @filemtime($this->root), (int) @filemtime($this->root . DIRECTORY_SEPARATOR . self::USER)];
-        foreach ($this->folders() as $folder) {
-            $times[] = (int) @filemtime($this->root . DIRECTORY_SEPARATOR . $folder);
-        }
-
-        return max($times);
+        return $this->root . DIRECTORY_SEPARATOR . $folder . DIRECTORY_SEPARATOR . $file;
     }
 
     /**

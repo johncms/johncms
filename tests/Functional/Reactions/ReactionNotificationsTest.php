@@ -15,6 +15,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
+use Tests\Support\SmileyFixture;
 
 /**
  * The author of a post hears of its reactions in one notification that gathers the members until
@@ -31,6 +32,7 @@ final class ReactionNotificationsTest extends FunctionalTestCase
     protected function setUp(): void
     {
         parent::setUp();
+        SmileyFixture::standard($this->container());
 
         $this->author = FunctionalUserFactory::create(['name' => 'Author']);
         $section = Fixture::insert('forum_sections', ['name' => 'Talk', 'slug' => 'talk', 'parent' => 0, 'description' => '', 'section_type' => 1]);

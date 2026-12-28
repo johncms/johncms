@@ -18,6 +18,7 @@ use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
+use Johncms\Modules\Help\Application\UseCases\ChangeMySmiliesUseCase;
 use Johncms\Modules\Help\Application\UseCases\GetUserSmiliesUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -35,15 +36,16 @@ final readonly class UserSmiliesController
     ) {
     }
 
-    public function __invoke(Request $request, string $cat): ViewResponse
+    public function __invoke(Request $request, int $id): ViewResponse
     {
-        if (! $this->userSmilies->isValidCategory($cat)) {
+        $set = $this->userSmilies->set($id);
+        if ($set === null) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
                     'title'         => __('Wrong data'),
                     'type'          => 'alert-danger',
-                    'message'       => __('The directory does not exist'),
+                    'message'       => __('There is no such set of smilies'),
                     'back_url'      => '/help/smilies/',
                     'back_url_name' => __('Back'),
                 ],
@@ -51,13 +53,13 @@ final readonly class UserSmiliesController
             );
         }
 
-        $title = $this->userSmilies->categoryTitle($cat);
+        $title = $set->title;
 
         $this->navChain->add(__('Information, FAQ'), '/help/');
         $this->navChain->add(__('Smiles'), '/help/smilies/');
         $this->navChain->add($title);
 
-        $pagination = $this->paginationFactory->create(total: $this->userSmilies->count($cat), perPage: 32);
+        $pagination = $this->paginationFactory->create(total: count($set->smilies), perPage: 32);
 
         $pageRedirect = $this->paginationGuard->redirect($pagination);
         if ($pageRedirect !== null) {
@@ -73,7 +75,7 @@ final readonly class UserSmiliesController
             'description' => $meta->description,
             'canonical'   => $this->canonicalUrls->buildPaginated(
                 $request,
-                '/help/smilies/' . rawurlencode($cat) . '/',
+                '/help/smilies/' . $id . '/',
                 $pagination->getCurrentPage(),
             ),
             'items'       => [],
@@ -83,12 +85,12 @@ final readonly class UserSmiliesController
         if ($total > 0) {
             if ($this->currentUser->isValid()) {
                 $data['user_smilies_current'] = $this->userSmilies->userSmiliesCount();
-                $data['user_smilies_max'] = GetUserSmiliesUseCase::USER_SMILIES_MAX;
+                $data['user_smilies_max'] = ChangeMySmiliesUseCase::MAX;
             }
 
-            $data['items'] = $this->userSmilies->getPage($cat, $pagination->getPerPage(), $pagination->getOffset());
+            $data['items'] = $this->userSmilies->getPage($set, $pagination->getPerPage(), $pagination->getOffset());
             $data['pagination'] = $pagination->hasPages() ? $pagination->render() : null;
-            $data['form_action'] = '/help/smilies/set/?cat=' . urlencode($cat) . '&page=' . $pagination->getCurrentPage();
+            $data['form_action'] = '/help/smilies/set/?set=' . $id . '&page=' . $pagination->getCurrentPage();
         }
 
         return new ViewResponse('@help/public/smilies-list.twig', $data);

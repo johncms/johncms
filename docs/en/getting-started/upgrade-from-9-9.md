@@ -1,6 +1,6 @@
 ---
 description: Upgrade JohnCMS from 9.9 to 10.0 step by step — backup, PHP 8.4, moving files to public, updating the database and moving access rights.
-source: 33f2e06fea
+source: fdbb1f31e7
 ---
 
 # How to upgrade JohnCMS from 9.9 to 10.0
@@ -28,7 +28,7 @@ Save the database and all the files of the site, including the `upload` director
 
 ### 2. Remove the old code and unpack the new version
 
-Remove the 9.9 files that 10.0 does not have or keeps elsewhere. Do not touch the `config` and `upload` directories. If you added files of your own to `assets`, such as smileys, save them first: you will need them later in `public/assets`.
+Remove the 9.9 files that 10.0 does not have or keeps elsewhere. Do not touch the `config` and `upload` directories. If you added files of your own to `assets`, such as smileys, save them first: you will need them later in `public/assets`. Put the folders of smileys into `public/assets/emoticons` before you run `system:update`: it moves each of them to the catalogue of smilies once.
 
 ```bash
 rm -rf assets install system index.php favicon.ico data/cache/*

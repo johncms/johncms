@@ -246,11 +246,6 @@ body.dark {
 }
 
 // A smiley in the overview of the folders: pictures of any size line up at one height.
-.admin-smiley {
-  max-height: 32px;
-  max-width: 48px;
-}
-
 // A copy button that has just copied: the accent says so for a moment.
 [data-copy].is-copied {
   color: var(--accent);

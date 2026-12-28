@@ -645,6 +645,12 @@ The number is shown so that support for the old scheme is not removed while it i
       '"%s" holds an absolute path: %s' => 'В «%s» есть абсолютный путь: %s',
       '"%s" holds a path leading outside the module: %s' => 'В «%s» есть путь, ведущий за пределы модуля: %s',
       '"%s" holds a symbolic link: %s' => 'В «%s» есть символическая ссылка: %s',
+      'The code is needed' => 'Укажите код',
+      'A smiley may have %d other codes at most' => 'У смайла может быть не больше %d дополнительных кодов',
+      'Choose the category' => 'Выберите категорию',
+      '%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D' => '%s не подходит: напишите имя между двоеточиями, например :cat:, или короткий знак после двоеточия, например :D',
+      'The code %s belongs to another smiley' => 'Код %s уже занят другим смайлом',
+      'The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s' => 'Картинка не принята: нужен файл GIF, PNG, JPG или WebP до %1$d × %1$d пикселей и %2$s',
     ),
     'place' => 
     array (

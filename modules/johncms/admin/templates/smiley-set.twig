@@ -1,0 +1,126 @@
+{#
+    The smilies of a category: a form that adds them, and the smilies themselves, chosen to be
+    hidden, shown, moved to another category or deleted.
+
+    @var bool    active          Whether the category is offered.
+    @var bool    staff           Whether only the staff may use it.
+    @var string  edit_url
+    @var string  upload_url
+    @var string  bulk_url
+    @var int     max_files       How many files the server takes at once.
+    @var int     max_side        The longest side of a picture, in pixels.
+    @var int     max_bytes       The largest file.
+    @var string  max_label       The same, written for a person.
+    @var array[] smilies         id, picture (URL), code, others (the other codes), active, url (of its form).
+    @var array[] targets         id, name — the other categories.
+    @var \Twig\Markup|null pagination
+    @var string  success_message
+    @var string  error_message
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    <a class="btn btn-secondary" href="{{ edit_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'pencil', size: 14} only %}
+        {{ __('Edit') }}
+    </a>
+{% endblock %}
+
+{% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+    {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
+    {% if not active %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The category is hidden: its smilies are not in the list, but the messages already written still show them.')} only %}
+    {% endif %}
+    {% if staff %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('Only the staff may use the smilies of this category.')} only %}
+    {% endif %}
+
+    <form method="post" action="{{ upload_url }}" enctype="multipart/form-data" class="card mb-3">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="card-body">
+            {% include '@admin/components/ui/file-drop.twig' with {
+                id: 'smiley-pictures',
+                name: 'pictures[]',
+                label: __('Add pictures'),
+                accept: 'image/gif,image/png,image/jpeg,image/webp',
+                multiple: true,
+                max_size: max_bytes,
+                max_label: max_label,
+                hint: __('GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards.')|format(max_side, max_label, max_files),
+            } only %}
+            <button type="submit" class="btn btn-primary mt-3">
+                {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
+                {{ __('Upload') }}
+            </button>
+        </div>
+    </form>
+
+    {# A tile opens its smiley; once one is ticked, a click on a tile ticks it, and the bar comes up. #}
+    <form method="post" action="{{ bulk_url }}" class="admin-smiley-choice">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="card">
+            {% if smilies is empty %}
+                {% include '@admin/components/ui/empty-state.twig' with {
+                    icon: 'smile',
+                    title: __('The category is empty'),
+                    description: __('A category is offered once there are pictures in it.'),
+                } only %}
+            {% else %}
+                <div class="card-body">
+                    <div class="admin-smiley-grid">
+                        {% for smiley in smilies %}
+                            <div class="admin-smiley-tile{{ smiley.active ? '' : ' is-hidden' }}">
+                                <span class="admin-smiley-tile__picture"><img src="{{ smiley.picture }}" alt="" loading="lazy"></span>
+                                <a class="admin-smiley-tile__code" href="{{ smiley.url }}" title="{{ __('Edit') }}: {{ [smiley.code]|merge(smiley.others)|join(' ') }}">{{ smiley.code }}</a>
+                                {% if not smiley.active %}
+                                    <span class="admin-smiley-tile__state" title="{{ __('Hidden') }}">
+                                        {% include '@admin/components/ui/icon.twig' with {name: 'eye-off', size: 14} only %}
+                                        <span class="visually-hidden">{{ __('Hidden') }}</span>
+                                    </span>
+                                {% endif %}
+                                <label class="admin-smiley-tile__select">
+                                    <input type="checkbox" class="form-check-input" name="ids[]" value="{{ smiley.id }}" aria-label="{{ smiley.code }}">
+                                </label>
+                            </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            {% endif %}
+        </div>
+        {% if smilies is not empty %}
+            <div class="admin-bulk-bar">
+                <span class="text-body-secondary small">{{ __('With the chosen smilies:') }}</span>
+                <div class="admin-bulk-bar__actions">
+                    <button type="submit" class="btn btn-outline-secondary btn-sm" name="bulk_action" value="hide">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'eye-off', size: 14} only %}
+                        {{ __('Hide') }}
+                    </button>
+                    <button type="submit" class="btn btn-outline-secondary btn-sm" name="bulk_action" value="show">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'eye', size: 14} only %}
+                        {{ __('Show') }}
+                    </button>
+                    {% if targets is not empty %}
+                        <div class="dropup">
+                            <button type="button" class="btn btn-outline-secondary btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{{ __('Move to the category') }}</button>
+                            <ul class="dropdown-menu admin-bulk-bar__sections">
+                                {% for target in targets %}
+                                    <li><button type="submit" class="dropdown-item" name="target" value="{{ target.id }}">{{ target.name }}</button></li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    {% endif %}
+                    <button type="submit" class="btn btn-outline-danger btn-sm" name="bulk_action" value="delete" data-admin-modal>
+                        {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                        {{ __('Delete') }}
+                    </button>
+                </div>
+                <button type="reset" class="btn btn-link btn-sm admin-bulk-bar__clear">{{ __('Clear selection') }}</button>
+            </div>
+        {% endif %}
+    </form>
+
+    {% if pagination %}<div class="mt-3">{{ pagination }}</div>{% endif %}
+{% endblock %}

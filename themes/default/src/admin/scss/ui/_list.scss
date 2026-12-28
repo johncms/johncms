@@ -59,8 +59,17 @@ a.admin-list-name:hover {
   font-weight: 400;
 }
 
-// The link covers its row, which has to be positioned, so a click anywhere on it opens the record.
-// The row shows the focus instead of the link.
+// The link covers its row, so a click anywhere on it opens the record. The row shows the focus
+// instead of the link.
+.table > tbody > tr:has(.admin-list-name--row) {
+  position: relative;
+  cursor: pointer;
+}
+
+.table > tbody > tr:has(.admin-list-name--row:focus-visible) > td {
+  box-shadow: inset 0 0 0 9999px color-mix(in oklab, var(--accent) 6%, transparent);
+}
+
 .admin-list-name--row {
   &::after {
     content: "";

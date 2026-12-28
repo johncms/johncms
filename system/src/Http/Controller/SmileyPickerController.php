@@ -37,7 +37,7 @@ final readonly class SmileyPickerController
                     'smilies' => array_map(
                         static fn(SmileyDTO $smiley): array => [
                             'code'    => $smiley->code,
-                            'url'     => $smiley->path,
+                            'url'     => $smiley->url,
                             'aliases' => $smiley->aliases,
                         ],
                         $set->smilies,
