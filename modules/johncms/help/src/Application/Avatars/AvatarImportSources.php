@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Avatars;
 
 use Johncms\Modules\Help\Application\DTO\AvatarImportSourceDTO;
+use Johncms\System\i18n\MessageTranslations;
 
 /**
  * Where the catalogue is filled from: the sets the CMS ships, and the folders the catalogue was
@@ -31,6 +32,7 @@ final readonly class AvatarImportSources
     ];
 
     public function __construct(
+        private MessageTranslations $translations,
         private ?string $shipped = null,
         private string $legacy = ASSETS_PATH . 'avatars',
     ) {
@@ -45,7 +47,8 @@ final readonly class AvatarImportSources
     /** @return list<AvatarImportSourceDTO> */
     private function shipped(): array
     {
-        $names = [
+        $module = dirname(__DIR__, 3);
+        $names = $this->translations->collect($module . '/locale', static fn (): array => [
             'cats'    => d__('help', 'Cats'),
             'dogs'    => d__('help', 'Dogs'),
             'animals' => d__('help', 'Animals'),
@@ -53,14 +56,14 @@ final readonly class AvatarImportSources
             'flowers' => d__('help', 'Flowers'),
             'cars'    => d__('help', 'Vintage cars'),
             'space'   => d__('help', 'Space'),
-        ];
+        ]);
 
-        $root = $this->shipped ?? dirname(__DIR__, 3) . '/resources/avatars';
+        $root = $this->shipped ?? $module . '/resources/avatars';
         $sources = [];
-        foreach ($names as $code => $name) {
+        foreach ($names as $code => $setNames) {
             $sources[] = new AvatarImportSourceDTO(
                 key: 'shipped:' . $code,
-                name: $name,
+                names: $setNames,
                 files: glob($root . '/' . $code . '/*.webp') ?: [],
             );
         }
@@ -80,7 +83,7 @@ final readonly class AvatarImportSources
             $sources[] = new AvatarImportSourceDTO(
                 // A hash, since a folder may be named longer than the column.
                 key: 'folder:' . sha1($folder),
-                name: mb_substr(mb_scrub($name !== '' ? $name : $folder), 0, 100),
+                names: [(string) config('johncms.lng', 'en') => mb_substr(mb_scrub($name !== '' ? $name : $folder), 0, 100)],
                 files: array_values(array_filter(
                     glob($directory . '/*.png') ?: [],
                     static fn (string $file): bool => ! in_array(sha1_file($file), self::REPLACED, true),

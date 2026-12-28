@@ -12,7 +12,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
  * A set of the catalogue of avatars.
  *
  * @property int $id
- * @property string $name
+ * @property array<string, string> $names The name by the code of the language.
  * @property int $sort
  * @property bool $active Whether the members see it.
  * @property int|null $avatars_count Counted by the queries that list the sets.
@@ -24,12 +24,13 @@ final class AvatarSet extends Model
     protected $table = 'help_avatar_sets';
 
     protected $fillable = [
-        'name',
+        'names',
         'sort',
         'active',
     ];
 
     protected $casts = [
+        'names'         => 'array',
         'sort'          => 'integer',
         'active'        => 'boolean',
         'avatars_count' => 'integer',

@@ -61,6 +61,23 @@ final readonly class AdminLanguageOptions
         return $codes[0] ?? '';
     }
 
+    /**
+     * A field sent per language, `field[<code>]`: its text for every language of the site, trimmed.
+     *
+     * @param array<array-key, mixed> $posted
+     * @return array<string, string>
+     */
+    public function texts(array $posted): array
+    {
+        $texts = [];
+        foreach (array_column($this->languages(), 'code') as $code) {
+            $text = $posted[$code] ?? '';
+            $texts[$code] = is_string($text) ? trim($text) : '';
+        }
+
+        return $texts;
+    }
+
     private function defaultCode(): string
     {
         return (string) (config('johncms')['lng'] ?? 'en');

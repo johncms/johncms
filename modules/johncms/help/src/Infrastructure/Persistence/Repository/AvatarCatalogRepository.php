@@ -46,18 +46,18 @@ final class AvatarCatalogRepository implements AvatarCatalogRepositoryInterface
         return AvatarSet::query()->where('active', true)->find($id);
     }
 
-    public function createSet(string $name, bool $active): AvatarSet
+    public function createSet(array $names, bool $active): AvatarSet
     {
         return AvatarSet::query()->create([
-            'name'   => $name,
+            'names'  => $names,
             'active' => $active,
             'sort'   => (int) AvatarSet::query()->max('sort') + 1,
         ]);
     }
 
-    public function updateSet(AvatarSet $set, string $name, bool $active): void
+    public function updateSet(AvatarSet $set, array $names, bool $active): void
     {
-        $set->update(['name' => $name, 'active' => $active]);
+        $set->update(['names' => $names, 'active' => $active]);
     }
 
     public function saveOrder(array $ids): void

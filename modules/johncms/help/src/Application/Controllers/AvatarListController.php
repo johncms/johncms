@@ -19,6 +19,7 @@ use Johncms\Http\Request;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
+use Johncms\System\i18n\LocalizedText;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class AvatarListController
@@ -29,6 +30,7 @@ final readonly class AvatarListController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private CanonicalUrlBuilder $canonicalUrls,
+        private LocalizedText $localizedText,
     ) {
     }
 
@@ -49,7 +51,7 @@ final readonly class AvatarListController
             );
         }
 
-        $title = $set->name;
+        $title = $this->localizedText->pick($set->names);
 
         $this->navChain->add(__('Information, FAQ'), '/help/');
         $this->navChain->add(__('Avatars'), '/help/avatars/');

@@ -8,6 +8,8 @@ use Johncms\Database\TransactionManagerInterface;
 use Johncms\Modules\Help\Application\Avatars\AvatarImportSources;
 use Johncms\Modules\Help\Application\UseCases\ImportAvatarsUseCase;
 use Johncms\Modules\Help\Domain\Models\AvatarSet;
+use Johncms\System\i18n\LocalizedText;
+use Johncms\System\i18n\MessageTranslations;
 use Psr\Log\NullLogger;
 use Symfony\Component\Filesystem\Filesystem;
 use Tests\Functional\FunctionalTestCase;
@@ -44,6 +46,10 @@ final class AvatarImportTest extends FunctionalTestCase
         $sets = $this->avatars->catalog->getVisibleSets();
         self::assertCount(7, $sets);
         self::assertSame([12, 12, 12, 12, 12, 12, 12], $sets->pluck('avatars_count')->all());
+        // Whatever the language of the site, and only the languages that have a translation.
+        $names = $sets->firstOrFail()->names;
+        self::assertSame(['Cats', 'Коты'], [$names['en'] ?? null, $names['ru'] ?? null]);
+        self::assertNotContains('Cats', array_diff_key($names, ['en' => true]));
     }
 
     public function testADeletedSetDoesNotComeBackAndNothingIsImportedTwice(): void
@@ -51,13 +57,13 @@ final class AvatarImportTest extends FunctionalTestCase
         $this->folder('mine', 'My set');
         $this->folder('other', 'Other set');
         $this->import($this->folders . '/none');
-        $set = AvatarSet::query()->where('name', 'My set')->sole();
+        $set = $this->avatars->catalog->getSets()->sole(fn (AvatarSet $set): bool => $this->shownName($set) === 'My set');
         $this->avatars->files->delete($this->avatars->catalog->getAvatars($set->id)->pluck('path')->all());
         $this->avatars->catalog->deleteSet($set->id);
 
         $this->import($this->folders . '/none');
 
-        self::assertSame(['Other set'], $this->avatars->catalog->getSets()->pluck('name')->all());
+        self::assertSame('Other set', $this->shownName($this->avatars->catalog->getSets()->sole()));
     }
 
     public function testAFolderWithoutANameIsNamedAfterItselfAndABrokenPictureIsSkipped(): void
@@ -68,7 +74,7 @@ final class AvatarImportTest extends FunctionalTestCase
         $this->import($this->folders . '/none');
 
         $set = $this->avatars->catalog->getSets()->sole();
-        self::assertSame('space', $set->name);
+        self::assertSame([(string) config('johncms.lng') => 'space'], $set->names);
         self::assertSame(1, $set->avatars_count);
     }
 
@@ -84,10 +90,15 @@ final class AvatarImportTest extends FunctionalTestCase
         self::assertCount(1, $this->avatars->catalog->getSets());
     }
 
+    private function shownName(AvatarSet $set): string
+    {
+        return $this->container()->get(LocalizedText::class)->pick($set->names);
+    }
+
     private function import(?string $shipped): void
     {
         (new ImportAvatarsUseCase(
-            new AvatarImportSources($shipped, $this->folders),
+            new AvatarImportSources($this->container()->get(MessageTranslations::class), $shipped, $this->folders),
             $this->avatars->catalog,
             $this->avatars->files,
             $this->container()->get(TransactionManagerInterface::class),

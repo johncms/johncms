@@ -10,7 +10,7 @@ return new class extends Migration {
     {
         $this->schema->create('help_avatar_sets', static function (TableDefinition $table): void {
             $table->increments('id');
-            $table->string('name', 100);
+            $table->json('names')->comment('The name by the code of the language');
             $table->integer('sort')->unsigned()->default(0)->index();
             $table->boolean('active')->default(true);
             $table->timestamps();

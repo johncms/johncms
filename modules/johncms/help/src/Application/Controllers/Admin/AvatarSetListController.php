@@ -10,6 +10,7 @@ use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Modules\Help\Domain\Models\AvatarSet;
 use Johncms\Modules\Help\Domain\Repository\AvatarCatalogRepositoryInterface;
 use Johncms\NavChain;
+use Johncms\System\i18n\LocalizedText;
 
 final readonly class AvatarSetListController
 {
@@ -20,6 +21,7 @@ final readonly class AvatarSetListController
         private GetAvatarsUseCase $avatars,
         private NavChain $navChain,
         private Session $session,
+        private LocalizedText $localizedText,
     ) {
     }
 
@@ -36,7 +38,7 @@ final readonly class AvatarSetListController
             'page_title'      => $title,
             'sys_menu'        => ['avatars' => true],
             'rows'            => $sets->map(fn (AvatarSet $set, int $position): array => [
-                'name'     => $set->name,
+                'name'     => $this->localizedText->pick($set->names),
                 'url'      => self::URL . '/' . $set->id,
                 'active'   => $set->active,
                 'count'    => (int) $set->avatars_count,

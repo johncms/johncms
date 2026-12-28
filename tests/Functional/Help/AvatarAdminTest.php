@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Help;
 
+use Dom\HTMLDocument;
 use Johncms\Modules\Help\Application\Services\HelpPermissions;
 use Johncms\Modules\Help\Domain\Models\Avatar;
 use Johncms\Modules\Help\Domain\Models\AvatarSet;
@@ -54,23 +55,27 @@ final class AvatarAdminTest extends FunctionalTestCase
 
     public function testASetIsCreatedRenamedAndHidden(): void
     {
-        $this->postForm('/admin/avatars/new', ['name' => ' Space ', 'active' => '1'], $this->admin);
-        $set = AvatarSet::query()->where('name', 'Space')->firstOrFail();
+        $this->postForm('/admin/avatars/new', ['name' => ['ru' => ' Космос ', 'en' => 'Space', 'de' => ' '], 'active' => '1'], $this->admin);
+        $set = AvatarSet::query()->firstOrFail();
+        self::assertSame(['en' => 'Space', 'ru' => 'Космос'], $this->sorted($set->names));
         self::assertTrue($set->active);
 
-        $response = $this->postForm('/admin/avatars/' . $set->id . '/edit', ['name' => 'Planets'], $this->admin);
+        $response = $this->postForm('/admin/avatars/' . $set->id . '/edit', ['name' => ['ru' => 'Планеты']], $this->admin);
 
         self::assertSame('/admin/avatars/' . $set->id, $response->headers->get('Location'));
         $set->refresh();
-        self::assertSame('Planets', $set->name);
+        // The English name goes with the rest: it named what the set was before.
+        self::assertSame(['ru' => 'Планеты'], $set->names);
         self::assertFalse($set->active);
     }
 
-    public function testASetNeedsAName(): void
+    public function testASetNeedsANameInTheDefaultLanguage(): void
     {
-        $response = $this->postForm('/admin/avatars/new', ['name' => '  '], $this->admin);
+        $response = $this->postForm('/admin/avatars/new', ['name' => ['ru' => '  ', 'en' => 'Space'], 'name_language' => 'en'], $this->admin);
 
-        self::assertStringContainsString('is-invalid', (string) $response->getContent());
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($page->querySelector('[data-language-panel="ru"]:not([hidden]) input.is-invalid'));
+        self::assertSame('Space', $page->querySelector('input[name="name[en]"]')?->getAttribute('value'));
         self::assertSame(0, AvatarSet::query()->count());
     }
 
@@ -160,7 +165,18 @@ final class AvatarAdminTest extends FunctionalTestCase
     /** @phpstan-impure */
     private function order(): string
     {
-        return $this->avatars->catalog->getSets()->pluck('name')->implode(', ');
+        return implode(', ', $this->avatars->names());
+    }
+
+    /**
+     * @param array<string, string> $names
+     * @return array<string, string>
+     */
+    private function sorted(array $names): array
+    {
+        ksort($names);
+
+        return $names;
     }
 
     /** @param list<UploadedFile> $files */

@@ -14,6 +14,7 @@ use Johncms\Modules\Help\Domain\Models\AvatarSet;
 use Johncms\Modules\Help\Domain\Repository\AvatarCatalogRepositoryInterface;
 use Johncms\Modules\Help\Domain\Storage\AvatarFilesInterface;
 use Johncms\NavChain;
+use Johncms\System\i18n\LocalizedText;
 
 /**
  * The pictures of a set: adding them, moving them to another set, deleting them.
@@ -30,6 +31,7 @@ final readonly class AvatarSetController
         private UploadLimits $uploadLimits,
         private NavChain $navChain,
         private Session $session,
+        private LocalizedText $localizedText,
     ) {
     }
 
@@ -44,14 +46,14 @@ final readonly class AvatarSetController
         }
 
         $this->navChain->add(__('Avatars'), AvatarSetListController::URL);
-        $this->navChain->add($set->name);
+        $this->navChain->add($this->localizedText->pick($set->names));
 
         $url = AvatarSetListController::URL . '/' . $id;
         $maxBytes = $this->uploadLimits->maxUploadBytes();
 
         return new ViewResponse('@help/admin/avatar-set.twig', [
-            'title'           => $set->name,
-            'page_title'      => $set->name,
+            'title'           => $this->localizedText->pick($set->names),
+            'page_title'      => $this->localizedText->pick($set->names),
             'sys_menu'        => ['avatars' => true],
             'active'          => $set->active,
             'edit_url'        => $url . '/edit',
@@ -67,7 +69,7 @@ final readonly class AvatarSetController
                 ->all(),
             'targets'         => $this->catalog->getSets()
                 ->reject(static fn (AvatarSet $other): bool => $other->id === $id)
-                ->map(static fn (AvatarSet $other): array => ['id' => $other->id, 'name' => $other->name])
+                ->map(fn (AvatarSet $other): array => ['id' => $other->id, 'name' => $this->localizedText->pick($other->names)])
                 ->values()
                 ->all(),
             'pagination'      => $pagination->hasPages() ? $pagination->render() : null,

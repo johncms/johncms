@@ -10,6 +10,7 @@ use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Help\Application\Services\AvatarDialogResponder;
 use Johncms\Modules\Help\Application\UseCases\DeleteAvatarSetUseCase;
 use Johncms\Modules\Help\Domain\Repository\AvatarCatalogRepositoryInterface;
+use Johncms\System\i18n\LocalizedText;
 
 final readonly class AvatarSetDeleteController
 {
@@ -18,6 +19,7 @@ final readonly class AvatarSetDeleteController
         private DeleteAvatarSetUseCase $deleteSet,
         private AvatarDialogResponder $dialogs,
         private Session $session,
+        private LocalizedText $localizedText,
     ) {
     }
 
@@ -33,7 +35,7 @@ final readonly class AvatarSetDeleteController
 
         return $this->dialogs->respond($request->isXmlHttpRequest(), '@help/admin/avatar-set-delete-dialog.twig', [
             'title'     => __('Delete the set'),
-            'name'      => $set->name,
+            'name'      => $this->localizedText->pick($set->names),
             'count'     => $this->catalog->countAvatars($id),
             'action'    => AvatarSetListController::URL . '/' . $id . '/delete',
             'close_url' => AvatarSetListController::URL,

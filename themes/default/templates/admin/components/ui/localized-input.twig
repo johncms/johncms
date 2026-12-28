@@ -1,0 +1,30 @@
+{#
+    A short text written per language: one input for each language of the site behind a language
+    switch, or a plain input when the site has a single language. Only one language has to be
+    filled in, and the server checks it: `required` on a hidden input would block the form
+    without a word.
+
+    @param string label
+    @param string name             The field: sent as name[<code>], with the open language in name_language.
+    @param array  values           Text by the code of the language.
+    @param array  languages        code, name, default (AdminLanguageOptions::languages()).
+    @param string active           The code of the language opened first.
+    @param array  default_language code, name (AdminLanguageOptions::defaultLanguage()).
+    @param string languages_url    Where the default language is chosen.
+    @param int    maxlength
+    @param array  errors           Messages by the code of the language.
+#}
+{% set several = languages|length > 1 %}
+{% if several %}
+    {% include '@admin/components/ui/language-fallback-hint.twig' with {default_language: default_language, languages_url: languages_url} only %}
+    {% include '@admin/components/ui/language-switch.twig' with {languages: languages, active: active, input_name: name ~ '_language'} only %}
+{% endif %}
+{% for language in languages %}
+    {% set id = 'localized-' ~ name ~ '-' ~ language.code %}
+    {% set messages = errors[language.code]|default([]) %}
+    <div{% if several %} class="pt-3" data-language-panel="{{ language.code }}"{% if active != language.code %} hidden{% endif %}{% endif %}>
+        <label class="form-label" for="{{ id }}">{{ label }}</label>
+        <input type="text" class="form-control{{ messages ? ' is-invalid' }}" id="{{ id }}" name="{{ name }}[{{ language.code }}]" value="{{ values[language.code]|default('') }}" maxlength="{{ maxlength }}"{% if not several %} required{% endif %}>
+        {% include '@theme/components/field-errors.twig' with {errors: messages} only %}
+    </div>
+{% endfor %}

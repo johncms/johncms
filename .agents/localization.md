@@ -81,6 +81,23 @@ Rules:
 * Use `sprintf`-style placeholders (`%s`, `%d`) instead of string concatenation, so translators can reorder words.
 * Do not build sentences from fragments; a msgid should be a complete phrase.
 
+## Texts an administrator writes per language
+
+A short text of the database that has to follow the language of the visitor — the name of a set or
+of a category — is one JSON column, `{"en": "Cats", "de": "Katzen"}`, cast to `array`:
+
+* **Show** it with `Johncms\System\i18n\LocalizedText::pick()`: the language of the interface, then
+  the default one of the site, then English, then any language it is written in.
+* **Edit** it with `@admin/components/ui/localized-input.twig` and `AdminLanguageOptions::texts()`.
+  Only the default language is required. A save replaces the texts as a whole, so that a language
+  that is not in the form does not keep a name from before the rename.
+* **Start** it from the messages of the module with `MessageTranslations::collect()`, which leaves
+  out the languages that lack a translation. This happens once: translate the messages before the
+  release, since later translations do not reach the texts already written.
+
+A text that is searched, sorted by the database or has an address of its own needs a table of
+translations instead.
+
 ## Contexts
 
 A short msgid is one key for every place that uses it: `Close` on a dialog and `Close` on a

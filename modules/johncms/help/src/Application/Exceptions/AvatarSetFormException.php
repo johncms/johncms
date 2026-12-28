@@ -7,7 +7,7 @@ namespace Johncms\Modules\Help\Application\Exceptions;
 use RuntimeException;
 
 /**
- * The form of a set of avatars was not accepted: what is wrong, field by field.
+ * The form of a set of avatars was not accepted: what is wrong with the name, by the code of the language.
  */
 final class AvatarSetFormException extends RuntimeException
 {

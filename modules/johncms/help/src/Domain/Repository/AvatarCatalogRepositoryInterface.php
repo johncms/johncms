@@ -30,9 +30,11 @@ interface AvatarCatalogRepositoryInterface
 
     public function findVisibleSet(int $id): ?AvatarSet;
 
-    public function createSet(string $name, bool $active): AvatarSet;
+    /** @param array<string, string> $names By the code of the language. */
+    public function createSet(array $names, bool $active): AvatarSet;
 
-    public function updateSet(AvatarSet $set, string $name, bool $active): void;
+    /** @param array<string, string> $names By the code of the language; the former ones are replaced. */
+    public function updateSet(AvatarSet $set, array $names, bool $active): void;
 
     /** @param list<int> $ids The sets in the order they are to stand. */
     public function saveOrder(array $ids): void;

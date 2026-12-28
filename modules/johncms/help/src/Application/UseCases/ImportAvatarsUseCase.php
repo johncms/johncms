@@ -57,7 +57,7 @@ final readonly class ImportAvatarsUseCase
             }
 
             $this->transactions->run(function () use ($source, $paths): void {
-                $set = $this->catalog->createSet($source->name, true);
+                $set = $this->catalog->createSet($source->names, true);
                 foreach ($paths as $path) {
                     $this->catalog->addAvatar($set->id, $path);
                 }

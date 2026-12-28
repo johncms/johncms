@@ -1,5 +1,5 @@
 ---
-source: 9ef9e1c041
+source: d354e40d45
 ---
 
 # Setup
@@ -44,6 +44,7 @@ The setting does not change `public/favicon.ico`. Pages link to the uploaded ico
 A member can upload an avatar or choose a ready-made one. Ready-made avatars come in sets, managed in the **Avatars** section:
 
 * a set can be created, renamed, hidden, moved in the list or deleted;
+* a set can be named in every language of the site. Only the default language is required: it is also shown to those whose language has no name;
 * several JPG, PNG, GIF or WebP pictures can be uploaded to a set at once. They are cropped to a square; the best size is 400×400 pixels or larger;
 * the chosen pictures can be moved to another set or deleted.
 

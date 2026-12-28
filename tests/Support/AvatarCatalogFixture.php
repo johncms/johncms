@@ -27,12 +27,22 @@ final readonly class AvatarCatalogFixture
 
     public function set(string $name, int $avatars = 0, bool $active = true): AvatarSet
     {
-        $set = $this->catalog->createSet($name, $active);
+        $set = $this->catalog->createSet(['en' => $name], $active);
         for ($i = 0; $i < $avatars; $i++) {
             $this->catalog->addAvatar($set->id, $this->files->add(self::shippedPicture()));
         }
 
         return $set;
+    }
+
+    /**
+     * The English names of every set, in the order they stand.
+     *
+     * @return list<string>
+     */
+    public function names(): array
+    {
+        return array_values($this->catalog->getSets()->map(static fn (AvatarSet $set): string => $set->names['en'] ?? '')->all());
     }
 
     /** Has to run before the transaction of the test is rolled back: the rows say what to remove. */

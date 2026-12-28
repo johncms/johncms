@@ -20,26 +20,43 @@ final readonly class SaveAvatarSetUseCase
     ) {
     }
 
-    /** @throws AvatarSetFormException */
-    public function create(string $name, bool $active): AvatarSet
+    /**
+     * @param array<string, string> $names    By the code of the language.
+     * @param string                $required The language that has to be filled in.
+     * @throws AvatarSetFormException
+     */
+    public function create(array $names, string $required, bool $active): AvatarSet
     {
-        return $this->catalog->createSet($this->validName($name), $active);
+        return $this->catalog->createSet($this->validNames($names, $required), $active);
     }
 
-    /** @throws AvatarSetFormException */
-    public function update(AvatarSet $set, string $name, bool $active): void
+    /**
+     * The names are replaced as a whole. A language that is not in the form loses its name too, or
+     * switching it on later would bring back what the set was called before it was renamed.
+     *
+     * @param array<string, string> $names    By the code of the language.
+     * @param string                $required The language that has to be filled in.
+     * @throws AvatarSetFormException
+     */
+    public function update(AvatarSet $set, array $names, string $required, bool $active): void
     {
-        $this->catalog->updateSet($set, $this->validName($name), $active);
+        $this->catalog->updateSet($set, $this->validNames($names, $required), $active);
     }
 
-    /** @throws AvatarSetFormException */
-    private function validName(string $name): string
+    /**
+     * @param array<string, string> $names
+     * @return array<string, string>
+     * @throws AvatarSetFormException
+     */
+    private function validNames(array $names, string $required): array
     {
-        $name = trim($name);
+        $names = array_filter(array_map(trim(...), $names), static fn (string $name): bool => $name !== '');
+        $checked = $names + [$required => ''];
+
         $this->validator
-            ->validate(['name' => $name], ['name' => [new StringLength(max: self::NAME_LENGTH)]])
+            ->validate($checked, array_map(static fn (): array => [new StringLength(max: self::NAME_LENGTH)], $checked))
             ->throwIfInvalid(static fn (array $errors): AvatarSetFormException => new AvatarSetFormException($errors));
 
-        return $name;
+        return $names;
     }
 }

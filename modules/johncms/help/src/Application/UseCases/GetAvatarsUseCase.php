@@ -9,6 +9,7 @@ use Johncms\Modules\Help\Domain\Models\Avatar;
 use Johncms\Modules\Help\Domain\Models\AvatarSet;
 use Johncms\Modules\Help\Domain\Repository\AvatarCatalogRepositoryInterface;
 use Johncms\Modules\Help\Domain\Storage\AvatarFilesInterface;
+use Johncms\System\i18n\LocalizedText;
 
 final readonly class GetAvatarsUseCase
 {
@@ -20,6 +21,7 @@ final readonly class GetAvatarsUseCase
         private CurrentUser $currentUser,
         private AvatarCatalogRepositoryInterface $catalog,
         private AvatarFilesInterface $files,
+        private LocalizedText $localizedText,
     ) {
     }
 
@@ -34,7 +36,7 @@ final readonly class GetAvatarsUseCase
         foreach ($this->catalog->getVisibleSets() as $set) {
             $sets[] = [
                 'url'      => '/help/avatars/' . $set->id . '/',
-                'name'     => $set->name,
+                'name'     => $this->localizedText->pick($set->names),
                 'count'    => (int) $set->avatars_count,
                 'previews' => $this->previews($set->id),
             ];
