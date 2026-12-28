@@ -107,7 +107,7 @@ msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:65
 #: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:26
-#: modules/johncms/help/templates/admin/avatar-set.twig:94
+#: modules/johncms/help/templates/admin/avatar-set.twig:98
 #: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:29
 msgid "Delete"
 msgstr ""
@@ -314,19 +314,23 @@ msgstr ""
 msgid "The members see a set once there are pictures in it."
 msgstr ""
 
-#: modules/johncms/help/templates/admin/avatar-set.twig:70
+#: modules/johncms/help/templates/admin/avatar-set.twig:69
+msgid "Select all on this page"
+msgstr ""
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:74
 msgid "Avatar %d"
 msgstr ""
 
-#: modules/johncms/help/templates/admin/avatar-set.twig:80
+#: modules/johncms/help/templates/admin/avatar-set.twig:84
 msgid "Selected: %d"
 msgstr ""
 
-#: modules/johncms/help/templates/admin/avatar-set.twig:84
+#: modules/johncms/help/templates/admin/avatar-set.twig:88
 msgid "Move to the set"
 msgstr ""
 
-#: modules/johncms/help/templates/admin/avatar-set.twig:97
+#: modules/johncms/help/templates/admin/avatar-set.twig:101
 msgid "Clear selection"
 msgstr ""
 

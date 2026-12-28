@@ -64,6 +64,10 @@
                 } only %}
             {% else %}
                 <div class="card-body">
+                    <div class="form-check mb-3" data-choice-all hidden>
+                        <input type="checkbox" class="form-check-input" id="avatars-all">
+                        <label class="form-check-label" for="avatars-all">{{ __('Select all on this page') }}</label>
+                    </div>
                     <div class="admin-avatar-grid">
                         {% for avatar in avatars %}
                             <label class="admin-avatar-tile">

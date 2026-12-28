@@ -514,7 +514,7 @@ msgstr[0] ""
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:23
 #: modules/johncms/admin/templates/roles.twig:85
 #: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:28
-#: modules/johncms/admin/templates/smiley-set.twig:117
+#: modules/johncms/admin/templates/smiley-set.twig:121
 #: modules/johncms/admin/templates/smilies-delete-dialog.twig:29
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:14
@@ -1171,7 +1171,7 @@ msgstr ""
 #: modules/johncms/admin/templates/ads.twig:102
 #: modules/johncms/admin/templates/roles.twig:75
 #: modules/johncms/admin/templates/smiley-set.twig:25
-#: modules/johncms/admin/templates/smiley-set.twig:77
+#: modules/johncms/admin/templates/smiley-set.twig:81
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:14
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:20
 #: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:3
@@ -2186,19 +2186,19 @@ msgid "Limit reached"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:98
-#: modules/johncms/admin/templates/smiley-set.twig:79
-#: modules/johncms/admin/templates/smiley-set.twig:81
+#: modules/johncms/admin/templates/smiley-set.twig:83
+#: modules/johncms/admin/templates/smiley-set.twig:85
 #: modules/johncms/admin/templates/smiley-sets.twig:56
 msgid "Hidden"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:113
-#: modules/johncms/admin/templates/smiley-set.twig:99
+#: modules/johncms/admin/templates/smiley-set.twig:103
 msgid "Hide"
 msgstr ""
 
 #: modules/johncms/admin/templates/ads.twig:115
-#: modules/johncms/admin/templates/smiley-set.twig:103
+#: modules/johncms/admin/templates/smiley-set.twig:107
 msgid "Show"
 msgstr ""
 
@@ -3763,15 +3763,19 @@ msgstr ""
 msgid "A category is offered once there are pictures in it."
 msgstr ""
 
-#: modules/johncms/admin/templates/smiley-set.twig:95
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr ""
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
 msgid "Selected: %d"
 msgstr ""
 
-#: modules/johncms/admin/templates/smiley-set.twig:107
+#: modules/johncms/admin/templates/smiley-set.twig:111
 msgid "Move to the category"
 msgstr ""
 
-#: modules/johncms/admin/templates/smiley-set.twig:120
+#: modules/johncms/admin/templates/smiley-set.twig:124
 msgid "Clear selection"
 msgstr ""
 

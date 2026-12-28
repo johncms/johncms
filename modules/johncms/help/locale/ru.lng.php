@@ -145,6 +145,7 @@
       'The members see a set once there are pictures in it.' => 'Пользователи увидят набор, когда в нём появятся картинки.',
       'Avatar %d' => 'Аватар %d',
       'Selected: %d' => 'Выбрано: %d',
+      'Select all on this page' => 'Выбрать все на странице',
       'Move to the set' => 'Перенести в набор',
       'Clear selection' => 'Снять выделение',
       'There are no avatars to choose from yet' => 'Аватаров для выбора пока нет',

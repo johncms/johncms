@@ -70,6 +70,10 @@
                 } only %}
             {% else %}
                 <div class="card-body">
+                    <div class="form-check mb-3" data-choice-all hidden>
+                        <input type="checkbox" class="form-check-input" id="smilies-all">
+                        <label class="form-check-label" for="smilies-all">{{ __('Select all on this page') }}</label>
+                    </div>
                     <div class="admin-smiley-grid">
                         {% for smiley in smilies %}
                             <div class="admin-smiley-tile{{ smiley.active ? '' : ' is-hidden' }}">

@@ -4575,6 +4575,9 @@ msgstr "Категория появится на сайте, когда в не�
 msgid "Selected: %d"
 msgstr "Выбрано: %d"
 
+msgid "Select all on this page"
+msgstr "Выбрать все на странице"
+
 msgid "Move to the category"
 msgstr "Перенести в категорию"
 

@@ -492,6 +492,9 @@ msgstr "Аватар %d"
 msgid "Selected: %d"
 msgstr "Выбрано: %d"
 
+msgid "Select all on this page"
+msgstr "Выбрать все на странице"
+
 #: modules/johncms/help/templates/admin/avatar-set.twig:78
 msgid "Move to the set"
 msgstr "Перенести в набор"
