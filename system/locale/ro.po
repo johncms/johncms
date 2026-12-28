@@ -1324,6 +1324,34 @@ msgstr "Simple"
 msgid "For administration"
 msgstr "Pentru administrație"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "Introduceți codul"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "Numărul maxim de alte coduri ale unui emoticon: %d"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "Alegeți categoria"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s nu poate fi un cod: scrieți un nume între două puncte, de exemplu :cat:, sau un semn scurt după două puncte, de exemplu :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "Codul %s aparține altui emoticon"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "Imaginea nu a fost acceptată: este necesar un fișier GIF, PNG, JPG sau WebP de cel mult %1$d × %1$d pixeli și %2$s"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "Chineză simplificată"

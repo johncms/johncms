@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | bài viết | the library |
 | ban (noun) | lệnh cấm | the record, its reason or its term |
 | ban (verb) | cấm | |
+| category | danh mục | the smilies, the forum |
 | collection | bộ sưu tập | |
 | comment | bình luận | |
 | consent | sự đồng ý | |
@@ -39,6 +40,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | remove | gỡ bỏ | take out of a list or off the site |
 | role | vai trò | |
 | search | tìm kiếm | |
+| set | bộ | a set of avatars |
 | settings | cài đặt | |
 | sign in | đăng nhập | |
 | sign out | đăng xuất | |

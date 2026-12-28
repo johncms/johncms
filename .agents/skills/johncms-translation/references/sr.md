@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | članak | the library |
 | ban (noun) | zabrana | the record, its reason or its term |
 | ban (verb) | zabraniti pristup | |
+| category | kategorija | the smilies, the forum |
 | clear | isprazniti | empty a list, a cache or a form |
 | collection | kolekcija | |
 | comment | komentar | |
@@ -44,6 +45,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | uloga | |
 | search | pretraga | |
 | section | sekcija | |
+| set | skup | a set of avatars |
 | settings | podešavanja | |
 | sign in | prijaviti se | |
 | sign out | odjaviti se | |

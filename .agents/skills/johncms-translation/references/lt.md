@@ -14,6 +14,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | straipsnis | the library |
 | ban (noun) | blokavimas | the record, its reason or its term |
 | ban (verb) | blokuoti | |
+| category | kategorija | the smilies, the forum |
 | clear | išvalyti | empty a list, a cache or a form |
 | collection | kolekcija | |
 | comment | komentaras | |
@@ -43,6 +44,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | vaidmuo | |
 | search | paieška | |
 | section | skyrius | |
+| set | rinkinys | a set of avatars |
 | settings | nustatymai | |
 | sign in | prisijungti | |
 | smilies | šypsenėlės | |

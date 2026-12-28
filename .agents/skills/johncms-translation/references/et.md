@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | artikkel | the library |
 | ban (noun) | bänn | the record, its reason or its term |
 | ban (verb) | bännima | |
+| category | kategooria | the smilies, the forum |
 | clear | tühjendama | empty a list, a cache or a form |
 | collection | kogumik | |
 | comment | kommentaar | |
@@ -43,6 +44,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | roll | |
 | search | otsima | |
 | section | jaotis | |
+| set | komplekt | a set of avatars |
 | settings | seaded | |
 | sign in | sisse logima | |
 | sign out | välja logima | |

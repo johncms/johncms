@@ -14,6 +14,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | artikel | the library |
 | ban (noun) | pemblokiran | the record, its reason or its term |
 | ban (verb) | memblokir | |
+| category | kategori | the smilies, the forum |
 | collection | koleksi | |
 | comment | komentar | |
 | consent | persetujuan | |
@@ -43,6 +44,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | peran | |
 | search | mencari | |
 | section | bagian | |
+| set | koleksi | a set of avatars |
 | settings | pengaturan | |
 | sign in | masuk | |
 | sign out | keluar | |

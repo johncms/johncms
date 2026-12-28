@@ -1310,6 +1310,34 @@ msgstr "แบบง่าย"
 msgid "For administration"
 msgstr "สำหรับผู้ดูแลระบบ"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "โปรดกรอกรหัส"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "อีโมติคอนหนึ่งรายการมีรหัสอื่นได้ไม่เกิน %d รหัส"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "โปรดเลือกหมวดหมู่"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s ใช้เป็นรหัสไม่ได้: ให้เขียนชื่อระหว่างเครื่องหมายทวิภาค เช่น :cat: หรือสัญลักษณ์สั้น ๆ หลังเครื่องหมายทวิภาค เช่น :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "รหัส %s เป็นของอีโมติคอนอื่น"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "ไม่รับรูปภาพนี้: ต้องเป็นไฟล์ GIF, PNG, JPG หรือ WebP ขนาดไม่เกิน %1$d × %1$d พิกเซลและ %2$s"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "จีนตัวย่อ"

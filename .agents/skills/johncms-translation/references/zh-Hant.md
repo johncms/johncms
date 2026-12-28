@@ -16,6 +16,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | ban (noun) | 封鎖 | the record, its reason or its term |
 | ban (verb) | 封鎖 | |
 | cache | 快取 | |
+| category | 分類 | the smilies, the forum |
 | clear | 清除 | empty a list, a cache or a form |
 | comment | 評論 | |
 | consent | 同意 | |
@@ -47,6 +48,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | search | 搜尋 | |
 | section | 分類 | collections, downloads, library, news |
 | section (forum) | 版區 | a board of the forum |
+| set | 套組 | a set of avatars |
 | settings | 設定 | |
 | sign in | 登入 | |
 | sign out | 登出 | |

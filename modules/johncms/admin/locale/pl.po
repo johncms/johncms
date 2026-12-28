@@ -273,6 +273,10 @@ msgstr "Ustawienia"
 msgid "Smilies"
 msgstr "Emotikonki"
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "Awatary"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
 msgstr "Ustawienia języka"
@@ -407,6 +411,18 @@ msgstr "Wystarczy uzupełnić tekst w języku domyślnym. Uzupełnij inny język
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
 msgstr "Zmień język domyślny"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
+msgstr "wypełniono: %1$d z %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr "%1$d z %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr "zawiera błąd"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
@@ -1039,6 +1055,88 @@ msgstr "Ustawienia zostały zapisane, ale nie udało się przetworzyć obrazu po
 msgid "System Settings"
 msgstr "Ustawienia systemu"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
+msgstr "Najpierw wybierz emotikonki"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
+msgstr "Wybierz kategorię, do której chcesz przenieść emotikonki"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "%d emotikonka jest znowu widoczna."
+msgstr[1] "%d emotikonki są znowu widoczne."
+msgstr[2] "%d emotikonek jest znowu widocznych."
+msgstr[3] "%d emotikonki jest znowu widoczne."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "Ukryto %d emotikonkę."
+msgstr[1] "Ukryto %d emotikonki."
+msgstr[2] "Ukryto %d emotikonek."
+msgstr[3] "Ukryto %d emotikonki."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "Przeniesiono %d emotikonkę."
+msgstr[1] "Przeniesiono %d emotikonki."
+msgstr[2] "Przeniesiono %d emotikonek."
+msgstr[3] "Przeniesiono %d emotikonki."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "Usunięto %d emotikonkę."
+msgstr[1] "Usunięto %d emotikonki."
+msgstr[2] "Usunięto %d emotikonek."
+msgstr[3] "Usunięto %d emotikonki."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr "Usuń emotikonki"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr "Emotikonka została zapisana"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr "Edytuj emotikonkę"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr "Kategoria została usunięta"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr "Usuń kategorię"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr "Kategoria została utworzona. Teraz dodaj obrazy."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr "Kategoria została zapisana"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr "Nowa kategoria"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr "Edytuj kategorię"
+
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
@@ -1360,6 +1458,32 @@ msgstr "Ustawienia zostały zresetowane"
 msgid "Edit"
 msgstr "Edytuj"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr "W górę"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr "W dół"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr "Wybierz obrazy do dodania"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "Dodano %d emotikonkę."
+msgstr[1] "Dodano %d emotikonki."
+msgstr[2] "Dodano %d emotikonek."
+msgstr[3] "Dodano %d emotikonki."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "Te pliki nie zostały dodane, wymagany jest obraz GIF, PNG, JPG lub WebP do %1$d × %1$d pikseli i %2$s: %3$s"
+
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
@@ -1503,6 +1627,10 @@ msgstr "Czytaj dziennik logowania"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
 msgstr "Zarządzaj reklamami"
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
+msgid "Manage the smilies"
+msgstr "Zarządzanie emotikonkami"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
@@ -2885,6 +3013,14 @@ msgstr "Języki serwisu"
 msgid "Language"
 msgstr "Język"
 
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr "Wypełnione"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr "Niewypełnione"
+
 #: modules/johncms/admin/templates/languages.twig:32
 #: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
@@ -3559,6 +3695,14 @@ msgstr "Kategorie katalogu. Kod zapisuje się literami alfabetu łacińskiego lu
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
 msgstr "Dla zespołu"
+
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "%d emotikonka zostanie usunięta. Tej operacji nie można cofnąć."
+msgstr[1] "%d emotikonki zostaną usunięte. Tej operacji nie można cofnąć."
+msgstr[2] "%d emotikonek zostanie usuniętych. Tej operacji nie można cofnąć."
+msgstr[3] "%d emotikonki zostanie usunięte. Tej operacji nie można cofnąć."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
@@ -4346,6 +4490,129 @@ msgstr "Zmiany zaczną obowiązywać przy następnym generowaniu mapy witryny."
 #: modules/johncms/admin/templates/sitemap-settings.twig:54
 msgid "Generate it now"
 msgstr "Wygeneruj teraz"
+
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "Ten kod wstawia edytor. Gdy go zmienisz, dotychczasowy kod dołączy do innych kodów, więc napisane już wiadomości zachowają obraz. Zapis kodu łacińskiego cyrylicą działa sam z siebie: :kot: to także :кот:."
+
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
+msgstr "Inne kody"
+
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "Pokazują ten sam obraz; oddziel je spacjami. Kod usunięty stąd pozostanie w wiadomościach jako tekst."
+
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
+msgstr "Kategoria"
+
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
+msgstr "Zastąp obraz"
+
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
+msgstr "Upuść obraz tutaj"
+
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF, PNG, JPG lub WebP, do %1$d × %1$d pikseli i %2$s. Napisane już wiadomości pokażą nowy obraz."
+
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
+msgstr "Pokazuj na liście emotikonek"
+
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "Ukrytej emotikonki nie ma w edytorze ani w katalogu, ale w napisanych już wiadomościach nadal ją widać."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "Kategoria i %d emotikonka w niej zostaną usunięte. Tej operacji nie można cofnąć."
+msgstr[1] "Kategoria i %d emotikonki w niej zostaną usunięte. Tej operacji nie można cofnąć."
+msgstr[2] "Kategoria i %d emotikonek w niej zostaną usunięte. Tej operacji nie można cofnąć."
+msgstr[3] "Kategoria i %d emotikonki w niej zostaną usunięte. Tej operacji nie można cofnąć."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr "Kategoria jest pusta. Tej operacji nie można cofnąć."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "W napisanych już wiadomościach zamiast obrazów będą widoczne kody, a reakcje z tymi emotikonkami znikną. Jeśli nie chcesz ich już udostępniać, ale chcesz to wszystko zachować, ukryj je."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "Emotikonek z ukrytej kategorii nie ma w edytorze ani w katalogu, ale w napisanych już wiadomościach nadal je widać."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr "Tylko dla zespołu"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "W wiadomościach pozostałych osób, także już napisanych, kody tych emotikonek pozostaną tekstem."
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "Kategoria jest ukryta: jej emotikonek nie ma na liście, ale w napisanych już wiadomościach nadal je widać."
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr "Z emotikonek tej kategorii może korzystać tylko zespół."
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr "Dodaj obrazy"
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF, PNG, JPG lub WebP, każdy do %1$d × %1$d pikseli i %2$s, maksymalnie %3$d plików naraz. Kod powstaje z nazwy pliku: cat.gif zmienia się w :cat:. Później możesz go zmienić."
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr "Prześlij"
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr "Kategoria jest pusta"
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr "Kategoria jest dostępna, gdy są w niej obrazy."
+
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr "Wybierz wszystko na tej stronie"
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
+msgid "Selected: %d"
+msgstr "Wybrano: %d"
+
+#: modules/johncms/admin/templates/smiley-set.twig:111
+msgid "Move to the category"
+msgstr "Przenieś do kategorii"
+
+#: modules/johncms/admin/templates/smiley-set.twig:124
+msgid "Clear selection"
+msgstr "Wyczyść wybór"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr "Nie ma jeszcze emotikonek"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "Utwórz kategorię i dodaj do niej obrazy. Do tego czasu edytor nie oferuje emotikonek."
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr "Obrazy"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."

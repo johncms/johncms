@@ -272,6 +272,10 @@ msgstr "Podešavanja"
 msgid "Smilies"
 msgstr "Smajliji"
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "Avatari"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
 msgstr "Podešavanja jezika"
@@ -406,6 +410,18 @@ msgstr "Dovoljno je popuniti tekst na podrazumevanom jeziku. Drugi jezik popunit
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
 msgstr "Promeni podrazumevani jezik"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
+msgstr "popunjeno: %1$d od %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr "%1$d od %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr "sadrži grešku"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
@@ -1037,6 +1053,84 @@ msgstr "Podešavanja su sačuvana, ali obrada slike za pregled linkova nije uspe
 msgid "System Settings"
 msgstr "Sistemska podešavanja"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
+msgstr "Prvo izaberite smajlije"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
+msgstr "Izaberite kategoriju u koju želite da premestite smajlije"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "%d smajli se ponovo prikazuje."
+msgstr[1] "%d smajlija se ponovo prikazuju."
+msgstr[2] "%d smajlija se ponovo prikazuje."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "Sakriven je %d smajli."
+msgstr[1] "Sakrivena su %d smajlija."
+msgstr[2] "Sakriveno je %d smajlija."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "Premešten je %d smajli."
+msgstr[1] "Premeštena su %d smajlija."
+msgstr[2] "Premešteno je %d smajlija."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "Obrisan je %d smajli."
+msgstr[1] "Obrisana su %d smajlija."
+msgstr[2] "Obrisano je %d smajlija."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr "Obriši smajlije"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr "Smajli je sačuvan"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr "Uredi smajli"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr "Kategorija je obrisana"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr "Obriši kategoriju"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr "Kategorija je napravljena. Sada dodajte slike."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr "Kategorija je sačuvana"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr "Nova kategorija"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr "Uredi kategoriju"
+
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
@@ -1355,6 +1449,31 @@ msgstr "Podešavanja su vraćena"
 msgid "Edit"
 msgstr "Uredi"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr "Nagore"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr "Nadole"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr "Izaberite slike koje želite da dodate"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "Dodat je %d smajli."
+msgstr[1] "Dodata su %d smajlija."
+msgstr[2] "Dodato je %d smajlija."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "Ove datoteke nisu dodate, potrebna je slika GIF, PNG, JPG ili WebP do %1$d × %1$d piksela i %2$s: %3$s"
+
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
@@ -1496,6 +1615,10 @@ msgstr "Čitaj dnevnik prijava"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
 msgstr "Upravljaj oglasima"
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
+msgid "Manage the smilies"
+msgstr "Upravljaj smajlijima"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
@@ -2875,6 +2998,14 @@ msgstr "Jezici sajta"
 msgid "Language"
 msgstr "Jezik"
 
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr "Popunjeno"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr "Nije popunjeno"
+
 #: modules/johncms/admin/templates/languages.twig:32
 #: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
@@ -3549,6 +3680,13 @@ msgstr "kategorije kataloga. Kod se piše latinicom ili ćirilicom: kot.gif se p
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
 msgstr "Za tim"
+
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "Biće obrisan %d smajli. Ova radnja je nepovratna."
+msgstr[1] "Biće obrisana %d smajlija. Ova radnja je nepovratna."
+msgstr[2] "Biće obrisano %d smajlija. Ova radnja je nepovratna."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
@@ -4334,6 +4472,128 @@ msgstr "Izmene stupaju na snagu pri sledećem generisanju mape sajta."
 #: modules/johncms/admin/templates/sitemap-settings.twig:54
 msgid "Generate it now"
 msgstr "Generiši sada"
+
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "Ovaj kod umeće uređivač. Kada ga promenite, prethodni kod prelazi među ostale kodove, pa već napisane poruke zadržavaju sliku. Ćirilični zapis latiničnog koda radi sam od sebe: :kot: je i :кот:."
+
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
+msgstr "Ostali kodovi"
+
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "Prikazuju istu sliku; razdvojite ih razmacima. Kod koji odavde uklonite ostaje u porukama kao tekst."
+
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
+msgstr "Kategorija"
+
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
+msgstr "Zameni sliku"
+
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
+msgstr "Prevucite sliku ovde"
+
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF, PNG, JPG ili WebP, do %1$d × %1$d piksela i %2$s. Već napisane poruke će prikazivati novu sliku."
+
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
+msgstr "Prikazuj na listi smajlija"
+
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "Sakrivenog smajlija nema u uređivaču i katalogu, ali se i dalje vidi u već napisanim porukama."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "Biće obrisani kategorija i %d smajli u njoj. Ova radnja je nepovratna."
+msgstr[1] "Biće obrisani kategorija i %d smajlija u njoj. Ova radnja je nepovratna."
+msgstr[2] "Biće obrisani kategorija i %d smajlija u njoj. Ova radnja je nepovratna."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr "Kategorija je prazna. Ova radnja je nepovratna."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "Već napisane poruke će umesto slika prikazivati kodove, a reakcije sa ovim smajlijima će nestati. Ako više ne želite da nudite smajlije, a želite da sve to sačuvate, sakrijte ih."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "Smajlija iz sakrivene kategorije nema u uređivaču i katalogu, ali se i dalje vide u već napisanim porukama."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr "Samo za tim"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "U porukama svih ostalih, uključujući već napisane, kodovi ovih smajlija ostaju tekst."
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "Kategorija je sakrivena: njenih smajlija nema na listi, ali se i dalje vide u već napisanim porukama."
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr "Samo tim može da koristi smajlije iz ove kategorije."
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr "Dodaj slike"
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF, PNG, JPG ili WebP, svaka do %1$d × %1$d piksela i %2$s, najviše %3$d datoteka odjednom. Kod se pravi od imena datoteke: cat.gif postaje :cat:. Kasnije ga možete promeniti."
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr "Otpremi"
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr "Kategorija je prazna"
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr "Kategorija se nudi kada u njoj ima slika."
+
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr "Izaberi sve na ovoj stranici"
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
+msgid "Selected: %d"
+msgstr "Izabrano: %d"
+
+#: modules/johncms/admin/templates/smiley-set.twig:111
+msgid "Move to the category"
+msgstr "Premesti u kategoriju"
+
+#: modules/johncms/admin/templates/smiley-set.twig:124
+msgid "Clear selection"
+msgstr "Poništi izbor"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr "Još nema smajlija"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "Napravite kategoriju i dodajte slike u nju. Do tada uređivač ne nudi smajlije."
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr "Slike"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."

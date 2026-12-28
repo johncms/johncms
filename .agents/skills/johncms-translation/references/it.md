@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | articolo | the library |
 | ban (noun) | blocco | the record, its reason or its term |
 | ban (verb) | bloccare | |
+| category | categoria | the smilies, the forum |
 | clear | svuotare | empty a list, a cache or a form; the files say `Cancella` |
 | collection | raccolta | |
 | comment | commento | |
@@ -44,6 +45,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | ruolo | |
 | search | cercare | |
 | section | sezione | |
+| set | raccolta | a set of avatars |
 | settings | impostazioni | |
 | sign in | accedere | |
 | sign out | uscire | |

@@ -1310,6 +1310,34 @@ msgstr "Sederhana"
 msgid "For administration"
 msgstr "Untuk admin"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "Masukkan kode"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "Satu emotikon dapat memiliki maksimal %d kode lain"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "Pilih kategori"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s tidak dapat dijadikan kode: tulis nama di antara titik dua, misalnya :cat:, atau tanda pendek setelah titik dua, misalnya :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "Kode %s sudah dipakai emotikon lain"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "Gambar tidak diterima: diperlukan berkas GIF, PNG, JPG, atau WebP dengan ukuran maksimal %1$d × %1$d piksel dan %2$s"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "Tionghoa Sederhana"

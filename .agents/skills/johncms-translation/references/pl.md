@@ -14,6 +14,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | artykuł | the library |
 | ban (noun) | ban | the record, its reason or its term |
 | ban (verb) | zbanować | |
+| category | kategoria | the smilies, the forum |
 | clear | wyczyścić | empty a list, a cache or a form |
 | collection | kolekcja | |
 | comment | komentarz | |
@@ -42,6 +43,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | rola | |
 | search | szukać | |
 | section | sekcja | |
+| set | zestaw | a set of avatars |
 | settings | ustawienia | |
 | sign in | zalogować się | |
 | smilies | emotikonki | |

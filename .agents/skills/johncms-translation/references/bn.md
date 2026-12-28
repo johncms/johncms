@@ -16,6 +16,7 @@ These terms have not been reviewed by a native speaker: check them against the c
 | ban (noun) | নিষেধাজ্ঞা | the record, its reason or its term |
 | ban (verb) | নিষিদ্ধ করা | |
 | blacklist | ব্লক তালিকা | blocked people in private messages |
+| category | ক্যাটাগরি | the smilies, the forum |
 | clear | খালি করা | empty a list, a cache or a form |
 | collection | সংগ্রহ | |
 | comment | মন্তব্য | |
@@ -54,6 +55,7 @@ These terms have not been reviewed by a native speaker: check them against the c
 | role | ভূমিকা | |
 | search | অনুসন্ধান করা | |
 | section | বিভাগ | |
+| set | সেট | a set of avatars |
 | settings | সেটিংস | |
 | sign in | সাইন ইন করা | |
 | sign out | সাইন আউট করা | |

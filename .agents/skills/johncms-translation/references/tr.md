@@ -19,6 +19,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | article | makale | the library |
 | ban (noun) | yasak | the record, its reason or its term |
 | ban (verb) | yasaklamak | |
+| category | kategori | the smilies, the forum |
 | clear | temizlemek | empty a list, a cache or a form |
 | collection | koleksiyon | |
 | comment | yorum | |
@@ -49,6 +50,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | search (noun) | arama | the page, the field, its results |
 | search (verb) | aramak | the button: `Ara` |
 | section | bölüm | |
+| set | set | a set of avatars |
 | settings | ayarlar | |
 | sign in | giriş yapmak | |
 | sign out | çıkış yapmak | |

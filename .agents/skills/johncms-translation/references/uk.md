@@ -14,6 +14,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | стаття | the library |
 | ban (noun) | бан | the record, its reason or its term |
 | ban (verb) | забанити | |
+| category | категорія | the smilies, the forum |
 | clear | очистити | empty a list, a cache or a form |
 | collection | колекція | |
 | comment | коментар | |
@@ -43,6 +44,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | роль | |
 | search | пошук | |
 | section | розділ | |
+| set | набір | a set of avatars |
 | settings | налаштування | |
 | sign in | увійти | |
 | sign out | вийти | |

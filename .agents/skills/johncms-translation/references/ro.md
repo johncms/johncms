@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | articol | the library |
 | ban (noun) | ban | the record, its reason or its term |
 | ban (verb) | a bana | |
+| category | categorie | the smilies, the forum |
 | collection | colecție | |
 | comment | comentariu | |
 | consent | consimțământ | |
@@ -41,6 +42,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | rol | |
 | search | căutare | |
 | section | secțiune | |
+| set | set | a set of avatars |
 | settings | setări | |
 | sign in | autentificare | |
 | sign out | deconectare | |

@@ -17,6 +17,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | article | مضمون | the library |
 | ban (noun) | پابندی | the record, its reason or its term |
 | ban (verb) | پابندی لگانا | |
+| category | زمرہ | the smilies, the forum |
 | clear | صاف کرنا | empty a list, a cache or a form |
 | collection | مجموعہ | |
 | comment | تبصرہ | |
@@ -46,6 +47,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | role | کردار | |
 | search | تلاش کرنا | |
 | section | سیکشن | |
+| set | سیٹ | a set of avatars |
 | settings | ترتیبات | |
 | sign in | سائن ان کرنا | |
 | sign out | سائن آؤٹ کرنا | |

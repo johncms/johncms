@@ -19,6 +19,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | مقالة | the library |
 | ban (noun) | حظر | the record, its reason or its term |
 | ban (verb) | حظر | |
+| category | الفئة | the smilies, the forum |
 | clear | مسح | empty a list, a cache or a form |
 | collection | مجموعة | |
 | comment | تعليق | |
@@ -46,6 +47,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | دور | |
 | search | بحث | |
 | section | قسم | |
+| set | المجموعة | a set of avatars |
 | settings | الإعدادات | |
 | sign in | تسجيل الدخول | |
 | smilies | الابتسامات | |

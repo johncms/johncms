@@ -270,6 +270,10 @@ msgstr "設定"
 msgid "Smilies"
 msgstr "表情符號"
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "頭像"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
 msgstr "語言設定"
@@ -404,6 +408,18 @@ msgstr "只需填寫預設語言。僅在文字需要不同時，才需填寫其
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
 msgstr "變更預設語言"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
+msgstr "已填寫：%1$d / %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr "%1$d / %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr "有錯誤"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
@@ -1033,6 +1049,76 @@ msgstr "設定已儲存，但無法處理連結預覽圖片。"
 msgid "System Settings"
 msgstr "系統設定"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
+msgstr "請先選擇表情符號"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
+msgstr "請選擇要將表情符號移至哪個分類"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "已重新顯示 %d 個表情符號。"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "已隱藏 %d 個表情符號。"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "已移動 %d 個表情符號。"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "已刪除 %d 個表情符號。"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr "刪除表情符號"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr "表情符號已儲存"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr "編輯表情符號"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr "分類已刪除"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr "刪除分類"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr "分類已建立。現在請新增圖片。"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr "分類已儲存"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr "新增分類"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr "編輯分類"
+
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
@@ -1345,6 +1431,29 @@ msgstr "設定已重設"
 msgid "Edit"
 msgstr "編輯"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr "上移"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr "下移"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr "請選擇要新增的圖片"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "已新增 %d 個表情符號。"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "下列檔案未新增，需要不超過 %1$d × %1$d 像素與 %2$s 的 GIF、PNG、JPG 或 WebP 圖片：%3$s"
+
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
@@ -1482,6 +1591,10 @@ msgstr "查看登入紀錄"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
 msgstr "管理廣告"
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
+msgid "Manage the smilies"
+msgstr "管理表情符號"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
@@ -2855,6 +2968,14 @@ msgstr "網站語言"
 msgid "Language"
 msgstr "語言"
 
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr "已填寫"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr "未填寫"
+
 #: modules/johncms/admin/templates/languages.twig:32
 #: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
@@ -3529,6 +3650,11 @@ msgstr "目錄的分類；代碼可用拉丁字母或西里爾字母拼寫：kot
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
 msgstr "供管理團隊使用"
+
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "將刪除 %d 個表情符號。此操作無法復原。"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
@@ -4310,6 +4436,126 @@ msgstr "變更將在下次產生網站地圖時生效。"
 #: modules/johncms/admin/templates/sitemap-settings.twig:54
 msgid "Generate it now"
 msgstr "立即產生"
+
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "編輯器會插入此代碼。變更後，原代碼會歸入其他代碼，因此已撰寫的訊息仍會顯示圖片。拉丁字母代碼的西里爾字母寫法會自動生效：:kot: 也就是 :кот:。"
+
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
+msgstr "其他代碼"
+
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "它們會顯示同一張圖片；請以空格分隔。從這裡移除的代碼，在訊息中會保留為文字。"
+
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
+msgstr "分類"
+
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
+msgstr "更換圖片"
+
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
+msgstr "將圖片拖放到這裡"
+
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF、PNG、JPG 或 WebP，不超過 %1$d × %1$d 像素與 %2$s。已撰寫的訊息也會顯示新圖片。"
+
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
+msgstr "在表情符號清單中顯示"
+
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "隱藏的表情符號不會出現在編輯器與目錄中，但在已撰寫的訊息中仍看得到。"
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "此分類及其中的 %d 個表情符號將被刪除。此操作無法復原。"
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr "此分類是空的。此操作無法復原。"
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "已撰寫的訊息會顯示代碼而非圖片，使用這些表情符號的回應也會消失。若只想不再提供這些表情符號，同時保留以上內容，請改為隱藏。"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "隱藏分類中的表情符號不會出現在編輯器與目錄中，但在已撰寫的訊息中仍看得到。"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr "僅限管理團隊"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "在其他所有人的訊息中（包括已撰寫的訊息），這些表情符號的代碼會保留為文字。"
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "此分類已隱藏：其中的表情符號不在清單中，但在已撰寫的訊息中仍看得到。"
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr "只有管理團隊可以使用此分類的表情符號。"
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr "新增圖片"
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF、PNG、JPG 或 WebP，每個不超過 %1$d × %1$d 像素與 %2$s，一次最多 %3$d 個檔案。代碼取自檔案名稱：cat.gif 會成為 :cat:。之後可以變更。"
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr "上傳"
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr "此分類是空的"
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr "分類中有圖片後才會提供使用。"
+
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr "選擇此頁面上的全部項目"
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
+msgid "Selected: %d"
+msgstr "已選取：%d"
+
+#: modules/johncms/admin/templates/smiley-set.twig:111
+msgid "Move to the category"
+msgstr "移至分類"
+
+#: modules/johncms/admin/templates/smiley-set.twig:124
+msgid "Clear selection"
+msgstr "清除選取"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr "目前還沒有表情符號"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "請建立分類並新增圖片。在此之前，編輯器不會提供表情符號。"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr "圖片"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."

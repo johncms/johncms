@@ -18,6 +18,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | avatar | تصویر نمایه | |
 | ban (noun) | مسدودیت | the record, its reason or its term |
 | ban (verb) | مسدود کردن | |
+| category | دسته | the smilies, the forum |
 | clear | پاک کردن | empty a list, a cache or a form |
 | collection | مجموعه | |
 | comment | دیدگاه | |
@@ -55,6 +56,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | search | جستجو | |
 | section | بخش | |
 | session | نشست | signed-in device or account |
+| set | مجموعه | a set of avatars |
 | settings | تنظیمات | |
 | sign in | ورود | |
 | sign out | خروج | |

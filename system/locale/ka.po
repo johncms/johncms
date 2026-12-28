@@ -1317,6 +1317,34 @@ msgstr "მარტივი"
 msgid "For administration"
 msgstr "ადმინისტრაციისთვის"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "შეიყვანეთ კოდი"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "სმაილს შეიძლება ჰქონდეს მაქსიმუმ %d სხვა კოდი"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "აირჩიეთ კატეგორია"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s კოდად არ გამოდგება: დაწერეთ სახელი ორწერტილებს შორის, მაგალითად, :cat:, ან მოკლე ნიშანი ორწერტილის შემდეგ, მაგალითად, :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "კოდი %s სხვა სმაილს ეკუთვნის"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "სურათი არ იქნა მიღებული: საჭიროა GIF, PNG, JPG ან WebP ფაილი, მაქსიმუმ %1$d × %1$d პიქსელი და %2$s"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "გამარტივებული ჩინური"

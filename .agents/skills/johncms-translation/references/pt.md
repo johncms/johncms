@@ -14,6 +14,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | artigo | the library |
 | ban (noun) | banimento | the record, its reason or its term |
 | ban (verb) | banir | |
+| category | categoria | the smilies, the forum |
 | check (verb) | conferir; verificar | look something over; run a system check |
 | clear | limpar | cache, queue, messages |
 | collection | coleção | |
@@ -48,6 +49,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | função | |
 | search | pesquisar | |
 | section | seção | |
+| set | conjunto | a set of avatars |
 | settings | configurações | |
 | sign in (a button, a link) | entrar | |
 | sign in (in a sentence) | fazer login | the noun is `login` |

@@ -13,6 +13,61 @@ msgstr ""
 "Language: fr_FR\n"
 "PO-Revision-Date: 2026-12-20 18:32\n"
 
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:52
+msgid "Cats"
+msgstr "Chats"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:53
+msgid "Dogs"
+msgstr "Chiens"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:54
+msgid "Animals"
+msgstr "Animaux"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:55
+msgid "Nature"
+msgstr "Nature"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:56
+msgid "Flowers"
+msgstr "Fleurs"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:57
+msgid "Vintage cars"
+msgstr "Voitures anciennes"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:58
+msgid "Space"
+msgstr "Espace"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:47
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:12
+msgid "Choose the avatars first"
+msgstr "Choisissez d’abord les avatars"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:54
+#, php-format
+msgid "%d avatar is deleted."
+msgid_plural "%d avatars are deleted."
+msgstr[0] "%d avatar supprimé."
+msgstr[1] "%d avatars supprimés."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:60
+msgid "Choose the set to move the avatars to"
+msgstr "Choisissez la collection où déplacer les avatars"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:65
+#, php-format
+msgid "%d avatar is moved."
+msgid_plural "%d avatars are moved."
+msgstr[0] "%d avatar déplacé."
+msgstr[1] "%d avatars déplacés."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:73
+msgid "Delete the avatars"
+msgstr "Supprimer les avatars"
+
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
@@ -52,6 +107,67 @@ msgstr "Émoticônes"
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "Avatars"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:32
+msgid "The set was deleted"
+msgstr "La collection a été supprimée"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:37
+msgid "Delete the set"
+msgstr "Supprimer la collection"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:49
+msgid "The set was created. Now add the pictures."
+msgstr "La collection a été créée. Ajoutez maintenant les images."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:72
+msgid "The set was saved"
+msgstr "La collection a été enregistrée"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+#: modules/johncms/help/templates/admin/avatar-sets.twig:18
+msgid "New set"
+msgstr "Nouvelle collection"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+msgid "Edit the set"
+msgstr "Modifier la collection"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:58
+#: modules/johncms/help/templates/admin/avatar-set.twig:23
+msgid "Edit"
+msgstr "Modifier"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:60
+msgid "Up"
+msgstr "Monter"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:63
+msgid "Down"
+msgstr "Descendre"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:65
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:26
+#: modules/johncms/help/templates/admin/avatar-set.twig:98
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:29
+msgid "Delete"
+msgstr "Supprimer"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:30
+msgid "Choose the pictures to add"
+msgstr "Choisissez les images à ajouter"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:34
+#, php-format
+msgid "%d avatar is added."
+msgid_plural "%d avatars are added."
+msgstr[0] "%d avatar ajouté."
+msgstr[1] "%d avatars ajoutés."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:37
+#, php-format
+msgid "These files were not added, a JPG, PNG, GIF or WebP picture is needed: %s"
+msgstr "Ces fichiers n’ont pas été ajoutés, une image JPG, PNG, GIF ou WebP est requise : %s"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
@@ -162,6 +278,29 @@ msgstr "Voulez-vous vraiment utiliser cet avatar ?"
 msgid "Save"
 msgstr "Enregistrer"
 
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
+msgid "There is no such set of smilies"
+msgstr "Cette série d’émoticônes n’existe pas"
+
+#: modules/johncms/help/src/Application/Services/HelpPermissions.php:24
+msgid "Manage the catalogue of avatars"
+msgstr "Gérer le catalogue d’avatars"
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:15
+msgid "The set and %d avatar in it will be deleted. This cannot be undone."
+msgid_plural "The set and %d avatars in it will be deleted. This cannot be undone."
+msgstr[0] "La collection et %d avatar qu’elle contient seront supprimés. Cette action est irréversible."
+msgstr[1] "La collection et %d avatars qu’elle contient seront supprimés. Cette action est irréversible."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:17
+msgid "The set is empty. This cannot be undone."
+msgstr "La collection est vide. Cette action est irréversible."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:20
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:21
+msgid "The members who have already chosen an avatar keep it."
+msgstr "Les membres qui ont déjà choisi un avatar le conservent."
+
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
@@ -185,6 +324,89 @@ msgstr "Total :"
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
 msgstr "Annuler"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:24
+msgid "Title"
+msgstr "Titre"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:37
+msgid "Show the set to the members"
+msgstr "Montrer la collection aux membres"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:33
+msgid "The set is hidden from the members."
+msgstr "La collection est masquée aux membres."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:42
+msgid "Add pictures"
+msgstr "Ajouter des images"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:47
+msgid "JPG, PNG, GIF or WebP, up to %d files at once. A picture is cropped to a square; 400 × 400 pixels or larger looks best."
+msgstr "JPG, PNG, GIF ou WebP, jusqu’à %d fichiers à la fois. L’image est recadrée en carré ; le meilleur rendu s’obtient à partir de 400 × 400 pixels."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:51
+msgid "Upload"
+msgstr "Téléverser"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:62
+msgid "The set is empty"
+msgstr "La collection est vide"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:63
+msgid "The members see a set once there are pictures in it."
+msgstr "Les membres voient une collection dès qu’elle contient des images."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:69
+msgid "Select all on this page"
+msgstr "Tout sélectionner sur cette page"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:74
+msgid "Avatar %d"
+msgstr "Avatar %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:84
+msgid "Selected: %d"
+msgstr "Sélectionnés : %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:88
+msgid "Move to the set"
+msgstr "Déplacer vers une collection"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:101
+msgid "Clear selection"
+msgstr "Effacer la sélection"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:31
+msgid "There are no avatars to choose from yet"
+msgstr "Aucun avatar à proposer pour le moment"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:32
+msgid "Create a set and add pictures to it. Until then the members are not offered the catalogue."
+msgstr "Créez une collection et ajoutez-y des images. D’ici là, le catalogue n’est pas proposé aux membres."
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:39
+msgid "Set"
+msgstr "Collection"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:40
+msgid "Pictures"
+msgstr "Images"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:42
+#: modules/johncms/help/templates/admin/avatar-sets.twig:61
+msgid "Actions"
+msgstr "Actions"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:51
+msgid "Hidden"
+msgstr "Masqué"
+
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:17
+msgid "%d avatar will be deleted. This cannot be undone."
+msgid_plural "%d avatars will be deleted. This cannot be undone."
+msgstr[0] "%d avatar sera supprimé. Cette action est irréversible."
+msgstr[1] "%d avatars seront supprimés. Cette action est irréversible."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"

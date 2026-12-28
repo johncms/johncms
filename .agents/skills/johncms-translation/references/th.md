@@ -15,6 +15,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | article | บทความ | the library |
 | ban (noun) | การแบน | the record, its reason or its term |
 | ban (verb) | แบน | |
+| category | หมวดหมู่ | the smilies, the forum |
 | clear | ล้าง | empty a list, a cache or a form |
 | collection | คอลเลกชัน | |
 | comment | ความคิดเห็น | |
@@ -44,6 +45,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | role | บทบาท | |
 | search | ค้นหา | |
 | section | หมวด | |
+| set | ชุด | a set of avatars |
 | settings | การตั้งค่า | |
 | sign in | เข้าสู่ระบบ | |
 | sign out | ออกจากระบบ | |

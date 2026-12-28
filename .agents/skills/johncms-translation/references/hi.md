@@ -15,6 +15,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | article | लेख | the library |
 | ban (noun) | प्रतिबंध | the record, its reason or its term |
 | ban (verb) | प्रतिबंधित करना | |
+| category | श्रेणी | the smilies, the forum |
 | clear | साफ़ करना | empty a list, a cache or a form |
 | collection | संग्रह | |
 | comment | टिप्पणी | |
@@ -44,6 +45,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | role | भूमिका | |
 | search | खोजना | |
 | section | अनुभाग | |
+| set | सेट | a set of avatars |
 | settings | सेटिंग्स | |
 | sign in | साइन इन करना | |
 | sign out | साइन आउट करना | |

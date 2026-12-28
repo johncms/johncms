@@ -13,6 +13,65 @@ msgstr ""
 "Language: uk_UA\n"
 "PO-Revision-Date: 2026-12-20 18:32\n"
 
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:52
+msgid "Cats"
+msgstr "Коти"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:53
+msgid "Dogs"
+msgstr "Собаки"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:54
+msgid "Animals"
+msgstr "Тварини"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:55
+msgid "Nature"
+msgstr "Природа"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:56
+msgid "Flowers"
+msgstr "Квіти"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:57
+msgid "Vintage cars"
+msgstr "Ретроавтомобілі"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:58
+msgid "Space"
+msgstr "Космос"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:47
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:12
+msgid "Choose the avatars first"
+msgstr "Спочатку виберіть аватари"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:54
+#, php-format
+msgid "%d avatar is deleted."
+msgid_plural "%d avatars are deleted."
+msgstr[0] "Видалено %d аватар."
+msgstr[1] "Видалено %d аватари."
+msgstr[2] "Видалено %d аватарів."
+msgstr[3] "Видалено %d аватара."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:60
+msgid "Choose the set to move the avatars to"
+msgstr "Виберіть набір, до якого треба перенести аватари"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:65
+#, php-format
+msgid "%d avatar is moved."
+msgid_plural "%d avatars are moved."
+msgstr[0] "Перенесено %d аватар."
+msgstr[1] "Перенесено %d аватари."
+msgstr[2] "Перенесено %d аватарів."
+msgstr[3] "Перенесено %d аватара."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:73
+msgid "Delete the avatars"
+msgstr "Видалити аватари"
+
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
@@ -52,6 +111,69 @@ msgstr "Смайлики"
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "Аватари"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:32
+msgid "The set was deleted"
+msgstr "Набір видалено"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:37
+msgid "Delete the set"
+msgstr "Видалити набір"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:49
+msgid "The set was created. Now add the pictures."
+msgstr "Набір створено. Тепер додайте зображення."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:72
+msgid "The set was saved"
+msgstr "Набір збережено"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+#: modules/johncms/help/templates/admin/avatar-sets.twig:18
+msgid "New set"
+msgstr "Новий набір"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+msgid "Edit the set"
+msgstr "Редагувати набір"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:58
+#: modules/johncms/help/templates/admin/avatar-set.twig:23
+msgid "Edit"
+msgstr "Редагувати"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:60
+msgid "Up"
+msgstr "Вгору"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:63
+msgid "Down"
+msgstr "Вниз"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:65
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:26
+#: modules/johncms/help/templates/admin/avatar-set.twig:98
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:29
+msgid "Delete"
+msgstr "Видалити"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:30
+msgid "Choose the pictures to add"
+msgstr "Виберіть зображення, які треба додати"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:34
+#, php-format
+msgid "%d avatar is added."
+msgid_plural "%d avatars are added."
+msgstr[0] "Додано %d аватар."
+msgstr[1] "Додано %d аватари."
+msgstr[2] "Додано %d аватарів."
+msgstr[3] "Додано %d аватара."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:37
+#, php-format
+msgid "These files were not added, a JPG, PNG, GIF or WebP picture is needed: %s"
+msgstr "Ці файли не додано, потрібне зображення JPG, PNG, GIF або WebP: %s"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
@@ -166,6 +288,31 @@ msgstr "Ви дійсно хочете встановити собі цей ав
 msgid "Save"
 msgstr "Зберегти"
 
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
+msgid "There is no such set of smilies"
+msgstr "Такого набору смайлів немає"
+
+#: modules/johncms/help/src/Application/Services/HelpPermissions.php:24
+msgid "Manage the catalogue of avatars"
+msgstr "Керувати каталогом аватарів"
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:15
+msgid "The set and %d avatar in it will be deleted. This cannot be undone."
+msgid_plural "The set and %d avatars in it will be deleted. This cannot be undone."
+msgstr[0] "Буде видалено набір і %d аватар у ньому. Це не можна скасувати."
+msgstr[1] "Буде видалено набір і %d аватари в ньому. Це не можна скасувати."
+msgstr[2] "Буде видалено набір і %d аватарів у ньому. Це не можна скасувати."
+msgstr[3] "Буде видалено набір і %d аватара в ньому. Це не можна скасувати."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:17
+msgid "The set is empty. This cannot be undone."
+msgstr "Набір порожній. Це не можна скасувати."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:20
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:21
+msgid "The members who have already chosen an avatar keep it."
+msgstr "У користувачів, які вже вибрали аватар, він залишиться."
+
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
@@ -191,6 +338,91 @@ msgstr "Всього:"
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
 msgstr "Скасувати"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:24
+msgid "Title"
+msgstr "Назва"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:37
+msgid "Show the set to the members"
+msgstr "Показувати набір користувачам"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:33
+msgid "The set is hidden from the members."
+msgstr "Набір приховано від користувачів."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:42
+msgid "Add pictures"
+msgstr "Додати зображення"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:47
+msgid "JPG, PNG, GIF or WebP, up to %d files at once. A picture is cropped to a square; 400 × 400 pixels or larger looks best."
+msgstr "JPG, PNG, GIF або WebP, до %d файлів за раз. Зображення обрізається до квадрата; найкраще виглядають зображення від 400 × 400 пікселів."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:51
+msgid "Upload"
+msgstr "Завантажити"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:62
+msgid "The set is empty"
+msgstr "Набір порожній"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:63
+msgid "The members see a set once there are pictures in it."
+msgstr "Користувачі побачать набір, коли в ньому з'являться зображення."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:69
+msgid "Select all on this page"
+msgstr "Вибрати все на цій сторінці"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:74
+msgid "Avatar %d"
+msgstr "Аватар %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:84
+msgid "Selected: %d"
+msgstr "Вибрано: %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:88
+msgid "Move to the set"
+msgstr "Перенести до набору"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:101
+msgid "Clear selection"
+msgstr "Зняти вибір"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:31
+msgid "There are no avatars to choose from yet"
+msgstr "Аватарів для вибору ще немає"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:32
+msgid "Create a set and add pictures to it. Until then the members are not offered the catalogue."
+msgstr "Створіть набір і додайте до нього зображення. До цього каталог користувачам не пропонується."
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:39
+msgid "Set"
+msgstr "Набір"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:40
+msgid "Pictures"
+msgstr "Зображення"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:42
+#: modules/johncms/help/templates/admin/avatar-sets.twig:61
+msgid "Actions"
+msgstr "Дії"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:51
+msgid "Hidden"
+msgstr "Приховано"
+
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:17
+msgid "%d avatar will be deleted. This cannot be undone."
+msgid_plural "%d avatars will be deleted. This cannot be undone."
+msgstr[0] "Буде видалено %d аватар. Це не можна скасувати."
+msgstr[1] "Буде видалено %d аватари. Це не можна скасувати."
+msgstr[2] "Буде видалено %d аватарів. Це не можна скасувати."
+msgstr[3] "Буде видалено %d аватара. Це не можна скасувати."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"

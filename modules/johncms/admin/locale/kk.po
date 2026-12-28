@@ -271,6 +271,10 @@ msgstr "Баптаулар"
 msgid "Smilies"
 msgstr "Смайлдар"
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "Аватарлар"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
 msgstr "Тіл баптаулары"
@@ -405,6 +409,18 @@ msgstr "Әдепкі тілді толтыру жеткілікті. Басқа 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
 msgstr "Әдепкі тілді өзгерту"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
+msgstr "толтырылған: %1$d / %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr "%1$d / %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr "қате бар"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
@@ -1035,6 +1051,80 @@ msgstr "Баптаулар сақталды, бірақ сілтеме алды�
 msgid "System Settings"
 msgstr "Жүйелік баптаулар"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
+msgstr "Алдымен смайлдарды таңдаңыз"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
+msgstr "Смайлдар көшірілетін санатты таңдаңыз"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "%d смайл қайтадан көрсетіледі."
+msgstr[1] "%d смайл қайтадан көрсетіледі."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "%d смайл жасырылды."
+msgstr[1] "%d смайл жасырылды."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "%d смайл көшірілді."
+msgstr[1] "%d смайл көшірілді."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "%d смайл жойылды."
+msgstr[1] "%d смайл жойылды."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr "Смайлдарды жою"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr "Смайл сақталды"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr "Смайлды өзгерту"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr "Санат жойылды"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr "Санатты жою"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr "Санат жасалды. Енді суреттерді қосыңыз."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr "Санат сақталды"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr "Жаңа санат"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr "Санатты өзгерту"
+
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
@@ -1350,6 +1440,30 @@ msgstr "Баптаулар қалпына келтірілді"
 msgid "Edit"
 msgstr "Өзгерту"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr "Жоғары"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr "Төмен"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr "Қосылатын суреттерді таңдаңыз"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "%d смайл қосылды."
+msgstr[1] "%d смайл қосылды."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "Мына файлдар қосылмады, өлшемі ең көбі %1$d × %1$d пиксель және %2$s болатын GIF, PNG, JPG немесе WebP суреті қажет: %3$s"
+
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
@@ -1489,6 +1603,10 @@ msgstr "Кіру журналын оқу"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
 msgstr "Жарнаманы басқару"
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
+msgid "Manage the smilies"
+msgstr "Смайлдарды басқару"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
@@ -2865,6 +2983,14 @@ msgstr "Сайт тілдері"
 msgid "Language"
 msgstr "Тіл"
 
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr "Толтырылған"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr "Толтырылмаған"
+
 #: modules/johncms/admin/templates/languages.twig:32
 #: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
@@ -3539,6 +3665,12 @@ msgstr "каталог санаттары; код латын әріптерім�
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
 msgstr "Қызметкерлерге"
+
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "%d смайл жойылады. Бұл әрекетті болдырмау мүмкін емес."
+msgstr[1] "%d смайл жойылады. Бұл әрекетті болдырмау мүмкін емес."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
@@ -4322,6 +4454,127 @@ msgstr "Өзгерістер сайт картасы келесі рет жас�
 #: modules/johncms/admin/templates/sitemap-settings.twig:54
 msgid "Generate it now"
 msgstr "Қазір жасау"
+
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "Редактор осы кодты қояды. Оны өзгертсеңіз, бұрынғы код басқа кодтардың қатарына өтеді, сондықтан жазылып қойған хабарламаларда сурет сақталады. Латын кодының кириллицамен жазылуы өздігінен жұмыс істейді: :kot: — бұл :кот: те."
+
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
+msgstr "Басқа кодтар"
+
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "Олар сол суретті көрсетеді; бос орынмен бөліңіз. Осы жерден алынған код хабарламаларда мәтін болып қалады."
+
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
+msgstr "Санат"
+
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
+msgstr "Суретті ауыстыру"
+
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
+msgstr "Суретті осында сүйреп әкеліңіз"
+
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF, PNG, JPG немесе WebP, ең көбі %1$d × %1$d пиксель және %2$s. Жазылып қойған хабарламаларда да жаңа сурет көрінеді."
+
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
+msgstr "Смайлдар тізімінде көрсету"
+
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "Жасырын смайл редактор мен каталогта болмайды, бірақ жазылып қойған хабарламаларда көріне береді."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "Санат және ондағы %d смайл жойылады. Бұл әрекетті болдырмау мүмкін емес."
+msgstr[1] "Санат және ондағы %d смайл жойылады. Бұл әрекетті болдырмау мүмкін емес."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr "Санат бос. Бұл әрекетті болдырмау мүмкін емес."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "Жазылып қойған хабарламаларда суреттердің орнына кодтар көрінеді, ал осы смайлдармен қойылған реакциялар жоғалады. Смайлдарды енді ұсынбай, бірақ осының бәрін сақтап қалу үшін оларды жасырыңыз."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "Жасырын санаттың смайлдары редактор мен каталогта болмайды, бірақ жазылып қойған хабарламаларда көріне береді."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr "Тек ұжым үшін"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "Қалғандардың хабарламаларында, соның ішінде жазылып қойғандарында да, бұл смайлдардың кодтары мәтін болып қалады."
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "Санат жасырылған: оның смайлдары тізімде жоқ, бірақ жазылып қойған хабарламаларда көріне береді."
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr "Бұл санаттың смайлдарын тек ұжым пайдалана алады."
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr "Суреттер қосу"
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF, PNG, JPG немесе WebP, әрқайсысы ең көбі %1$d × %1$d пиксель және %2$s, бір жолы ең көбі %3$d файл. Код файл атауынан жасалады: cat.gif файлы :cat: болады. Кейін оны өзгертуге болады."
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr "Жүктеу"
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr "Санат бос"
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr "Санат ішінде сурет болғанда ұсынылады."
+
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr "Осы беттегінің бәрін таңдау"
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
+msgid "Selected: %d"
+msgstr "Таңдалды: %d"
+
+#: modules/johncms/admin/templates/smiley-set.twig:111
+msgid "Move to the category"
+msgstr "Санатқа көшіру"
+
+#: modules/johncms/admin/templates/smiley-set.twig:124
+msgid "Clear selection"
+msgstr "Таңдауды тазалау"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr "Смайлдар әзірге жоқ"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "Санат жасап, оған суреттер қосыңыз. Оған дейін редактор смайлдарды ұсынбайды."
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr "Суреттер"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."

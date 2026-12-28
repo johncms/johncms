@@ -16,6 +16,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | სტატია | the library |
 | ban (noun) | აკრძალვა | the record, its reason or its term; not `ბანი` |
 | ban (verb) | დაბლოკვა | |
+| category | კატეგორია | the smilies, the forum |
 | clear | გასუფთავება | empty a list, a cache or a form |
 | collection | კოლექცია | |
 | comment | კომენტარი | |
@@ -47,6 +48,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | save | შენახვა | |
 | search | ძიება | |
 | section | განყოფილება | |
+| set | ნაკრები | a set of avatars |
 | settings | პარამეტრები | |
 | sign in | შესვლა | |
 | sign out | გასვლა | |

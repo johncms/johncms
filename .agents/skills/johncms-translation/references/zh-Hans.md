@@ -15,6 +15,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | article | 文章 | the library |
 | ban (noun) | 封禁 | the record, its reason or its term |
 | ban (verb) | 封禁 | |
+| category | 分类 | the smilies, the forum |
 | clear | 清空 | empty a list, a cache or a form |
 | collection | 合集 | not `收藏`, which is a list of favorites |
 | comment | 评论 | |
@@ -44,6 +45,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | role | 角色 | |
 | search | 搜索 | |
 | section | 版块 | |
+| set | 头像集 | a set of avatars |
 | settings | 设置 | |
 | sign in | 登录 | |
 | sign out | 退出登录 | |

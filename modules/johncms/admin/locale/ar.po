@@ -275,6 +275,10 @@ msgstr "الإعدادات"
 msgid "Smilies"
 msgstr "الابتسامات"
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "الصور الشخصية"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
 msgstr "إعدادات اللغة"
@@ -409,6 +413,18 @@ msgstr "يكفي إدخال النص باللغة الافتراضية. يمكن
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
 msgstr "تغيير اللغة الافتراضية"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
+msgstr "تمت التعبئة: %1$d من %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr "%1$d من %2$d"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr "يحتوي على خطأ"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
@@ -1043,6 +1059,96 @@ msgstr "تم حفظ الإعدادات، لكن تعذرت معالجة صورة
 msgid "System Settings"
 msgstr "إعدادات النظام"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
+msgstr "يجب اختيار الابتسامات أولاً"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
+msgstr "يجب اختيار الفئة التي ستُنقل إليها الابتسامات"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "عادت %d ابتسامة إلى الظهور."
+msgstr[1] "عادت %d ابتسامة إلى الظهور."
+msgstr[2] "عادت %d ابتسامة إلى الظهور."
+msgstr[3] "عادت %d ابتسامات إلى الظهور."
+msgstr[4] "عادت %d ابتسامةً إلى الظهور."
+msgstr[5] "عادت %d ابتسامة إلى الظهور."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "تم إخفاء %d ابتسامة."
+msgstr[1] "تم إخفاء %d ابتسامة."
+msgstr[2] "تم إخفاء %d ابتسامة."
+msgstr[3] "تم إخفاء %d ابتسامات."
+msgstr[4] "تم إخفاء %d ابتسامةً."
+msgstr[5] "تم إخفاء %d ابتسامة."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "تم نقل %d ابتسامة."
+msgstr[1] "تم نقل %d ابتسامة."
+msgstr[2] "تم نقل %d ابتسامة."
+msgstr[3] "تم نقل %d ابتسامات."
+msgstr[4] "تم نقل %d ابتسامةً."
+msgstr[5] "تم نقل %d ابتسامة."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "تم حذف %d ابتسامة."
+msgstr[1] "تم حذف %d ابتسامة."
+msgstr[2] "تم حذف %d ابتسامة."
+msgstr[3] "تم حذف %d ابتسامات."
+msgstr[4] "تم حذف %d ابتسامةً."
+msgstr[5] "تم حذف %d ابتسامة."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr "حذف الابتسامات"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr "تم حفظ الابتسامة"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr "تعديل الابتسامة"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr "تم حذف الفئة"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr "حذف الفئة"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr "تم إنشاء الفئة. يمكن الآن إضافة الصور."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr "تم حفظ الفئة"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr "فئة جديدة"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr "تعديل الفئة"
+
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
@@ -1370,6 +1476,34 @@ msgstr "تمت إعادة ضبط الإعدادات"
 msgid "Edit"
 msgstr "تعديل"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr "لأعلى"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr "لأسفل"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr "يجب اختيار الصور المراد إضافتها"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "تمت إضافة %d ابتسامة."
+msgstr[1] "تمت إضافة %d ابتسامة."
+msgstr[2] "تمت إضافة %d ابتسامة."
+msgstr[3] "تمت إضافة %d ابتسامات."
+msgstr[4] "تمت إضافة %d ابتسامةً."
+msgstr[5] "تمت إضافة %d ابتسامة."
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "لم تتم إضافة هذه الملفات، المطلوب صورة بصيغة GIF أو PNG أو JPG أو WebP لا تتجاوز %1$d × %1$d بكسل و%2$s: %3$s"
+
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
@@ -1517,6 +1651,10 @@ msgstr "قراءة سجل تسجيل الدخول"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
 msgstr "إدارة الإعلانات"
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
+msgid "Manage the smilies"
+msgstr "إدارة الابتسامات"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
@@ -2905,6 +3043,14 @@ msgstr "لغات الموقع"
 msgid "Language"
 msgstr "اللغة"
 
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr "تمت تعبئتها"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr "لم تتم تعبئتها"
+
 #: modules/johncms/admin/templates/languages.twig:32
 #: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
@@ -3579,6 +3725,16 @@ msgstr "فئات الفهرس. يُكتب الرمز بالأحرف اللاتي
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
 msgstr "للفريق"
+
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "سيتم حذف %d ابتسامة. لا يمكن التراجع عن ذلك."
+msgstr[1] "سيتم حذف %d ابتسامة. لا يمكن التراجع عن ذلك."
+msgstr[2] "سيتم حذف %d ابتسامة. لا يمكن التراجع عن ذلك."
+msgstr[3] "سيتم حذف %d ابتسامات. لا يمكن التراجع عن ذلك."
+msgstr[4] "سيتم حذف %d ابتسامةً. لا يمكن التراجع عن ذلك."
+msgstr[5] "سيتم حذف %d ابتسامة. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
@@ -4370,6 +4526,131 @@ msgstr "تسري التغييرات عند إنشاء خريطة الموقع ف
 #: modules/johncms/admin/templates/sitemap-settings.twig:54
 msgid "Generate it now"
 msgstr "إنشاؤها الآن"
+
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "هذا هو الرمز الذي يدرجه المحرر. عند تغييره ينضم الرمز السابق إلى الرموز الأخرى، فتبقى الصورة في الرسائل المكتوبة من قبل. الكتابة السيريلية للرمز اللاتيني تعمل تلقائيًا: :kot: هو أيضًا :кот:."
+
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
+msgstr "رموز أخرى"
+
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "تعرض الصورة نفسها، ويُفصل بينها بمسافات. الرمز الذي يُزال من هنا يبقى نصًا في الرسائل."
+
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
+msgstr "الفئة"
+
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
+msgstr "استبدال الصورة"
+
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
+msgstr "أفلت الصورة هنا"
+
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF أو PNG أو JPG أو WebP، حتى %1$d × %1$d بكسل و%2$s. ستعرض الرسائل المكتوبة من قبل الصورة الجديدة."
+
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
+msgstr "إظهار في قائمة الابتسامات"
+
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "لا تظهر الابتسامة المخفية في المحرر والدليل، لكنها تبقى ظاهرة في الرسائل المكتوبة من قبل."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "سيتم حذف الفئة و%d ابتسامة فيها. لا يمكن التراجع عن ذلك."
+msgstr[1] "سيتم حذف الفئة و%d ابتسامة فيها. لا يمكن التراجع عن ذلك."
+msgstr[2] "سيتم حذف الفئة و%d ابتسامة فيها. لا يمكن التراجع عن ذلك."
+msgstr[3] "سيتم حذف الفئة و%d ابتسامات فيها. لا يمكن التراجع عن ذلك."
+msgstr[4] "سيتم حذف الفئة و%d ابتسامةً فيها. لا يمكن التراجع عن ذلك."
+msgstr[5] "سيتم حذف الفئة و%d ابتسامة فيها. لا يمكن التراجع عن ذلك."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr "الفئة فارغة. لا يمكن التراجع عن ذلك."
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "ستعرض الرسائل المكتوبة من قبل الرموز بدلاً من الصور، وستختفي التفاعلات التي تستخدم هذه الابتسامات. للتوقف عن عرض الابتسامات مع الاحتفاظ بكل ذلك، يمكن إخفاؤها بدلاً من حذفها."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "لا تظهر ابتسامات الفئة المخفية في المحرر والدليل، لكنها تبقى ظاهرة في الرسائل المكتوبة من قبل."
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr "للفريق فقط"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "تبقى رموز هذه الابتسامات نصًا في رسائل جميع الآخرين، بما في ذلك الرسائل المكتوبة من قبل."
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "الفئة مخفية: ابتساماتها ليست في القائمة، لكنها تبقى ظاهرة في الرسائل المكتوبة من قبل."
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr "يمكن للفريق فقط استخدام ابتسامات هذه الفئة."
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr "إضافة صور"
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF أو PNG أو JPG أو WebP، حتى %1$d × %1$d بكسل و%2$s لكل صورة، وحتى %3$d ملف في المرة الواحدة. يتكون الرمز من اسم الملف: cat.gif يصبح :cat:. ويمكن تغييره لاحقًا."
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr "رفع"
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr "الفئة فارغة"
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr "تُعرض الفئة عندما تحتوي على صور."
+
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr "تحديد الكل في هذه الصفحة"
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
+msgid "Selected: %d"
+msgstr "المحدد: %d"
+
+#: modules/johncms/admin/templates/smiley-set.twig:111
+msgid "Move to the category"
+msgstr "نقل إلى الفئة"
+
+#: modules/johncms/admin/templates/smiley-set.twig:124
+msgid "Clear selection"
+msgstr "مسح التحديد"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr "لا توجد ابتسامات بعد"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "يجب إنشاء فئة وإضافة صور إليها. وحتى ذلك الحين لا يعرض المحرر أي ابتسامات."
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr "صور"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."

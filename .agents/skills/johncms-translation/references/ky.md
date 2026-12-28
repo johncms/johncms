@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | макала | the library |
 | ban (noun) | тыюу | the record, its reason or its term |
 | ban (verb) | тыюу салуу | |
+| category | категория | the smilies, the forum |
 | clear | тазалоо | empty a list, a cache or a form |
 | collection | жыйнак | |
 | comment | пикир | |
@@ -42,6 +43,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | remove | алып салуу | take out of a list or off the site |
 | role | роль | |
 | search | издөө | |
+| set | жыйнак | a set of avatars |
 | settings | орнотуулар | |
 | sign in | кирүү | |
 | sign out | чыгуу | |

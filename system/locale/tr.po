@@ -1317,6 +1317,34 @@ msgstr "Basit ifadeler"
 msgid "For administration"
 msgstr "Yöneticiler için"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "Kodu girin"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "Bir ifadenin en çok %d başka kodu olabilir"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "Kategoriyi seçin"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s kod olamaz: :cat: gibi iki nokta işaretleri arasında bir ad veya :D gibi iki noktadan sonra kısa bir işaret yazın"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "%s kodu başka bir ifadeye ait"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "Görsel kabul edilmedi: en fazla %1$d × %1$d piksel ve %2$s boyutunda GIF, PNG, JPG veya WebP dosyası gerekir"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "Basitleştirilmiş Çince"

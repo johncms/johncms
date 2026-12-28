@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | Artikel | the library |
 | ban (noun) | Sperre | the record, its reason or its term |
 | ban (verb) | sperren | |
+| category | Kategorie | the smilies, the forum |
 | clear | leeren | empty a list, a cache or a form |
 | collection | Sammlung | |
 | comment | Kommentar | |
@@ -44,6 +45,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | Rolle | |
 | search | suchen | |
 | section | Bereich | the forum, downloads, library, collections |
+| set | Set | a set of avatars |
 | settings | Einstellungen | |
 | sign in | anmelden | |
 | sign out | abmelden | |

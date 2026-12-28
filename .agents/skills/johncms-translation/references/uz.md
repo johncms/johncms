@@ -17,6 +17,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | maqola | the library |
 | ban (noun) | taqiq | the record, its reason or its term |
 | ban (verb) | toʻsib qoʻyish | |
+| category | kategoriya | the smilies, the forum |
 | clear | tozalash | empty a list, a cache or a form |
 | collection | toʻplam | |
 | consent | rozilik | |
@@ -44,6 +45,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | rol | |
 | search | izlash | |
 | section | boʻlim | |
+| set | toʻplam | a set of avatars |
 | sign in | kirish | |
 | sign out | chiqish | |
 | smilies | kulgichlar | |

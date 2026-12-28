@@ -13,6 +13,69 @@ msgstr ""
 "Language: ar_SA\n"
 "PO-Revision-Date: 2026-12-20 18:32\n"
 
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:52
+msgid "Cats"
+msgstr "القطط"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:53
+msgid "Dogs"
+msgstr "الكلاب"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:54
+msgid "Animals"
+msgstr "الحيوانات"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:55
+msgid "Nature"
+msgstr "الطبيعة"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:56
+msgid "Flowers"
+msgstr "زهور"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:57
+msgid "Vintage cars"
+msgstr "السيارات الكلاسيكية"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:58
+msgid "Space"
+msgstr "الفضاء"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:47
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:12
+msgid "Choose the avatars first"
+msgstr "يجب اختيار الصور الشخصية أولاً"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:54
+#, php-format
+msgid "%d avatar is deleted."
+msgid_plural "%d avatars are deleted."
+msgstr[0] "تم حذف %d صورة شخصية."
+msgstr[1] "تم حذف %d صورة شخصية."
+msgstr[2] "تم حذف %d صورة شخصية."
+msgstr[3] "تم حذف %d صور شخصية."
+msgstr[4] "تم حذف %d صورةً شخصية."
+msgstr[5] "تم حذف %d صورة شخصية."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:60
+msgid "Choose the set to move the avatars to"
+msgstr "يجب اختيار المجموعة التي ستُنقل إليها الصور الشخصية"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:65
+#, php-format
+msgid "%d avatar is moved."
+msgid_plural "%d avatars are moved."
+msgstr[0] "تم نقل %d صورة شخصية."
+msgstr[1] "تم نقل %d صورة شخصية."
+msgstr[2] "تم نقل %d صورة شخصية."
+msgstr[3] "تم نقل %d صور شخصية."
+msgstr[4] "تم نقل %d صورةً شخصية."
+msgstr[5] "تم نقل %d صورة شخصية."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:73
+msgid "Delete the avatars"
+msgstr "حذف الصور الشخصية"
+
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
@@ -52,6 +115,71 @@ msgstr "ابتسامات"
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "الصور الشخصية"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:32
+msgid "The set was deleted"
+msgstr "تم حذف المجموعة"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:37
+msgid "Delete the set"
+msgstr "حذف المجموعة"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:49
+msgid "The set was created. Now add the pictures."
+msgstr "تم إنشاء المجموعة. يمكن الآن إضافة الصور."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:72
+msgid "The set was saved"
+msgstr "تم حفظ المجموعة"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+#: modules/johncms/help/templates/admin/avatar-sets.twig:18
+msgid "New set"
+msgstr "مجموعة جديدة"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+msgid "Edit the set"
+msgstr "تعديل المجموعة"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:58
+#: modules/johncms/help/templates/admin/avatar-set.twig:23
+msgid "Edit"
+msgstr "تعديل"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:60
+msgid "Up"
+msgstr "لأعلى"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:63
+msgid "Down"
+msgstr "لأسفل"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:65
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:26
+#: modules/johncms/help/templates/admin/avatar-set.twig:98
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:29
+msgid "Delete"
+msgstr "حذف"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:30
+msgid "Choose the pictures to add"
+msgstr "يجب اختيار الصور المراد إضافتها"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:34
+#, php-format
+msgid "%d avatar is added."
+msgid_plural "%d avatars are added."
+msgstr[0] "تمت إضافة %d صورة شخصية."
+msgstr[1] "تمت إضافة %d صورة شخصية."
+msgstr[2] "تمت إضافة %d صورة شخصية."
+msgstr[3] "تمت إضافة %d صور شخصية."
+msgstr[4] "تمت إضافة %d صورةً شخصية."
+msgstr[5] "تمت إضافة %d صورة شخصية."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:37
+#, php-format
+msgid "These files were not added, a JPG, PNG, GIF or WebP picture is needed: %s"
+msgstr "لم تتم إضافة هذه الملفات، المطلوب صورة بصيغة JPG أو PNG أو GIF أو WebP: %s"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
@@ -170,6 +298,33 @@ msgstr "هل تريد استخدام هذه الصورة في ملفك الشخ�
 msgid "Save"
 msgstr "حفظ"
 
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
+msgid "There is no such set of smilies"
+msgstr "لا توجد مجموعة ابتسامات كهذه"
+
+#: modules/johncms/help/src/Application/Services/HelpPermissions.php:24
+msgid "Manage the catalogue of avatars"
+msgstr "إدارة دليل الصور الشخصية"
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:15
+msgid "The set and %d avatar in it will be deleted. This cannot be undone."
+msgid_plural "The set and %d avatars in it will be deleted. This cannot be undone."
+msgstr[0] "سيتم حذف المجموعة و%d صورة شخصية فيها. لا يمكن التراجع عن ذلك."
+msgstr[1] "سيتم حذف المجموعة و%d صورة شخصية فيها. لا يمكن التراجع عن ذلك."
+msgstr[2] "سيتم حذف المجموعة و%d صورة شخصية فيها. لا يمكن التراجع عن ذلك."
+msgstr[3] "سيتم حذف المجموعة و%d صور شخصية فيها. لا يمكن التراجع عن ذلك."
+msgstr[4] "سيتم حذف المجموعة و%d صورةً شخصية فيها. لا يمكن التراجع عن ذلك."
+msgstr[5] "سيتم حذف المجموعة و%d صورة شخصية فيها. لا يمكن التراجع عن ذلك."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:17
+msgid "The set is empty. This cannot be undone."
+msgstr "المجموعة فارغة. لا يمكن التراجع عن ذلك."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:20
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:21
+msgid "The members who have already chosen an avatar keep it."
+msgstr "الأعضاء الذين اختاروا صورة شخصية من قبل يحتفظون بها."
+
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
@@ -197,6 +352,93 @@ msgstr "المجموع:"
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
 msgstr "إلغاء"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:24
+msgid "Title"
+msgstr "العنوان"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:37
+msgid "Show the set to the members"
+msgstr "إظهار المجموعة للأعضاء"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:33
+msgid "The set is hidden from the members."
+msgstr "المجموعة مخفية عن الأعضاء."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:42
+msgid "Add pictures"
+msgstr "إضافة صور"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:47
+msgid "JPG, PNG, GIF or WebP, up to %d files at once. A picture is cropped to a square; 400 × 400 pixels or larger looks best."
+msgstr "JPG أو PNG أو GIF أو WebP، حتى %d ملف في المرة الواحدة. تُقص الصورة على شكل مربع، وأفضل نتيجة تكون مع الصور بأبعاد 400 × 400 بكسل أو أكبر."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:51
+msgid "Upload"
+msgstr "رفع"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:62
+msgid "The set is empty"
+msgstr "المجموعة فارغة"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:63
+msgid "The members see a set once there are pictures in it."
+msgstr "تظهر المجموعة للأعضاء عندما تحتوي على صور."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:69
+msgid "Select all on this page"
+msgstr "تحديد الكل في هذه الصفحة"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:74
+msgid "Avatar %d"
+msgstr "الصورة الشخصية %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:84
+msgid "Selected: %d"
+msgstr "المحدد: %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:88
+msgid "Move to the set"
+msgstr "نقل إلى المجموعة"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:101
+msgid "Clear selection"
+msgstr "مسح التحديد"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:31
+msgid "There are no avatars to choose from yet"
+msgstr "لا توجد صور شخصية للاختيار منها بعد"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:32
+msgid "Create a set and add pictures to it. Until then the members are not offered the catalogue."
+msgstr "يجب إنشاء مجموعة وإضافة صور إليها. وحتى ذلك الحين لا يُعرض الدليل على الأعضاء."
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:39
+msgid "Set"
+msgstr "المجموعة"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:40
+msgid "Pictures"
+msgstr "صور"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:42
+#: modules/johncms/help/templates/admin/avatar-sets.twig:61
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:51
+msgid "Hidden"
+msgstr "مخفي"
+
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:17
+msgid "%d avatar will be deleted. This cannot be undone."
+msgid_plural "%d avatars will be deleted. This cannot be undone."
+msgstr[0] "سيتم حذف %d صورة شخصية. لا يمكن التراجع عن ذلك."
+msgstr[1] "سيتم حذف %d صورة شخصية. لا يمكن التراجع عن ذلك."
+msgstr[2] "سيتم حذف %d صورة شخصية. لا يمكن التراجع عن ذلك."
+msgstr[3] "سيتم حذف %d صور شخصية. لا يمكن التراجع عن ذلك."
+msgstr[4] "سيتم حذف %d صورةً شخصية. لا يمكن التراجع عن ذلك."
+msgstr[5] "سيتم حذف %d صورة شخصية. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"

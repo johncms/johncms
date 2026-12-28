@@ -1317,6 +1317,34 @@ msgstr "সাধারণ"
 msgid "For administration"
 msgstr "অ্যাডমিনদের জন্য"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "কোড লিখুন"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "একটি ইমোটিকনের সর্বোচ্চ %dটি অন্য কোড থাকতে পারে"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "ক্যাটাগরি বেছে নিন"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s কোড হতে পারে না: দুটি কোলনের মাঝে একটি নাম লিখুন, যেমন :cat:, অথবা কোলনের পরে একটি ছোট চিহ্ন লিখুন, যেমন :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "%s কোডটি অন্য একটি ইমোটিকনের"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "ছবিটি নেওয়া হয়নি: সর্বোচ্চ %1$d × %1$d পিক্সেল ও %2$s আকারের GIF, PNG, JPG বা WebP ফাইল দরকার"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "সরলীকৃত চীনা"

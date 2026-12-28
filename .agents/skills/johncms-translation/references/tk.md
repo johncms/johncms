@@ -16,6 +16,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | ban (noun) | gadaganlyk | the record, its reason or its term |
 | ban (verb) | gadagan etmek | |
 | cancel | ýatyr | |
+| category | kategoriýa | the smilies, the forum |
 | clear | arassalamak | empty a list, a cache or a form |
 | collection | ýygyndy | |
 | comment | teswir | |
@@ -53,6 +54,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | save | sakla | |
 | search | gözlemek | |
 | section | bölüm | |
+| set | toplum | a set of avatars |
 | settings | sazlamalar | |
 | sign in | girmek | |
 | sign out | çykmak | |

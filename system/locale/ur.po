@@ -1317,6 +1317,34 @@ msgstr "سادہ"
 msgid "For administration"
 msgstr "انتظامیہ کے لیے"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "کوڈ درج کریں"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "ایک اسمائلی کے زیادہ سے زیادہ %d دوسرے کوڈز ہو سکتے ہیں"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "زمرہ منتخب کریں"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s کوڈ نہیں ہو سکتا: دو کولن کے درمیان کوئی نام لکھیں، جیسے :cat:، یا کولن کے بعد کوئی مختصر علامت لکھیں، جیسے :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "کوڈ %s کسی دوسری اسمائلی کا ہے"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "تصویر قبول نہیں ہوئی: زیادہ سے زیادہ %1$d × %1$d پکسل اور %2$s کی GIF، PNG، JPG یا WebP فائل درکار ہے"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "آسان چینی"

@@ -271,6 +271,10 @@ msgstr "সেটিংস"
 msgid "Smilies"
 msgstr "ইমোটিকন"
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "অ্যাভাটার"
+
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
 msgstr "ভাষার সেটিংস"
@@ -405,6 +409,18 @@ msgstr "ডিফল্ট ভাষায় লিখলেই যথেষ্
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
 msgstr "ডিফল্ট ভাষা বদলান"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:21
+msgid "filled in: %1$d of %2$d"
+msgstr "পূরণ করা হয়েছে: %2$dটির মধ্যে %1$dটি"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:22
+msgid "%1$d of %2$d"
+msgstr "%2$dটির মধ্যে %1$dটি"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:23
+msgid "has an error"
+msgstr "ত্রুটি আছে"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguageCoverageController.php:39
@@ -1035,6 +1051,80 @@ msgstr "সেটিংস সংরক্ষণ করা হয়েছে, �
 msgid "System Settings"
 msgstr "সিস্টেম সেটিংস"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:50
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:12
+msgid "Choose the smilies first"
+msgstr "আগে ইমোটিকন বেছে নিন"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:61
+msgid "Choose the category to move the smilies to"
+msgstr "ইমোটিকনগুলো যে ক্যাটাগরিতে সরাতে চান তা বেছে নিন"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:77
+#, php-format
+msgid "%d smiley is shown again."
+msgid_plural "%d smilies are shown again."
+msgstr[0] "%dটি ইমোটিকন আবার দেখানো হচ্ছে।"
+msgstr[1] "%dটি ইমোটিকন আবার দেখানো হচ্ছে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:78
+#, php-format
+msgid "%d smiley is hidden."
+msgid_plural "%d smilies are hidden."
+msgstr[0] "%dটি ইমোটিকন লুকানো হয়েছে।"
+msgstr[1] "%dটি ইমোটিকন লুকানো হয়েছে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:94
+#, php-format
+msgid "%d smiley is moved."
+msgid_plural "%d smilies are moved."
+msgstr[0] "%dটি ইমোটিকন সরানো হয়েছে।"
+msgstr[1] "%dটি ইমোটিকন সরানো হয়েছে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:103
+#, php-format
+msgid "%d smiley is deleted."
+msgid_plural "%d smilies are deleted."
+msgstr[0] "%dটি ইমোটিকন মুছে ফেলা হয়েছে।"
+msgstr[1] "%dটি ইমোটিকন মুছে ফেলা হয়েছে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyBulkController.php:110
+msgid "Delete the smilies"
+msgstr "ইমোটিকন মুছুন"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:64
+msgid "The smiley was saved"
+msgstr "ইমোটিকনটি সংরক্ষণ করা হয়েছে"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyFormController.php:78
+msgid "Edit the smiley"
+msgstr "ইমোটিকন সম্পাদনা করুন"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:32
+msgid "The category was deleted"
+msgstr "ক্যাটাগরিটি মুছে ফেলা হয়েছে"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetDeleteController.php:37
+msgid "Delete the category"
+msgstr "ক্যাটাগরি মুছুন"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:48
+msgid "The category was created. Now add the pictures."
+msgstr "ক্যাটাগরিটি তৈরি হয়েছে। এবার ছবি যোগ করুন।"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:72
+msgid "The category was saved"
+msgstr "ক্যাটাগরিটি সংরক্ষণ করা হয়েছে"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+#: modules/johncms/admin/templates/smiley-sets.twig:20
+msgid "New category"
+msgstr "নতুন ক্যাটাগরি"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetFormController.php:88
+msgid "Edit the category"
+msgstr "ক্যাটাগরি সম্পাদনা করুন"
+
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
@@ -1350,6 +1440,30 @@ msgstr "সেটিংস রিসেট করা হয়েছে"
 msgid "Edit"
 msgstr "সম্পাদনা করুন"
 
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:77
+msgid "Up"
+msgstr "ওপরে সরান"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileySetListController.php:80
+msgid "Down"
+msgstr "নিচে সরান"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:34
+msgid "Choose the pictures to add"
+msgstr "যে ছবিগুলো যোগ করতে চান তা বেছে নিন"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:39
+#, php-format
+msgid "%d smiley is added."
+msgid_plural "%d smilies are added."
+msgstr[0] "%dটি ইমোটিকন যোগ করা হয়েছে।"
+msgstr[1] "%dটি ইমোটিকন যোগ করা হয়েছে।"
+
+#: modules/johncms/admin/src/Application/Controllers/Smilies/SmileyUploadController.php:47
+#, php-format
+msgid "These files were not added, a GIF, PNG, JPG or WebP picture up to %1$d × %1$d pixels and %2$s is needed: %3$s"
+msgstr "এই ফাইলগুলো যোগ করা হয়নি, সর্বোচ্চ %1$d × %1$d পিক্সেল ও %2$s আকারের GIF, PNG, JPG বা WebP ছবি দরকার: %3$s"
+
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
@@ -1489,6 +1603,10 @@ msgstr "সাইন-ইন লগ দেখুন"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
 msgstr "বিজ্ঞাপন পরিচালনা করুন"
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
+msgid "Manage the smilies"
+msgstr "ইমোটিকন পরিচালনা করুন"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
@@ -2865,6 +2983,14 @@ msgstr "সাইটের ভাষা"
 msgid "Language"
 msgstr "ভাষা"
 
+#: themes/default/templates/admin/components/ui/language-switch.twig:38
+msgid "Filled in"
+msgstr "পূরণ করা"
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:39
+msgid "Not filled in"
+msgstr "পূরণ করা হয়নি"
+
 #: modules/johncms/admin/templates/languages.twig:32
 #: modules/johncms/admin/templates/languages.twig:67
 msgid "Default"
@@ -3539,6 +3665,12 @@ msgstr "তালিকার বিভাগগুলো। কোড লাত
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
 msgstr "টিমের জন্য"
+
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:17
+msgid "%d smiley will be deleted. This cannot be undone."
+msgid_plural "%d smilies will be deleted. This cannot be undone."
+msgstr[0] "%dটি ইমোটিকন মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।"
+msgstr[1] "%dটি ইমোটিকন মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
@@ -4322,6 +4454,127 @@ msgstr "পরেরবার সাইটম্যাপ তৈরি হলে
 #: modules/johncms/admin/templates/sitemap-settings.twig:54
 msgid "Generate it now"
 msgstr "এখনই তৈরি করুন"
+
+#: modules/johncms/admin/templates/smiley-form.twig:29
+msgid "The editor inserts it. When it changes, the former code joins the other ones, so the messages already written keep the picture. The Cyrillic spelling of a Latin code works by itself: :kot: is also :кот:."
+msgstr "এডিটর এই কোডটিই বসায়। এটি বদলালে আগের কোডটি অন্যান্য কোডের সঙ্গে যোগ হয়, তাই আগে লেখা বার্তাগুলোতে ছবি থেকে যায়। লাতিন কোডের সিরিলিক বানান নিজে থেকেই কাজ করে: :kot: মানে :кот:-ও।"
+
+#: modules/johncms/admin/templates/smiley-form.twig:32
+msgid "Other codes"
+msgstr "অন্যান্য কোড"
+
+#: modules/johncms/admin/templates/smiley-form.twig:35
+msgid "They draw the same picture; separate them with spaces. A code taken out of here stays text in the messages."
+msgstr "এগুলো একই ছবি দেখায়; স্পেস দিয়ে আলাদা করুন। এখান থেকে সরানো কোড বার্তায় লেখা হিসেবে থেকে যায়।"
+
+#: modules/johncms/admin/templates/smiley-form.twig:38
+#: modules/johncms/admin/templates/smiley-sets.twig:41
+msgid "Category"
+msgstr "ক্যাটাগরি"
+
+#: modules/johncms/admin/templates/smiley-form.twig:48
+msgid "Replace the picture"
+msgstr "ছবি বদলান"
+
+#: modules/johncms/admin/templates/smiley-form.twig:50
+msgid "Drop the picture here"
+msgstr "ছবিটি এখানে টেনে ছেড়ে দিন"
+
+#: modules/johncms/admin/templates/smiley-form.twig:53
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s. The messages already written will show the new picture."
+msgstr "GIF, PNG, JPG বা WebP, সর্বোচ্চ %1$d × %1$d পিক্সেল ও %2$s। আগে লেখা বার্তাগুলোতেও নতুন ছবি দেখা যাবে।"
+
+#: modules/johncms/admin/templates/smiley-form.twig:59
+#: modules/johncms/admin/templates/smiley-set-form.twig:38
+msgid "Show in the list of smilies"
+msgstr "ইমোটিকনের তালিকায় দেখান"
+
+#: modules/johncms/admin/templates/smiley-form.twig:60
+msgid "A hidden smiley is not in the editor and the catalogue, but the messages already written still show it."
+msgstr "লুকানো ইমোটিকন এডিটর ও ক্যাটালগে থাকে না, তবে আগে লেখা বার্তাগুলোতে দেখা যায়।"
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:15
+msgid "The category and %d smiley in it will be deleted. This cannot be undone."
+msgid_plural "The category and %d smilies in it will be deleted. This cannot be undone."
+msgstr[0] "ক্যাটাগরিটি ও এর %dটি ইমোটিকন মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।"
+msgstr[1] "ক্যাটাগরিটি ও এর %dটি ইমোটিকন মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।"
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:17
+msgid "The category is empty. This cannot be undone."
+msgstr "ক্যাটাগরিটি খালি। এই কাজ ফেরানো যাবে না।"
+
+#: modules/johncms/admin/templates/smiley-set-delete-dialog.twig:21
+#: modules/johncms/admin/templates/smilies-delete-dialog.twig:21
+msgid "The messages already written will show the codes instead of the pictures, and the reactions put with these smilies will disappear. To stop offering the smilies and keep all that, hide them instead."
+msgstr "আগে লেখা বার্তাগুলোতে ছবির বদলে কোড দেখা যাবে এবং এই ইমোটিকন দিয়ে দেওয়া প্রতিক্রিয়াগুলো মুছে যাবে। এসব রেখে শুধু ইমোটিকনগুলো দেওয়া বন্ধ করতে চাইলে সেগুলো লুকান।"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:39
+msgid "The smilies of a hidden category are not in the editor and the catalogue, but the messages already written still show them."
+msgstr "লুকানো ক্যাটাগরির ইমোটিকন এডিটর ও ক্যাটালগে থাকে না, তবে আগে লেখা বার্তাগুলোতে দেখা যায়।"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:43
+msgid "For the staff only"
+msgstr "শুধু টিমের জন্য"
+
+#: modules/johncms/admin/templates/smiley-set-form.twig:44
+msgid "The codes of these smilies stay text in the messages of everyone else, those already written included."
+msgstr "বাকি সবার বার্তায়, আগে লেখা বার্তাসহ, এই ইমোটিকনগুলোর কোড লেখা হিসেবেই থাকে।"
+
+#: modules/johncms/admin/templates/smiley-set.twig:35
+msgid "The category is hidden: its smilies are not in the list, but the messages already written still show them."
+msgstr "ক্যাটাগরিটি লুকানো: এর ইমোটিকনগুলো তালিকায় নেই, তবে আগে লেখা বার্তাগুলোতে দেখা যায়।"
+
+#: modules/johncms/admin/templates/smiley-set.twig:38
+msgid "Only the staff may use the smilies of this category."
+msgstr "এই ক্যাটাগরির ইমোটিকন শুধু টিম ব্যবহার করতে পারে।"
+
+#: modules/johncms/admin/templates/smiley-set.twig:47
+msgid "Add pictures"
+msgstr "ছবি যোগ করুন"
+
+#: modules/johncms/admin/templates/smiley-set.twig:52
+msgid "GIF, PNG, JPG or WebP, up to %1$d × %1$d pixels and %2$s each, up to %3$d files at once. The code is made of the file name: cat.gif becomes :cat:. It can be changed afterwards."
+msgstr "GIF, PNG, JPG বা WebP, প্রতিটি সর্বোচ্চ %1$d × %1$d পিক্সেল ও %2$s, একবারে সর্বোচ্চ %3$dটি ফাইল। ফাইলের নাম থেকে কোড তৈরি হয়: cat.gif হয়ে যায় :cat:। পরে এটি বদলানো যায়।"
+
+#: modules/johncms/admin/templates/smiley-set.twig:56
+msgid "Upload"
+msgstr "আপলোড করুন"
+
+#: modules/johncms/admin/templates/smiley-set.twig:68
+msgid "The category is empty"
+msgstr "ক্যাটাগরিটি খালি"
+
+#: modules/johncms/admin/templates/smiley-set.twig:69
+msgid "A category is offered once there are pictures in it."
+msgstr "ক্যাটাগরিতে ছবি থাকলে তবেই সেটি ব্যবহারের জন্য দেখানো হয়।"
+
+#: modules/johncms/admin/templates/smiley-set.twig:75
+msgid "Select all on this page"
+msgstr "এই পৃষ্ঠার সব বেছে নিন"
+
+#: modules/johncms/admin/templates/smiley-set.twig:99
+msgid "Selected: %d"
+msgstr "নির্বাচিত: %d"
+
+#: modules/johncms/admin/templates/smiley-set.twig:111
+msgid "Move to the category"
+msgstr "ক্যাটাগরিতে সরান"
+
+#: modules/johncms/admin/templates/smiley-set.twig:124
+msgid "Clear selection"
+msgstr "নির্বাচন বাতিল করুন"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:33
+msgid "There are no smilies yet"
+msgstr "এখনো কোনো ইমোটিকন নেই"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:34
+msgid "Create a category and add pictures to it. Until then the editor offers no smilies."
+msgstr "একটি ক্যাটাগরি তৈরি করে তাতে ছবি যোগ করুন। তার আগে এডিটরে কোনো ইমোটিকন পাওয়া যায় না।"
+
+#: modules/johncms/admin/templates/smiley-sets.twig:42
+msgid "Pictures"
+msgstr "ছবি"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The files of the site are new, and the database is still from the previous version. Until it is updated, some sections may not work."

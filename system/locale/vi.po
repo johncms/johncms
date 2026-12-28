@@ -1310,6 +1310,34 @@ msgstr "Đơn giản"
 msgid "For administration"
 msgstr "Dành cho ban quản trị"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "Hãy nhập mã"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "Một biểu tượng mặt cười có tối đa %d mã khác"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "Hãy chọn danh mục"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "%s không thể làm mã: hãy viết tên giữa hai dấu hai chấm, chẳng hạn :cat:, hoặc một ký hiệu ngắn sau dấu hai chấm, chẳng hạn :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "Mã %s thuộc về biểu tượng mặt cười khác"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "Hình ảnh không được chấp nhận: cần tập tin GIF, PNG, JPG hoặc WebP không quá %1$d × %1$d pixel và %2$s"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "Tiếng Trung giản thể"

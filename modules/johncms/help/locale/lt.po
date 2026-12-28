@@ -13,6 +13,65 @@ msgstr ""
 "Language: lt_LT\n"
 "PO-Revision-Date: 2026-12-20 18:32\n"
 
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:52
+msgid "Cats"
+msgstr "Katės"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:53
+msgid "Dogs"
+msgstr "Šunys"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:54
+msgid "Animals"
+msgstr "Gyvūnai"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:55
+msgid "Nature"
+msgstr "Gamta"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:56
+msgid "Flowers"
+msgstr "Gėlės"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:57
+msgid "Vintage cars"
+msgstr "Senoviniai automobiliai"
+
+#: modules/johncms/help/src/Application/Avatars/AvatarImportSources.php:58
+msgid "Space"
+msgstr "Kosmosas"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:47
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:12
+msgid "Choose the avatars first"
+msgstr "Pirmiausia pasirinkite paveikslėlius"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:54
+#, php-format
+msgid "%d avatar is deleted."
+msgid_plural "%d avatars are deleted."
+msgstr[0] "Ištrintas %d profilio paveikslėlis."
+msgstr[1] "Ištrinti %d profilio paveikslėliai."
+msgstr[2] "Ištrinta %d profilio paveikslėlio."
+msgstr[3] "Ištrinta %d profilio paveikslėlių."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:60
+msgid "Choose the set to move the avatars to"
+msgstr "Pasirinkite rinkinį, į kurį perkelti profilio paveikslėlius"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:65
+#, php-format
+msgid "%d avatar is moved."
+msgid_plural "%d avatars are moved."
+msgstr[0] "Perkeltas %d profilio paveikslėlis."
+msgstr[1] "Perkelti %d profilio paveikslėliai."
+msgstr[2] "Perkelta %d profilio paveikslėlio."
+msgstr[3] "Perkelta %d profilio paveikslėlių."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarBulkController.php:73
+msgid "Delete the avatars"
+msgstr "Ištrinti profilio paveikslėlius"
+
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
@@ -52,6 +111,69 @@ msgstr "Šypsenėlės"
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "Profilio paveikslėliai"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:32
+msgid "The set was deleted"
+msgstr "Rinkinys ištrintas"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetDeleteController.php:37
+msgid "Delete the set"
+msgstr "Ištrinti rinkinį"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:49
+msgid "The set was created. Now add the pictures."
+msgstr "Rinkinys sukurtas. Dabar pridėkite paveikslėlių."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:72
+msgid "The set was saved"
+msgstr "Rinkinys išsaugotas"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+#: modules/johncms/help/templates/admin/avatar-sets.twig:18
+msgid "New set"
+msgstr "Naujas rinkinys"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetFormController.php:88
+msgid "Edit the set"
+msgstr "Redaguoti rinkinį"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:58
+#: modules/johncms/help/templates/admin/avatar-set.twig:23
+msgid "Edit"
+msgstr "Redaguoti"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:60
+msgid "Up"
+msgstr "Aukštyn"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:63
+msgid "Down"
+msgstr "Žemyn"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarSetListController.php:65
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:26
+#: modules/johncms/help/templates/admin/avatar-set.twig:98
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:29
+msgid "Delete"
+msgstr "Ištrinti"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:30
+msgid "Choose the pictures to add"
+msgstr "Pasirinkite paveikslėlius, kuriuos norite pridėti"
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:34
+#, php-format
+msgid "%d avatar is added."
+msgid_plural "%d avatars are added."
+msgstr[0] "Pridėtas %d profilio paveikslėlis."
+msgstr[1] "Pridėti %d profilio paveikslėliai."
+msgstr[2] "Pridėta %d profilio paveikslėlio."
+msgstr[3] "Pridėta %d profilio paveikslėlių."
+
+#: modules/johncms/help/src/Application/Controllers/Admin/AvatarUploadController.php:37
+#, php-format
+msgid "These files were not added, a JPG, PNG, GIF or WebP picture is needed: %s"
+msgstr "Šie failai nepridėti, reikia JPG, PNG, GIF arba WebP paveikslėlio: %s"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
@@ -166,6 +288,31 @@ msgstr "Ar tikrai norite naudoti šį profilio paveikslėlį?"
 msgid "Save"
 msgstr "Išsaugoti"
 
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
+msgid "There is no such set of smilies"
+msgstr "Tokio šypsenėlių rinkinio nėra"
+
+#: modules/johncms/help/src/Application/Services/HelpPermissions.php:24
+msgid "Manage the catalogue of avatars"
+msgstr "Tvarkyti profilio paveikslėlių katalogą"
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:15
+msgid "The set and %d avatar in it will be deleted. This cannot be undone."
+msgid_plural "The set and %d avatars in it will be deleted. This cannot be undone."
+msgstr[0] "Bus ištrintas rinkinys ir %d jame esantis profilio paveikslėlis. Šis veiksmas negrįžtamas."
+msgstr[1] "Bus ištrintas rinkinys ir %d jame esantys profilio paveikslėliai. Šis veiksmas negrįžtamas."
+msgstr[2] "Bus ištrintas rinkinys ir %d jame esančio profilio paveikslėlio. Šis veiksmas negrįžtamas."
+msgstr[3] "Bus ištrintas rinkinys ir %d jame esančių profilio paveikslėlių. Šis veiksmas negrįžtamas."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:17
+msgid "The set is empty. This cannot be undone."
+msgstr "Rinkinys tuščias. Šis veiksmas negrįžtamas."
+
+#: modules/johncms/help/templates/admin/avatar-set-delete-dialog.twig:20
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:21
+msgid "The members who have already chosen an avatar keep it."
+msgstr "Naudotojams, jau pasirinkusiems profilio paveikslėlį, jis liks."
+
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
@@ -191,6 +338,91 @@ msgstr "Iš viso:"
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
 msgstr "Atšaukti"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:24
+msgid "Title"
+msgstr "Pavadinimas"
+
+#: modules/johncms/help/templates/admin/avatar-set-form.twig:37
+msgid "Show the set to the members"
+msgstr "Rodyti rinkinį naudotojams"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:33
+msgid "The set is hidden from the members."
+msgstr "Rinkinys paslėptas nuo naudotojų."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:42
+msgid "Add pictures"
+msgstr "Pridėti paveikslėlių"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:47
+msgid "JPG, PNG, GIF or WebP, up to %d files at once. A picture is cropped to a square; 400 × 400 pixels or larger looks best."
+msgstr "JPG, PNG, GIF arba WebP, iki %d failų vienu metu. Paveikslėlis apkarpomas iki kvadrato; geriausiai atrodo 400 × 400 pikselių ir didesni."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:51
+msgid "Upload"
+msgstr "Įkelti"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:62
+msgid "The set is empty"
+msgstr "Rinkinys tuščias"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:63
+msgid "The members see a set once there are pictures in it."
+msgstr "Naudotojai mato rinkinį, kai jame yra paveikslėlių."
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:69
+msgid "Select all on this page"
+msgstr "Pasirinkti viską šiame puslapyje"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:74
+msgid "Avatar %d"
+msgstr "Profilio paveikslėlis %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:84
+msgid "Selected: %d"
+msgstr "Pasirinkta: %d"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:88
+msgid "Move to the set"
+msgstr "Perkelti į rinkinį"
+
+#: modules/johncms/help/templates/admin/avatar-set.twig:101
+msgid "Clear selection"
+msgstr "Atšaukti pasirinkimą"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:31
+msgid "There are no avatars to choose from yet"
+msgstr "Kol kas nėra profilio paveikslėlių, iš kurių būtų galima rinktis"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:32
+msgid "Create a set and add pictures to it. Until then the members are not offered the catalogue."
+msgstr "Sukurkite rinkinį ir pridėkite į jį paveikslėlių. Iki tol katalogas naudotojams nesiūlomas."
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:39
+msgid "Set"
+msgstr "Rinkinys"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:40
+msgid "Pictures"
+msgstr "Paveikslėliai"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:42
+#: modules/johncms/help/templates/admin/avatar-sets.twig:61
+msgid "Actions"
+msgstr "Veiksmai"
+
+#: modules/johncms/help/templates/admin/avatar-sets.twig:51
+msgid "Hidden"
+msgstr "Paslėpta"
+
+#: modules/johncms/help/templates/admin/avatars-delete-dialog.twig:17
+msgid "%d avatar will be deleted. This cannot be undone."
+msgid_plural "%d avatars will be deleted. This cannot be undone."
+msgstr[0] "Bus ištrintas %d profilio paveikslėlis. Šis veiksmas negrįžtamas."
+msgstr[1] "Bus ištrinti %d profilio paveikslėliai. Šis veiksmas negrįžtamas."
+msgstr[2] "Bus ištrinta %d profilio paveikslėlio. Šis veiksmas negrįžtamas."
+msgstr[3] "Bus ištrinta %d profilio paveikslėlių. Šis veiksmas negrįžtamas."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"

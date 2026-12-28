@@ -1345,6 +1345,34 @@ msgstr "بسيطة"
 msgid "For administration"
 msgstr "للإدارة"
 
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:47
+msgid "The code is needed"
+msgstr "يجب إدخال الرمز"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:49
+#, php-format
+msgid "A smiley may have %d other codes at most"
+msgstr "الحد الأقصى للرموز الأخرى لابتسامة واحدة: %d"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:51
+msgid "Choose the category"
+msgstr "يجب اختيار الفئة"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:90
+#, php-format
+msgid "%s cannot be a code: write a name between colons, such as :cat:, or a short sign after a colon, such as :D"
+msgstr "لا يمكن استخدام %s رمزًا: يُكتب اسم بين نقطتين رأسيتين، مثل :cat:، أو علامة قصيرة بعد نقطتين رأسيتين، مثل :D"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:92
+#, php-format
+msgid "The code %s belongs to another smiley"
+msgstr "الرمز %s يخص ابتسامة أخرى"
+
+#: system/src/Smilies/Application/UseCases/SaveSmileyUseCase.php:111
+#, php-format
+msgid "The picture was not taken: a GIF, PNG, JPG or WebP file is needed, up to %1$d × %1$d pixels and %2$s"
+msgstr "لم تُقبل الصورة: المطلوب ملف GIF أو PNG أو JPG أو WebP لا يتجاوز %1$d × %1$d بكسل و%2$s"
+
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
 msgstr "الصينية المبسطة"

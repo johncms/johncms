@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | məqalə | the library |
 | ban (noun) | qadağa | the record, its reason or its term |
 | ban (verb) | qadağan etmək | |
+| category | kateqoriya | the smilies, the forum |
 | clear | təmizləmək | empty a list, a cache or a form |
 | collection | kolleksiya | |
 | comment | şərh | |
@@ -40,6 +41,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | rol | |
 | search | axtarmaq | |
 | section | bölmə | |
+| set | dəst | a set of avatars |
 | settings | parametrlər | |
 | sign in | daxil olmaq | |
 | sign out | çıxmaq | |

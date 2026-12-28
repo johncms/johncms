@@ -14,6 +14,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | admin panel | басқару панелі | |
 | article | мақала | the library |
 | branch | тармақ | git |
+| category | санат | the smilies, the forum |
 | clear | тазалау | empty a list, a cache or a form |
 | click (noun) | өту | the hits of an ad link, not `қаралым`, which is a view |
 | collection | жинақ | |
@@ -48,6 +49,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | рөл | |
 | search | іздеу | |
 | section | бөлім | |
+| set | жинақ | a set of avatars |
 | settings | баптаулар | |
 | sign in | кіру | |
 | sign out | шығу | |

@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | artículo | the library |
 | ban (noun) | bloqueo | the record, its reason or its term |
 | ban (verb) | bloquear | |
+| category | categoría | the smilies, the forum |
 | clear | limpiar | empty a list, a cache or a form; the files also say `Borrar` |
 | collection | colección | |
 | comment | comentario | |
@@ -44,6 +45,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | rol | |
 | search | buscar | |
 | section | sección | |
+| set | colección | a set of avatars |
 | settings | configuración | |
 | sign in | iniciar sesión | |
 | sign out | cerrar sesión | |

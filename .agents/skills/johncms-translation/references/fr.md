@@ -15,6 +15,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | article | article | the library |
 | ban (noun) | bannissement | the record, its reason or its term |
 | ban (verb) | bannir | |
+| category | catégorie | the smilies, the forum |
 | clear | vider | empty a list, a cache or a form |
 | collection | collection | |
 | comment | commentaire | |
@@ -47,6 +48,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | role | rôle | |
 | search | rechercher | |
 | section | section | |
+| set | collection | a set of avatars |
 | settings | paramètres | |
 | sign in | se connecter | |
 | sign out | se déconnecter | |
