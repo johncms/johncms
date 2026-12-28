@@ -6,6 +6,7 @@ namespace Tests\Functional\Help;
 
 use Dom\HTMLDocument;
 use Tests\Functional\FunctionalTestCase;
+use Tests\Support\AvatarCatalogFixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
@@ -14,6 +15,20 @@ use Tests\Support\FunctionalUserFactory;
  */
 final class HelpCanonicalTest extends FunctionalTestCase
 {
+    private AvatarCatalogFixture $avatars;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+        $this->avatars = new AvatarCatalogFixture($this->container());
+    }
+
+    protected function tearDown(): void
+    {
+        $this->avatars->cleanUp();
+        parent::tearDown();
+    }
+
     public function testThePublicPagesNameTheirPath(): void
     {
         self::assertStringEndsWith('/help/', $this->canonical('/help/?utm_source=campaign'));
@@ -21,14 +36,17 @@ final class HelpCanonicalTest extends FunctionalTestCase
         self::assertStringEndsWith('/help/smilies/', $this->canonical('/help/smilies/?utm_source=campaign'));
         self::assertStringEndsWith('/help/smilies/animals/', $this->canonical('/help/smilies/animals/?utm_source=campaign'));
         self::assertStringEndsWith('/help/avatars/', $this->canonical('/help/avatars/?utm_source=campaign'));
-        self::assertStringEndsWith('/help/avatars/10/', $this->canonical('/help/avatars/10/?utm_source=campaign'));
+        $set = '/help/avatars/' . $this->avatars->set('Cats', 1)->id . '/';
+        self::assertStringEndsWith($set, $this->canonical($set . '?utm_source=campaign'));
     }
 
     public function testThePagesOfASignedInUserNameNoAddress(): void
     {
         $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+        $set = $this->avatars->set('Cats', 1);
+        $avatar = $this->avatars->catalog->getAvatars($set->id)->firstOrFail();
 
-        foreach (['/help/smilies/my/', '/help/smilies/admin/', '/help/avatars/10/set/1001/'] as $uri) {
+        foreach (['/help/smilies/my/', '/help/smilies/admin/', '/help/avatars/' . $set->id . '/set/' . $avatar->id . '/'] as $uri) {
             $response = $this->handleRequest($uri, cookies: $cookies);
             self::assertSame(200, $response->getStatusCode(), $uri);
             $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);

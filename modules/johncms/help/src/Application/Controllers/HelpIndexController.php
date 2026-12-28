@@ -39,7 +39,7 @@ final readonly class HelpIndexController
 
         $this->navChain->add($title, '/help/');
 
-        $avatars = array_sum(array_column($this->avatars->sets(), 'count'));
+        $avatars = $this->avatars->total();
         $smilies = array_sum(array_column($this->smilies->sets(), 'count'));
 
         return new ViewResponse(
@@ -48,7 +48,7 @@ final readonly class HelpIndexController
                 'title'      => $title,
                 'canonical'  => $this->canonicalUrls->build($request, '/help/'),
                 'page_title' => $title,
-                'sections'   => [
+                'sections'   => array_values(array_filter([
                     [
                         'url'         => '/help/forum/',
                         'icon'        => 'scroll-text',
@@ -57,14 +57,14 @@ final readonly class HelpIndexController
                         'meta'        => '',
                         'count'       => 0,
                     ],
-                    [
+                    $avatars > 0 ? [
                         'url'         => '/help/avatars/',
                         'icon'        => 'circle-user',
                         'name'        => __('Avatars'),
                         'description' => __('Ready-made pictures for the photo of your profile'),
                         'meta'        => n__('%s avatar', '%s avatars', $avatars),
                         'count'       => $avatars,
-                    ],
+                    ] : null,
                     [
                         'url'         => '/help/smilies/',
                         'icon'        => 'smile',
@@ -73,7 +73,7 @@ final readonly class HelpIndexController
                         'meta'        => n__('%s smiley', '%s smilies', $smilies),
                         'count'       => $smilies,
                     ],
-                ],
+                ])),
             ]
         );
     }

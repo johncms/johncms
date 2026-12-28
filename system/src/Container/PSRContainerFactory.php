@@ -15,6 +15,7 @@ use Johncms\Database\Migrations\MigrationSourceProviderInterface;
 use Johncms\Modules\ModuleRegistryFactory;
 use Johncms\Notifications\SystemNotificationProviderInterface;
 use Johncms\Sitemap\SitemapUrlProviderInterface;
+use Johncms\Users\AvatarCatalogProviderInterface;
 use Johncms\Users\VisitorPlaceProviderInterface;
 use Johncms\Validator\RuleConstraintFactoryInterface;
 use Johncms\View\CommentFeed\CommentFeedSourceInterface;
@@ -106,8 +107,8 @@ class PSRContainerFactory
      * of its own when the site says where a visitor is, something of the module waiting for a
      * signed-in visitor, a block of the home page, a line or a number on the dashboard of the panel,
      * the comments its visitors leave, a record whose editor pictures are tracked, an object
-     * discussed through the comments of the core, a function
-     * its templates call, a service the kernel clears between requests and a rule the validator can
+     * discussed through the comments of the core, a
+     * catalogue of ready-made avatars, a function its templates call, a service the kernel clears between requests and a rule the validator can
      * be asked for.
      *
      * Registered on the builder rather than as an instanceof rule of a services file, because
@@ -137,6 +138,7 @@ class PSRContainerFactory
             SitemapUrlProviderInterface::class      => 'johncms.sitemap_provider',
             VisitorPlaceProviderInterface::class    => 'johncms.visitor_place_provider',
             SystemNotificationProviderInterface::class => 'johncms.system_notification_provider',
+            AvatarCatalogProviderInterface::class      => 'johncms.profile.avatar_catalog_provider',
             AccountRowProviderInterface::class          => 'johncms.profile.account_row_provider',
             ProfileSectionProviderInterface::class     => 'johncms.profile.section_provider',
             PublicProfileProviderInterface::class      => 'johncms.profile.public_provider',

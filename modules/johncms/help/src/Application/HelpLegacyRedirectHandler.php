@@ -24,9 +24,7 @@ final readonly class HelpLegacyRedirectHandler
             return;
         }
 
-        $id     = $request->queryInt('id');
-        $avatar = $request->queryInt('avatar');
-        $cat    = trim($request->queryParam('cat', ''));
+        $cat = trim($request->queryParam('cat', ''));
 
         $url = match ($act) {
             'forum'       => '/help/forum/',
@@ -35,25 +33,12 @@ final readonly class HelpLegacyRedirectHandler
             'my_smilies'  => '/help/smilies/my/',
             'admsmilies'  => '/help/smilies/admin/',
             'usersmilies' => $cat !== '' ? '/help/smilies/' . urlencode($cat) . '/' : '/help/smilies/',
-            'avatars'     => $this->resolveAvatarsUrl($id, $avatar),
+            'avatars'     => '/help/avatars/',
             default       => null,
         };
 
         if ($url !== null) {
             redirect($url, 301);
         }
-    }
-
-    private function resolveAvatarsUrl(int $id, int $avatar): string
-    {
-        if ($id > 0 && $avatar > 0) {
-            return '/help/avatars/' . $id . '/set/' . $avatar . '/';
-        }
-
-        if ($id > 0) {
-            return '/help/avatars/' . $id . '/';
-        }
-
-        return '/help/avatars/';
     }
 }

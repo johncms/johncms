@@ -9,6 +9,7 @@ use Johncms\Users\UserImages;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
+use Tests\Support\AvatarCatalogFixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
@@ -84,12 +85,17 @@ final class AvatarTest extends FunctionalTestCase
     public function testAnAvatarOfTheCatalogReplacesTheUploadedOne(): void
     {
         $user = $this->user();
-        $this->upload($user, $this->picture(900, 600), true);
+        $this->upload($user, $this->picture(200, 200), true);
 
-        $response = $this->postForm('/help/avatars/10/set/1008/', [], $user);
+        $catalogue = new AvatarCatalogFixture($this->container());
+        $set = $catalogue->set('Cats', 1);
+        $avatar = $catalogue->catalog->getAvatars($set->id)->firstOrFail();
+
+        $response = $this->postForm('/help/avatars/' . $set->id . '/set/' . $avatar->id . '/', [], $user);
+        $catalogue->cleanUp();
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
-        self::assertSame([100, 100, IMAGETYPE_WEBP], $this->stored());
+        self::assertSame([400, 400, IMAGETYPE_WEBP], $this->stored());
     }
 
     private function user(): User

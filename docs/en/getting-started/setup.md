@@ -1,5 +1,5 @@
 ---
-source: f7c7807615
+source: 9ef9e1c041
 ---
 
 # Setup
@@ -38,6 +38,16 @@ Search engines do not update the icon at once: it may take from several days to 
 ::: info
 The setting does not change `public/favicon.ico`. Pages link to the uploaded icon, but some programs request that address directly; replace the file by hand if you want to.
 :::
+
+## Avatars
+
+A member can upload an avatar or choose a ready-made one. Ready-made avatars come in sets, managed in the **Avatars** section:
+
+* a set can be created, renamed, hidden, moved in the list or deleted;
+* several JPG, PNG, GIF or WebP pictures can be uploaded to a set at once. They are cropped to a square; the best size is 400×400 pixels or larger;
+* the chosen pictures can be moved to another set or deleted.
+
+The sets that come with JohnCMS are added once, so a deleted set does not return after an update. Members keep the avatars they have already chosen. When there is nothing to show, the catalogue is not offered to members.
 
 ::: info
 Then, if you like, check and change the other settings of the system: go through the other sections of the admin panel and set them the way you need.

@@ -32,9 +32,10 @@ final readonly class AvatarListController
     ) {
     }
 
-    public function __invoke(Request $request, string $id): ViewResponse
+    public function __invoke(Request $request, int $id): ViewResponse
     {
-        if (! $this->avatars->directoryExists($id)) {
+        $set = $this->avatars->findSet($id);
+        if ($set === null) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -48,7 +49,7 @@ final readonly class AvatarListController
             );
         }
 
-        $title = $this->avatars->directoryTitle($id);
+        $title = $set->name;
 
         $this->navChain->add(__('Information, FAQ'), '/help/');
         $this->navChain->add(__('Avatars'), '/help/avatars/');
@@ -67,7 +68,7 @@ final readonly class AvatarListController
                 'title'      => $title,
                 'canonical'  => $this->canonicalUrls->buildPaginated(
                     $request,
-                    '/help/avatars/' . rawurlencode($id) . '/',
+                    '/help/avatars/' . $id . '/',
                     $pagination->getCurrentPage(),
                 ),
                 'page_title' => $title,

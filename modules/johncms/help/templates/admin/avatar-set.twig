@@ -1,0 +1,92 @@
+{#
+    The pictures of a set of avatars: a form that adds them, and the pictures themselves, chosen to
+    be moved to another set or deleted.
+
+    @var bool    active          Whether the members see the set.
+    @var string  edit_url
+    @var string  upload_url
+    @var string  bulk_url
+    @var int     max_files       How many files the server takes at once.
+    @var int     max_bytes       The largest file the server takes, 0 for no limit.
+    @var string  max_label       The same, written for a person.
+    @var array[] avatars         id, picture (URL).
+    @var array[] targets         id, name — the other sets.
+    @var \Twig\Markup|null pagination
+    @var string  success_message
+    @var string  error_message
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    <a class="btn btn-secondary" href="{{ edit_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'pencil', size: 14} only %}
+        {{ __('Edit') }}
+    </a>
+{% endblock %}
+
+{% block content %}
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+    {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
+    {% if not active %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The set is hidden from the members.')} only %}
+    {% endif %}
+
+    <form method="post" action="{{ upload_url }}" enctype="multipart/form-data" class="card mb-3">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="card-body">
+            {% include '@admin/components/ui/file-drop.twig' with {
+                id: 'avatar-pictures',
+                name: 'pictures[]',
+                label: __('Add pictures'),
+                accept: 'image/jpeg,image/png,image/gif,image/webp',
+                multiple: true,
+                max_size: max_bytes,
+                max_label: max_label,
+                hint: __('JPG, PNG, GIF or WebP, up to %d files at once. A picture is cropped to a square; 400 × 400 pixels or larger looks best.')|format(max_files),
+            } only %}
+            <button type="submit" class="btn btn-primary mt-3">
+                {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
+                {{ __('Upload') }}
+            </button>
+        </div>
+    </form>
+
+    <form method="post" action="{{ bulk_url }}" class="card">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        {% if avatars is empty %}
+            {% include '@admin/components/ui/empty-state.twig' with {
+                icon: 'image',
+                title: __('The set is empty'),
+                description: __('The members see a set once there are pictures in it.'),
+            } only %}
+        {% else %}
+            <div class="card-body">
+                <div class="admin-avatar-grid">
+                    {% for avatar in avatars %}
+                        <label class="admin-avatar-tile">
+                            <input type="checkbox" class="form-check-input" name="ids[]" value="{{ avatar.id }}" aria-label="{{ __('Avatar %d')|format(avatar.id) }}">
+                            <img src="{{ avatar.picture }}" alt="" loading="lazy">
+                        </label>
+                    {% endfor %}
+                </div>
+            </div>
+            <div class="card-footer d-flex flex-wrap align-items-center gap-2">
+                <span class="text-body-secondary small">{{ __('With the chosen avatars:') }}</span>
+                {% if targets is not empty %}
+                    <select class="form-select form-select-sm w-auto" name="target" aria-label="{{ __('Move to the set') }}">
+                        {% for target in targets %}<option value="{{ target.id }}">{{ target.name }}</option>{% endfor %}
+                    </select>
+                    <button type="submit" class="btn btn-outline-secondary btn-sm" name="bulk_action" value="move">{{ __('Move') }}</button>
+                {% endif %}
+                <button type="submit" class="btn btn-outline-danger btn-sm" name="bulk_action" value="delete" data-admin-modal>
+                    {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                    {{ __('Delete') }}
+                </button>
+            </div>
+        {% endif %}
+    </form>
+
+    {% if pagination %}<div class="mt-3">{{ pagination }}</div>{% endif %}
+{% endblock %}

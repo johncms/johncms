@@ -288,6 +288,7 @@ service compiles fine and is never asked anything.
 | `VisitorPlaceProviderInterface` | the name of a page of its own where the site says where a visitor is |
 | `SystemNotificationProviderInterface` | something of its own waiting for a signed-in visitor: a line of the notifications page, a number in the badge of the header |
 | `HomepageBlockProviderInterface` | a block of the home page: a template of its own and the data for it |
+| `AvatarCatalogProviderInterface` | a link to its ready-made avatars beside the avatar in the form of the profile |
 | `ProfileSectionProviderInterface` | a link and optional count and preview in another user’s profile |
 | `PublicProfileProviderInterface` | what a member wrote in the module, in the card guests and search engines see: figures and lists of links; only what a guest may read |
 | `MemberListProviderInterface` | the list of the members as the step above a profile in its breadcrumbs |

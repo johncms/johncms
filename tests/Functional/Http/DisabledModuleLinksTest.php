@@ -119,7 +119,9 @@ final class DisabledModuleLinksTest extends FunctionalTestCase
     public function testRulesAndCataloguesOfTheHelpAreNotOffered(): void
     {
         $admin = FunctionalUserFactory::createSupervisor();
-        $pages = ['/forum/', '/profile/' . $admin->id . '/edit', '/admin/emoticons'];
+        // The profile is not here: the module offers its catalogue there through a provider of the
+        // container, which this switch does not rebuild (AvatarCatalogTest covers the link).
+        $pages = ['/forum/', '/admin/emoticons'];
         // Without the menu: its items come from the module itself, loaded when the test booted.
         $links = '.site-main a[href^="/help/"], .admin-main a[href^="/help/"]';
         foreach ($pages as $uri) {
@@ -173,6 +175,7 @@ final class DisabledModuleLinksTest extends FunctionalTestCase
             'johncms/collections' => ['/admin/collections'],
             'johncms/contacts'    => ['/admin/contacts'],
             'johncms/consent'     => ['/admin/consents', '/admin/cookie-banner'],
+            'johncms/help'        => ['/admin/avatars'],
         ];
         $menu = $this->page('/admin/', $admin);
         foreach (array_merge(...array_values($modules)) as $url) {

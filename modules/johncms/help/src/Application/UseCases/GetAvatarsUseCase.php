@@ -5,15 +5,21 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Modules\Help\Domain\Models\Avatar;
+use Johncms\Modules\Help\Domain\Models\AvatarSet;
+use Johncms\Modules\Help\Domain\Repository\AvatarCatalogRepositoryInterface;
+use Johncms\Modules\Help\Domain\Storage\AvatarFilesInterface;
 
 final readonly class GetAvatarsUseCase
 {
-    public const PER_PAGE = 50;
+    public const int PER_PAGE = 50;
 
     private const int PREVIEWS = 5;
 
     public function __construct(
         private CurrentUser $currentUser,
+        private AvatarCatalogRepositoryInterface $catalog,
+        private AvatarFilesInterface $files,
     ) {
     }
 
@@ -25,71 +31,55 @@ final readonly class GetAvatarsUseCase
     public function sets(): array
     {
         $sets = [];
-        foreach (glob(ASSETS_PATH . 'avatars/*', GLOB_ONLYDIR) ?: [] as $dir) {
-            $id = basename($dir);
-            $files = $this->files($id);
+        foreach ($this->catalog->getVisibleSets() as $set) {
             $sets[] = [
-                'url'      => '/help/avatars/' . $id . '/',
-                'name'     => $this->directoryTitle($id),
-                'count'    => count($files),
-                'previews' => array_map(
-                    static fn(string $file): string => '/assets/avatars/' . $id . '/' . basename($file),
-                    array_slice($files, 0, self::PREVIEWS)
-                ),
+                'url'      => '/help/avatars/' . $set->id . '/',
+                'name'     => $set->name,
+                'count'    => (int) $set->avatars_count,
+                'previews' => $this->previews($set->id),
             ];
         }
 
         return $sets;
     }
 
-    public function directoryExists(string $id): bool
+    /** @return list<string> */
+    public function previews(int $setId): array
     {
-        // The name comes from the address: only a directory right inside the catalogue counts.
-        return $id !== '' && $id[0] !== '.' && basename($id) === $id && is_dir($this->directory($id));
+        return array_values(
+            $this->catalog->getAvatars($setId, self::PREVIEWS)->map(fn (Avatar $avatar): string => $this->files->url($avatar->path))->all()
+        );
     }
 
-    public function directoryTitle(string $id): string
+    /** How many avatars the members can choose from. */
+    public function total(): int
     {
-        $nameFile = $this->directory($id) . '/name.txt';
-        $name = is_file($nameFile) ? trim((string) file_get_contents($nameFile)) : '';
-
-        return $name !== '' ? $name : $id;
+        return (int) $this->catalog->getVisibleSets()->sum('avatars_count');
     }
 
-    public function count(string $id): int
+    public function findSet(int $id): ?AvatarSet
     {
-        return count($this->files($id));
+        return $this->catalog->findVisibleSet($id);
+    }
+
+    public function count(int $setId): int
+    {
+        return $this->catalog->countAvatars($setId);
     }
 
     /**
      * @return list<array{picture: string, set_url: string}>
      */
-    public function getPage(string $id, int $limit, int $offset): array
+    public function getPage(int $setId, int $limit, int $offset): array
     {
         $items = [];
-        foreach (array_slice($this->files($id), $offset, $limit) as $file) {
-            $baseName = pathinfo($file, PATHINFO_FILENAME);
+        foreach ($this->catalog->getAvatars($setId, $limit, $offset) as $avatar) {
             $items[] = [
-                'picture' => '/assets/avatars/' . $id . '/' . basename($file),
-                'set_url' => ($this->currentUser->isValid() && is_numeric($baseName))
-                    ? '/help/avatars/' . $id . '/set/' . $baseName . '/'
-                    : '',
+                'picture' => $this->files->url($avatar->path),
+                'set_url' => $this->currentUser->isValid() ? '/help/avatars/' . $setId . '/set/' . $avatar->id . '/' : '',
             ];
         }
 
         return $items;
-    }
-
-    private function directory(string $id): string
-    {
-        return ASSETS_PATH . 'avatars/' . $id;
-    }
-
-    /**
-     * @return list<string>
-     */
-    private function files(string $id): array
-    {
-        return glob($this->directory($id) . '/*.png') ?: [];
     }
 }

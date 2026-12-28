@@ -180,21 +180,21 @@ msgstr ""
 msgid "Change Password"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:70
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:73
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
 msgid "Data saved"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:82
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:85
 msgid "Avatar is successfully removed"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:94
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:97
 msgid "Photo is successfully removed"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:161
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:195
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:164
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:213
 #: modules/johncms/profile/templates/public/account.twig:61
 msgid "Edit Profile"
 msgstr ""

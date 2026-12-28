@@ -1,0 +1,33 @@
+{#
+    Asks before the chosen avatars are deleted. When none is chosen it only says so.
+
+    @var string  title
+    @var array[] avatars   id, picture (URL).
+    @var string  action    Empty when nothing is chosen.
+    @var string  close_url
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, avatars: avatars} only %}
+    {% block body %}
+        {% if avatars is empty %}
+            <div class="alert alert-danger mb-0">{{ __('Choose the avatars first') }}</div>
+        {% else %}
+            <input type="hidden" name="bulk_action" value="delete">
+            <input type="hidden" name="confirmed" value="1">
+            {% for avatar in avatars %}<input type="hidden" name="ids[]" value="{{ avatar.id }}">{% endfor %}
+            <div class="alert alert-danger">{{ n__('%d avatar will be deleted. This cannot be undone.', '%d avatars will be deleted. This cannot be undone.', avatars|length)|format(avatars|length) }}</div>
+            <div class="admin-avatar-strip flex-wrap mb-3">
+                {% for avatar in avatars %}<img src="{{ avatar.picture }}" alt="">{% endfor %}
+            </div>
+            <p class="mb-0 text-body-secondary">{{ __('The members who have already chosen an avatar keep it.') }}</p>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        {% if avatars is not empty %}
+            <button type="submit" class="btn btn-danger">
+                {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                {{ __('Delete') }}
+            </button>
+        {% endif %}
+    {% endblock %}
+{% endembed %}

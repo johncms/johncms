@@ -15,12 +15,12 @@ namespace Johncms\Modules\Help\Application\Controllers;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Image\ImageProcessingException;
-use Johncms\Image\ImageProcessorInterface;
+use Johncms\Modules\Help\Domain\Repository\AvatarCatalogRepositoryInterface;
+use Johncms\Modules\Help\Domain\Storage\AvatarFilesInterface;
 use Johncms\Modules\ModuleRegistry;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Storage\StorageException;
-use Johncms\Users\UserImages;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class SetAvatarController
@@ -28,13 +28,13 @@ final readonly class SetAvatarController
     public function __construct(
         private NavChain $navChain,
         private CurrentUser $currentUser,
-        private UserImages $userImages,
-        private ImageProcessorInterface $imageProcessor,
+        private AvatarCatalogRepositoryInterface $catalog,
+        private AvatarFilesInterface $files,
         private ModuleRegistry $modules,
     ) {
     }
 
-    public function __invoke(Request $request, string $id, int $avatar): ViewResponse
+    public function __invoke(Request $request, int $id, int $avatar): ViewResponse
     {
         if (! $this->currentUser->isValid()) {
             return new ViewResponse(
@@ -50,9 +50,9 @@ final readonly class SetAvatarController
             );
         }
 
-        $sourcePath = ASSETS_PATH . 'avatars/' . $id . '/' . $avatar . '.png';
+        $picture = $this->catalog->findVisibleSet($id) !== null ? $this->catalog->findAvatar($id, $avatar) : null;
 
-        if (! is_file($sourcePath)) {
+        if ($picture === null) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -74,10 +74,7 @@ final readonly class SetAvatarController
 
         if ($request->getMethod() === 'POST') {
             try {
-                $this->userImages->storeAvatar(
-                    $this->currentUser->id(),
-                    fn (string $target) => $this->imageProcessor->saveConverted($sourcePath, $target)
-                );
+                $this->files->copyToUser($picture->path, $this->currentUser->id());
             } catch (ImageProcessingException | StorageException) {
                 return new ViewResponse(
                     '@theme/pages/result.twig',
@@ -112,7 +109,7 @@ final readonly class SetAvatarController
                 'page_title'      => $pageTitle,
                 'form_action'     => '/help/avatars/' . $id . '/set/' . $avatar . '/',
                 'message'         => __('Are you sure you want to set yourself this avatar?'),
-                'img'             => '/assets/avatars/' . $id . '/' . $avatar . '.png',
+                'img'             => $this->files->url($picture->path),
                 'back_url'        => '/help/avatars/' . $id . '/',
                 'submit_btn_name' => __('Save'),
             ]

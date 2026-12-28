@@ -1,0 +1,30 @@
+{#
+    A set of avatars, new or saved: its name and whether the members see it.
+
+    @var string form_action
+    @var string cancel_url
+    @var array  fields      name, active.
+    @var int    name_length The longest name.
+    @var array  errors      Field => messages, from the last attempt.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    <form method="post" action="{{ form_action }}">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="card mb-3">
+            <div class="card-body d-flex flex-column gap-3">
+                <div>
+                    <label class="form-label" for="avatar-set-name">{{ __('Title') }}</label>
+                    <input type="text" class="form-control{{ errors.name is defined ? ' is-invalid' }}" id="avatar-set-name" name="name" value="{{ fields.name }}" maxlength="{{ name_length }}" required>
+                    {% include '@theme/components/field-errors.twig' with {errors: errors.name|default([])} only %}
+                </div>
+                <div class="form-check form-switch">
+                    <input type="checkbox" class="form-check-input" role="switch" name="active" value="1" id="avatar-set-active"{% if fields.active %} checked{% endif %}>
+                    <label class="form-check-label" for="avatar-set-active">{{ __('Show the set to the members') }}</label>
+                </div>
+            </div>
+        </div>
+        {% include '@admin/components/ui/form-footer.twig' with {cancel_url: cancel_url} only %}
+    </form>
+{% endblock %}

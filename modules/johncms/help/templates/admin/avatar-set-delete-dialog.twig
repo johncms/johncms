@@ -1,0 +1,29 @@
+{#
+    Asks before a set of avatars is deleted with its pictures.
+
+    @var string title
+    @var string name
+    @var int    count     Avatars in the set.
+    @var string action
+    @var string close_url
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name, count: count} only %}
+    {% block body %}
+        <p class="fw-semibold">{{ name }}</p>
+        <div class="alert alert-danger">
+            {% if count %}
+                {{ n__('The set and %d avatar in it will be deleted. This cannot be undone.', 'The set and %d avatars in it will be deleted. This cannot be undone.', count)|format(count) }}
+            {% else %}
+                {{ __('The set is empty. This cannot be undone.') }}
+            {% endif %}
+        </div>
+        <p class="mb-0 text-body-secondary">{{ __('The members who have already chosen an avatar keep it.') }}</p>
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger">
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </button>
+    {% endblock %}
+{% endembed %}

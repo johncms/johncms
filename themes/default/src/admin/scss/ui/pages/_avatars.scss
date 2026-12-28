@@ -1,0 +1,48 @@
+// The catalogue of avatars (help::admin): the strip of a set in the list, and the pictures of one
+// set to choose from.
+
+.admin-avatar-strip {
+  display: flex;
+  gap: 0.25rem;
+
+  > img {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 0.375rem;
+    object-fit: cover;
+  }
+}
+
+.admin-avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
+  gap: 0.75rem;
+}
+
+.admin-avatar-tile {
+  position: relative;
+  display: block;
+  cursor: pointer;
+
+  > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    object-fit: cover;
+  }
+
+  > .form-check-input {
+    position: absolute;
+    inset-block-start: 0.375rem;
+    inset-inline-start: 0.375rem;
+    margin: 0;
+  }
+
+  > .form-check-input:checked + img,
+  > .form-check-input:focus-visible + img {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+}

@@ -79,8 +79,8 @@
                             <h3 class="site-profile-edit__caption">{{ __('Avatar') }}</h3>
                             <div class="site-profile-edit__actions">
                                 <a href="/profile/{{ user.id }}/edit/avatar" class="btn btn-outline-secondary btn-sm" data-avatar-upload>{{ __('Upload') }}</a>
-                                {% if is_self and module_enabled('johncms/help') %}
-                                    <a href="/help/avatars/" class="btn btn-outline-secondary btn-sm">{{ __('Select in Catalog') }}</a>
+                                {% if avatar_catalog %}
+                                    <a href="{{ avatar_catalog }}" class="btn btn-outline-secondary btn-sm">{{ __('Select in Catalog') }}</a>
                                 {% endif %}
                                 {# Shown by the script once an avatar is uploaded. #}
                                 <button type="submit" form="remove-profile-avatar" class="btn btn-outline-danger btn-sm" data-avatar-delete{% if not has_avatar %} hidden{% endif %}>{{ __('Delete') }}</button>

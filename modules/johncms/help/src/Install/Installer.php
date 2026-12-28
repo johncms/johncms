@@ -8,10 +8,29 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+declare(strict_types=1);
+
 namespace Johncms\Modules\Help\Install;
 
-class Installer extends \Johncms\Modules\Installer
+use Gettext\TranslatorFunctions;
+use Johncms\Modules\Help\Application\UseCases\ImportAvatarsUseCase;
+use Johncms\Modules\Installer as ModuleInstaller;
+use Johncms\System\i18n\Translator;
+
+class Installer extends ModuleInstaller
 {
+    /** Runs on a fresh installation as well: the installer of the site finishes with system:update. */
+    public function update(string $from, string $to): void
+    {
+        // The names of the shipped sets are written in the language of the site.
+        $translator = TranslatorFunctions::getTranslator();
+        if ($translator instanceof Translator) {
+            $translator->addTranslationDomain('help', dirname(__DIR__, 2) . '/locale', false);
+        }
+
+        di(ImportAvatarsUseCase::class)->execute();
+    }
+
     public function uninstall(): void
     {
     }

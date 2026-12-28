@@ -1027,6 +1027,7 @@
       'Command for the console' => 'Команда для консоли',
       'No access to the console? Create a cron job with this command in the control panel of the hosting, let it run once and delete it.' => 'Нет доступа к консоли? Создайте в панели хостинга задачу cron с этой командой, дайте ей выполниться один раз и удалите её.',
       'Report of the last run' => 'Отчёт о последнем запуске',
+      'Avatars' => 'Аватары',
     ),
     'birthday' => 
     array (

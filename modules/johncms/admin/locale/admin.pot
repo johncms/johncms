@@ -257,22 +257,26 @@ msgid "Smilies"
 msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
-msgid "Language Settings"
+msgid "Avatars"
 msgstr ""
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
+msgid "Language Settings"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:76
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:75
 #: modules/johncms/admin/src/Application/Controllers/System/SystemUpdateController.php:31
 msgid "Maintenance"
 msgstr ""
 
-#: themes/default/templates/admin/components/sidebar-admin-menu.twig:76
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:77
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
 msgstr ""
@@ -1692,6 +1696,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/category-form.twig:26
 #: modules/johncms/downloads/templates/admin/file.twig:49
 #: modules/johncms/downloads/templates/admin/files.twig:27
+#: modules/johncms/help/templates/admin/avatar-sets.twig:14
 #: modules/johncms/library/src/Application/Articles/ArticleListRows.php:54
 #: modules/johncms/library/src/Application/Sections/LibrarySectionRows.php:63
 #: modules/johncms/library/templates/admin/article-form.twig:30

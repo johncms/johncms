@@ -4433,3 +4433,7 @@ msgstr "Нет доступа к консоли? Создайте в панел�
 #: modules/johncms/admin/templates/system-update.twig:96
 msgid "Report of the last run"
 msgstr "Отчёт о последнем запуске"
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
+msgid "Avatars"
+msgstr "Аватары"

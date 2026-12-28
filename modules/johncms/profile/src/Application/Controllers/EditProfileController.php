@@ -19,6 +19,7 @@ use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
+use Johncms\Users\AvatarCatalogProviderInterface;
 use Johncms\Users\Gender;
 use Johncms\Users\Messenger;
 use Johncms\Users\User;
@@ -27,6 +28,7 @@ use Symfony\Component\HttpFoundation\Response;
 
 final readonly class EditProfileController
 {
+    /** @param iterable<AvatarCatalogProviderInterface> $avatarCatalogs */
     public function __construct(
         private NavChain $navChain,
         private ProfileBreadcrumb $profileBreadcrumb,
@@ -37,6 +39,7 @@ final readonly class EditProfileController
         private Session $session,
         private CurrentUser $currentUser,
         private UserImages $userImages,
+        private iterable $avatarCatalogs,
     ) {
     }
 
@@ -178,6 +181,8 @@ final readonly class EditProfileController
                 'back_url'        => '/profile/' . $context->profileUser->id,
                 'form_action'     => '/profile/' . $context->profileUser->id . '/edit',
                 'has_avatar'      => $hasAvatar,
+                // The catalogue puts the avatar on the profile of whoever opens it.
+                'avatar_catalog'  => $context->isSelf ? $this->avatarCatalogUrl() : '',
                 'field_height'    => $this->currentUser->user()->config->fieldHeight,
                 'user'            => $userArray,
                 'form_data'       => $formData,
@@ -185,6 +190,19 @@ final readonly class EditProfileController
                 'admin_url'       => $context->hasAdminPage ? '/admin/users/' . $context->profileUser->id . '/edit' : '',
             ]
         );
+    }
+
+    /** The first catalogue with something to choose from, or an empty string. */
+    private function avatarCatalogUrl(): string
+    {
+        foreach ($this->avatarCatalogs as $catalog) {
+            $url = $catalog->avatarCatalogUrl();
+            if ($url !== '') {
+                return $url;
+            }
+        }
+
+        return '';
     }
 
     private function renderError(string $message, int $status = 200): ViewResponse

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Profile\Application\Controllers\EditProfileController;
 use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\Modules\Profile\Application\UseCases\GetAccountUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetProfileSectionsUseCase;
@@ -44,6 +45,8 @@ return static function (ContainerConfigurator $container): void {
         ->autowire()
         ->autoconfigure();
 
+    $services->set(EditProfileController::class)->autowire()->public()
+        ->arg('$avatarCatalogs', tagged_iterator('johncms.profile.avatar_catalog_provider'));
     $services->set(GetAccountUseCase::class)->autowire()->public()
         ->arg('$accountRowProviders', tagged_iterator('johncms.profile.account_row_provider'));
     $services->set(GetProfileSectionsUseCase::class)->autowire()->public()
