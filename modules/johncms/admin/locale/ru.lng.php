@@ -1070,7 +1070,7 @@
       'Upload' => 'Загрузить',
       'The category is empty' => 'В категории пусто',
       'A category is offered once there are pictures in it.' => 'Категория появится на сайте, когда в ней будут картинки.',
-      'With the chosen smilies:' => 'С выбранными смайлами:',
+      'Selected: %d' => 'Выбрано: %d',
       'Move to the category' => 'Перенести в категорию',
       'Clear selection' => 'Снять выделение',
       'There are no smilies yet' => 'Смайлов пока нет',

@@ -118,11 +118,7 @@
 }
 
 // While something is chosen, a click anywhere on a tile adds it to the choice.
-.admin-smiley-choice:has(.admin-smiley-tile .form-check-input:checked) .admin-smiley-tile__select {
+.admin-bulk-choice:has(.admin-smiley-tile .form-check-input:checked) .admin-smiley-tile__select {
   width: 100%;
   height: 100%;
-}
-
-.admin-smiley-choice:not(:has(.admin-smiley-tile .form-check-input:checked)) .admin-bulk-bar {
-  display: none;
 }

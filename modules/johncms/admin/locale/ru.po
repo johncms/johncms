@@ -4572,8 +4572,8 @@ msgstr "В категории пусто"
 msgid "A category is offered once there are pictures in it."
 msgstr "Категория появится на сайте, когда в ней будут картинки."
 
-msgid "With the chosen smilies:"
-msgstr "С выбранными смайлами:"
+msgid "Selected: %d"
+msgstr "Выбрано: %d"
 
 msgid "Move to the category"
 msgstr "Перенести в категорию"

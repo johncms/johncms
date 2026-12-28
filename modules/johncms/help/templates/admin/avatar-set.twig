@@ -53,37 +53,48 @@
         </div>
     </form>
 
-    <form method="post" action="{{ bulk_url }}" class="card">
+    <form method="post" action="{{ bulk_url }}" class="admin-bulk-choice" data-bulk-choice>
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        {% if avatars is empty %}
-            {% include '@admin/components/ui/empty-state.twig' with {
-                icon: 'image',
-                title: __('The set is empty'),
-                description: __('The members see a set once there are pictures in it.'),
-            } only %}
-        {% else %}
-            <div class="card-body">
-                <div class="admin-avatar-grid">
-                    {% for avatar in avatars %}
-                        <label class="admin-avatar-tile">
-                            <input type="checkbox" class="form-check-input" name="ids[]" value="{{ avatar.id }}" aria-label="{{ __('Avatar %d')|format(avatar.id) }}">
-                            <img src="{{ avatar.picture }}" alt="" loading="lazy">
-                        </label>
-                    {% endfor %}
+        <div class="card">
+            {% if avatars is empty %}
+                {% include '@admin/components/ui/empty-state.twig' with {
+                    icon: 'image',
+                    title: __('The set is empty'),
+                    description: __('The members see a set once there are pictures in it.'),
+                } only %}
+            {% else %}
+                <div class="card-body">
+                    <div class="admin-avatar-grid">
+                        {% for avatar in avatars %}
+                            <label class="admin-avatar-tile">
+                                <input type="checkbox" class="form-check-input" name="ids[]" value="{{ avatar.id }}" aria-label="{{ __('Avatar %d')|format(avatar.id) }}">
+                                <img src="{{ avatar.picture }}" alt="" loading="lazy">
+                            </label>
+                        {% endfor %}
+                    </div>
                 </div>
-            </div>
-            <div class="card-footer d-flex flex-wrap align-items-center gap-2">
-                <span class="text-body-secondary small">{{ __('With the chosen avatars:') }}</span>
-                {% if targets is not empty %}
-                    <select class="form-select form-select-sm w-auto" name="target" aria-label="{{ __('Move to the set') }}">
-                        {% for target in targets %}<option value="{{ target.id }}">{{ target.name }}</option>{% endfor %}
-                    </select>
-                    <button type="submit" class="btn btn-outline-secondary btn-sm" name="bulk_action" value="move">{{ __('Move') }}</button>
-                {% endif %}
-                <button type="submit" class="btn btn-outline-danger btn-sm" name="bulk_action" value="delete" data-admin-modal>
-                    {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
-                    {{ __('Delete') }}
-                </button>
+            {% endif %}
+        </div>
+        {% if avatars is not empty %}
+            <div class="admin-bulk-bar">
+                <span class="admin-bulk-bar__count" data-count-label="{{ __('Selected: %d') }}"></span>
+                <div class="admin-bulk-bar__actions">
+                    {% if targets is not empty %}
+                        <div class="dropup">
+                            <button type="button" class="btn btn-outline-secondary btn-sm dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{{ __('Move to the set') }}</button>
+                            <ul class="dropdown-menu admin-bulk-bar__sections">
+                                {% for target in targets %}
+                                    <li><button type="submit" class="dropdown-item" name="target" value="{{ target.id }}">{{ target.name }}</button></li>
+                                {% endfor %}
+                            </ul>
+                        </div>
+                    {% endif %}
+                    <button type="submit" class="btn btn-outline-danger btn-sm" name="bulk_action" value="delete" data-admin-modal>
+                        {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                        {{ __('Delete') }}
+                    </button>
+                </div>
+                <button type="reset" class="btn btn-link btn-sm admin-bulk-bar__clear">{{ __('Clear selection') }}</button>
             </div>
         {% endif %}
     </form>

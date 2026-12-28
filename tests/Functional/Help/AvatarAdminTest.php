@@ -104,9 +104,8 @@ final class AvatarAdminTest extends FunctionalTestCase
         $foreign = $this->avatars->catalog->getAvatars($other->id)->firstOrFail();
 
         $this->postForm('/admin/avatars/' . $from->id . '/bulk', [
-            'bulk_action' => 'move',
-            'target'      => (string) $target->id,
-            'ids'         => [(string) $chosen->id, (string) $foreign->id],
+            'target' => (string) $target->id,
+            'ids'    => [(string) $chosen->id, (string) $foreign->id],
         ], $this->admin);
 
         self::assertSame($target->id, $chosen->refresh()->set_id);

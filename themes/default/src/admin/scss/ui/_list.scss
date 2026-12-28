@@ -164,6 +164,11 @@ a.admin-list-name:hover {
   &[hidden] { display: none; }
 }
 
+// Pictures chosen in a plain form (src/admin/js/bulk-choice.ts): the bar is there while one is ticked.
+.admin-bulk-choice:not(:has(input[name="ids[]"]:checked)) .admin-bulk-bar {
+  display: none;
+}
+
 .admin-bulk-bar__count {
   font-weight: 600;
   white-space: nowrap;

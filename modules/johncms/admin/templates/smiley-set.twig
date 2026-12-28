@@ -59,7 +59,7 @@
     </form>
 
     {# A tile opens its smiley; once one is ticked, a click on a tile ticks it, and the bar comes up. #}
-    <form method="post" action="{{ bulk_url }}" class="admin-smiley-choice">
+    <form method="post" action="{{ bulk_url }}" class="admin-bulk-choice" data-bulk-choice>
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
         <div class="card">
             {% if smilies is empty %}
@@ -92,7 +92,7 @@
         </div>
         {% if smilies is not empty %}
             <div class="admin-bulk-bar">
-                <span class="text-body-secondary small">{{ __('With the chosen smilies:') }}</span>
+                <span class="admin-bulk-bar__count" data-count-label="{{ __('Selected: %d') }}"></span>
                 <div class="admin-bulk-bar__actions">
                     <button type="submit" class="btn btn-outline-secondary btn-sm" name="bulk_action" value="hide">
                         {% include '@admin/components/ui/icon.twig' with {name: 'eye-off', size: 14} only %}

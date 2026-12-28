@@ -3764,7 +3764,7 @@ msgid "A category is offered once there are pictures in it."
 msgstr ""
 
 #: modules/johncms/admin/templates/smiley-set.twig:95
-msgid "With the chosen smilies:"
+msgid "Selected: %d"
 msgstr ""
 
 #: modules/johncms/admin/templates/smiley-set.twig:107
