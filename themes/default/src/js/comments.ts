@@ -106,7 +106,7 @@ function ownWords(comment: HTMLElement): (string | Element)[] {
   const body = required(comment, '[data-comment-body]', HTMLElement).cloneNode(true) as HTMLElement;
   body.querySelectorAll('blockquote').forEach(quote => quote.remove());
   // A smiley counts as one character: a mark of the private area stands in for it until the text is cut.
-  const smilies = [...body.querySelectorAll('img.smiley')];
+  const smilies = [...body.querySelectorAll('img.smiley')].map(smiley => smiley.closest('picture') ?? smiley);
   for (const smiley of smilies) smiley.replaceWith(SMILEY_MARK);
   const text = body.textContent.replace(/\s+/g, ' ').trim();
   const cut = text.length > 80 ? text.slice(0, 80).trimEnd() + '…' : text;

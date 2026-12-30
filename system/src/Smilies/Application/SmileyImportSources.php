@@ -5,14 +5,16 @@ declare(strict_types=1);
 namespace Johncms\Smilies\Application;
 
 use Johncms\Smilies\Application\DTO\SmileyImportSourceDTO;
+use Johncms\Smilies\ShippedSmilies;
 use Johncms\Smilies\SmileyCodeFormat;
 use Johncms\Smilies\SmileyFolders;
 use Johncms\System\i18n\LocalizedText;
 use Johncms\System\i18n\MessageTranslations;
 
 /**
- * Where the smilies are filled from: the folders of public/assets/emoticons, those the CMS ships
- * and those the administrator added, which the site read the smilies from up to 10.0.
+ * Where the smilies are filled from: the sets the CMS ships, and the folders of
+ * public/assets/emoticons, which the site read the smilies from up to 10.0. Of those folders the
+ * pictures the administrator added are taken, and the former ones of the CMS that nothing replaces.
  */
 final readonly class SmileyImportSources
 {
@@ -20,6 +22,7 @@ final readonly class SmileyImportSources
 
     public function __construct(
         private SmileyFolders $folders,
+        private ShippedSmilies $shipped,
         private MessageTranslations $translations,
         private LocalizedText $localizedText,
     ) {
@@ -28,12 +31,15 @@ final readonly class SmileyImportSources
     /** @return list<string> The keys of the sources, without the names that take long to collect. */
     public function keys(): array
     {
-        return array_map(self::key(...), array_keys($this->folders->pictures()));
+        return [
+            ...array_map(self::shippedKey(...), array_keys($this->shipped->sets())),
+            ...array_map(self::key(...), array_keys($this->folders->pictures())),
+        ];
     }
 
     /**
-     * In the order the editor showed them: the simple ones, the categories by their names, those
-     * of the staff.
+     * The shipped ones, then the folders in the order the editor showed them: the simple ones, the
+     * categories by their names, those of the staff.
      *
      * @return list<SmileyImportSourceDTO>
      */
@@ -45,13 +51,16 @@ final readonly class SmileyImportSources
         $staff = [];
 
         foreach ($this->folders->pictures() as $folder => $files) {
+            $codes = $this->codes($folder, $files);
             $source = new SmileyImportSourceDTO(
                 key: self::key($folder),
                 names: $names[basename($folder)] ?? [
                     (string) config('johncms.lng', 'en') => mb_substr(mb_scrub(ucfirst(basename($folder))), 0, self::NAME_LENGTH),
                 ],
                 staff: $folder === SmileyFolders::ADMIN,
-                files: $this->codes($folder, $files),
+                files: $codes,
+                // The former pictures of the CMS are kept for the texts that hold them.
+                active: array_any(array_keys($codes), fn (string $file): bool => ! $this->shipped->isRetired($file)),
             );
             if ($folder === SmileyFolders::SIMPLY) {
                 $simple[] = $source;
@@ -63,7 +72,44 @@ final readonly class SmileyImportSources
         }
         ksort($categories, SORT_NATURAL | SORT_FLAG_CASE);
 
-        return [...$simple, ...array_values($categories), ...$staff];
+        return [...$this->shipped($names), ...$simple, ...array_values($categories), ...$staff];
+    }
+
+    /**
+     * @param array<string, array<string, string>> $names By the folder.
+     * @return list<SmileyImportSourceDTO>
+     */
+    private function shipped(array $names): array
+    {
+        $sources = [];
+        foreach ($this->shipped->sets() as $folder => $smilies) {
+            $files = [];
+            $aliases = [];
+            $stills = [];
+            foreach ($smilies as $name => $formerCodes) {
+                $file = $this->shipped->picture($folder, $name);
+                $files[$file] = ':' . $name . ':';
+                $aliases[$file] = $formerCodes;
+                $stills[$file] = $this->shipped->still($folder, $name);
+            }
+
+            $sources[] = new SmileyImportSourceDTO(
+                key: self::shippedKey($folder),
+                names: $names[$folder],
+                staff: $folder === SmileyFolders::ADMIN,
+                files: $files,
+                shipped: true,
+                aliases: $aliases,
+                stills: $stills,
+            );
+        }
+
+        return $sources;
+    }
+
+    private static function shippedKey(string $folder): string
+    {
+        return 'shipped:' . $folder;
     }
 
     private static function key(string $folder): string
@@ -80,9 +126,13 @@ final readonly class SmileyImportSources
     {
         $codes = [];
         foreach ($files as $file) {
+            $path = $this->folders->path($folder, $file);
+            if ($this->shipped->isReplaced($path)) {
+                continue;
+            }
             $name = mb_scrub(pathinfo($file, PATHINFO_FILENAME));
             $code = $folder === SmileyFolders::SIMPLY ? ':' . $name : ':' . $name . ':';
-            $codes[$this->folders->path($folder, $file)] = mb_strlen($code) > SmileyCodeFormat::MAX_LENGTH ? SmileyCodeFormat::fromFileName($file) : $code;
+            $codes[$path] = mb_strlen($code) > SmileyCodeFormat::MAX_LENGTH ? SmileyCodeFormat::fromFileName($file) : $code;
         }
 
         return $codes;

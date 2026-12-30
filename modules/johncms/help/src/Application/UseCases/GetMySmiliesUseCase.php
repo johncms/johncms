@@ -20,7 +20,7 @@ final readonly class GetMySmiliesUseCase
         return count($this->smilies->picked());
     }
 
-    /** @return list<array{key: string, code: string, alias: string, picture: string}> */
+    /** @return list<array{key: string, code: string, alias: string, picture: string, motion: string}> */
     public function getPage(int $limit, int $offset): array
     {
         return array_map(
@@ -28,7 +28,8 @@ final readonly class GetMySmiliesUseCase
                 'key'     => SmileyCodeFormat::toKey($smiley->code),
                 'code'    => $smiley->code,
                 'alias'   => $smiley->aliases[0] ?? '',
-                'picture' => $smiley->url,
+                'picture' => $smiley->stillUrl(),
+                'motion'  => $smiley->still === null ? '' : $smiley->url,
             ],
             array_slice($this->smilies->picked(), $offset, $limit),
         );

@@ -38,6 +38,7 @@ final readonly class SmileyPickerController
                         static fn(SmileyDTO $smiley): array => [
                             'code'    => $smiley->code,
                             'url'     => $smiley->url,
+                            'still'   => $smiley->still,
                             'aliases' => $smiley->aliases,
                         ],
                         $set->smilies,

@@ -46,7 +46,7 @@ final readonly class DeleteSmiliesUseCase
     private function delete(Collection $smilies, callable $delete): void
     {
         $this->transactions->run(function () use ($smilies, $delete): void {
-            $paths = $smilies->map(static fn (Smiley $smiley): string => $smiley->path)->all();
+            $paths = $smilies->flatMap(static fn (Smiley $smiley): array => array_filter([$smiley->path, $smiley->still]))->all();
             $delete();
             $this->map->refresh();
             $this->transactions->afterCommit(fn () => $this->files->delete($paths));

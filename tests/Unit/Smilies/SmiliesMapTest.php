@@ -42,7 +42,7 @@ final class SmiliesMapTest extends SmiliesTestCase
         $sets = $this->map()->sets(withAdminSmilies: false);
 
         self::assertSame([1, 2], array_column($sets, 'id'));
-        self::assertSame([['code' => ':kot:', 'path' => 'kot.gif', 'aliases' => [':кот:', ':cat:']]], $sets[1]['smilies']);
+        self::assertSame([['code' => ':kot:', 'path' => 'kot.gif', 'still' => null, 'aliases' => [':кот:', ':cat:']]], $sets[1]['smilies']);
         self::assertSame([1, 2, 5], array_column($this->map()->sets(withAdminSmilies: true), 'id'));
     }
 

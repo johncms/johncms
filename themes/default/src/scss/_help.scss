@@ -126,6 +126,9 @@
 
 .site-help-sets--smilies .site-help-set__previews { block-size: 3.25rem; flex-wrap: nowrap; }
 .site-help-sets--smilies .site-help-set__previews img { max-block-size: 2rem; max-inline-size: 2.25rem; }
+// The credit the licence of the shipped smilies asks for.
+.site-help-credit { margin: 1rem 0 0; color: var(--fg-dim); font-size: .75rem; }
+
 .site-help-sets--avatars .site-help-set__previews { flex-wrap: nowrap; }
 .site-help-sets--avatars .site-help-set__previews img { inline-size: 2.5rem; block-size: 2.5rem; border-radius: .375rem; }
 
@@ -169,7 +172,8 @@
     transition: background-color .12s, border-color .12s, color .12s;
   }
   &__picture { display: grid; place-items: center; min-block-size: 2.75rem; }
-  &__picture img { max-inline-size: 100%; }
+  &__picture img { max-inline-size: 100%; max-block-size: 3rem; }
+  &__picture img[data-motion] { inline-size: 3rem; block-size: 3rem; }
   &__code { max-inline-size: 100%; color: var(--fg); font-family: var(--bs-font-monospace); font-size: .75rem; overflow-wrap: anywhere; }
   &__alias { max-inline-size: 100%; color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; overflow-wrap: anywhere; }
   &__state { color: var(--accent); font-size: .6875rem; font-weight: 600; }

@@ -22,7 +22,7 @@ final readonly class VisitorSmilies
     public const string URL = '/smilies/picker';
 
     /** Raised when the shape of the answer changes, so that no browser keeps the old one. */
-    private const int FORMAT = 2;
+    private const int FORMAT = 3;
 
     public function __construct(
         private SmileyPicker $picker,

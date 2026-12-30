@@ -43,7 +43,12 @@ final readonly class ReactionsController
         }
 
         $reactions = array_map(
-            static fn (ReactionDTO $reaction): array => ['code' => $reaction->code, 'picture' => $reaction->picture, 'title' => $reaction->title],
+            static fn (ReactionDTO $reaction): array => [
+                'code'    => $reaction->code,
+                'picture' => $reaction->picture,
+                'still'   => $reaction->still,
+                'title'   => $reaction->title,
+            ],
             array_values($this->catalog->all()),
         );
 

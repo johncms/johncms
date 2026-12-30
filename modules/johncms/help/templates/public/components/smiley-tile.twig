@@ -7,6 +7,7 @@
     @var value      string
     @var disabled   bool              The checkbox cannot be ticked, see state.
     @var src        string            URL of the picture.
+    @var motion     string            URL of the animated picture shown under the pointer, '' when src moves itself.
     @var code       string            The code typed in a message.
     @var alias      string            Another code of the smiley, '' when it has none.
     @var state      string            Why the tile cannot be ticked, '' otherwise.
@@ -21,7 +22,7 @@
         </span>
     {% endif %}
     <span class="site-help-smiley__picture">
-        <img src="{{ src }}" alt="{{ code }}" loading="lazy">
+        <img src="{{ src }}" alt="{{ code }}" loading="lazy"{% if motion %} data-motion="{{ motion }}"{% endif %}>
     </span>
     <span class="site-help-smiley__code">{{ code }}</span>
     {% if alias %}<span class="site-help-smiley__alias">{{ alias }}</span>{% endif %}

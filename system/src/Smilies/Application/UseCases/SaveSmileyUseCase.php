@@ -55,15 +55,16 @@ final readonly class SaveSmileyUseCase
         }
 
         $formerPath = $smiley->path;
+        $formerFiles = array_filter([$smiley->path, $smiley->still]);
         $path = $form->picture === null ? $formerPath : $this->storePicture($form->picture);
 
         try {
-            $this->transactions->run(function () use ($smiley, $form, $main, $others, $path, $formerPath): void {
+            $this->transactions->run(function () use ($smiley, $form, $main, $others, $path, $formerPath, $formerFiles): void {
                 $this->repository->updateSmiley($smiley, $form->setId, $path, $form->active);
                 $this->repository->replaceCodes($smiley->id, $main, $others);
                 $this->map->refresh();
                 if ($path !== $formerPath) {
-                    $this->transactions->afterCommit(fn () => $this->files->delete([$formerPath]));
+                    $this->transactions->afterCommit(fn () => $this->files->delete($formerFiles));
                 }
             });
         } catch (Throwable $exception) {

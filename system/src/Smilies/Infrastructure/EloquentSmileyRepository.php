@@ -85,17 +85,25 @@ final class EloquentSmileyRepository implements SmileyRepositoryInterface
         return Smiley::query()->with('codes')->find($id);
     }
 
-    public function addSmiley(int $setId, string $path, string $code): Smiley
+    public function addSmiley(int $setId, string $path, string $code, array $otherCodes = [], ?string $still = null): Smiley
     {
-        $smiley = Smiley::query()->create(['set_id' => $setId, 'path' => $path, 'active' => true]);
+        $smiley = Smiley::query()->create(['set_id' => $setId, 'path' => $path, 'still' => $still, 'active' => true]);
         $this->addCode($smiley->id, $code, true);
+        foreach ($otherCodes as $otherCode) {
+            $this->addCode($smiley->id, $otherCode, false);
+        }
 
         return $smiley;
     }
 
     public function updateSmiley(Smiley $smiley, int $setId, string $path, bool $active): void
     {
-        $smiley->update(['set_id' => $setId, 'path' => $path, 'active' => $active]);
+        $smiley->update([
+            'set_id' => $setId,
+            'path'   => $path,
+            'still'  => $path === $smiley->path ? $smiley->still : null,
+            'active' => $active,
+        ]);
     }
 
     public function replaceCodes(int $smileyId, string $main, array $others): void

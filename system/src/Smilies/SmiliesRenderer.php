@@ -42,17 +42,37 @@ final class SmiliesRenderer implements SmiliesRendererInterface, ResetInterface
 
         $smilies = $this->smilies->get();
         $urls = $withAdminSmilies ? array_merge($smilies['usr'], $smilies['adm']) : $smilies['usr'];
-        $homeUrl = rtrim((string) (config('johncms')['homeurl'] ?? ''), '/');
+        $stills = $this->smilies->stills();
 
-        return $this->html[$key] = array_map(
-            // A picture on a disk of its own has a whole address already.
-            static fn(string $url): string => '<img class="smiley" src="' . htmlspecialchars(str_starts_with($url, '/') ? $homeUrl . $url : $url) . '" alt="" />',
-            $urls
-        );
+        return $this->html[$key] = array_map(fn (string $url): string => $this->picture($url, $stills[$url] ?? null), $urls);
     }
 
     public function reset(): void
     {
         $this->html = [];
+    }
+
+    /**
+     * A smiley that has a still picture is a shipped one: drawn larger than it is shown, for the
+     * dense screens, and still for those who asked their system for less motion.
+     */
+    private function picture(string $url, ?string $still): string
+    {
+        if ($still === null) {
+            return '<img class="smiley" src="' . $this->address($url) . '" alt="" />';
+        }
+
+        // Without the address of the site: when that says http and the page is open over https, the
+        // browser corrects a plain image but blocks one inside <picture>.
+        return '<picture><source srcset="' . htmlspecialchars($still) . '" media="(prefers-reduced-motion: reduce)" />'
+            . '<img class="smiley smiley--emoji" src="' . htmlspecialchars($url) . '" alt="" /></picture>';
+    }
+
+    private function address(string $url): string
+    {
+        $homeUrl = rtrim((string) (config('johncms')['homeurl'] ?? ''), '/');
+
+        // A picture on a disk of its own has a whole address already.
+        return htmlspecialchars(str_starts_with($url, '/') ? $homeUrl . $url : $url);
     }
 }

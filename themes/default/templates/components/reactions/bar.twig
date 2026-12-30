@@ -22,11 +22,12 @@
             {% set reaction = chip.reaction %}
             <button type="button" class="site-reactions__chip{{ chip.mine ? ' site-reactions__chip--mine' }}{{ loop.index > bar.visible ? ' site-reactions__chip--folded' }}"
                     data-reaction="{{ reaction.code }}" data-reaction-picture="{{ reaction.picture }}" data-reaction-title="{{ reaction.title }}"
+                    {%- if reaction.still != reaction.picture %} data-reaction-dense{% endif %}
                     data-reaction-count="{{ chip.count }}"
                     aria-pressed="{{ chip.mine ? 'true' : 'false' }}"
                     {%- if not bar.canReact %} aria-disabled="true"{% endif %}
                     aria-label="{{ reaction.title }}: {{ chip.count }}">
-                <img class="site-reactions__picture" src="{{ reaction.picture }}" alt="" loading="lazy">
+                <img class="site-reactions__picture" src="{{ reaction.still }}" alt="" loading="lazy">
                 {% if chip.faces %}
                     <span class="site-reactions__faces" aria-hidden="true">
                         {%- for face in chip.faces -%}

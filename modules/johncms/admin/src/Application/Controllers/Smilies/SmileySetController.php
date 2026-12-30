@@ -68,7 +68,7 @@ final readonly class SmileySetController
                 ->getSmilies($id, $pagination->getPerPage(), $pagination->getOffset())
                 ->map(fn (Smiley $smiley): array => [
                     'id'      => $smiley->id,
-                    'picture' => $this->files->url($smiley->path),
+                    'picture' => $this->files->url($smiley->stillPath()),
                     'code'    => $smiley->mainCode(),
                     'others'  => $smiley->otherCodes(),
                     'active'  => $smiley->active,

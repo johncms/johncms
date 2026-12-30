@@ -75,6 +75,13 @@ describe('the text of the form', () => {
         expect(picture.getAttribute('alt')).toBe(':cat:');
     });
 
+    it('fits a smiley drawn for the dense screens into the line', async () => {
+        await createEditor({data: '<p>:joy: :cat:</p>', sets: [...SETS, {id: '9', title: 'New', smilies: [{code: ':joy:', url: '/s/joy.webp', still: '/s/joy-still.webp'}]}]});
+
+        const pictures = [...editor.ui.view.editable.element.querySelectorAll('.site-smiley img')];
+        expect(pictures.map(picture => picture.classList.contains('site-smiley__picture--emoji'))).toEqual([true, false]);
+    });
+
     it('keeps the codes of a block of code as characters', async () => {
         await createEditor({data: '<pre><code class="language-plaintext">:) :cat:</code></pre>'});
 

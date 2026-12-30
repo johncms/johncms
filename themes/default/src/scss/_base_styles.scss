@@ -251,3 +251,11 @@ img.smiley {
   max-inline-size: 100%;
   vertical-align: baseline;
 }
+
+// A shipped smiley is drawn at 128 pixels for the dense screens and takes the height of a line.
+img.smiley--emoji {
+  block-size: 1.5em;
+  inline-size: 1.5em;
+  object-fit: contain;
+  vertical-align: -.375em;
+}

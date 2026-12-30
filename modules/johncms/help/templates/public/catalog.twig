@@ -4,6 +4,7 @@
     @var kind     string     smilies or avatars: the size of the pictures and the words of the counts.
     @var sets     array[]    url, name, count, previews (picture URLs).
     @var total    int        Pictures in all the sets together.
+    @var credit   bool       Whether the smilies the CMS ships are among them; not set for avatars.
     @var personal array|null url, count, max: the member's own set of smilies; null for a guest and for avatars.
 #}
 {% extends '@theme/layouts/default.twig' %}
@@ -72,6 +73,9 @@
                     </a>
                 {% endfor %}
             </div>
+            {% if credit|default(false) %}
+                <p class="site-help-credit"><a href="https://googlefonts.github.io/noto-emoji-animation/" rel="noopener">Animated Noto Emoji</a>, Google, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a></p>
+            {% endif %}
         {% endif %}
     </div>
 {% endblock %}

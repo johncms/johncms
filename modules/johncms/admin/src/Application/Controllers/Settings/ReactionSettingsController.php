@@ -61,7 +61,7 @@ final readonly class ReactionSettingsController
         $candidates = $this->catalog->candidates();
         $chosen = [];
         foreach ($this->catalog->all() as $reaction) {
-            $chosen[] = ['code' => $reaction->code, 'picture' => $reaction->picture];
+            $chosen[] = ['code' => $reaction->code, 'picture' => $reaction->still];
         }
         $offered = [];
         foreach ($candidates as $code => $picture) {

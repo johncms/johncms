@@ -42,7 +42,7 @@ final class ReactionCatalogTest extends SmiliesTestCase
         $reactions = $this->catalog()->all();
 
         self::assertSame([':ura:', ':D'], array_keys($reactions));
-        self::assertEquals(new ReactionDTO(code: ':ura:', picture: '/upload/ura.gif', title: 'ura'), $reactions[':ura:']);
+        self::assertEquals(new ReactionDTO(code: ':ura:', picture: '/upload/ura.gif', title: 'ura', still: '/upload/ura.gif'), $reactions[':ura:']);
         self::assertSame(':ura:', $this->catalog()->quick()?->code);
     }
 

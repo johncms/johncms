@@ -39,6 +39,7 @@ final readonly class SmileyPicker
                         code: $smiley['code'],
                         url: $this->map->url($smiley['path']),
                         aliases: $smiley['aliases'],
+                        still: $smiley['still'] === null ? null : $this->map->url($smiley['still']),
                     ),
                     $set['smilies'],
                 ),

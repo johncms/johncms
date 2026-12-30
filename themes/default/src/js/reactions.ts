@@ -33,6 +33,8 @@ interface Reaction {
   code: string;
   title: string;
   picture: string;
+  /** The picture without the motion, the same one when there is none. */
+  still: string;
 }
 
 let catalogRequest: Promise<Reaction[]> | null = null;
@@ -201,10 +203,12 @@ document.addEventListener('live-list:update', () => {
 
 // A smiley in a panel, in a frame of a fixed size: the panel keeps its height whatever the picture,
 // so nothing moves under the pointer. A small picture keeps its size (pixel art blurs when scaled
-// up), a large one shrinks into the frame.
-function preview(src: string, alt: string): HTMLElement {
+// up), a large one shrinks into the frame. A shipped one is drawn for the dense screens and shown at
+// half its size.
+function preview(src: string, alt: string, dense: boolean): HTMLElement {
   const frame = document.createElement('span');
   frame.className = 'site-reactions-preview';
+  frame.classList.toggle('site-reactions-preview--dense', dense);
   const image = new Image();
   image.alt = alt;
   image.decoding = 'async';
@@ -246,7 +250,7 @@ async function openPicker(bar: HTMLElement, button: HTMLElement): Promise<void> 
   const lensTitle = document.createElement('span');
   lensTitle.className = 'site-reactions-picker__title';
   const showInLens = (reaction: Reaction) => {
-    lens.replaceChildren(preview(reaction.picture, ''), lensTitle);
+    lens.replaceChildren(preview(reaction.picture, '', reaction.still !== reaction.picture), lensTitle);
     lensTitle.textContent = reaction.title;
   };
 
@@ -263,7 +267,7 @@ async function openPicker(bar: HTMLElement, button: HTMLElement): Promise<void> 
     item.setAttribute('aria-label', reaction.title);
     item.setAttribute('aria-pressed', reaction.code === mine ? 'true' : 'false');
     const image = new Image();
-    image.src = reaction.picture;
+    image.src = reaction.still;
     image.alt = '';
     item.append(image);
     item.addEventListener('pointerenter', () => showInLens(reaction));
@@ -309,7 +313,7 @@ function openCard(chip: HTMLElement): void {
   count.className = 'site-reactions-card__count';
   count.textContent = chip.dataset.reactionCount ?? '';
   title.append(name, count);
-  head.append(preview(chip.dataset.reactionPicture ?? '', chip.dataset.reactionTitle ?? ''), title);
+  head.append(preview(chip.dataset.reactionPicture ?? '', chip.dataset.reactionTitle ?? '', chip.hasAttribute('data-reaction-dense')), title);
 
   const people = document.createElement('div');
   people.className = 'site-reactions-card__people';

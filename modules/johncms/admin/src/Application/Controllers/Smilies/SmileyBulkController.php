@@ -111,7 +111,7 @@ final readonly class SmileyBulkController
             'smilies'   => $chosen
                 ->map(fn (Smiley $smiley): array => [
                     'id'      => $smiley->id,
-                    'picture' => $this->files->url($smiley->path),
+                    'picture' => $this->files->url($smiley->stillPath()),
                     'code'    => $smiley->mainCode(),
                 ])
                 ->values()

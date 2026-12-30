@@ -23,20 +23,23 @@ use Symfony\Contracts\Service\ResetInterface;
  *     id: int,
  *     names: array<string, string>,
  *     staff: bool,
- *     smilies: list<array{code: string, path: string, aliases: list<string>}>,
+ *     smilies: list<array{code: string, path: string, still: string|null, aliases: list<string>}>,
  * }
  * @phpstan-type Pictures array{usr: array<string, string>, adm: array<string, string>}
  */
 final class SmiliesMap implements ResetInterface
 {
-    private const string CACHE_KEY = 'smilies_map';
+    private const string CACHE_KEY = 'smilies_map_2';
     private const string CACHE_TAG = 'smilies';
 
-    /** @var array{pictures: Pictures, sets: list<OfferedSet>}|null */
+    /** @var array{pictures: Pictures, stills: array<string, string>, sets: list<OfferedSet>}|null */
     private ?array $map = null;
 
     /** @var Pictures|null */
     private ?array $urls = null;
+
+    /** @var array<string, string>|null */
+    private ?array $stills = null;
 
     public function __construct(
         private readonly SmileyRepositoryInterface $repository,
@@ -58,6 +61,24 @@ final class SmiliesMap implements ResetInterface
             fn (array $paths): array => array_map($this->files->url(...), $paths),
             $this->map()['pictures'],
         );
+    }
+
+    /**
+     * The address of the picture without the motion, by the address of the animated one. A picture
+     * that has none is not here.
+     *
+     * @return array<string, string>
+     */
+    public function stills(): array
+    {
+        if ($this->stills === null) {
+            $this->stills = [];
+            foreach ($this->map()['stills'] as $path => $still) {
+                $this->stills[$this->files->url($path)] = $this->files->url($still);
+            }
+        }
+
+        return $this->stills;
     }
 
     /**
@@ -101,6 +122,7 @@ final class SmiliesMap implements ResetInterface
     {
         $this->map = null;
         $this->urls = null;
+        $this->stills = null;
     }
 
     private function forget(): void
@@ -109,23 +131,27 @@ final class SmiliesMap implements ResetInterface
         $this->cache->invalidateTags(self::CACHE_TAG);
     }
 
-    /** @return array{pictures: Pictures, sets: list<OfferedSet>} */
+    /** @return array{pictures: Pictures, stills: array<string, string>, sets: list<OfferedSet>} */
     private function map(): array
     {
         return $this->map ??= $this->cache->rememberForever(self::CACHE_KEY, $this->build(...), [self::CACHE_TAG]);
     }
 
-    /** @return array{pictures: Pictures, sets: list<OfferedSet>} */
+    /** @return array{pictures: Pictures, stills: array<string, string>, sets: list<OfferedSet>} */
     private function build(): array
     {
         $sets = $this->repository->getSetsWithSmilies();
         $offered = [];
         $pictures = ['usr' => [], 'adm' => []];
+        $stills = [];
         $cyrillic = ['usr' => [], 'adm' => []];
 
         foreach ($sets as $set) {
             $group = $set->staff ? 'adm' : 'usr';
             foreach ($set->smilies as $smiley) {
+                if ($smiley->still !== null) {
+                    $stills[$smiley->path] = $smiley->still;
+                }
                 foreach ($smiley->codes as $code) {
                     $pictures[$group][$code->code] = $smiley->path;
                     $spelling = SmileyCodeFormat::cyrillic($code->code);
@@ -142,6 +168,7 @@ final class SmiliesMap implements ResetInterface
         return [
             // A code that was given wins over the Cyrillic spelling of another one.
             'pictures' => ['usr' => $pictures['usr'] + $cyrillic['usr'], 'adm' => $pictures['adm'] + $cyrillic['adm']],
+            'stills'   => $stills,
             'sets'     => array_values(array_filter($offered, static fn (array $set): bool => $set['smilies'] !== [])),
         ];
     }
@@ -159,6 +186,7 @@ final class SmiliesMap implements ResetInterface
                     ->map(static fn (Smiley $smiley): array => [
                         'code'    => $smiley->mainCode(),
                         'path'    => $smiley->path,
+                        'still'   => $smiley->still,
                         'aliases' => array_values(array_unique(array_filter([
                             SmileyCodeFormat::cyrillic($smiley->mainCode()),
                             ...$smiley->otherCodes(),

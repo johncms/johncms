@@ -176,7 +176,7 @@ msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
-#: modules/johncms/help/templates/public/catalog.twig:20
+#: modules/johncms/help/templates/public/catalog.twig:21
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
@@ -191,7 +191,7 @@ msgid "Smilies for messages and your own set of favourites"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
-#: modules/johncms/help/templates/public/catalog.twig:22
+#: modules/johncms/help/templates/public/catalog.twig:23
 #: modules/johncms/help/templates/public/smilies-list.twig:20
 #, php-format
 msgid "%s smiley"
@@ -211,7 +211,7 @@ msgid "You are not logged in"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
-#: modules/johncms/help/templates/public/catalog.twig:38
+#: modules/johncms/help/templates/public/catalog.twig:39
 #: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
 msgstr ""
@@ -365,7 +365,7 @@ msgid_plural "%d avatars will be deleted. This cannot be undone."
 msgstr[0] ""
 
 #: modules/johncms/help/templates/public/avatar-list.twig:26
-#: modules/johncms/help/templates/public/catalog.twig:54
+#: modules/johncms/help/templates/public/catalog.twig:55
 #: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
 msgstr ""
@@ -374,7 +374,7 @@ msgstr ""
 msgid "Choose an avatar to put it on your profile"
 msgstr ""
 
-#: modules/johncms/help/templates/public/catalog.twig:18
+#: modules/johncms/help/templates/public/catalog.twig:19
 msgid "%s set"
 msgid_plural "%s sets"
 msgstr[0] ""
@@ -484,7 +484,7 @@ msgstr ""
 msgid "Tick the smilies to take them out of your set"
 msgstr ""
 
-#: modules/johncms/help/templates/public/my-smilies-list.twig:59
+#: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
 msgstr ""
 
@@ -492,10 +492,10 @@ msgstr ""
 msgid "Tick the smilies to add them to your set"
 msgstr ""
 
-#: modules/johncms/help/templates/public/smilies-list.twig:56
+#: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
 msgstr ""
 
-#: modules/johncms/help/templates/public/smilies-list.twig:65
+#: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
 msgstr ""

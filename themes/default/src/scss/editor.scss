@@ -183,8 +183,8 @@
     &:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 
     img {
-      max-inline-size: 3rem;
-      max-block-size: 3rem;
+      max-inline-size: min(3rem, 100%);
+      max-block-size: 2.25rem;
       object-fit: contain;
     }
   }
@@ -194,3 +194,4 @@
 
 // A smiley inside the text is its picture, standing on the line as it does on the page.
 .site-editor .ck-content .site-smiley__picture { max-inline-size: 100%; vertical-align: baseline; }
+.site-editor .ck-content .site-smiley__picture--emoji { block-size: 1.5em; inline-size: 1.5em; vertical-align: -.375em; }

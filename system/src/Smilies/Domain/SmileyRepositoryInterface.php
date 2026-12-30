@@ -55,8 +55,13 @@ interface SmileyRepositoryInterface
 
     public function findSmiley(int $id): ?Smiley;
 
-    public function addSmiley(int $setId, string $path, string $code): Smiley;
+    /**
+     * @param list<string> $otherCodes
+     * @param string|null  $still      The path of the same picture without the motion.
+     */
+    public function addSmiley(int $setId, string $path, string $code, array $otherCodes = [], ?string $still = null): Smiley;
 
+    /** A new picture takes the place of the still one as well. */
     public function updateSmiley(Smiley $smiley, int $setId, string $path, bool $active): void;
 
     /**

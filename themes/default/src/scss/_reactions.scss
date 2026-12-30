@@ -125,6 +125,7 @@
 
   // As large as the picture is, never larger, and never past the frame.
   img { max-inline-size: 100%; max-block-size: 100%; object-fit: contain; }
+  &--dense img { inline-size: 4rem; block-size: 4rem; }
 }
 
 .site-reactions-picker {

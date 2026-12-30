@@ -3,6 +3,7 @@ import type {
   CommandExecuteEvent, Locale, MentionFeed, MentionFeedItem, ModelRange, ObservableChangeEvent, ViewDocumentKeyDownEvent,
 } from 'ckeditor5';
 import { required } from '../dom';
+import '../smiley-motion';
 import { SmileyEditing } from './smiley-editing';
 import type { Smiley, SmileySet } from './smiley-editing';
 
@@ -27,6 +28,8 @@ interface SmileySuggestion {
   id: string;
   text: string;
   url: string;
+  /** What the list of suggestions shows. */
+  still?: string;
 }
 
 /**
@@ -184,7 +187,8 @@ class SmileyPanelView extends View {
     button.addEventListener('click', () => this.onPick(smiley));
 
     const picture = document.createElement('img');
-    picture.src = smiley.url;
+    picture.src = smiley.still ?? smiley.url;
+    if (smiley.still) picture.dataset.motion = smiley.url;
     picture.alt = '';
     picture.loading = 'lazy';
     picture.decoding = 'async';
@@ -350,7 +354,7 @@ function suggestSmilies(sets: SmileySet[], query: string): SmileySuggestion[] {
   return found
     .sort((a, b) => a.rank - b.rank)
     .slice(0, SUGGESTIONS)
-    .map(({ smiley }) => ({ id: smiley.code, text: smiley.code, url: smiley.url }));
+    .map(({ smiley }) => ({ id: smiley.code, text: smiley.code, url: smiley.url, still: smiley.still ?? undefined }));
 }
 
 /** One suggestion: the picture and the code. Text only, never HTML of the server. */
@@ -362,7 +366,7 @@ function renderSuggestion(feedItem: MentionFeedItem): HTMLElement {
 
   const picture = document.createElement('img');
   picture.className = 'site-smiley-suggestion__picture';
-  picture.src = item.url;
+  picture.src = item.still ?? item.url;
   picture.alt = '';
 
   const code = document.createElement('span');

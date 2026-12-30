@@ -76,7 +76,7 @@ final readonly class ReactionNotifier
     {
         $existing = $this->unreadWith($subject, $userId);
         if ($existing !== null) {
-            $this->notifications->updateFields($existing->id, ['picture' => $reaction->picture] + $existing->fields, raise: false);
+            $this->notifications->updateFields($existing->id, ['picture' => $reaction->still] + $existing->fields, raise: false);
         }
     }
 
@@ -192,7 +192,7 @@ final readonly class ReactionNotifier
             'users'       => $members,
             'ids'         => $ids,
             'count'       => $count,
-            'picture'     => $reaction->picture,
+            'picture'     => $reaction->still,
             'place_title' => $subject->title,
             'url'         => $subject->url,
         ];

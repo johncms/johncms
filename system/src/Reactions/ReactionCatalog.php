@@ -28,10 +28,16 @@ final readonly class ReactionCatalog
     {
         // The smilies of the staff are left out: a reaction is open to every member.
         $pictures = $this->smilies->get()['usr'];
+        $stills = $this->smilies->stills();
         $reactions = [];
         foreach ($this->settings->allowed() as $code) {
             if (isset($pictures[$code])) {
-                $reactions[$code] = new ReactionDTO(code: $code, picture: $pictures[$code], title: trim($code, ':'));
+                $reactions[$code] = new ReactionDTO(
+                    code: $code,
+                    picture: $pictures[$code],
+                    title: trim($code, ':'),
+                    still: $stills[$pictures[$code]] ?? $pictures[$code],
+                );
             }
         }
 
@@ -57,7 +63,7 @@ final readonly class ReactionCatalog
      * A reaction that is allowed already is among them by the code it was allowed with, though the
      * smiley has been hidden or given another main code since.
      *
-     * @return array<string, string> The address of the picture by the code.
+     * @return array<string, string> The address of the still picture by the code.
      */
     public function candidates(): array
     {
@@ -71,6 +77,8 @@ final readonly class ReactionCatalog
             }
         }
 
-        return array_flip($codes);
+        $stills = $this->smilies->stills();
+
+        return array_map(static fn (string $picture): string => $stills[$picture] ?? $picture, array_flip($codes));
     }
 }

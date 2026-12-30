@@ -47,6 +47,7 @@ final readonly class SmiliesCatalogController
                 'page_title' => $title,
                 'kind'       => 'smilies',
                 'sets'       => $sets,
+                'credit'     => $this->userSmilies->hasShipped(),
                 'total'      => array_sum(array_column($sets, 'count')),
                 'personal'   => $this->currentUser->isValid()
                     ? [

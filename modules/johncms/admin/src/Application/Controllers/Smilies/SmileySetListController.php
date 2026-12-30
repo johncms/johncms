@@ -63,7 +63,7 @@ final readonly class SmileySetListController
             $set->smilies
                 ->filter(static fn (Smiley $smiley): bool => $smiley->active)
                 ->take(self::PREVIEWS)
-                ->map(fn (Smiley $smiley): string => $this->files->url($smiley->path))
+                ->map(fn (Smiley $smiley): string => $this->files->url($smiley->stillPath()))
                 ->all()
         );
     }

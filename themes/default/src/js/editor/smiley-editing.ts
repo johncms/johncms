@@ -25,6 +25,8 @@ import type {
 export interface Smiley {
   code: string;
   url: string;
+  /** The picture without the motion. A smiley that has it is drawn larger than it is shown. */
+  still?: string | null;
   aliases?: string[];
 }
 
@@ -135,6 +137,8 @@ class InsertSmileyCommand extends Command {
 export class SmileyEditing extends Plugin {
   /** The codes, once the list is loaded; until then a code stays text. */
   private codes: SmileyCodes | null = null;
+  /** The pictures drawn larger than they are shown (Smiley.still). */
+  private dense = new Set<string>();
 
   static get pluginName() {
     return 'SiteSmileyEditing' as const;
@@ -169,6 +173,7 @@ export class SmileyEditing extends Plugin {
   /** Called with the list of the smilies: the codes the text already holds become pictures. */
   setSets(sets: SmileySet[]): void {
     this.codes = new SmileyCodes(sets);
+    this.dense = new Set(sets.flatMap(set => set.smilies).filter(smiley => smiley.still).map(smiley => smiley.url));
     this.convertModel();
   }
 
@@ -179,11 +184,12 @@ export class SmileyEditing extends Plugin {
       model: MODEL,
       view: (element, { writer }) => {
         const code = String(element.getAttribute(CODE));
+        const src = String(element.getAttribute('src'));
         const wrapper = writer.createContainerElement('span', { class: 'site-smiley', title: code });
         writer.insert(writer.createPositionAt(wrapper, 0), writer.createEmptyElement('img', {
-          src: element.getAttribute('src'),
+          src,
           alt: code,
-          class: 'site-smiley__picture',
+          class: this.dense.has(src) ? 'site-smiley__picture site-smiley__picture--emoji' : 'site-smiley__picture',
         }));
 
         return toWidget(wrapper, writer, { label: code });

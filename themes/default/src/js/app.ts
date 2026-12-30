@@ -31,6 +31,7 @@ import './popover-placement';
 import './tooltips';
 import './comments';
 import './reactions';
+import './smiley-motion';
 import './forum-edit';
 import './guestbook';
 

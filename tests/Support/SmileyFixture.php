@@ -63,7 +63,7 @@ final readonly class SmileyFixture
     /** Has to run before the transaction of the test is rolled back: the rows say what to remove. */
     public function cleanUp(): void
     {
-        $this->files->delete(Smiley::query()->pluck('path')->all());
+        $this->files->delete(array_filter([...Smiley::query()->pluck('path'), ...Smiley::query()->pluck('still')]));
         $this->map->refresh();
     }
 }
