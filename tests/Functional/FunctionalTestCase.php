@@ -213,6 +213,7 @@ abstract class FunctionalTestCase extends TestCase
 
         $this->useMemoryCache();
         $this->closeTheProfiles();
+        $this->installTheLanguages();
         $this->useDatabase();
         $this->migrateEverything();
         // Unlike unit fixtures, HTTP tests represent a site that has completed its schema update.
@@ -246,6 +247,24 @@ abstract class FunctionalTestCase extends TestCase
     private function closeTheProfiles(): void
     {
         ConfigRepository::init(array_replace_recursive(ConfigRepository::all(), ['johncms' => ['public_profiles' => 0]]));
+    }
+
+    /**
+     * The same languages everywhere: a developer's installation offers all of them, a fresh checkout
+     * English alone, and a test would pass in one and fail in the other. The list is replaced rather
+     * than merged. A test of other languages says so through withConfig().
+     */
+    private function installTheLanguages(): void
+    {
+        $config = ConfigRepository::all();
+        $config['johncms']['lng'] = 'ru';
+        $config['johncms']['lng_list'] = [
+            'en' => ['name' => 'English', 'version' => 1.0],
+            'ru' => ['name' => 'Русский', 'version' => 1.0],
+            'de' => ['name' => 'Deutsch', 'version' => 1.0],
+        ];
+
+        ConfigRepository::init($config);
     }
 
     /**
