@@ -9,6 +9,9 @@
     Block page_subtitle: a line under the heading, e.g. what the page holds.
 
     Block page_actions: the main action of the page, a button beside the heading.
+
+    Block scroll_button: the round button that scrolls the page; leave it empty on a page that
+    keeps something else in the bottom corner of the window.
 #}
 {% extends '@theme/layouts/base.twig' %}
 
@@ -79,13 +82,15 @@
                         {% for block in layout_footer_ads %}<div>{{ block }}</div>{% endfor %}
                     </div>
                 {% endif %}
-                <div class="to-top to-top_hidden">
-                    <button class="btn btn__top" aria-label="{{ d__('system', 'Scroll page') }}">
-                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"/>
-                        </svg>
-                    </button>
-                </div>
+                {% block scroll_button %}
+                    <div class="to-top to-top_hidden">
+                        <button class="btn btn__top" aria-label="{{ d__('system', 'Scroll page') }}">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="icon">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18"/>
+                            </svg>
+                        </button>
+                    </div>
+                {% endblock %}
             </main>
             <div class="site-footer-content">{% block footer_content %}{% endblock %}</div>
             {% include '@theme/components/site-footer.twig' only %}
