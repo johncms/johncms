@@ -17,6 +17,9 @@
 
 {% block content_class %}site-content--mail{% endblock %}
 
+{# The button would lie over the form of an open conversation, whose messages scroll on their own. #}
+{% block scroll_button %}{% if not chat.peer %}{{ parent() }}{% endif %}{% endblock %}
+
 {% block content %}
     {% if message %}
         {% include '@theme/components/toast.twig' with {message: message, type: message_type} only %}

@@ -47,6 +47,19 @@ final class ChatPageTest extends FunctionalTestCase
         self::assertStringNotContainsString('A private hello', (string) $response->getContent());
     }
 
+    public function testTheScrollButtonDoesNotCoverTheFormOfAnOpenConversation(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $cookies = $this->actingAs(FunctionalUserFactory::create());
+
+        foreach (['/mail' => 1, '/mail?new=1' => 1, '/mail/' . $alice->id => 0] as $url => $buttons) {
+            $response = $this->handleRequest($url, cookies: $cookies, catch: false);
+            $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+
+            self::assertCount($buttons, $page->querySelectorAll('.to-top'), $url);
+        }
+    }
+
     public function testOpeningAConversationReadsWhatItShows(): void
     {
         $alice = FunctionalUserFactory::create();
